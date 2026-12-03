@@ -1,0 +1,22 @@
+MixedInner.lean:275:23: error: synthesized type class instance is not definitionally equal to expression inferred by typing rules, synthesized
+  fun a b => instDecidableEqProd a b
+inferred
+  instDecidableEqConfiguration
+MixedInner.lean:276:23: error: synthesized type class instance is not definitionally equal to expression inferred by typing rules, synthesized
+  fun a b => instDecidableEqProd a b
+inferred
+  instDecidableEqConfiguration
+MixedInner.lean:282:8: error(lean.unknownIdentifier): Unknown constant `Finsupp.not_mem_support_iff.mp`
+MixedInner.lean:283:2: error: No goals to be solved
+MixedInner.lean:292:8: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+MixedInner.lean:302:8: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+'OrbitSizes13.VM_support_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitSizes13.VM_eq_zero_on_other_support' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'OrbitSizes13.mixed_inner_formula' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'OrbitSizes13.mixed_orthonormal_of_card' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

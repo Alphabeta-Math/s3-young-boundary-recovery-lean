@@ -1,0 +1,7 @@
+'OrbitSizes13.VM_support_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitSizes13.one_edge_tuple_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitSizes13.one_edge_compression_of_offEdgeUnique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitSizes13.leftTupleShift_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitSizes13.leftTupleShift_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitSizes13.left_marginal_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitSizes13.one_edge_diagonal_marginal' depends on axioms: [propext, Classical.choice, Quot.sound]

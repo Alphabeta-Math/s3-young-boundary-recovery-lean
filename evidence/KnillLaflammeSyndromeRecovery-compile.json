@@ -1,0 +1,34 @@
+{
+  "source_sha256": "7c2dff290d0e2890cf2e136495cb052fb16a01e580ea56194e4f30d41e2349a4",
+  "commands": [
+    [
+      "bash",
+      "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh",
+      "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock",
+      "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lean",
+      "-j1",
+      "-o",
+      ".lake/build/lib/lean/Proofs/KnillLaflammeSyndromeRecovery.olean",
+      "Proofs/KnillLaflammeSyndromeRecovery.lean"
+    ],
+    [
+      "bash",
+      "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh",
+      "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock",
+      "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lean",
+      "-j1",
+      "evidence/KnillLaflammeSyndromeRecovery-axioms.lean"
+    ]
+  ],
+  "build": {
+    "code": 0,
+    "output": "Proofs/KnillLaflammeSyndromeRecovery.lean:956:5: warning: Variable name `channelNormalization` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _channelNormalization\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\nProofs/KnillLaflammeSyndromeRecovery.lean:961:5: warning: Variable name `scalarCompression` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _scalarCompression\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\n"
+  },
+  "axioms": {
+    "code": 0,
+    "output": "'KnillLaflammeSyndromeRecovery' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "ok": true,
+  "workspace_sha256": "006357c750d5a338f14c5dfe5c74e34912d6181a8e0f2b4d8f1dbb2740dcf22a",
+  "olean_sha256": "57240bcf503efc3969bfc000875dd8fc0191f1132ad1f435c31c7daca3fe4dab"
+}

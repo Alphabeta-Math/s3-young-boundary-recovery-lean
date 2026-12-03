@@ -1,0 +1,5 @@
+'KLSyndromeRecovery.projection_basis_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KLSyndromeRecovery.reset_sum_normalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KLSyndromeRecovery.reset_sum_congruence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KLSyndromeRecovery.full_output_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KLSyndromeRecovery.trace_complement_cross_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

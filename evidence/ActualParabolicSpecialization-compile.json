@@ -1,0 +1,34 @@
+{
+  "source_sha256": "c1416fae2dd2eb35fe1237862d9d1980df6cc51b28a52ec177d8ddf176c64f48",
+  "commands": [
+    [
+      "bash",
+      "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh",
+      "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock",
+      "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lean",
+      "-j1",
+      "-o",
+      ".lake/build/lib/lean/Proofs/ActualParabolicSpecialization.olean",
+      "Proofs/ActualParabolicSpecialization.lean"
+    ],
+    [
+      "bash",
+      "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh",
+      "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock",
+      "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lean",
+      "-j1",
+      "evidence/ActualParabolicSpecialization-axioms.lean"
+    ]
+  ],
+  "build": {
+    "code": 0,
+    "output": ""
+  },
+  "axioms": {
+    "code": 0,
+    "output": "'ActualParabolicSpecialization' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "ok": true,
+  "workspace_sha256": "006357c750d5a338f14c5dfe5c74e34912d6181a8e0f2b4d8f1dbb2740dcf22a",
+  "olean_sha256": "0698cdb06e63fc0c0a29cc0d505e3c948b4c34b59d47574235926e0db860ad95"
+}

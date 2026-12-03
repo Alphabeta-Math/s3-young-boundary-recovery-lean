@@ -1,0 +1,4 @@
+'OrbitSizes13.VM_support_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitSizes13.VM_eq_zero_on_other_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitSizes13.mixed_inner_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitSizes13.mixed_orthonormal_of_card' depends on axioms: [propext, Classical.choice, Quot.sound]

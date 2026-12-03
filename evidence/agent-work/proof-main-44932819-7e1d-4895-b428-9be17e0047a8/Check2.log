@@ -1,0 +1,69 @@
+Check2.lean:76:55: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  (fun p => p.1 * σ * p.2) (k, h)
+in the target expression
+  k'⁻¹ * (k * σ * h) * h⁻¹ * σ⁻¹ = k'⁻¹ * (k' * σ * h') * h⁻¹ * σ⁻¹
+
+finite_double_coset :
+  ∀ {Γ : Type} [inst : Mul Γ] [inst_1 : DecidableEq Γ] (T : Finset Γ) (σ : Γ),
+    DoubleCoset.doubleCoset σ ↑T ↑T = ↑(Finset.image (fun p => p.1 * σ * p.2) (T.product T))
+Γ : Type
+inst✝¹ : Group Γ
+inst✝ : DecidableEq Γ
+T : Finset Γ
+σ : Γ
+hi : T ∩ Finset.image (fun h => σ * h * σ⁻¹) T = {1}
+hc₁ : ∀ k ∈ T, ∀ k' ∈ T, k⁻¹ * k' ∈ T
+hc₂ : ∀ h ∈ T, ∀ h' ∈ T, h * h'⁻¹ ∈ T
+k h : Γ
+hp : (k, h) ∈ ↑(T.product T)
+k' h' : Γ
+hq : (k', h') ∈ ↑(T.product T)
+heq : (fun p => p.1 * σ * p.2) (k, h) = (fun p => p.1 * σ * p.2) (k', h')
+hk : (k, h).1 ∈ T
+hh : (k, h).2 ∈ T
+hk' : (k', h').1 ∈ T
+hh' : (k', h').2 ∈ T
+⊢ k'⁻¹ * (k * σ * h) * h⁻¹ * σ⁻¹ = k'⁻¹ * (k' * σ * h') * h⁻¹ * σ⁻¹
+Check2.lean:131:22: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  (?s ×ˢ ?t).card
+in the target expression
+  (H.product H).card = 4
+
+finite_double_coset :
+  ∀ {Γ : Type} [inst : Mul Γ] [inst_1 : DecidableEq Γ] (T : Finset Γ) (σ : Γ),
+    DoubleCoset.doubleCoset σ ↑T ↑T = ↑(Finset.image (fun p => p.1 * σ * p.2) (T.product T))
+unique_factors :
+  ∀ {Γ : Type} [inst : Group Γ] [inst_1 : DecidableEq Γ] (T : Finset Γ) (σ : Γ),
+    T ∩ Finset.image (fun h => σ * h * σ⁻¹) T = {1} →
+      (∀ k ∈ T, ∀ k' ∈ T, k⁻¹ * k' ∈ T) →
+        (∀ h ∈ T, ∀ h' ∈ T, h * h'⁻¹ ∈ T) → Set.InjOn (fun p => p.1 * σ * p.2) ↑(T.product T)
+G : Type := Equiv.Perm (Fin 3)
+a : G := Equiv.swap 0 1
+b : G := Equiv.swap 1 2
+H : Finset G := {1, a}
+A : Fin 2 → Finset (Fin 3) := fun i => if i = 0 then {0, 1} else {2}
+M : G → Matrix (Fin 2) (Fin 2) ℕ := fun σ i j => (A i ∩ Finset.image (fun x => σ x) (A j)).card
+M₀ : Matrix (Fin 2) (Fin 2) ℕ := !![2, 0; 0, 1]
+M₁ : Matrix (Fin 2) (Fin 2) ℕ := !![1, 1; 1, 0]
+D : G → Set G := fun σ => DoubleCoset.doubleCoset σ ↑H ↑H
+L : G → Finset G := fun σ => H ∩ Finset.image (fun h => σ * h * σ⁻¹) H
+B : G → Finset G := fun σ => Finset.image (fun p => p.1 * σ * p.2) (H.product H)
+bridge : ∀ (σ : G), D σ = ↑(B σ)
+matrix_one : M 1 = M₀
+matrix_b : M b = M₁
+identity_sector : B 1 = H
+other_sector : B b = {b, a * b, b * a, a * b * a}
+complement : B b = Finset.univ \ H
+matrix_ne : M₀ ≠ M₁
+sector_ne : H ≠ B b
+sector_table : ∀ (σ : G), M σ = M₀ ∧ B σ = H ∨ M σ = M₁ ∧ B σ = B b
+matrices : ∀ (σ : G), M σ = M₀ ∨ M σ = M₁
+classify : ∀ (σ τ : G), M σ = M τ ↔ B σ = B τ
+intersection_one : L 1 = H
+intersection_b : L b = {1}
+card_one : H.card = 2
+closure₁ : ∀ k ∈ H, ∀ k' ∈ H, k⁻¹ * k' ∈ H
+closure₂ : ∀ h ∈ H, ∀ h' ∈ H, h * h'⁻¹ ∈ H
+injective_four : Set.InjOn (fun p => p.1 * b * p.2) ↑(H.product H)
+⊢ (H.product H).card = 4
+'ActualParabolicSpecialization' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

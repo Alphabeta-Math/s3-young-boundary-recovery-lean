@@ -1,0 +1,22 @@
+'IdentityOrbit.memH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IdentityOrbit.memL1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IdentityOrbit.memLb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IdentityOrbit.L1_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IdentityOrbit.Lb_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IdentityOrbit.sumL1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IdentityOrbit.sumLb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IdentityOrbit.card1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IdentityOrbit.cardb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IdentityOrbit.a_pow_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IdentityOrbit.a_ne_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IdentityOrbit.orderOf_a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IdentityOrbit.conjugated_a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IdentityOrbit.conjugated_a_ne_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IdentityOrbit.conjugated_a_ne_a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IdentityOrbit.subgroup_connection' depends on axioms: [propext, Classical.choice, Quot.sound]
+mem_zpowers_iff_mem_range_orderOf.{u_1} {G : Type u_1} [Group G] {x y : G} [Finite G] [DecidableEq G] :
+  y ∈ Subgroup.zpowers x ↔ y ∈ Finset.image (fun x_1 => x ^ x_1) (Finset.range (orderOf x))
+orderOf_eq_prime.{u_1} {G : Type u_1} [Monoid G] {x : G} {p : ℕ} [hp : Fact (Nat.Prime p)] (hg : x ^ p = 1)
+  (hg1 : x ≠ 1) : orderOf x = p
+'mem_zpowers_iff_mem_range_orderOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'orderOf_eq_prime' depends on axioms: [propext, Classical.choice, Quot.sound]

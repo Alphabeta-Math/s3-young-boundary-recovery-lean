@@ -1,0 +1,2 @@
+import Proofs.YoungSubgroupHasNoSubnormalChain
+#print axioms YoungSubgroupHasNoSubnormalChain

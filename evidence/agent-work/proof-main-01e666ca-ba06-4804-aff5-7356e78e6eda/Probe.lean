@@ -1,0 +1,15 @@
+import Mathlib.GroupTheory.Perm.Fin
+import Mathlib.Analysis.InnerProductSpace.Adjoint
+import Mathlib.Data.ZMod.Basic
+import Proofs.RightCosetPartitionAndPhasePreservingBranch
+#check LinearIsometryEquiv.piLpCongrLeft
+#check EuclideanSpace.piLpCongrLeft_single
+#check Matrix.toEuclideanLin_single
+#check Matrix.toEuclideanLin_apply
+#check EuclideanSpace.basisFun
+#check Basis.ext
+#check LinearMap.ext_on
+#check LinearMap.ext
+#check LinearIsometryEquiv.piLpCongrLeft_apply
+#check Equiv.Perm.fin_three_equiv
+#check RightCosetPartitionAndPhasePreservingBranch

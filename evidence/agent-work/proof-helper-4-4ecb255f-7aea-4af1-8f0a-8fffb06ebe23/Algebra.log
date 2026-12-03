@@ -1,0 +1,63 @@
+Algebra.lean:15:0: warning: automatically included section variable(s) unused in theorem `KLTask4.sum_comp`:
+  [FiniteDimensional ℂ HL]
+  [FiniteDimensional ℂ HO]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional ℂ HL] [FiniteDimensional ℂ HO] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Algebra.lean:21:0: warning: automatically included section variable(s) unused in theorem `KLTask4.comp_sum`:
+  [FiniteDimensional ℂ HL]
+  [FiniteDimensional ℂ HO]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional ℂ HL] [FiniteDimensional ℂ HO] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Algebra.lean:27:0: warning: automatically included section variable(s) unused in theorem `KLTask4.inverse_mixing`:
+  [FiniteDimensional ℂ HL]
+  [FiniteDimensional ℂ HO]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional ℂ HL] [FiniteDimensional ℂ HO] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Algebra.lean:55:57: error: unsolved goals
+m : ℕ
+u C : Matrix (Fin m) (Fin m) ℂ
+eig : Fin m → ℝ
+hu : u * u.conjTranspose = 1
+hd : u.conjTranspose * C * u = Matrix.diagonal fun i => ↑(eig i)
+a b i : Fin m
+a✝ : i ∈ Finset.univ
+⊢ star (u a i) * u b i * ↑(eig i) = star (u a i) * ∑ x, u b x * Matrix.diagonal (fun i => ↑(eig i)) x i
+Algebra.lean:57:31: warning: This simp argument is unused:
+  Matrix.mul_diagonal
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.mul_apply, Matrix.conjTranspose_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Algebra.lean:64:52: error: unsolved goals
+HL HO : Type
+inst✝⁵ : NormedAddCommGroup HL
+inst✝⁴ : InnerProductSpace ℂ HL
+inst✝³ : FiniteDimensional ℂ HL
+inst✝² : NormedAddCommGroup HO
+inst✝¹ : InnerProductSpace ℂ HO
+inst✝ : FiniteDimensional ℂ HO
+A B : HL →ₗ[ℂ] HO
+X : HL →ₗ[ℂ] HL
+r s : ℂ
+⊢ ((starRingEnd ℂ) s * r) • (A ∘ₗ X) ∘ₗ LinearMap.adjoint B = (r * star s) • (A ∘ₗ X) ∘ₗ LinearMap.adjoint B
+Algebra.lean:85:50: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+'KLTask4.inverse_mixing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KLTask4.spectral_reconstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KLTask4.coefficient_expansion' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'KLTask4.cross_from_mixed' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

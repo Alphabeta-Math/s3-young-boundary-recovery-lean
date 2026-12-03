@@ -1,0 +1,6 @@
+'OrbitSizes13.vertexPotential' depends on axioms: [propext]
+'OrbitSizes13.relative_potential_eq' depends on axioms: [propext]
+'OrbitSizes13.label_z_potential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitSizes13.reachable_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitSizes13.vertexPotential_eq_of_agree_off_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitSizes13.eq_of_agree_off_edge' depends on axioms: [propext, Classical.choice, Quot.sound]

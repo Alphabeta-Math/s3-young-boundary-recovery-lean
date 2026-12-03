@@ -1,0 +1,2 @@
+import Proofs.ActualParabolicSpecialization
+#print axioms ActualParabolicSpecialization

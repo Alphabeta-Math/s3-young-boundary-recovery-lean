@@ -1,0 +1,38 @@
+@EuclideanSpace.inner_single_left : ∀ {ι : Type u_1} {𝕜 : Type u_2} [inst : RCLike 𝕜] [inst_1 : DecidableEq ι]
+  [inst_2 : Fintype ι] (i : ι) (a : 𝕜) (v : EuclideanSpace 𝕜 ι),
+  inner 𝕜 (EuclideanSpace.single i a) v = (starRingEnd 𝕜) a * v.ofLp i
+'IdentityOrbit.a_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IdentityOrbit.sqrt_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IdentityOrbit.sqrt_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IdentityOrbit.coords_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IdentityOrbit.cross_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IdentityOrbit.cross_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IdentityOrbit.diagonal_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IdentityOrbit.norm_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IdentityOrbit.norm_orbit1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IdentityOrbit.norm_orbit1_explicit' depends on axioms: [propext, Classical.choice, Quot.sound]
+NormCheck.lean:216:4: warning: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+NormCheck.lean:225:4: warning: Variable name `ketG` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ketG
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+NormCheck.lean:236:4: warning: Variable name `physical` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _physical
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+NormCheck.lean:240:4: warning: Variable name `aH` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _aH
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'reviewedEndpointNorm' depends on axioms: [propext, Classical.choice, Quot.sound]

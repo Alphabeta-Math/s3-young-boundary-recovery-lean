@@ -2,7 +2,7 @@
 
 ## YoungSubgroupHasNoSubnormalChain: No subnormal chain from the nonnormal maximal Young subgroup
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -125,7 +125,7 @@ Files: [reviewed translation](translations/RightCosetPartitionAndPhasePreserving
 
 ## ActualParabolicSpecialization: Proposition 2.3: Actual parabolic specialization
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -193,7 +193,7 @@ Immediate internal dependencies: RightCosetPartitionAndPhasePreservingBranch.
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: OwnerParabolicRepresentatives, OwnerParabolicIntersections, MathlibDoubleCosetMembership (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: OwnerParabolicRepresentatives, OwnerParabolicIntersections, MathlibDoubleCosetMembership, MathlibFiniteSetCardinality (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
 Files: [reviewed translation](translations/ActualParabolicSpecialization.json), [proof](Proofs/ActualParabolicSpecialization.lean), [compilation evidence](evidence/ActualParabolicSpecialization-compile.json).
 
@@ -614,7 +614,7 @@ Files: [reviewed translation](translations/FullSixVectorMackeyEvaluation.json), 
 
 ## IdentitySectorOrbitNormalization: Example 2.8: Identity-sector normalized orbit and physical inclusion
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -711,7 +711,7 @@ Immediate internal dependencies: none.
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: MathlibMatrixAdjointProduct (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: MathlibMatrixAdjointProduct, MathlibFiniteCyclicSubgroupEnumeration, MathlibEuclideanBasisInner (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
 Files: [reviewed translation](translations/IdentitySectorOrbitNormalization.json), [proof](Proofs/IdentitySectorOrbitNormalization.lean), [compilation evidence](evidence/IdentitySectorOrbitNormalization-compile.json).
 
@@ -1697,7 +1697,7 @@ Files: [reviewed translation](translations/EvaluatedTraceCompositeOnTheCosetC.js
 
 ## DiagramDualAndHilbertAdjointDifferForComplexDots: Complex diagram duality and Hilbert adjoints
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -1791,13 +1791,13 @@ Immediate internal dependencies: none.
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: OwnerLinearDownEvaluation, MathlibMatrixAdjointProduct (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: OwnerLinearDownEvaluation, MathlibMatrixAdjointProduct, OwnerLinearUpEvaluation (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
 Files: [reviewed translation](translations/DiagramDualAndHilbertAdjointDifferForComplexDots.json), [proof](Proofs/DiagramDualAndHilbertAdjointDifferForComplexDots.lean), [compilation evidence](evidence/DiagramDualAndHilbertAdjointDifferForComplexDots-compile.json).
 
 ## ExplicitFlatBasisConfiguration: Example 3.2: A flat basis configuration of row holonomy b
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -2477,7 +2477,7 @@ Files: [reviewed translation](translations/TopVertexPotentialUpdate.json), [proo
 
 ## UniqueFlatPotentialReconstruction: Every flat configuration has unique logical and gauge potentials
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -3861,7 +3861,7 @@ Immediate internal dependencies: RightCosetPartitionAndPhasePreservingBranch.
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: MathlibPiLpPermutationIsometry, MathlibEuclideanPermutationBasisAction (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
 Files: [reviewed translation](translations/QutritCosetReadoutIsUnitary.json), [proof](Proofs/QutritCosetReadoutIsUnitary.lean), [compilation evidence](evidence/QutritCosetReadoutIsUnitary-compile.json).
 
@@ -4578,7 +4578,7 @@ Files: [reviewed translation](translations/SequentialMicroscopicWorkedBranch.jso
 
 ## RightBoundaryTranslationOfPotentials: The right-boundary correction translates all potentials on the right
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -10143,7 +10143,7 @@ Files: [reviewed translation](translations/CommonControllerUndetectedBellStateFl
 
 ## TriangularFluxAncillaExtraction: Example 6.2: Three-control extraction of a triangular flux word
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -12978,7 +12978,7 @@ Files: [reviewed translation](translations/FiniteKrausRepresentation.json), [pro
 
 ## KnillLaflammeSyndromeRecovery: An explicit syndrome recovery corrects a Knill–Laflamme error family
 
-Prerequisite; pending.
+Prerequisite; compiled and axiom-checked.
 
 ### Article
 
@@ -13098,7 +13098,7 @@ Immediate internal dependencies: QuantumCodeEncoding, FiniteKrausRepresentation.
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: MathlibMatrixPositiveCongruence, MathlibMatrixTraceCyclicity, MathlibReferenceTensorComposition (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: MathlibMatrixPositiveCongruence, MathlibMatrixTraceCyclicity, MathlibReferenceTensorComposition, MathlibGramPositiveSemidefinite, MathlibHermitianUnitaryDiagonalization, MathlibPSDEigenvaluesNonnegative, MathlibHermitianTraceEigenvalues (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
 Files: [reviewed translation](translations/KnillLaflammeSyndromeRecovery.json), [proof](Proofs/KnillLaflammeSyndromeRecovery.lean), [compilation evidence](evidence/KnillLaflammeSyndromeRecovery-compile.json).
 

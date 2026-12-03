@@ -1,0 +1,4 @@
+'OrbitSizes13.mixedTupleEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitSizes13.mixed_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitSizes13.mixed_card_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitSizes13.VM_card' depends on axioms: [propext, Classical.choice, Quot.sound]

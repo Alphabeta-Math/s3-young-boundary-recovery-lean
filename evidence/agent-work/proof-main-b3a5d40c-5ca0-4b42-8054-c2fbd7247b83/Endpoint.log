@@ -1,0 +1,13 @@
+Endpoint.lean:892:5: warning: Variable name `channelNormalization` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _channelNormalization
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Endpoint.lean:897:5: warning: Variable name `scalarCompression` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _scalarCompression
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'checkedEndpoint' depends on axioms: [propext, Classical.choice, Quot.sound]

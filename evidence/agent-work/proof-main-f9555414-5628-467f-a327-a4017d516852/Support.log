@@ -1,0 +1,8 @@
+'KLSyndromeLocal.compressed_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KLSyndromeLocal.encoded_normalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KLSyndromeLocal.gram_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KLSyndromeLocal.coefficient_psd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KLSyndromeLocal.coefficient_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KLSyndromeLocal.spectral_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KLSyndromeLocal.kraus_on_encoded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KLSyndromeLocal.recovery_from_cross' depends on axioms: [propext, Classical.choice, Quot.sound]

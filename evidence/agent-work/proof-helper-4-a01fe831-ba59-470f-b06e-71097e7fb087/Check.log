@@ -1,0 +1,8 @@
+'IdentitySectorOrbitNormalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IdentityOrbit.m_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IdentityOrbit.sqrt_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IdentityOrbit.m_orbit1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IdentityOrbit.physical1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IdentityOrbit.physicalb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IdentityOrbit.physical_orbit1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IdentityOrbit.physical_orbitb' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'KLSyndromeLocal.spectral_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KLSyndromeLocal.exists_rotated_syndrome' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KLSyndromeLocal.exists_spectral_syndrome' depends on axioms: [propext, Classical.choice, Quot.sound]

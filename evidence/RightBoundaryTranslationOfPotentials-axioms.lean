@@ -1,0 +1,2 @@
+import Proofs.RightBoundaryTranslationOfPotentials
+#print axioms RightBoundaryTranslationOfPotentials

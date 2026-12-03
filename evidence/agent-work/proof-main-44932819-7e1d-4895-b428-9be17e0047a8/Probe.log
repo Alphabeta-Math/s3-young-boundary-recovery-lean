@@ -1,0 +1,98 @@
+Fin.fintype 2
+instDecidableEqNat
+fun a b => Fintype.decidablePiFintype a b
+fun a b => a.decidableEq b
+Nat.decidableForallFin fun i => ↑i = ↑i
+Probe.lean:11:81: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  Decidable (∀ (i j : Fin 2), S i j = T i j)
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+@[instance_reducible] def Fintype.decidableForallFintype.{u_1} : {α : Type u_1} →
+  {p : α → Prop} → [DecidablePred p] → [Fintype α] → Decidable (∀ (a : α), p a) :=
+fun {α} {p} [DecidablePred p] [Fintype α] => decidable_of_iff (∀ a ∈ Finset.univ, p a) ⋯
+Probe.lean:14:81: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  Decidable (∀ (i j : Fin 2), S i j = T i j)
+[Meta.synthInstance] ✅️ OfNat ℕ 2
+  [Meta.synthInstance] ✅️ new goal OfNat ℕ 2
+    [Meta.synthInstance.instances] #[@Lean.Grind.Semiring.ofNat, @instOfNatAtLeastTwo, instOfNatNat]
+  [Meta.synthInstance.apply] ✅️ apply instOfNatNat to OfNat ℕ 2
+    [Meta.synthInstance.tryResolve] ✅️ OfNat ℕ 2 ≟ OfNat ℕ 2
+    [Meta.synthInstance.answer] ✅️ OfNat ℕ 2
+  [Meta.synthInstance] result instOfNatNat 2
+[Meta.synthInstance] ✅️ OfNat ℕ 2
+  [Meta.synthInstance] result instOfNatNat 2 (cached)
+[Meta.synthInstance] ✅️ OfNat ℕ 2
+  [Meta.synthInstance] result instOfNatNat 2 (cached)
+[Meta.synthInstance] ✅️ OfNat ℕ 2
+  [Meta.synthInstance] result instOfNatNat 2 (cached)
+[Meta.synthInstance] ❌️ Decidable (∀ (i j : Fin 2), S i j = T i j)
+  [Meta.synthInstance] ✅️ new goal Decidable (∀ (i j : Fin 2), S i j = T i j)
+    [Meta.synthInstance.instances] #[@instDecidableForall, @List.decidableBAll, @forall_prop_decidable, @Option.decidableForallMem, @Array.instDecidableForallForallMemOfDecidablePred, @Vector.instDecidableForallForallMemOfDecidablePred, @Multiset.decidableDforallMultiset, @Finset.decidableDforallFinset, @Fintype.decidableForallFintype, @Nat.decidableForallFin]
+  [Meta.synthInstance.apply] ✅️ apply @Nat.decidableForallFin to Decidable (∀ (i j : Fin 2), S i j = T i j)
+    [Meta.synthInstance.tryResolve] ✅️ Decidable
+          (∀ (i j : Fin 2), S i j = T i j) ≟ Decidable (∀ (i j : Fin 2), S i j = T i j)
+    [Meta.synthInstance] ✅️ new goal DecidablePred fun i => ∀ (j : Fin 2), S i j = T i j
+      [Meta.synthInstance.instances] #[@instDecidableForall, @List.decidableBAll, @forall_prop_decidable, @Option.decidableForallMem, @Array.instDecidableForallForallMemOfDecidablePred, @Vector.instDecidableForallForallMemOfDecidablePred, @Multiset.decidableDforallMultiset, @Finset.decidableDforallFinset, @Fintype.decidableForallFintype, @Nat.decidableForallFin]
+  [Meta.synthInstance.apply] ✅️ apply @Nat.decidableForallFin to DecidablePred fun i => ∀ (j : Fin 2), S i j = T i j
+    [Meta.synthInstance.tryResolve] ✅️ Decidable
+          (∀ (j : Fin 2), S a j = T a j) ≟ Decidable (∀ (i : Fin 2), S a i = T a i)
+    [Meta.synthInstance] ✅️ new goal (a : Fin 2) → DecidablePred fun j => S a j = T a j
+      [Meta.synthInstance.instances] #[@decidableEq_of_subsingleton, @LinearOrder.toDecidableEq, instDecidableEqNat]
+  [Meta.synthInstance.apply] ❌️ apply instDecidableEqNat to (a : Fin 2) → DecidablePred fun j => S a j = T a j
+    [Meta.synthInstance.tryResolve] ❌️ Decidable (S a✝ a = T a✝ a) ≟ Decidable (?m.21 a✝ a = ?m.22 a✝ a)
+  [Meta.synthInstance.apply] ❌️ apply @LinearOrder.toDecidableEq to (a : Fin 2) → DecidablePred fun j => S a j = T a j
+    [Meta.synthInstance.tryResolve] ❌️ Decidable (S a✝ a = T a✝ a) ≟ Decidable (?m.23 a✝ a = ?m.24 a✝ a)
+  [Meta.synthInstance.apply] ❌️ apply @decidableEq_of_subsingleton to (a : Fin 2) → DecidablePred fun j => S a j = T a j
+    [Meta.synthInstance.tryResolve] ❌️ Decidable (S a✝ a = T a✝ a) ≟ Decidable (?m.23 a✝ a = ?m.24 a✝ a)
+  [Meta.synthInstance.apply] ✅️ apply @Fintype.decidableForallFintype to DecidablePred fun i =>
+        ∀ (j : Fin 2), S i j = T i j
+    [Meta.synthInstance.tryResolve] ✅️ Decidable
+          (∀ (j : Fin 2), S a j = T a j) ≟ Decidable (∀ (a_1 : Fin 2), S a a_1 = T a a_1)
+  [Meta.synthInstance.apply] ❌️ apply @Finset.decidableDforallFinset to DecidablePred fun i =>
+        ∀ (j : Fin 2), S i j = T i j
+    [Meta.synthInstance.tryResolve] ❌️ Decidable
+          (∀ (j : Fin 2), S a j = T a j) ≟ Decidable (∀ (a_1 : ?m.18 a) (h : a_1 ∈ ?m.19 a), ?m.20 a a_1 h)
+  [Meta.synthInstance.apply] ❌️ apply @Multiset.decidableDforallMultiset to DecidablePred fun i =>
+        ∀ (j : Fin 2), S i j = T i j
+    [Meta.synthInstance.tryResolve] ❌️ Decidable
+          (∀ (j : Fin 2), S a j = T a j) ≟ Decidable (∀ (a_1 : ?m.18 a) (h : a_1 ∈ ?m.19 a), ?m.20 a a_1 h)
+  [Meta.synthInstance.apply] ❌️ apply @Vector.instDecidableForallForallMemOfDecidablePred to DecidablePred fun i =>
+        ∀ (j : Fin 2), S i j = T i j
+    [Meta.synthInstance.tryResolve] ❌️ Decidable (∀ (j : Fin 2), S a j = T a j) ≟ Decidable (∀ x ∈ ?m.20 a, ?m.21 a x)
+  [Meta.synthInstance.apply] ❌️ apply @Array.instDecidableForallForallMemOfDecidablePred to DecidablePred fun i =>
+        ∀ (j : Fin 2), S i j = T i j
+    [Meta.synthInstance.tryResolve] ❌️ Decidable (∀ (j : Fin 2), S a j = T a j) ≟ Decidable (∀ x ∈ ?m.19 a, ?m.20 a x)
+  [Meta.synthInstance.apply] ❌️ apply @Option.decidableForallMem to DecidablePred fun i => ∀ (j : Fin 2), S i j = T i j
+    [Meta.synthInstance.tryResolve] ❌️ Decidable
+          (∀ (j : Fin 2), S a j = T a j) ≟ Decidable (∀ a_1 ∈ ?m.21 a, ?m.19 a a_1)
+  [Meta.synthInstance.apply] ❌️ apply @forall_prop_decidable to DecidablePred fun i => ∀ (j : Fin 2), S i j = T i j
+    [Meta.synthInstance.tryResolve] ❌️ Decidable (∀ (j : Fin 2), S a j = T a j) ≟ Decidable (∀ (h : ?m.18 a), ?m.19 a h)
+  [Meta.synthInstance.apply] ❌️ apply @List.decidableBAll to DecidablePred fun i => ∀ (j : Fin 2), S i j = T i j
+    [Meta.synthInstance.tryResolve] ❌️ Decidable (∀ (j : Fin 2), S a j = T a j) ≟ Decidable (∀ x ∈ ?m.21 a, ?m.19 a x)
+  [Meta.synthInstance.apply] ❌️ apply @instDecidableForall to DecidablePred fun i => ∀ (j : Fin 2), S i j = T i j
+    [Meta.synthInstance.tryResolve] ❌️ Decidable (∀ (j : Fin 2), S a j = T a j) ≟ Decidable (?m.18 a → ?m.19 a)
+  [Meta.synthInstance.apply] ✅️ apply @Fintype.decidableForallFintype to Decidable (∀ (i j : Fin 2), S i j = T i j)
+    [Meta.synthInstance.tryResolve] ✅️ Decidable
+          (∀ (i j : Fin 2), S i j = T i j) ≟ Decidable (∀ (a j : Fin 2), S a j = T a j)
+  [Meta.synthInstance.apply] ❌️ apply @Finset.decidableDforallFinset to Decidable (∀ (i j : Fin 2), S i j = T i j)
+    [Meta.synthInstance.tryResolve] ❌️ Decidable
+          (∀ (i j : Fin 2), S i j = T i j) ≟ Decidable (∀ (a : ?m.15) (h : a ∈ ?m.16), ?m.17 a h)
+  [Meta.synthInstance.apply] ❌️ apply @Multiset.decidableDforallMultiset to Decidable (∀ (i j : Fin 2), S i j = T i j)
+    [Meta.synthInstance.tryResolve] ❌️ Decidable
+          (∀ (i j : Fin 2), S i j = T i j) ≟ Decidable (∀ (a : ?m.15) (h : a ∈ ?m.16), ?m.17 a h)
+  [Meta.synthInstance.apply] ❌️ apply @Vector.instDecidableForallForallMemOfDecidablePred to Decidable
+        (∀ (i j : Fin 2), S i j = T i j)
+    [Meta.synthInstance.tryResolve] ❌️ Decidable (∀ (i j : Fin 2), S i j = T i j) ≟ Decidable (∀ x ∈ ?m.17, ?m.18 x)
+  [Meta.synthInstance.apply] ❌️ apply @Array.instDecidableForallForallMemOfDecidablePred to Decidable
+        (∀ (i j : Fin 2), S i j = T i j)
+    [Meta.synthInstance.tryResolve] ❌️ Decidable (∀ (i j : Fin 2), S i j = T i j) ≟ Decidable (∀ x ∈ ?m.16, ?m.17 x)
+  [Meta.synthInstance.apply] ❌️ apply @Option.decidableForallMem to Decidable (∀ (i j : Fin 2), S i j = T i j)
+    [Meta.synthInstance.tryResolve] ❌️ Decidable (∀ (i j : Fin 2), S i j = T i j) ≟ Decidable (∀ a ∈ ?m.18, ?m.16 a)
+  [Meta.synthInstance.apply] ❌️ apply @forall_prop_decidable to Decidable (∀ (i j : Fin 2), S i j = T i j)
+    [Meta.synthInstance.tryResolve] ❌️ Decidable (∀ (i j : Fin 2), S i j = T i j) ≟ Decidable (∀ (h : ?m.15), ?m.16 h)
+  [Meta.synthInstance.apply] ❌️ apply @List.decidableBAll to Decidable (∀ (i j : Fin 2), S i j = T i j)
+    [Meta.synthInstance.tryResolve] ❌️ Decidable (∀ (i j : Fin 2), S i j = T i j) ≟ Decidable (∀ x ∈ ?m.18, ?m.16 x)
+  [Meta.synthInstance.apply] ❌️ apply @instDecidableForall to Decidable (∀ (i j : Fin 2), S i j = T i j)
+    [Meta.synthInstance.tryResolve] ❌️ Decidable (∀ (i j : Fin 2), S i j = T i j) ≟ Decidable (?m.15 → ?m.16)
+  [Meta.synthInstance] result <not-available>
+Nat.decidableForallFin fun i => ∀ (j : Fin 2), ↑i = ↑j

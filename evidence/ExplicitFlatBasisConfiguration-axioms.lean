@@ -1,0 +1,2 @@
+import Proofs.ExplicitFlatBasisConfiguration
+#print axioms ExplicitFlatBasisConfiguration
