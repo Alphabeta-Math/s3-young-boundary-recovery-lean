@@ -1,0 +1,60 @@
+{
+  "time": "2026-12-03T17:30:54.753297+00:00",
+  "upstream_repository": "https://github.com/leanprover-community/physlib",
+  "upstream_revision": "1b49d81f276190985bdbfa272af364e2db43965d",
+  "license": "Apache-2.0",
+  "lean": "leanprover/lean4:v4.36.0-rc2",
+  "mathlib": "048fffa1dbcd080d3058fab41d8c188168595c22",
+  "build_exit_code": 0,
+  "separate_import_audit_exit_code": 0,
+  "axioms": {
+    "S3PhysicslibCompat.ofKraus_isTracePreserving": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "S3PhysicslibCompat.amplify_ofKraus": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "S3PhysicslibCompat.amplify_kronecker": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "S3PhysicslibCompat.ofKraus_isCompletelyPositive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "S3PhysicslibCompat.kraus_channel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "S3PhysicslibCompat.ofKraus_density": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "S3PhysicslibCompat.kraus_outcome_law": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "artifacts": {
+    "vendor/physlib-compat/S3PhysicslibCompat/Kraus.lean": "c6bd86b091c4cadf2805ff2800c73c1bec08fadb557e30c8191eecaaa6d60bde",
+    ".lake/build/lib/lean/S3PhysicslibCompat/Kraus.olean": "35bb982f40ef73b698e9e6b6090cb036412f80b8cb233ebf2f2a12df15365459",
+    "evidence/physlib-compat-build.log": "7bfb8731297e515917b6ef1bb736a2078184d7de9dad99fb0d4a265f1c4d27de",
+    "evidence/physlib-compat-import-audit.lean": "9d1580b009d26375a42ce6b6cab8120fd810acca026927e0e081829441d85350",
+    "evidence/physlib-compat-import-audit.log": "a416b345164e9c576cf86cb62781deac28052c5c763a2498d53ab08cd588ca44",
+    "vendor/physlib-compat/LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  "upstream_snapshots": {
+    "physlib-Unbundled.lean": "885e05dfe0cf3fefcfeee6f463e10630588ad7eeb99775b5823b9f51cf9766d1",
+    "physlib-MatrixMap.lean": "05843d3400fed6be9f1cab90291b3e1cbda7e1139196733a9bec6f627641996a"
+  },
+  "scope": "A minimal compatibility port of established finite-Kraus CP/TP proof methods and elementary density/outcome connections. It adds no empirical quantum-mechanical axiom. Not native registration of the research article endpoints; actual physical-instrument application remains a required native connection."
+}

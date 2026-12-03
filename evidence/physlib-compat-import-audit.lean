@@ -1,4 +1,4 @@
-import S3PhysicslibCompat.Kraus
+import Proofs.PhyslibCompat.Kraus
 #print axioms S3PhysicslibCompat.ofKraus_isTracePreserving
 #print axioms S3PhysicslibCompat.amplify_ofKraus
 #print axioms S3PhysicslibCompat.amplify_kronecker

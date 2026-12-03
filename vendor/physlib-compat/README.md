@@ -9,15 +9,14 @@ Original copyright and Alex Meiburg attribution are retained. The original Apach
 
 The upstream snapshot uses Lean4.36.0 and mathlibfc4f59, while this project uses Lean4.36.0-rc2 and mathlib048fffa. We therefore port the small needed result rather than claim an import of the whole upstream package. Changes: specialize coefficients to Complex; use the namespace `S3PhysicslibCompat`; write reference amplification by matrix blocks; explicitly prove its action on simple tensors and its Kraus-tensor-identity formula; retain the source's trace-cyclicity and congruence-plus-sum methods. A transparency option also used upstream is needed for matrix elaboration in this toolchain. No mathematical axiom is added.
 
-`Kraus.lean` proves the CP and TP contracts and preservation of positive trace-one density operators. Compiler and axiom evidence is under `evidence/physlib-compat-*`. Successful supplier-port compilation is distinct from native registration of the article's endpoints. The native article proofs must actually use or faithfully adapt this connection before it counts as their dependency.
+The implementation in [`Proofs/PhyslibCompat/Kraus.lean`](../../Proofs/PhyslibCompat/Kraus.lean) is a normal module of the existing proof library. `S3PhysicslibCompat/Kraus.lean` here is a compatibility re-export, not a second copy of the declarations. The implementation proves the CP and TP contracts and preservation of positive trace-one density operators. Compiler and axiom evidence is under `evidence/physlib-compat-*`. Successful supplier-port compilation is distinct from native registration of the article's endpoints. The native article proofs must actually use or faithfully adapt this connection before it counts as their dependency.
 
 The Born probability rule is a physical assumption of the adopted quantum-mechanical model. Physlib's channel theorems validate mathematical operations within that model; they do not prove an empirical law from pure algebra. The paper's physical-assumptions clarification states this explicitly.
 
 To reproduce the local port check after preparing the pinned Mathlib dependencies:
 
 ```sh
-mkdir -p .lake/build/lib/lean/S3PhysicslibCompat
-lake env lean -R vendor/physlib-compat -o .lake/build/lib/lean/S3PhysicslibCompat/Kraus.olean vendor/physlib-compat/S3PhysicslibCompat/Kraus.lean
+lake build Proofs.PhyslibCompat.Kraus
 lake env lean evidence/physlib-compat-import-audit.lean
 ```
 

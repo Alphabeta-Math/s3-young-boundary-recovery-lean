@@ -1,11 +1,11 @@
-vendor/physlib-compat/S3PhysicslibCompat/Kraus.lean:63:0: warning: automatically included section variable(s) unused in theorem `S3PhysicslibCompat.amplify_kronecker`:
+Proofs/PhyslibCompat/Kraus.lean:63:0: warning: automatically included section variable(s) unused in theorem `S3PhysicslibCompat.amplify_kronecker`:
   [Fintype A]
   [Fintype B]
 consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
   omit [Fintype A] [Fintype B] in theorem ...
 
 Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
-vendor/physlib-compat/S3PhysicslibCompat/Kraus.lean:90:0: warning: automatically included section variable(s) unused in theorem `S3PhysicslibCompat.amplify_ofKraus`:
+Proofs/PhyslibCompat/Kraus.lean:90:0: warning: automatically included section variable(s) unused in theorem `S3PhysicslibCompat.amplify_ofKraus`:
   [Fintype B]
 consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
   omit [Fintype B] in theorem ...
