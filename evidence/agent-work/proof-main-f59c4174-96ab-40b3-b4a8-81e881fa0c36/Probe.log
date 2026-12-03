@@ -1,0 +1,27 @@
+RowWitness.hol_last {Q : Type} [Group Q] (n : ℕ) (x : Fin (n + 1) → Q) :
+  RowWitness.hol x = (RowWitness.hol fun i => x i.castSucc) * x (Fin.last n)
+RowWitness.perm_mul {X Y : Type} [Fintype X] [DecidableEq X] (f : Equiv.Perm X) (A : Matrix X Y ℂ) :
+  RowWitness.perm f * A = fun x y => A ((Equiv.symm f) x) y
+RowWitness.amp_norm {Q : Type} [Group Q] [Fintype Q] (n : ℕ) :
+  ↑(Fintype.card Q) ^ n * (star (RowWitness.amplitude n) * RowWitness.amplitude n) = 1
+eq_inv_of_mul_eq_one_left.{u_1} {G : Type u_1} [DivisionMonoid G] {a b : G} (h : a * b = 1) : a = b⁻¹
+eq_inv_of_mul_eq_one_right.{u_1} {α : Type u_1} [DivisionMonoid α] {a b : α} (h : a * b = 1) : b = a⁻¹
+Matrix.conjTranspose_smul.{v, u_2, u_3, u_5} {m : Type u_2} {n : Type u_3} {R : Type u_5} {α : Type v} [Star R] [Star α]
+  [SMul R α] [StarModule R α] (c : R) (M : Matrix m n α) : (c • M).conjTranspose = star c • M.conjTranspose
+Matrix.smul_mul.{v, u_1, u_2, u_3, u_5} {l : Type u_1} {m : Type u_2} {n : Type u_3} {R : Type u_5} {α : Type v}
+  [AddCommMonoid α] [Mul α] [Fintype n] [Monoid R] [DistribMulAction R α] [IsScalarTower R α α] (a : R)
+  (M : Matrix m n α) (N : Matrix n l α) : a • M * N = a • (M * N)
+Matrix.mul_smul.{v, u_1, u_2, u_3, u_5} {l : Type u_1} {m : Type u_2} {n : Type u_3} {R : Type u_5} {α : Type v}
+  [AddCommMonoid α] [Mul α] [Fintype n] [Monoid R] [DistribMulAction R α] [SMulCommClass R α α] (M : Matrix m n α)
+  (a : R) (N : Matrix n l α) : M * a • N = a • (M * N)
+Probe.lean:11:7: error(lean.unknownIdentifier): Unknown constant `Fin.snoc_injective`
+Fin.snoc_inj.{u_1} {n : ℕ} {α : Fin (n + 1) → Sort u_1} {x y : (i : Fin n) → α i.castSucc} {xₙ yₙ : α (Fin.last n)} :
+  Fin.snoc x xₙ = Fin.snoc y yₙ ↔ x = y ∧ xₙ = yₙ
+Fin.snoc_castSucc.{u_1} {n : ℕ} {α : Fin (n + 1) → Sort u_1} (x : α (Fin.last n)) (p : (i : Fin n) → α i.castSucc)
+  (i : Fin n) : Fin.snoc p x i.castSucc = p i
+Fin.snoc_last.{u_1} {n : ℕ} {α : Fin (n + 1) → Sort u_1} (x : α (Fin.last n)) (p : (i : Fin n) → α i.castSucc) :
+  Fin.snoc p x (Fin.last n) = x
+Fintype.card_perm.{u_1} {α : Type u_1} [DecidableEq α] [Fintype α] :
+  Fintype.card (Equiv.Perm α) = (Fintype.card α).factorial
+Fin.sum_univ_succ.{u_2} {M : Type u_2} [AddCommMonoid M] {n : ℕ} (f : Fin (n + 1) → M) : ∑ i, f i = f 0 + ∑ i, f i.succ
+'RowWitness.perm_mul' depends on axioms: [propext, Classical.choice, Quot.sound]

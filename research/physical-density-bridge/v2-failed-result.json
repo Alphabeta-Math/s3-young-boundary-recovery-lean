@@ -1,0 +1,6 @@
+{
+  "exit_code": 1,
+  "source_sha256": "6feb77f629733db2c2ca488aa9facef17aeb5c00d92282033ade706e381bd72c",
+  "log_sha256": "8175af3b3828ca532dd3a790959b45ad53ce6cf214736f5c717668a48c9f619e",
+  "status": "failed; missing decidability in rejected-weight statement"
+}

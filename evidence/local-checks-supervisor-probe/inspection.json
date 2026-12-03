@@ -1,0 +1,12 @@
+{
+  "time": "2026-12-03T22:41:12.242419+00:00",
+  "kind": "read-only scratch connection probe",
+  "result": "failed; no proof credit",
+  "source": "Copy of live actor FinalCheck.lean with transparency options and an additional exact-reviewed-type check. Native actor has subsequently advanced beyond this old development file.",
+  "diagnostic": "The generic LocalChecks13.endpoint audits to standard axioms, but endpointConnection fails to identify the concrete reviewed presentation. Lean recovery inserts sorryAx after that error, so endpointConnection and RootLocalExactType are invalid as proof evidence.",
+  "disposition": "No native files/state changed. Existing author continues its newer adapter; unchanged mathematics and endpoint.",
+  "files": {
+    "evidence/local-checks-supervisor-probe/LocalChecksContextProbe.lean": "68d72c0ea118613e62ca31ed72bd940d64a46fcbb812e5144e15d654798b1215",
+    "evidence/local-checks-supervisor-probe/LocalChecksContextProbe.log": "ad3b32272b46cbb97b3a0fbd931da8f9fef91479235fa9e00e0992ed86f63fc8"
+  }
+}

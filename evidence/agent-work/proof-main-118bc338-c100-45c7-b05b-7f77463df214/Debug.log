@@ -1,0 +1,57 @@
+FixedTuple13.configuration_eq (s₁ s₂ r g : G) (hr : r ∈ {1, Equiv.swap 1 2, Equiv.swap 0 2}) (q : Q) :
+  branchConfiguration s₁ s₂ r g q = z (g * r⁻¹) (forward s₁ s₂ r q)
+FixedTuple13.output_card : output.card = 5184
+FixedTuple13.ket_sum_inner.{u_1, u_2} {A : Type u_1} {B : Type u_2} [Fintype B] (s : Finset A) (f : A → B)
+  (hinj : Function.Injective f) :
+  inner ℂ (∑ p ∈ s, EuclideanSpace.single (f p) 1) (∑ p ∈ s, EuclideanSpace.single (f p) 1) = ↑s.card
+Debug.lean:203:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  inner ℂ (∑ p ∈ output, EuclideanSpace.single (z h p) 1) (∑ p ∈ output, EuclideanSpace.single (z h p) 1)
+in the target expression
+  72⁻¹ *
+      ((starRingEnd ℂ) 72⁻¹ *
+        inner ℂ (∑ p ∈ output, EuclideanSpace.single (z h p) 1) (∑ p ∈ output, EuclideanSpace.single (z h p) 1)) =
+    1
+
+h : G
+⊢ 72⁻¹ *
+      ((starRingEnd ℂ) 72⁻¹ *
+        inner ℂ (∑ p ∈ output, EuclideanSpace.single (z h p) 1) (∑ p ∈ output, EuclideanSpace.single (z h p) 1)) =
+    1
+FixedTuple13.output_norm (h : G) : ‖outputVector h‖ = 1
+FixedTuple13.selected_card (s₁ s₂ r g : G) (hg : g ∈ coset r) : (selected s₁ s₂ r g).card = 5184
+FixedTuple13.selected_empty (s₁ s₂ r g : G) (hg : g ∉ coset r) : selected s₁ s₂ r g = ∅
+Debug.lean:269:0: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (100000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+tactic execution of Lean.Parser.Tactic.exact took 5.35s
+'FixedRecordSelectedTupleBijection' does not depend on any axioms
+elaboration took 7.59s
+'FixedTuple13.endpoint' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+cumulative profiling times:
+	attribute application 0.452ms
+	compilation (IR) 0.732ms
+	compilation (LCNF base) 17ms
+	compilation (LCNF impure) 3.27ms
+	compilation (LCNF mono) 7.62ms
+	congr simp thm 6.68ms
+	declTypeLinter 5.99ms
+	dsimp 10.3ms
+	elaboration 7.67s
+	fix level params 1.2ms
+	instantiate metavars 7.37ms
+	interpretation 0.906ms
+	let-to-have transformation 1.86ms
+	linting 187ms
+	module linting 0.162ms
+	norm_num 3.93ms
+	parsing 9.99ms
+	process pre-definitions 16.5ms
+	ring 4.07ms
+	share common exprs 8.56ms
+	simp 906ms
+	tactic execution 5.58s
+	tacticAnalysis 6.23ms
+	type checking 56ms
+	typeclass inference 254ms

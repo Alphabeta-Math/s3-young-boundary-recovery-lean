@@ -1,0 +1,211 @@
+theorem RowWitness.hol_last : ∀ {Q : Type} [inst : Group Q] (n : ℕ) (x : Fin (n + 1) → Q),
+  RowWitness.hol x = (RowWitness.hol fun i => x i.castSucc) * x (Fin.last n) :=
+fun {Q} [Group Q] n x =>
+  id
+    (Eq.mpr
+      (id (congrArg (fun _a => _a.prod = (List.ofFn fun i => x i.castSucc).prod * x (Fin.last n)) (List.ofFn_succ' x)))
+      (Eq.mpr (id (congrArg (fun _a => _a = (List.ofFn fun i => x i.castSucc).prod * x (Fin.last n)) List.prod_concat))
+        (Eq.refl ((List.ofFn fun i => x i.castSucc).prod * x (Fin.last n)))))
+theorem RowWitness.perm_mul : ∀ {X Y : Type} [inst : Fintype X] [inst_1 : DecidableEq X] (f : Equiv.Perm X)
+  (A : Matrix X Y ℂ), RowWitness.perm f * A = fun x y => A ((Equiv.symm f) x) y :=
+fun {X Y} [Fintype X] [DecidableEq X] f A =>
+  Matrix.ext fun x y =>
+    id
+      (have hh := fun j =>
+        {
+          mp := fun h =>
+            Eq.mpr (id (congrArg (fun _a => j = (Equiv.symm f) _a) h))
+              (of_eq_true (Eq.trans (congrArg (Eq j) (Equiv.symm_apply_apply f j)) (eq_self j))),
+          mpr := fun h =>
+            Eq.mpr (id (congrArg (fun _a => x = f _a) h))
+              (of_eq_true (Eq.trans (congrArg (Eq x) (Equiv.apply_symm_apply f x)) (eq_self x))) };
+      Eq.mpr
+        (id
+          (congrFun'
+            (congrArg Eq
+              (Finset.sum_congr (Eq.refl Finset.univ) fun x_1 a =>
+                Eq.trans
+                  (Eq.trans
+                    (congrFun'
+                      (congrArg HMul.hMul
+                        (ite_congr ((fun j => propext (hh j)) x_1) (fun a => Eq.refl 1) fun a => Eq.refl 0))
+                      (A x_1 y))
+                    (ite_mul (x_1 = (Equiv.symm f) x) 1 0 (A x_1 y)))
+                  (ite_congr (Eq.refl (x_1 = (Equiv.symm f) x)) (fun a => one_mul (A x_1 y)) fun a =>
+                    zero_mul (A x_1 y))))
+            (A ((Equiv.symm f) x) y)))
+        (of_eq_true
+          (Eq.trans
+            (congrFun'
+              (congrArg Eq
+                (Eq.trans (Finset.sum_ite_eq' Finset.univ ((Equiv.symm f) x) fun x => A x y)
+                  (ite_eq_left_of_eq_true (A ((Equiv.symm f) x) y) 0 (Finset.mem_univ._simp_1 ((Equiv.symm f) x)))))
+              (A ((Equiv.symm f) x) y))
+            (eq_self (A ((Equiv.symm f) x) y)))))
+theorem RowWitness.mul_perm : ∀ {X Y : Type} [inst : Fintype X] [inst_1 : DecidableEq X] (A : Matrix Y X ℂ)
+  (f : Equiv.Perm X), A * RowWitness.perm f = fun x y => A x (f y) :=
+fun {X Y} [Fintype X] [DecidableEq X] A f =>
+  Matrix.ext fun x y =>
+    of_eq_true
+      (Eq.trans
+        (congrFun'
+          (congrArg Eq
+            (Eq.trans
+              (Eq.trans
+                (congrArg Finset.univ.sum
+                  (funext fun j =>
+                    Eq.trans (mul_ite (j = f y) (A x j) 1 0)
+                      (ite_congr (Eq.refl (j = f y)) (fun a => mul_one (A x j)) fun a => mul_zero (A x j))))
+                (Finset.sum_ite_eq' Finset.univ (f y) (A x)))
+              (ite_eq_left_of_eq_true (A x (f y)) 0 (Finset.mem_univ._simp_1 (f y)))))
+          (A x (f y)))
+        (eq_self (A x (f y))))
+theorem RowWitness.amp_norm : ∀ {Q : Type} [Group Q] [inst : Fintype Q] (n : ℕ),
+  ↑(Fintype.card Q) ^ n * (star (RowWitness.amplitude n) * RowWitness.amplitude n) = 1 :=
+fun {Q} [Group Q] [Fintype Q] n =>
+  have hp :=
+    pow_pos
+      (cast
+        (Eq.symm (Eq.trans (congrFun' (congrArg LT.lt (Eq.symm Nat.cast_zero)) ↑(Fintype.card Q)) Nat.cast_lt._simp_1))
+        Fintype.card_pos)
+      n;
+  have hs := ne_of_gt (Real.sqrt_pos.mpr hp);
+  have hsq :=
+    cast
+      (Eq.trans
+        (congr
+          (congrArg Eq
+            (congrFun' (congrArg HPow.hPow (congrArg Real.sqrt (Nat.cast_pow._simp_1 (Fintype.card Q) n))) 2))
+          (Nat.cast_pow._simp_1 (Fintype.card Q) n))
+        (Eq.symm
+          (Eq.trans
+            (Eq.trans
+              (congr
+                (congrArg Eq
+                  (Eq.trans
+                    (congrFun'
+                      (congrArg HPow.hPow
+                        (congrArg Complex.ofReal (congrArg Real.sqrt (Nat.cast_pow._simp_1 (Fintype.card Q) n))))
+                      2)
+                    (Complex.ofReal_pow._simp_1 (√↑(Fintype.card Q ^ n)) 2)))
+                (Nat.cast_pow._simp_1 (Fintype.card Q) n))
+              (congrArg (Eq ↑(√↑(Fintype.card Q ^ n) ^ 2))
+                (Eq.trans (Nat.cast_pow (Fintype.card Q) n)
+                  (Eq.symm
+                    (Eq.trans (congrArg Complex.ofReal (Nat.cast_pow (Fintype.card Q) n))
+                      (Complex.ofReal_pow (↑(Fintype.card Q)) n))))))
+            Complex.ofReal_inj._simp_1)))
+      (Real.sq_sqrt (LT.lt.le hp));
+  have hsc :=
+    cast
+      (Eq.trans
+        (Eq.trans
+          (Eq.trans (congrArg (Ne √(↑(Fintype.card Q) ^ n)) (Eq.symm Nat.cast_zero))
+            (congrFun' (congrArg Ne (congrArg Real.sqrt (Nat.cast_pow._simp_1 (Fintype.card Q) n))) ↑0))
+          (congrArg Not (congrArg (Eq √↑(Fintype.card Q ^ n)) Nat.cast_zero)))
+        (Eq.symm
+          (Eq.trans
+            (Eq.trans (congrArg (Ne ↑√(↑(Fintype.card Q) ^ n)) (Eq.symm Nat.cast_zero))
+              (Eq.trans
+                (congrFun'
+                  (congrArg Ne (congrArg Complex.ofReal (congrArg Real.sqrt (Nat.cast_pow._simp_1 (Fintype.card Q) n))))
+                  ↑0)
+                (congrArg Not
+                  (Eq.trans
+                    (congrArg (Eq ↑√↑(Fintype.card Q ^ n))
+                      (Eq.trans Nat.cast_zero (Eq.symm (congrArg Complex.ofReal Nat.cast_zero))))
+                    Complex.ofReal_inj._simp_1))))
+            (congrArg Not (congrArg (Eq √↑(Fintype.card Q ^ n)) Nat.cast_zero)))))
+      hs;
+  Eq.mpr
+    (id
+      (congrFun'
+        (congrArg Eq
+          (congrArg (HMul.hMul (↑(Fintype.card Q) ^ n))
+            (congrFun'
+              (congrArg HMul.hMul
+                (Eq.trans (star_inv₀ ↑√(↑(Fintype.card Q) ^ n))
+                  (congrArg Inv.inv (Complex.conj_ofReal √(↑(Fintype.card Q) ^ n)))))
+              (↑√(↑(Fintype.card Q) ^ n))⁻¹)))
+        1))
+    (Eq.mpr
+      (id (congrArg (fun _a => _a * ((↑√(↑(Fintype.card Q) ^ n))⁻¹ * (↑√(↑(Fintype.card Q) ^ n))⁻¹) = 1) (Eq.symm hsq)))
+      (of_eq_true
+        (Eq.trans
+          (Mathlib.Tactic.FieldSimp.eq_eq_cancel_eq
+            (Mathlib.Tactic.FieldSimp.eq_mul_of_eq_eq_eq_mul
+              (Eq.trans
+                (congr_arg₂ HMul.hMul (Eq.trans (congr_arg (fun x => x ^ 2) rfl) rfl)
+                  (Eq.trans
+                    (congr_arg₂ HMul.hMul (Eq.trans (congr_arg Inv.inv rfl) rfl) (Eq.trans (congr_arg Inv.inv rfl) rfl))
+                    rfl))
+                rfl)
+              (Eq.trans
+                (Mathlib.Tactic.FieldSimp.NF.mul_eq_eval
+                  (Mathlib.Tactic.FieldSimp.NF.pow_eq_eval (of_decide_eq_true (id (Eq.refl true)))
+                    (Eq.trans (Eq.refl ↑√(↑(Fintype.card Q) ^ n))
+                      (Mathlib.Tactic.FieldSimp.NF.atom_eq_eval ↑√(↑(Fintype.card Q) ^ n))))
+                  (Mathlib.Tactic.FieldSimp.NF.mul_eq_eval
+                    (Mathlib.Tactic.FieldSimp.NF.inv_eq_eval
+                      (Eq.trans (Eq.refl ↑√(↑(Fintype.card Q) ^ n))
+                        (Mathlib.Tactic.FieldSimp.NF.atom_eq_eval ↑√(↑(Fintype.card Q) ^ n))))
+                    (Mathlib.Tactic.FieldSimp.NF.inv_eq_eval
+                      (Eq.trans (Eq.refl ↑√(↑(Fintype.card Q) ^ n))
+                        (Mathlib.Tactic.FieldSimp.NF.atom_eq_eval ↑√(↑(Fintype.card Q) ^ n))))
+                    (Mathlib.Tactic.FieldSimp.NF.mul_eq_eval₂ (-1) (-1) (↑√(↑(Fintype.card Q) ^ n))
+                      (one_mul (Mathlib.Tactic.FieldSimp.NF.eval []))))
+                  (Mathlib.Tactic.FieldSimp.NF.mul_eq_eval₂ 2 (-2) (↑√(↑(Fintype.card Q) ^ n))
+                    (one_mul (Mathlib.Tactic.FieldSimp.NF.eval []))))
+                (Eq.symm
+                  (Mathlib.Tactic.FieldSimp.NF.eval_mul_eval_cons_zero (one_mul (Mathlib.Tactic.FieldSimp.NF.eval []))
+                    (Mathlib.Tactic.FieldSimp.NF.eval_cons_of_pow_eq_zero (of_decide_eq_true (id (Eq.refl true))) hsc
+                      []))))
+              rfl (Mathlib.Tactic.FieldSimp.eq_div_of_eq_one_of_subst (Eq.symm (div_one 1)) rfl))
+            (Mathlib.Tactic.FieldSimp.eq_mul_of_eq_eq_eq_mul rfl
+              (Eq.trans (Mathlib.Tactic.FieldSimp.NF.one_eq_eval ℂ)
+                (Eq.symm (one_mul (Mathlib.Tactic.FieldSimp.NF.eval []))))
+              rfl (Mathlib.Tactic.FieldSimp.eq_div_of_eq_one_of_subst (Eq.symm (div_one 1)) rfl))
+            one_ne_zero)
+          (eq_self 1))))
+'RowWitness.hol_last' depends on axioms: [propext, Quot.sound]
+'RowWitness.perm_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RowWitness.mul_perm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RowWitness.amp_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteProjectiveMeasurement' depends on axioms: [propext, Classical.choice, Quot.sound]
+def FiniteProjectiveMeasurement : (H : Type) →
+  [inst : NormedAddCommGroup H] →
+    [inst_1 : InnerProductSpace ℂ H] →
+      [FiniteDimensional ℂ H] →
+        [Nontrivial H] →
+          (Ω : Type) →
+            [Fintype Ω] →
+              [Nonempty Ω] →
+                (Measurement : Type) × (Measurement → { ρ // ρ.IsPositive ∧ (LinearMap.trace ℂ H) ρ = 1 } → Ω → ℂ) :=
+fun H x x_1 x_2 x_3 Ω x_4 x_5 =>
+  let Measurement :=
+    { P //
+      (∀ (a : Ω), LinearMap.adjoint (P a) = P a) ∧
+        (∀ (a : Ω), P a ∘ₗ P a = P a) ∧ (∀ (a b : Ω), a ≠ b → P a ∘ₗ P b = 0) ∧ Finset.univ.sum P = LinearMap.id };
+  ⟨Measurement, fun M ρ a => (LinearMap.trace ℂ H) (↑ρ ∘ₗ ↑M a)⟩
+SupplierConnection.lean:32:59: error: unsolved goals
+n : ℕ
+⊢ ↑(Nat.factorial 3) ^ n = 6 ^ n
+SupplierConnection.lean:40:2: error: `simp` made no progress
+
+Note: The target expression is not type-correct under the `implicit` transparency level, which may have triggered the failure. This is usually caused by unfolding of semireducible definitions in prior tactic steps. Use `set_option linter.tacticCheckInstances true` to investigate the source of the issue.
+Full error:
+  Application type mismatch: The argument
+    fun y g => if (List.ofFn y).prod = g then (↑√(6 ^ n))⁻¹ else 0
+  has type
+    (Fin (n + 1) → G) → G → ℂ
+  but is expected to have type
+    Matrix (Fin (n + 1) → G) G ℂ
+  in the application
+    RowWitness.enc n = fun y g => if (List.ofFn y).prod = g then (↑√(6 ^ n))⁻¹ else 0
+SupplierConnection.lean:52:9: error(lean.unknownIdentifier): Unknown identifier `eq_inv_mul_iff₀`
+'SupplierConnection.hol_matches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SupplierConnection.ordered_prefix_connection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SupplierConnection.amplitude_matches' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'SupplierConnection.enc_matches' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'SupplierConnection.perm_matches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SupplierConnection.normalization_connection' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

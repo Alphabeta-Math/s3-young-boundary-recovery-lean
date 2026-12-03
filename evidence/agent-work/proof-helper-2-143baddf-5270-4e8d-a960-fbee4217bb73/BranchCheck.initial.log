@@ -1,0 +1,4 @@
+'PrefixWitness.prefix_leftShift_symm' depends on axioms: [propext, Quot.sound]
+'PrefixWitness.project_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrefixWitness.project_enc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrefixWitness.branch' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,110 @@
+Final3.lean:236:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Final3.lean:248:4: error: Type mismatch
+  ite_cond_congr rfl
+has type
+  (if ?m.258 then 1 else 0) = @ite ℂ ?m.258 (this ?m.258) 1 0
+but is expected to have type
+  (if y = z ∧ (fun i => z i.castSucc) = x then 1 else 0) = @ite ℂ (y = z ∧ rowPrefix z = x) instDecidableAnd 1 0
+Final3.lean:258:4: error: unsolved goals
+case neg
+Q : Type
+inst✝¹ : Group Q
+inst✝ : Fintype Q
+n k : ℕ
+a : Q
+ha : a ≠ 1
+hc : Fintype.card Q = k
+C : Type := Fin (n + 1) → Q
+X : Type := Fin n → Q
+pref : C → X := fun y i => y i.castSucc
+hol : C → Q := fun y => (List.ofFn y).prod
+prod : X → Q := fun x => (List.ofFn x).prod
+amp : ℂ := (↑√(↑k ^ n))⁻¹
+V : Matrix C Q ℂ := fun y g => if hol y = g then amp else 0
+P : X → Matrix C C ℂ := fun x out inp => if out = inp ∧ pref inp = x then 1 else 0
+U : X → Matrix C C ℂ :=
+  fun x out inp => if out = Function.update inp (Fin.last n) (prod x * inp (Fin.last n)) then 1 else 0
+J : X → Matrix C Q ℂ := fun x y g => if pref y = x ∧ y (Fin.last n) = g then 1 else 0
+B : X → Matrix C Q ℂ := fun x => U x * P x * V
+T : Matrix C C ℂ := fun out inp => if out = Function.update inp (Fin.last n) (a * inp (Fin.last n)) then 1 else 0
+R : Matrix Q Q ℂ := fun h g => if h = a * g then 1 else 0
+this : (p : Prop) → Decidable p := Classical.propDecidable
+hamp : amp = RowWitness.amplitude n
+he : V = RowWitness.enc n
+hp : ∀ (x : X), P x = project n x
+x : X
+y z : C
+i : Fin (n + 1)
+hi : ¬i = Fin.last n
+⊢ z i = Function.update z (Fin.last n) ((List.ofFn x).prod * z (Fin.last n)) i
+Final3.lean:263:4: error: Type mismatch
+  ite_cond_congr rfl
+has type
+  (if ?m.349 then 1 else 0) = @ite ℂ ?m.349 (this ?m.349) 1 0
+but is expected to have type
+  (if (fun i => y i.castSucc) = x ∧ y (Fin.last n) = g then 1 else 0) =
+    @ite ℂ (rowPrefix y = x ∧ y (Fin.last n) = g) instDecidableAnd 1 0
+Final3.lean:272:4: error: unsolved goals
+case neg
+Q : Type
+inst✝¹ : Group Q
+inst✝ : Fintype Q
+n k : ℕ
+a : Q
+ha : a ≠ 1
+hc : Fintype.card Q = k
+C : Type := Fin (n + 1) → Q
+X : Type := Fin n → Q
+pref : C → X := fun y i => y i.castSucc
+hol : C → Q := fun y => (List.ofFn y).prod
+prod : X → Q := fun x => (List.ofFn x).prod
+amp : ℂ := (↑√(↑k ^ n))⁻¹
+V : Matrix C Q ℂ := fun y g => if hol y = g then amp else 0
+P : X → Matrix C C ℂ := fun x out inp => if out = inp ∧ pref inp = x then 1 else 0
+U : X → Matrix C C ℂ :=
+  fun x out inp => if out = Function.update inp (Fin.last n) (prod x * inp (Fin.last n)) then 1 else 0
+J : X → Matrix C Q ℂ := fun x y g => if pref y = x ∧ y (Fin.last n) = g then 1 else 0
+B : X → Matrix C Q ℂ := fun x => U x * P x * V
+T : Matrix C C ℂ := fun out inp => if out = Function.update inp (Fin.last n) (a * inp (Fin.last n)) then 1 else 0
+R : Matrix Q Q ℂ := fun h g => if h = a * g then 1 else 0
+this : (p : Prop) → Decidable p := Classical.propDecidable
+hamp : amp = RowWitness.amplitude n
+he : V = RowWitness.enc n
+hp : ∀ (x : X), P x = project n x
+hu : ∀ (x : X), U x = RowWitness.perm (leftShift n (RowWitness.hol x))
+hj : ∀ (x : X), J x = insert n x
+y z : C
+i : Fin (n + 1)
+hi : ¬i = Fin.last n
+⊢ z i = Function.update z (Fin.last n) (a * z (Fin.last n)) i
+Final3.lean:286:12: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (2000000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+Final3.lean:205:0: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (2000000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+Final3.lean:329:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Final3.lean:294:8: error: (kernel) unknown constant 'PrefixWitness.article_form'
+'PrefixWitness.article_form' does not depend on any axioms
+'FullPrefixMeasurementConcentratesUnknownState' depends on axioms: [FullPrefixMeasurementConcentratesUnknownState,
+ propext,
+ Classical.choice,
+ Quot.sound]

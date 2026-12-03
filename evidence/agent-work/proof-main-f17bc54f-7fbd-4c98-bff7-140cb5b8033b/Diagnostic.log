@@ -1,0 +1,9 @@
+Diagnostic.lean:637:12: error(lean.unknownIdentifier): Unknown identifier `liftIO`
+Diagnostic.lean:643:12: error(lean.unknownIdentifier): Unknown identifier `liftIO`
+Diagnostic.lean:648:12: error(lean.unknownIdentifier): Unknown identifier `liftIO`
+Diagnostic.lean:655:12: error(lean.unknownIdentifier): Unknown identifier `liftIO`
+Diagnostic.lean:661:12: error(lean.unknownIdentifier): Unknown identifier `liftIO`
+Diagnostic.lean:667:12: error(lean.unknownIdentifier): Unknown identifier `liftIO`
+Diagnostic.lean:676:12: error(lean.unknownIdentifier): Unknown identifier `liftIO`
+Diagnostic.lean:678:12: error(lean.unknownIdentifier): Unknown identifier `liftIO`
+'endpointConnection' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

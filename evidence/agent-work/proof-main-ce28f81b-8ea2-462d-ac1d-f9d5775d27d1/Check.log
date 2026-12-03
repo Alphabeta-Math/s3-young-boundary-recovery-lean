@@ -1,0 +1,36 @@
+Check.lean:266:16: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Check.lean:296:59: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Check.lean:297:6: warning: Unused tactic linter: `(apply indicator_congr; rfl)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Check.lean:297:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Check.lean:266:16: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Check.lean:434:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'RowWitness.hol_last' depends on axioms: [propext, Quot.sound]
+'RowWitness.perm_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RowWitness.mul_perm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RowWitness.amp_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrefixWitness.branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrefixWitness.insert_isometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrefixWitness.amp_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrefixWitness.insert_intertwine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrefixWitness.left_nonscalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrefixWitness.indicator_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrefixWitness.update_decision' depends on axioms: [Quot.sound]
+'PrefixWitness.article_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullPrefixMeasurementConcentratesUnknownState' depends on axioms: [propext, Classical.choice, Quot.sound]

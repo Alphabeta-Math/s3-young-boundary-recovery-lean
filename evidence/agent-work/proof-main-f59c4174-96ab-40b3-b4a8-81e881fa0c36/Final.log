@@ -1,0 +1,557 @@
+Final.lean:236:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Final.lean:246:62: error: Tactic `rfl` failed: The left-hand side
+  1
+is not definitionally equal to the right-hand side
+  0
+
+case neg
+Q : Type
+inst✝¹ : Group Q
+inst✝ : Fintype Q
+n k : ℕ
+a : Q
+ha : a ≠ 1
+hc : Fintype.card Q = k
+C : Type := Fin (n + 1) → Q
+X : Type := Fin n → Q
+pref : C → X := fun y i => y i.castSucc
+hol : C → Q := fun y => (List.ofFn y).prod
+prod : X → Q := fun x => (List.ofFn x).prod
+amp : ℂ := (↑√(↑k ^ n))⁻¹
+V : Matrix C Q ℂ := fun y g => if hol y = g then amp else 0
+P : X → Matrix C C ℂ := fun x out inp => if out = inp ∧ pref inp = x then 1 else 0
+U : X → Matrix C C ℂ :=
+  fun x out inp => if out = Function.update inp (Fin.last n) (prod x * inp (Fin.last n)) then 1 else 0
+J : X → Matrix C Q ℂ := fun x y g => if pref y = x ∧ y (Fin.last n) = g then 1 else 0
+B : X → Matrix C Q ℂ := fun x => U x * P x * V
+T : Matrix C C ℂ := fun out inp => if out = Function.update inp (Fin.last n) (a * inp (Fin.last n)) then 1 else 0
+R : Matrix Q Q ℂ := fun h g => if h = a * g then 1 else 0
+this : (p : Prop) → Decidable p := Classical.propDecidable
+hamp : amp = RowWitness.amplitude n
+he : V = RowWitness.enc n
+x : X
+y z : C
+h✝¹ : y = z ∧ (fun i => z i.castSucc) = x
+h✝ : ¬(y = z ∧ rowPrefix z = x)
+⊢ 1 = 0
+Final.lean:246:62: error: Tactic `rfl` failed: The left-hand side
+  0
+is not definitionally equal to the right-hand side
+  1
+
+case pos
+Q : Type
+inst✝¹ : Group Q
+inst✝ : Fintype Q
+n k : ℕ
+a : Q
+ha : a ≠ 1
+hc : Fintype.card Q = k
+C : Type := Fin (n + 1) → Q
+X : Type := Fin n → Q
+pref : C → X := fun y i => y i.castSucc
+hol : C → Q := fun y => (List.ofFn y).prod
+prod : X → Q := fun x => (List.ofFn x).prod
+amp : ℂ := (↑√(↑k ^ n))⁻¹
+V : Matrix C Q ℂ := fun y g => if hol y = g then amp else 0
+P : X → Matrix C C ℂ := fun x out inp => if out = inp ∧ pref inp = x then 1 else 0
+U : X → Matrix C C ℂ :=
+  fun x out inp => if out = Function.update inp (Fin.last n) (prod x * inp (Fin.last n)) then 1 else 0
+J : X → Matrix C Q ℂ := fun x y g => if pref y = x ∧ y (Fin.last n) = g then 1 else 0
+B : X → Matrix C Q ℂ := fun x => U x * P x * V
+T : Matrix C C ℂ := fun out inp => if out = Function.update inp (Fin.last n) (a * inp (Fin.last n)) then 1 else 0
+R : Matrix Q Q ℂ := fun h g => if h = a * g then 1 else 0
+this : (p : Prop) → Decidable p := Classical.propDecidable
+hamp : amp = RowWitness.amplitude n
+he : V = RowWitness.enc n
+x : X
+y z : C
+h✝¹ : ¬(y = z ∧ (fun i => z i.castSucc) = x)
+h✝ : y = z ∧ rowPrefix z = x
+⊢ 0 = 1
+Final.lean:251:20: error: Tactic `rfl` failed: The left-hand side
+  1
+is not definitionally equal to the right-hand side
+  if y = Function.update z (Fin.last n) ((List.ofFn x).prod * z (Fin.last n)) then 1 else 0
+
+case pos
+Q : Type
+inst✝¹ : Group Q
+inst✝ : Fintype Q
+n k : ℕ
+a : Q
+ha : a ≠ 1
+hc : Fintype.card Q = k
+C : Type := Fin (n + 1) → Q
+X : Type := Fin n → Q
+pref : C → X := fun y i => y i.castSucc
+hol : C → Q := fun y => (List.ofFn y).prod
+prod : X → Q := fun x => (List.ofFn x).prod
+amp : ℂ := (↑√(↑k ^ n))⁻¹
+V : Matrix C Q ℂ := fun y g => if hol y = g then amp else 0
+P : X → Matrix C C ℂ := fun x out inp => if out = inp ∧ pref inp = x then 1 else 0
+U : X → Matrix C C ℂ :=
+  fun x out inp => if out = Function.update inp (Fin.last n) (prod x * inp (Fin.last n)) then 1 else 0
+J : X → Matrix C Q ℂ := fun x y g => if pref y = x ∧ y (Fin.last n) = g then 1 else 0
+B : X → Matrix C Q ℂ := fun x => U x * P x * V
+T : Matrix C C ℂ := fun out inp => if out = Function.update inp (Fin.last n) (a * inp (Fin.last n)) then 1 else 0
+R : Matrix Q Q ℂ := fun h g => if h = a * g then 1 else 0
+this : (p : Prop) → Decidable p := Classical.propDecidable
+hamp : amp = RowWitness.amplitude n
+he : V = RowWitness.enc n
+hp : ∀ (x : X), P x = project n x
+x : X
+y z : C
+h✝¹ : y = Function.update z (Fin.last n) ((List.ofFn x).prod * z (Fin.last n))
+h✝ : y = Function.update z (Fin.last n) ((List.ofFn x).prod * z (Fin.last n))
+⊢ 1 = if y = Function.update z (Fin.last n) ((List.ofFn x).prod * z (Fin.last n)) then 1 else 0
+Final.lean:251:20: error: Tactic `rfl` failed: The left-hand side
+  1
+is not definitionally equal to the right-hand side
+  if y = Function.update z (Fin.last n) ((List.ofFn x).prod * z (Fin.last n)) then 1 else 0
+
+case neg
+Q : Type
+inst✝¹ : Group Q
+inst✝ : Fintype Q
+n k : ℕ
+a : Q
+ha : a ≠ 1
+hc : Fintype.card Q = k
+C : Type := Fin (n + 1) → Q
+X : Type := Fin n → Q
+pref : C → X := fun y i => y i.castSucc
+hol : C → Q := fun y => (List.ofFn y).prod
+prod : X → Q := fun x => (List.ofFn x).prod
+amp : ℂ := (↑√(↑k ^ n))⁻¹
+V : Matrix C Q ℂ := fun y g => if hol y = g then amp else 0
+P : X → Matrix C C ℂ := fun x out inp => if out = inp ∧ pref inp = x then 1 else 0
+U : X → Matrix C C ℂ :=
+  fun x out inp => if out = Function.update inp (Fin.last n) (prod x * inp (Fin.last n)) then 1 else 0
+J : X → Matrix C Q ℂ := fun x y g => if pref y = x ∧ y (Fin.last n) = g then 1 else 0
+B : X → Matrix C Q ℂ := fun x => U x * P x * V
+T : Matrix C C ℂ := fun out inp => if out = Function.update inp (Fin.last n) (a * inp (Fin.last n)) then 1 else 0
+R : Matrix Q Q ℂ := fun h g => if h = a * g then 1 else 0
+this : (p : Prop) → Decidable p := Classical.propDecidable
+hamp : amp = RowWitness.amplitude n
+he : V = RowWitness.enc n
+hp : ∀ (x : X), P x = project n x
+x : X
+y z : C
+h✝¹ : y = Function.update z (Fin.last n) ((List.ofFn x).prod * z (Fin.last n))
+h✝ : ¬y = Function.update z (Fin.last n) ((List.ofFn x).prod * z (Fin.last n))
+⊢ 1 = if y = Function.update z (Fin.last n) ((List.ofFn x).prod * z (Fin.last n)) then 1 else 0
+Final.lean:251:20: error: Tactic `rfl` failed: The left-hand side
+  0
+is not definitionally equal to the right-hand side
+  if y = Function.update z (Fin.last n) ((List.ofFn x).prod * z (Fin.last n)) then 1 else 0
+
+case pos
+Q : Type
+inst✝¹ : Group Q
+inst✝ : Fintype Q
+n k : ℕ
+a : Q
+ha : a ≠ 1
+hc : Fintype.card Q = k
+C : Type := Fin (n + 1) → Q
+X : Type := Fin n → Q
+pref : C → X := fun y i => y i.castSucc
+hol : C → Q := fun y => (List.ofFn y).prod
+prod : X → Q := fun x => (List.ofFn x).prod
+amp : ℂ := (↑√(↑k ^ n))⁻¹
+V : Matrix C Q ℂ := fun y g => if hol y = g then amp else 0
+P : X → Matrix C C ℂ := fun x out inp => if out = inp ∧ pref inp = x then 1 else 0
+U : X → Matrix C C ℂ :=
+  fun x out inp => if out = Function.update inp (Fin.last n) (prod x * inp (Fin.last n)) then 1 else 0
+J : X → Matrix C Q ℂ := fun x y g => if pref y = x ∧ y (Fin.last n) = g then 1 else 0
+B : X → Matrix C Q ℂ := fun x => U x * P x * V
+T : Matrix C C ℂ := fun out inp => if out = Function.update inp (Fin.last n) (a * inp (Fin.last n)) then 1 else 0
+R : Matrix Q Q ℂ := fun h g => if h = a * g then 1 else 0
+this : (p : Prop) → Decidable p := Classical.propDecidable
+hamp : amp = RowWitness.amplitude n
+he : V = RowWitness.enc n
+hp : ∀ (x : X), P x = project n x
+x : X
+y z : C
+h✝¹ : ¬y = Function.update z (Fin.last n) ((List.ofFn x).prod * z (Fin.last n))
+h✝ : y = Function.update z (Fin.last n) ((List.ofFn x).prod * z (Fin.last n))
+⊢ 0 = if y = Function.update z (Fin.last n) ((List.ofFn x).prod * z (Fin.last n)) then 1 else 0
+Final.lean:251:20: error: Tactic `rfl` failed: The left-hand side
+  0
+is not definitionally equal to the right-hand side
+  if y = Function.update z (Fin.last n) ((List.ofFn x).prod * z (Fin.last n)) then 1 else 0
+
+case neg
+Q : Type
+inst✝¹ : Group Q
+inst✝ : Fintype Q
+n k : ℕ
+a : Q
+ha : a ≠ 1
+hc : Fintype.card Q = k
+C : Type := Fin (n + 1) → Q
+X : Type := Fin n → Q
+pref : C → X := fun y i => y i.castSucc
+hol : C → Q := fun y => (List.ofFn y).prod
+prod : X → Q := fun x => (List.ofFn x).prod
+amp : ℂ := (↑√(↑k ^ n))⁻¹
+V : Matrix C Q ℂ := fun y g => if hol y = g then amp else 0
+P : X → Matrix C C ℂ := fun x out inp => if out = inp ∧ pref inp = x then 1 else 0
+U : X → Matrix C C ℂ :=
+  fun x out inp => if out = Function.update inp (Fin.last n) (prod x * inp (Fin.last n)) then 1 else 0
+J : X → Matrix C Q ℂ := fun x y g => if pref y = x ∧ y (Fin.last n) = g then 1 else 0
+B : X → Matrix C Q ℂ := fun x => U x * P x * V
+T : Matrix C C ℂ := fun out inp => if out = Function.update inp (Fin.last n) (a * inp (Fin.last n)) then 1 else 0
+R : Matrix Q Q ℂ := fun h g => if h = a * g then 1 else 0
+this : (p : Prop) → Decidable p := Classical.propDecidable
+hamp : amp = RowWitness.amplitude n
+he : V = RowWitness.enc n
+hp : ∀ (x : X), P x = project n x
+x : X
+y z : C
+h✝¹ : ¬y = Function.update z (Fin.last n) ((List.ofFn x).prod * z (Fin.last n))
+h✝ : ¬y = Function.update z (Fin.last n) ((List.ofFn x).prod * z (Fin.last n))
+⊢ 0 = if y = Function.update z (Fin.last n) ((List.ofFn x).prod * z (Fin.last n)) then 1 else 0
+Final.lean:255:61: error: Tactic `rfl` failed: The left-hand side
+  1
+is not definitionally equal to the right-hand side
+  0
+
+case neg
+Q : Type
+inst✝¹ : Group Q
+inst✝ : Fintype Q
+n k : ℕ
+a : Q
+ha : a ≠ 1
+hc : Fintype.card Q = k
+C : Type := Fin (n + 1) → Q
+X : Type := Fin n → Q
+pref : C → X := fun y i => y i.castSucc
+hol : C → Q := fun y => (List.ofFn y).prod
+prod : X → Q := fun x => (List.ofFn x).prod
+amp : ℂ := (↑√(↑k ^ n))⁻¹
+V : Matrix C Q ℂ := fun y g => if hol y = g then amp else 0
+P : X → Matrix C C ℂ := fun x out inp => if out = inp ∧ pref inp = x then 1 else 0
+U : X → Matrix C C ℂ :=
+  fun x out inp => if out = Function.update inp (Fin.last n) (prod x * inp (Fin.last n)) then 1 else 0
+J : X → Matrix C Q ℂ := fun x y g => if pref y = x ∧ y (Fin.last n) = g then 1 else 0
+B : X → Matrix C Q ℂ := fun x => U x * P x * V
+T : Matrix C C ℂ := fun out inp => if out = Function.update inp (Fin.last n) (a * inp (Fin.last n)) then 1 else 0
+R : Matrix Q Q ℂ := fun h g => if h = a * g then 1 else 0
+this : (p : Prop) → Decidable p := Classical.propDecidable
+hamp : amp = RowWitness.amplitude n
+he : V = RowWitness.enc n
+hp : ∀ (x : X), P x = project n x
+hu : ∀ (x : X), U x = RowWitness.perm (leftShift n (RowWitness.hol x))
+x : X
+y : C
+g : Q
+h✝¹ : (fun i => y i.castSucc) = x ∧ y (Fin.last n) = g
+h✝ : ¬(rowPrefix y = x ∧ y (Fin.last n) = g)
+⊢ 1 = 0
+Final.lean:255:61: error: Tactic `rfl` failed: The left-hand side
+  0
+is not definitionally equal to the right-hand side
+  1
+
+case pos
+Q : Type
+inst✝¹ : Group Q
+inst✝ : Fintype Q
+n k : ℕ
+a : Q
+ha : a ≠ 1
+hc : Fintype.card Q = k
+C : Type := Fin (n + 1) → Q
+X : Type := Fin n → Q
+pref : C → X := fun y i => y i.castSucc
+hol : C → Q := fun y => (List.ofFn y).prod
+prod : X → Q := fun x => (List.ofFn x).prod
+amp : ℂ := (↑√(↑k ^ n))⁻¹
+V : Matrix C Q ℂ := fun y g => if hol y = g then amp else 0
+P : X → Matrix C C ℂ := fun x out inp => if out = inp ∧ pref inp = x then 1 else 0
+U : X → Matrix C C ℂ :=
+  fun x out inp => if out = Function.update inp (Fin.last n) (prod x * inp (Fin.last n)) then 1 else 0
+J : X → Matrix C Q ℂ := fun x y g => if pref y = x ∧ y (Fin.last n) = g then 1 else 0
+B : X → Matrix C Q ℂ := fun x => U x * P x * V
+T : Matrix C C ℂ := fun out inp => if out = Function.update inp (Fin.last n) (a * inp (Fin.last n)) then 1 else 0
+R : Matrix Q Q ℂ := fun h g => if h = a * g then 1 else 0
+this : (p : Prop) → Decidable p := Classical.propDecidable
+hamp : amp = RowWitness.amplitude n
+he : V = RowWitness.enc n
+hp : ∀ (x : X), P x = project n x
+hu : ∀ (x : X), U x = RowWitness.perm (leftShift n (RowWitness.hol x))
+x : X
+y : C
+g : Q
+h✝¹ : ¬((fun i => y i.castSucc) = x ∧ y (Fin.last n) = g)
+h✝ : rowPrefix y = x ∧ y (Fin.last n) = g
+⊢ 0 = 1
+Final.lean:258:81: error: Tactic `rfl` failed: The left-hand side
+  1
+is not definitionally equal to the right-hand side
+  if y = Function.update z (Fin.last n) (a * z (Fin.last n)) then 1 else 0
+
+case pos
+Q : Type
+inst✝¹ : Group Q
+inst✝ : Fintype Q
+n k : ℕ
+a : Q
+ha : a ≠ 1
+hc : Fintype.card Q = k
+C : Type := Fin (n + 1) → Q
+X : Type := Fin n → Q
+pref : C → X := fun y i => y i.castSucc
+hol : C → Q := fun y => (List.ofFn y).prod
+prod : X → Q := fun x => (List.ofFn x).prod
+amp : ℂ := (↑√(↑k ^ n))⁻¹
+V : Matrix C Q ℂ := fun y g => if hol y = g then amp else 0
+P : X → Matrix C C ℂ := fun x out inp => if out = inp ∧ pref inp = x then 1 else 0
+U : X → Matrix C C ℂ :=
+  fun x out inp => if out = Function.update inp (Fin.last n) (prod x * inp (Fin.last n)) then 1 else 0
+J : X → Matrix C Q ℂ := fun x y g => if pref y = x ∧ y (Fin.last n) = g then 1 else 0
+B : X → Matrix C Q ℂ := fun x => U x * P x * V
+T : Matrix C C ℂ := fun out inp => if out = Function.update inp (Fin.last n) (a * inp (Fin.last n)) then 1 else 0
+R : Matrix Q Q ℂ := fun h g => if h = a * g then 1 else 0
+this : (p : Prop) → Decidable p := Classical.propDecidable
+hamp : amp = RowWitness.amplitude n
+he : V = RowWitness.enc n
+hp : ∀ (x : X), P x = project n x
+hu : ∀ (x : X), U x = RowWitness.perm (leftShift n (RowWitness.hol x))
+hj : ∀ (x : X), J x = insert n x
+y z : C
+h✝¹ : y = Function.update z (Fin.last n) (a * z (Fin.last n))
+h✝ : y = Function.update z (Fin.last n) (a * z (Fin.last n))
+⊢ 1 = if y = Function.update z (Fin.last n) (a * z (Fin.last n)) then 1 else 0
+Final.lean:258:81: error: Tactic `rfl` failed: The left-hand side
+  1
+is not definitionally equal to the right-hand side
+  if y = Function.update z (Fin.last n) (a * z (Fin.last n)) then 1 else 0
+
+case neg
+Q : Type
+inst✝¹ : Group Q
+inst✝ : Fintype Q
+n k : ℕ
+a : Q
+ha : a ≠ 1
+hc : Fintype.card Q = k
+C : Type := Fin (n + 1) → Q
+X : Type := Fin n → Q
+pref : C → X := fun y i => y i.castSucc
+hol : C → Q := fun y => (List.ofFn y).prod
+prod : X → Q := fun x => (List.ofFn x).prod
+amp : ℂ := (↑√(↑k ^ n))⁻¹
+V : Matrix C Q ℂ := fun y g => if hol y = g then amp else 0
+P : X → Matrix C C ℂ := fun x out inp => if out = inp ∧ pref inp = x then 1 else 0
+U : X → Matrix C C ℂ :=
+  fun x out inp => if out = Function.update inp (Fin.last n) (prod x * inp (Fin.last n)) then 1 else 0
+J : X → Matrix C Q ℂ := fun x y g => if pref y = x ∧ y (Fin.last n) = g then 1 else 0
+B : X → Matrix C Q ℂ := fun x => U x * P x * V
+T : Matrix C C ℂ := fun out inp => if out = Function.update inp (Fin.last n) (a * inp (Fin.last n)) then 1 else 0
+R : Matrix Q Q ℂ := fun h g => if h = a * g then 1 else 0
+this : (p : Prop) → Decidable p := Classical.propDecidable
+hamp : amp = RowWitness.amplitude n
+he : V = RowWitness.enc n
+hp : ∀ (x : X), P x = project n x
+hu : ∀ (x : X), U x = RowWitness.perm (leftShift n (RowWitness.hol x))
+hj : ∀ (x : X), J x = insert n x
+y z : C
+h✝¹ : y = Function.update z (Fin.last n) (a * z (Fin.last n))
+h✝ : ¬y = Function.update z (Fin.last n) (a * z (Fin.last n))
+⊢ 1 = if y = Function.update z (Fin.last n) (a * z (Fin.last n)) then 1 else 0
+Final.lean:258:81: error: Tactic `rfl` failed: The left-hand side
+  0
+is not definitionally equal to the right-hand side
+  if y = Function.update z (Fin.last n) (a * z (Fin.last n)) then 1 else 0
+
+case pos
+Q : Type
+inst✝¹ : Group Q
+inst✝ : Fintype Q
+n k : ℕ
+a : Q
+ha : a ≠ 1
+hc : Fintype.card Q = k
+C : Type := Fin (n + 1) → Q
+X : Type := Fin n → Q
+pref : C → X := fun y i => y i.castSucc
+hol : C → Q := fun y => (List.ofFn y).prod
+prod : X → Q := fun x => (List.ofFn x).prod
+amp : ℂ := (↑√(↑k ^ n))⁻¹
+V : Matrix C Q ℂ := fun y g => if hol y = g then amp else 0
+P : X → Matrix C C ℂ := fun x out inp => if out = inp ∧ pref inp = x then 1 else 0
+U : X → Matrix C C ℂ :=
+  fun x out inp => if out = Function.update inp (Fin.last n) (prod x * inp (Fin.last n)) then 1 else 0
+J : X → Matrix C Q ℂ := fun x y g => if pref y = x ∧ y (Fin.last n) = g then 1 else 0
+B : X → Matrix C Q ℂ := fun x => U x * P x * V
+T : Matrix C C ℂ := fun out inp => if out = Function.update inp (Fin.last n) (a * inp (Fin.last n)) then 1 else 0
+R : Matrix Q Q ℂ := fun h g => if h = a * g then 1 else 0
+this : (p : Prop) → Decidable p := Classical.propDecidable
+hamp : amp = RowWitness.amplitude n
+he : V = RowWitness.enc n
+hp : ∀ (x : X), P x = project n x
+hu : ∀ (x : X), U x = RowWitness.perm (leftShift n (RowWitness.hol x))
+hj : ∀ (x : X), J x = insert n x
+y z : C
+h✝¹ : ¬y = Function.update z (Fin.last n) (a * z (Fin.last n))
+h✝ : y = Function.update z (Fin.last n) (a * z (Fin.last n))
+⊢ 0 = if y = Function.update z (Fin.last n) (a * z (Fin.last n)) then 1 else 0
+Final.lean:258:81: error: Tactic `rfl` failed: The left-hand side
+  0
+is not definitionally equal to the right-hand side
+  if y = Function.update z (Fin.last n) (a * z (Fin.last n)) then 1 else 0
+
+case neg
+Q : Type
+inst✝¹ : Group Q
+inst✝ : Fintype Q
+n k : ℕ
+a : Q
+ha : a ≠ 1
+hc : Fintype.card Q = k
+C : Type := Fin (n + 1) → Q
+X : Type := Fin n → Q
+pref : C → X := fun y i => y i.castSucc
+hol : C → Q := fun y => (List.ofFn y).prod
+prod : X → Q := fun x => (List.ofFn x).prod
+amp : ℂ := (↑√(↑k ^ n))⁻¹
+V : Matrix C Q ℂ := fun y g => if hol y = g then amp else 0
+P : X → Matrix C C ℂ := fun x out inp => if out = inp ∧ pref inp = x then 1 else 0
+U : X → Matrix C C ℂ :=
+  fun x out inp => if out = Function.update inp (Fin.last n) (prod x * inp (Fin.last n)) then 1 else 0
+J : X → Matrix C Q ℂ := fun x y g => if pref y = x ∧ y (Fin.last n) = g then 1 else 0
+B : X → Matrix C Q ℂ := fun x => U x * P x * V
+T : Matrix C C ℂ := fun out inp => if out = Function.update inp (Fin.last n) (a * inp (Fin.last n)) then 1 else 0
+R : Matrix Q Q ℂ := fun h g => if h = a * g then 1 else 0
+this : (p : Prop) → Decidable p := Classical.propDecidable
+hamp : amp = RowWitness.amplitude n
+he : V = RowWitness.enc n
+hp : ∀ (x : X), P x = project n x
+hu : ∀ (x : X), U x = RowWitness.perm (leftShift n (RowWitness.hol x))
+hj : ∀ (x : X), J x = insert n x
+y z : C
+h✝¹ : ¬y = Function.update z (Fin.last n) (a * z (Fin.last n))
+h✝ : ¬y = Function.update z (Fin.last n) (a * z (Fin.last n))
+⊢ 0 = if y = Function.update z (Fin.last n) (a * z (Fin.last n)) then 1 else 0
+Final.lean:261:76: error: Tactic `rfl` failed: The left-hand side
+  1
+is not definitionally equal to the right-hand side
+  if h = a * g then 1 else 0
+
+case pos
+Q : Type
+inst✝¹ : Group Q
+inst✝ : Fintype Q
+n k : ℕ
+a : Q
+ha : a ≠ 1
+hc : Fintype.card Q = k
+C : Type := Fin (n + 1) → Q
+X : Type := Fin n → Q
+pref : C → X := fun y i => y i.castSucc
+hol : C → Q := fun y => (List.ofFn y).prod
+prod : X → Q := fun x => (List.ofFn x).prod
+amp : ℂ := (↑√(↑k ^ n))⁻¹
+V : Matrix C Q ℂ := fun y g => if hol y = g then amp else 0
+P : X → Matrix C C ℂ := fun x out inp => if out = inp ∧ pref inp = x then 1 else 0
+U : X → Matrix C C ℂ :=
+  fun x out inp => if out = Function.update inp (Fin.last n) (prod x * inp (Fin.last n)) then 1 else 0
+J : X → Matrix C Q ℂ := fun x y g => if pref y = x ∧ y (Fin.last n) = g then 1 else 0
+B : X → Matrix C Q ℂ := fun x => U x * P x * V
+T : Matrix C C ℂ := fun out inp => if out = Function.update inp (Fin.last n) (a * inp (Fin.last n)) then 1 else 0
+R : Matrix Q Q ℂ := fun h g => if h = a * g then 1 else 0
+this : (p : Prop) → Decidable p := Classical.propDecidable
+hamp : amp = RowWitness.amplitude n
+he : V = RowWitness.enc n
+hp : ∀ (x : X), P x = project n x
+hu : ∀ (x : X), U x = RowWitness.perm (leftShift n (RowWitness.hol x))
+hj : ∀ (x : X), J x = insert n x
+ht : T = RowWitness.perm (leftShift n a)
+h g : Q
+h✝ : h = a * g
+⊢ 1 = if h = a * g then 1 else 0
+Final.lean:261:76: error: Tactic `rfl` failed: The left-hand side
+  0
+is not definitionally equal to the right-hand side
+  if h = a * g then 1 else 0
+
+case neg
+Q : Type
+inst✝¹ : Group Q
+inst✝ : Fintype Q
+n k : ℕ
+a : Q
+ha : a ≠ 1
+hc : Fintype.card Q = k
+C : Type := Fin (n + 1) → Q
+X : Type := Fin n → Q
+pref : C → X := fun y i => y i.castSucc
+hol : C → Q := fun y => (List.ofFn y).prod
+prod : X → Q := fun x => (List.ofFn x).prod
+amp : ℂ := (↑√(↑k ^ n))⁻¹
+V : Matrix C Q ℂ := fun y g => if hol y = g then amp else 0
+P : X → Matrix C C ℂ := fun x out inp => if out = inp ∧ pref inp = x then 1 else 0
+U : X → Matrix C C ℂ :=
+  fun x out inp => if out = Function.update inp (Fin.last n) (prod x * inp (Fin.last n)) then 1 else 0
+J : X → Matrix C Q ℂ := fun x y g => if pref y = x ∧ y (Fin.last n) = g then 1 else 0
+B : X → Matrix C Q ℂ := fun x => U x * P x * V
+T : Matrix C C ℂ := fun out inp => if out = Function.update inp (Fin.last n) (a * inp (Fin.last n)) then 1 else 0
+R : Matrix Q Q ℂ := fun h g => if h = a * g then 1 else 0
+this : (p : Prop) → Decidable p := Classical.propDecidable
+hamp : amp = RowWitness.amplitude n
+he : V = RowWitness.enc n
+hp : ∀ (x : X), P x = project n x
+hu : ∀ (x : X), U x = RowWitness.perm (leftShift n (RowWitness.hol x))
+hj : ∀ (x : X), J x = insert n x
+ht : T = RowWitness.perm (leftShift n a)
+h g : Q
+h✝ : ¬h = a * g
+⊢ 0 = if h = a * g then 1 else 0
+Final.lean:270:4: error: Type mismatch: After simplification, term
+  corrected n x a
+ [Error pretty printing: (deterministic) timeout at `isDefEq`, maximum number of heartbeats (2000000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.(invalid MessageData.lazy, missing context)]
+Final.lean:246:33: warning: This simp argument is unused:
+  rowPrefix
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [P, project, pref]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Final.lean:255:32: warning: This simp argument is unused:
+  rowPrefix
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [J, insert, pref]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Final.lean:311:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Final.lean:314:21: error: unsolved goals
+n : ℕ
+this : (p : Prop) → Decidable p := Classical.propDecidable
+G : Type := Equiv.Perm (Fin 3)
+a : G := Equiv.swap 0 1
+h : a = 1
+hh : (Equiv.swap 0 1) 0 = 1 0
+⊢ False
+'PrefixWitness.article_form' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'FullPrefixMeasurementConcentratesUnknownState' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

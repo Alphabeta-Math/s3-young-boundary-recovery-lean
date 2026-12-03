@@ -1,0 +1,44 @@
+FixedTuple13.configuration_eq (s₁ s₂ r g : G) (hr : r ∈ {1, Equiv.swap 1 2, Equiv.swap 0 2}) (q : Q) :
+  branchConfiguration s₁ s₂ r g q = z (g * r⁻¹) (forward s₁ s₂ r q)
+FixedTuple13.output_card : output.card = 5184
+FixedTuple13.ket_sum_inner.{u_1, u_2} {A : Type u_1} {B : Type u_2} [Fintype B] [DecidableEq A] [DecidableEq B]
+  (s : Finset A) (f : A → B) (hinj : Function.Injective f) :
+  inner ℂ (∑ p ∈ s, EuclideanSpace.single (f p) 1) (∑ p ∈ s, EuclideanSpace.single (f p) 1) = ↑s.card
+FixedTuple13.output_norm (h : G) : ‖outputVector h‖ = 1
+FixedTuple13.selected_card (s₁ s₂ r g : G) (hg : g ∈ coset r) : (selected s₁ s₂ r g).card = 5184
+FixedTuple13.selected_empty (s₁ s₂ r g : G) (hg : g ∉ coset r) : selected s₁ s₂ r g = ∅
+Proof8.lean:329:4: error: No goals to be solved
+Proof8.lean:341:4: error: No goals to be solved
+Proof8.lean:348:8: error: maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+tactic execution of Lean.Parser.Tactic.exact took 6.39s
+'FixedRecordSelectedTupleBijection' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+elaboration took 8.78s
+'FixedTuple13.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	attribute application 0.341ms
+	compilation (IR) 1.15ms
+	compilation (LCNF base) 13.8ms
+	compilation (LCNF impure) 2.95ms
+	compilation (LCNF mono) 6.9ms
+	congr simp thm 6.35ms
+	declTypeLinter 6.34ms
+	dsimp 1.33ms
+	elaboration 8.87s
+	fix level params 1.32ms
+	instantiate metavars 8.31ms
+	interpretation 0.382ms
+	let-to-have transformation 4.58ms
+	linting 186ms
+	module linting 0.117ms
+	norm_num 7.34ms
+	parsing 9.26ms
+	process pre-definitions 17.7ms
+	ring 4.09ms
+	share common exprs 10.2ms
+	simp 835ms
+	tactic execution 6.66s
+	tacticAnalysis 5.74ms
+	type checking 58.4ms
+	typeclass inference 257ms

@@ -1,0 +1,3 @@
+'FixedTupleEuclideanCheck.ket_sum_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedTupleEuclideanCheck.normalized_orbit_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedTupleEuclideanCheck.branch_scale' depends on axioms: [propext, Classical.choice, Quot.sound]

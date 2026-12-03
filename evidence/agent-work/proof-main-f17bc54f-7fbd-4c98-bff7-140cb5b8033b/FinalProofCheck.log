@@ -1,0 +1,11 @@
+FinalProofCheck.lean:696:6: warning: Unused tactic linter: `exact Subsingleton.elim _ _` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+FinalProofCheck.lean:699:6: warning: Unused tactic linter: `split` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+FinalProofCheck.lean:701:6: warning: Unused tactic linter: `assumption` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'endpointConnection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalChecks13.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,309 @@
+evidence/partial-endpoint-type-audit/Checked.lean:34:0: warning: Definition `checked_YoungSubgroupHasNoSubnormalChain` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'PartialEndpointTypeAudit.checked_YoungSubgroupHasNoSubnormalChain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+evidence/partial-endpoint-type-audit/Checked.lean:39:0: warning: Definition `checked_RightCosetPartitionAndPhasePreservingBranch` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'PartialEndpointTypeAudit.checked_RightCosetPartitionAndPhasePreservingBranch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+evidence/partial-endpoint-type-audit/Checked.lean:68:0: warning: Definition `checked_ActualParabolicSpecialization` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'PartialEndpointTypeAudit.checked_ActualParabolicSpecialization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+evidence/partial-endpoint-type-audit/Checked.lean:92:0: warning: Definition `checked_ParabolicCellStabilizerEvaluation` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'PartialEndpointTypeAudit.checked_ParabolicCellStabilizerEvaluation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+evidence/partial-endpoint-type-audit/Checked.lean:119:0: warning: Definition `checked_IdentitySectorOrbitNormalization` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'PartialEndpointTypeAudit.checked_IdentitySectorOrbitNormalization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+evidence/partial-endpoint-type-audit/Checked.lean:170:6: warning: Variable name `S` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _S
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+evidence/partial-endpoint-type-audit/Checked.lean:162:0: warning: Definition `checked_EligibleTrivialSourceDotAndIneligibleSubgroupDot` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'PartialEndpointTypeAudit.checked_EligibleTrivialSourceDotAndIneligibleSubgroupDot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+evidence/partial-endpoint-type-audit/Checked.lean:188:0: warning: Definition `checked_DiagramDualAndHilbertAdjointDifferForComplexDots` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'PartialEndpointTypeAudit.checked_DiagramDualAndHilbertAdjointDifferForComplexDots' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+evidence/partial-endpoint-type-audit/Checked.lean:226:0: warning: Definition `checked_ExplicitFlatBasisConfiguration` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'PartialEndpointTypeAudit.checked_ExplicitFlatBasisConfiguration' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+evidence/partial-endpoint-type-audit/Checked.lean:251:0: warning: Definition `checked_EndpointOrbitSizesAndAmplitudes` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'PartialEndpointTypeAudit.checked_EndpointOrbitSizesAndAmplitudes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+evidence/partial-endpoint-type-audit/Checked.lean:309:0: warning: Definition `checked_TopVertexPotentialUpdate` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'PartialEndpointTypeAudit.checked_TopVertexPotentialUpdate' depends on axioms: [propext, Classical.choice, Quot.sound]
+evidence/partial-endpoint-type-audit/Checked.lean:335:0: warning: Definition `checked_UniqueFlatPotentialReconstruction` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'PartialEndpointTypeAudit.checked_UniqueFlatPotentialReconstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+evidence/partial-endpoint-type-audit/Checked.lean:357:0: warning: Definition `checked_VertexGaugePotentialActionAndEndpointOrbits` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'PartialEndpointTypeAudit.checked_VertexGaugePotentialActionAndEndpointOrbits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+evidence/partial-endpoint-type-audit/Checked.lean:447:0: warning: Definition `checked_TwoEdgeErasureGraphProperties` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'PartialEndpointTypeAudit.checked_TwoEdgeErasureGraphProperties' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+evidence/partial-endpoint-type-audit/Checked.lean:474:0: warning: Definition `checked_QutritCosetReadoutIsUnitary` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'PartialEndpointTypeAudit.checked_QutritCosetReadoutIsUnitary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+evidence/partial-endpoint-type-audit/Checked.lean:509:0: warning: Definition `checked_RightBoundaryTranslationOfPotentials` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'PartialEndpointTypeAudit.checked_RightBoundaryTranslationOfPotentials' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+evidence/partial-endpoint-type-audit/Checked.lean:544:0: warning: Definition `checked_ParallelAndSequentialPreverificationResourceCounts` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'PartialEndpointTypeAudit.checked_ParallelAndSequentialPreverificationResourceCounts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+evidence/partial-endpoint-type-audit/Checked.lean:649:0: warning: Definition `checked_TriangularFluxAncillaExtraction` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'PartialEndpointTypeAudit.checked_TriangularFluxAncillaExtraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+evidence/partial-endpoint-type-audit/Checked.lean:681:0: warning: Definition `checked_RowOnlyHolonomyEncodingHasWeightOneLogicalTranslation` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'PartialEndpointTypeAudit.checked_RowOnlyHolonomyEncodingHasWeightOneLogicalTranslation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+evidence/partial-endpoint-type-audit/Checked.lean:720:13: warning: Variable name `hn` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hn
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+evidence/partial-endpoint-type-audit/Checked.lean:722:3: warning: Variable name `factorNorm` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _factorNorm
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+evidence/partial-endpoint-type-audit/Checked.lean:723:3: warning: Variable name `factorInner` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _factorInner
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+evidence/partial-endpoint-type-audit/Checked.lean:724:3: warning: Variable name `factorFinite` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _factorFinite
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+evidence/partial-endpoint-type-audit/Checked.lean:725:15: warning: Variable name `physicalNorm` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _physicalNorm
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+evidence/partial-endpoint-type-audit/Checked.lean:726:3: warning: Variable name `physicalInner` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _physicalInner
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+evidence/partial-endpoint-type-audit/Checked.lean:729:5: warning: Variable name `registerInner` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _registerInner
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+evidence/partial-endpoint-type-audit/Checked.lean:733:17: warning: Variable name `logicalNorm` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _logicalNorm
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+evidence/partial-endpoint-type-audit/Checked.lean:734:5: warning: Variable name `logicalInner` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _logicalInner
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+evidence/partial-endpoint-type-audit/Checked.lean:735:5: warning: Variable name `logicalFinite` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _logicalFinite
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+evidence/partial-endpoint-type-audit/Checked.lean:736:5: warning: Variable name `hK` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hK
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+evidence/partial-endpoint-type-audit/Checked.lean:741:7: warning: Variable name `qubitRegister` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _qubitRegister
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+evidence/partial-endpoint-type-audit/Checked.lean:756:9: warning: Variable name `logicalQubits` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _logicalQubits
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'PartialEndpointTypeAudit.checked_QuantumCodeEncoding' depends on axioms: [propext, Classical.choice, Quot.sound]
+evidence/partial-endpoint-type-audit/Checked.lean:764:3: warning: Variable name `factorNorm` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _factorNorm
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+evidence/partial-endpoint-type-audit/Checked.lean:765:3: warning: Variable name `factorInner` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _factorInner
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+evidence/partial-endpoint-type-audit/Checked.lean:766:3: warning: Variable name `factorFinite` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _factorFinite
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'PartialEndpointTypeAudit.checked_LocalOperatorSupport' depends on axioms: [propext, Classical.choice, Quot.sound]
+evidence/partial-endpoint-type-audit/Checked.lean:822:13: warning: Variable name `hn` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hn
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+evidence/partial-endpoint-type-audit/Checked.lean:823:3: warning: Variable name `factorNorm` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _factorNorm
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+evidence/partial-endpoint-type-audit/Checked.lean:824:3: warning: Variable name `factorInner` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _factorInner
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+evidence/partial-endpoint-type-audit/Checked.lean:825:3: warning: Variable name `factorFinite` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _factorFinite
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+evidence/partial-endpoint-type-audit/Checked.lean:826:15: warning: Variable name `physicalNorm` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _physicalNorm
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+evidence/partial-endpoint-type-audit/Checked.lean:827:3: warning: Variable name `physicalInner` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _physicalInner
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+evidence/partial-endpoint-type-audit/Checked.lean:830:3: warning: Variable name `registerInner` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _registerInner
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+evidence/partial-endpoint-type-audit/Checked.lean:834:15: warning: Variable name `logicalNorm` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _logicalNorm
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+evidence/partial-endpoint-type-audit/Checked.lean:835:3: warning: Variable name `logicalInner` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _logicalInner
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+evidence/partial-endpoint-type-audit/Checked.lean:836:3: warning: Variable name `logicalFinite` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _logicalFinite
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+evidence/partial-endpoint-type-audit/Checked.lean:837:3: warning: Variable name `hK` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hK
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'PartialEndpointTypeAudit.checked_QuantumCodeDistance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartialEndpointTypeAudit.checked_FiniteKrausRepresentation' depends on axioms: [propext, Classical.choice, Quot.sound]
+evidence/partial-endpoint-type-audit/Checked.lean:908:5: warning: Variable name `channelNormalization` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _channelNormalization
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+evidence/partial-endpoint-type-audit/Checked.lean:913:5: warning: Variable name `scalarCompression` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _scalarCompression
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+evidence/partial-endpoint-type-audit/Checked.lean:890:0: warning: Definition `checked_KnillLaflammeSyndromeRecovery` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'PartialEndpointTypeAudit.checked_KnillLaflammeSyndromeRecovery' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PartialEndpointTypeAudit.checked_FiniteProjectiveMeasurement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PartialEndpointTypeAudit.checked_FiniteQuantumInstrument' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartialEndpointTypeAudit.checked_HeraldedVerificationContract' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+evidence/partial-endpoint-type-audit/Checked.lean:1184:0: warning: Definition `checked_FiniteKrausQuantumOperations` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'PartialEndpointTypeAudit.checked_FiniteKrausQuantumOperations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

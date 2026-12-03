@@ -1,0 +1,34 @@
+RowWitness.hol_last {Q : Type} [Group Q] (n : ℕ) (x : Fin (n + 1) → Q) :
+  RowWitness.hol x = (RowWitness.hol fun i => x i.castSucc) * x (Fin.last n)
+RowWitness.perm_mul {X Y : Type} [Fintype X] [DecidableEq X] (f : Equiv.Perm X) (A : Matrix X Y ℂ) :
+  RowWitness.perm f * A = fun x y => A ((Equiv.symm f) x) y
+RowWitness.mul_perm {X Y : Type} [Fintype X] [DecidableEq X] (A : Matrix Y X ℂ) (f : Equiv.Perm X) :
+  A * RowWitness.perm f = fun x y => A x (f y)
+RowWitness.amp_norm {Q : Type} [Group Q] [Fintype Q] (n : ℕ) :
+  ↑(Fintype.card Q) ^ n * (star (RowWitness.amplitude n) * RowWitness.amplitude n) = 1
+'RowWitness.hol_last' depends on axioms: [propext, Quot.sound]
+'RowWitness.perm_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RowWitness.mul_perm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RowWitness.amp_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteProjectiveMeasurement' depends on axioms: [propext, Classical.choice, Quot.sound]
+def FiniteProjectiveMeasurement : (H : Type) →
+  [inst : NormedAddCommGroup H] →
+    [inst_1 : InnerProductSpace ℂ H] →
+      [FiniteDimensional ℂ H] →
+        [Nontrivial H] →
+          (Ω : Type) →
+            [Fintype Ω] →
+              [Nonempty Ω] →
+                (Measurement : Type) × (Measurement → { ρ // ρ.IsPositive ∧ (LinearMap.trace ℂ H) ρ = 1 } → Ω → ℂ) :=
+fun H x x_1 x_2 x_3 Ω x_4 x_5 =>
+  let Measurement :=
+    { P //
+      (∀ (a : Ω), LinearMap.adjoint (P a) = P a) ∧
+        (∀ (a : Ω), P a ∘ₗ P a = P a) ∧ (∀ (a b : Ω), a ≠ b → P a ∘ₗ P b = 0) ∧ Finset.univ.sum P = LinearMap.id };
+  ⟨Measurement, fun M ρ a => (LinearMap.trace ℂ H) (↑ρ ∘ₗ ↑M a)⟩
+'SupplierConnection.hol_matches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SupplierConnection.ordered_prefix_connection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SupplierConnection.amplitude_matches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SupplierConnection.enc_matches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SupplierConnection.perm_matches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SupplierConnection.normalization_connection' depends on axioms: [propext, Classical.choice, Quot.sound]

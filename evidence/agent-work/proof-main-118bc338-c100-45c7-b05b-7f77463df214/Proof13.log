@@ -1,0 +1,181 @@
+FixedTuple13.configuration_eq (s₁ s₂ r g : G) (hr : r ∈ {1, Equiv.swap 1 2, Equiv.swap 0 2}) (q : Q) :
+  branchConfiguration s₁ s₂ r g q = z (g * r⁻¹) (forward s₁ s₂ r q)
+FixedTuple13.output_card : output.card = 5184
+FixedTuple13.ket_sum_inner.{u_1, u_2} {A : Type u_1} {B : Type u_2} [Fintype B] [DecidableEq A] [DecidableEq B]
+  (s : Finset A) (f : A → B) (hinj : Function.Injective f) :
+  inner ℂ (∑ p ∈ s, EuclideanSpace.single (f p) 1) (∑ p ∈ s, EuclideanSpace.single (f p) 1) = ↑s.card
+FixedTuple13.output_norm (h : G) : ‖outputVector h‖ = 1
+FixedTuple13.selected_card (s₁ s₂ r g : G) (hg : g ∈ coset r) : (selected s₁ s₂ r g).card = 5184
+FixedTuple13.selected_empty (s₁ s₂ r g : G) (hg : g ∉ coset r) : selected s₁ s₂ r g = ∅
+[diag] Diagnostics
+  [reduction] unfolded reducible declarations (max: 329, num: 5):
+    [reduction] Equiv.Perm ↦ 329
+    [reduction] DecidableEq ↦ 208
+    [reduction] EuclideanSpace ↦ 190
+    [reduction] PiLp ↦ 158
+    [reduction] outParam ↦ 131
+  [type_class] used instances (max: 32, num: 1):
+    [type_class] Lean.Grind.CommRing.OfCommSemiring.instOfNatQ ↦ 32
+  use `set_option diagnostics.threshold <num>` to control threshold for reporting counters
+elaboration took 4.82s
+Proof13.lean:396:12: error: (deterministic) timeout at `isDefEq`, maximum number of heartbeats (50000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+[diag] Diagnostics
+  [reduction] unfolded declarations (max: 26977, num: 38):
+    [reduction] Bool.rec ↦ 26977
+    [reduction] List.rec ↦ 24725
+    [reduction] Eq.rec ↦ 10569
+    [reduction] Multiset.ofList ↦ 9389
+    [reduction] Decidable.rec ↦ 7924
+    [reduction] Quot.lift ↦ 7864
+    [reduction] Multiset.Pi.cons ↦ 6801
+    [reduction] List.elem ↦ 4866
+    [reduction] Nat.rec ↦ 4390
+    [reduction] BEq.beq ↦ 3637
+    [reduction] Multiset.attach ↦ 3611
+    [reduction] Multiset.pmap ↦ 3611
+    [reduction] Multiset.decidableForallMultiset ↦ 3610
+    [reduction] DFunLike.coe ↦ 3438
+    [reduction] Multiset.ndinsert ↦ 2045
+    [reduction] HAdd.hAdd ↦ 1641
+    [reduction] Add.add ↦ 1633
+    [reduction] List.filter ↦ 1452
+    [reduction] OfNat.ofNat ↦ 1401
+    [reduction] Mul.mul ↦ 510
+    [reduction] HMul.hMul ↦ 506
+    [reduction] Inv.inv ↦ 452
+    [reduction] List.foldr ↦ 439
+    [reduction] PiLp.single ↦ 392
+    [reduction] EquivLike.coe ↦ 78
+    [reduction] Multiset.map ↦ 63
+    [reduction] Multiset.add ↦ 40
+    [reduction] SetLike.coe ↦ 40
+    [reduction] Append.append ↦ 32
+    [reduction] HAppend.hAppend ↦ 32
+    [reduction] Zero.zero ↦ 29
+    [reduction] SMul.smul ↦ 28
+    [reduction] Fin.rec ↦ 27
+    [reduction] singleton ↦ 27
+    [reduction] List.findIdx.go ↦ 27
+    [reduction] HSMul.hSMul ↦ 24
+    [reduction] insert ↦ 22
+    [reduction] WithLp.equiv ↦ 21
+  [reduction] unfolded reducible declarations (max: 26971, num: 42):
+    [reduction] Bool.casesOn ↦ 26971
+    [reduction] List.casesOn ↦ 24720
+    [reduction] PSigma.fst ↦ 16490
+    [reduction] decidable_of_decidable_of_iff ↦ 15891
+    [reduction] decidable_of_iff ↦ 15891
+    [reduction] Finset.val ↦ 12954
+    [reduction] Eq.ndrec ↦ 10570
+    [reduction] Eq.ndrecOn ↦ 9268
+    [reduction] Quot.rec ↦ 9268
+    [reduction] PSigma.snd ↦ 9266
+    [reduction] Decidable.casesOn ↦ 7924
+    [reduction] Equiv.toFun ↦ 5939
+    [reduction] Nat.decEq ↦ 5854
+    [reduction] Quot.indep ↦ 5655
+    [reduction] Quot.recOnSubsingleton ↦ 5653
+    [reduction] isFalse ↦ 5572
+    [reduction] isTrue ↦ 5372
+    [reduction] Nat.casesOn ↦ 4390
+    [reduction] Fin.val ↦ 4271
+    [reduction] Quot.recOn ↦ 3613
+    [reduction] Quotient.recOnSubsingleton ↦ 3610
+    [reduction] Quot.liftOn ↦ 2133
+    [reduction] Function.Embedding.toFun ↦ 2045
+    [reduction] WithLp.ofLp ↦ 912
+    [reduction] Complex.re ↦ 804
+    [reduction] Equiv.Perm ↦ 551
+    [reduction] EuclideanSpace.single ↦ 540
+    [reduction] DecidableEq ↦ 487
+    [reduction] Equiv.invFun ↦ 435
+    [reduction] EuclideanSpace ↦ 432
+    [reduction] PiLp ↦ 414
+    [reduction] FixedTuple13.G ↦ 276
+    [reduction] outParam ↦ 191
+    [reduction] FixedTuple13.C ↦ 149
+    [reduction] Quotient.lift ↦ 79
+    [reduction] FixedTuple13.Q ↦ 75
+    [reduction] Prod.fst ↦ 47
+    [reduction] Quotient.liftOn₂ ↦ 40
+    [reduction] Quotient.lift₂ ↦ 40
+    [reduction] Ne ↦ 36
+    [reduction] Set.Mem ↦ 30
+    [reduction] Fin.casesOn ↦ 27
+  [type_class] used instances (max: 32, num: 3):
+    [type_class] Lean.Grind.CommRing.OfCommSemiring.instOfNatQ ↦ 32
+    [type_class] instDecidableEqFin ↦ 25
+    [type_class] Fin.fintype ↦ 21
+  [def_eq] heuristic for solving `f a =?= f b` (max: 237, num: 7):
+    [def_eq] Equiv.trans ↦ 237
+    [def_eq] instHAdd ↦ 208
+    [def_eq] Real.add✝ ↦ 202
+    [def_eq] FixedTuple13.z ↦ 200
+    [def_eq] Pi.single ↦ 196
+    [def_eq] ite ↦ 37
+    [def_eq] Fin.ofNat ↦ 21
+  use `set_option diagnostics.threshold <num>` to control threshold for reporting counters
+Proof13.lean:290:0: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (50000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+tactic execution of Lean.Parser.Tactic.exact took 2.85s
+elaboration took 708ms
+Proof13.lean:353:53: warning: This simp argument is unused:
+  PiLp.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [he, eq_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Proof13.lean:353:76: warning: This simp argument is unused:
+  eq_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [PiLp.single_apply, he]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Proof13.lean:366:12: warning: This simp argument is unused:
+  PiLp.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [he, eq_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Proof13.lean:366:35: warning: This simp argument is unused:
+  eq_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [PiLp.single_apply, he]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+linting took 5.01s
+'FixedRecordSelectedTupleBijection' does not depend on any axioms
+'FixedTuple13.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	attribute application 0.327ms
+	compilation (IR) 1.36ms
+	compilation (LCNF base) 19.6ms
+	compilation (LCNF impure) 2.85ms
+	compilation (LCNF mono) 7.12ms
+	congr simp thm 7.11ms
+	declTypeLinter 7.96ms
+	dsimp 1.86ms
+	elaboration 5.59s
+	fix level params 1.4ms
+	instantiate metavars 7.48ms
+	interpretation 1.1ms
+	let-to-have transformation 1.93ms
+	linting 5.23s
+	module linting 0.612ms
+	norm_num 11.4ms
+	parsing 10.4ms
+	process pre-definitions 19.5ms
+	ring 7.02ms
+	share common exprs 10.1ms
+	simp 858ms
+	tactic execution 3.17s
+	tacticAnalysis 9.28ms
+	type checking 109ms
+	typeclass inference 309ms

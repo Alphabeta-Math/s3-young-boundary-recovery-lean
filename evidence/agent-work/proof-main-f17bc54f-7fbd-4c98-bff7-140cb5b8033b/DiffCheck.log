@@ -1,0 +1,9 @@
+DiffCheck.lean:714:48: error(lean.invalidField): Invalid field `isInfixOf`: The environment does not contain `String.isInfixOf`, so it is not possible to project the field `isInfixOf` from an expression
+  ".match_"
+of type `String`
+DiffCheck.lean:715:48: error(lean.invalidField): Invalid field `isInfixOf`: The environment does not contain `String.isInfixOf`, so it is not possible to project the field `isInfixOf` from an expression
+  ".match_"
+of type `String`
+DiffCheck.lean:710:2: error: cannot evaluate code because '_private.DiffCheck.0._tmp._lam_0._@.DiffCheck.3855145091._hygCtx._hyg.1402' uses 'sorry' and/or contains errors
+'endpointConnection' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'LocalChecks13.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]

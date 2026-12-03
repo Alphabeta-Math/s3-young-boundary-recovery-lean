@@ -1,0 +1,72 @@
+Final2.lean:236:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Final2.lean:249:4: error: Type mismatch
+  ite_cond_congr rfl
+has type
+  (if ?m.258 then ?m.255 else ?m.256) = @ite ?m.250 ?m.258 (this ?m.258) ?m.255 ?m.256
+but is expected to have type
+  (if y = z ∧ (fun i => z i.castSucc) = x then 1 else 0) = @ite ℂ (y = z ∧ rowPrefix z = x) instDecidableAnd 1 0
+Final2.lean:254:25: error: Application type mismatch: The argument
+  rfl
+has type
+  ?m.291 = ?m.291
+but is expected to have type
+  (y = Function.update z (Fin.last n) ((List.ofFn x).prod * z (Fin.last n))) =
+    (y = Function.update z (Fin.last n) ((List.ofFn x).prod * z (Fin.last n)))
+in the application
+  ite_cond_congr rfl
+Final2.lean:259:4: error: Type mismatch
+  ite_cond_congr rfl
+has type
+  (if ?m.319 then ?m.316 else ?m.317) = @ite ?m.311 ?m.319 (this ?m.319) ?m.316 ?m.317
+but is expected to have type
+  (if (fun i => y i.castSucc) = x ∧ y (Fin.last n) = g then 1 else 0) =
+    @ite ℂ (rowPrefix y = x ∧ y (Fin.last n) = g) instDecidableAnd 1 0
+Final2.lean:263:25: error: Application type mismatch: The argument
+  rfl
+has type
+  ?m.347 = ?m.347
+but is expected to have type
+  (y = Function.update z (Fin.last n) (a * z (Fin.last n))) = (y = Function.update z (Fin.last n) (a * z (Fin.last n)))
+in the application
+  ite_cond_congr rfl
+Final2.lean:267:4: error: No goals to be solved
+Final2.lean:277:12: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (2000000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+Final2.lean:205:0: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (2000000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+Final2.lean:320:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Final2.lean:323:21: error: unsolved goals
+n : ℕ
+this : (p : Prop) → Decidable p := Classical.propDecidable
+G : Type := Equiv.Perm (Fin 3)
+a : G := Equiv.swap 0 1
+h : a = 1
+hh : a 0 = 1 0
+hv : ↑((Equiv.swap 0 1) 0) = ↑(1 0)
+⊢ False
+Final2.lean:285:8: error: (kernel) unknown constant 'PrefixWitness.article_form'
+'PrefixWitness.article_form' does not depend on any axioms
+'FullPrefixMeasurementConcentratesUnknownState' depends on axioms: [FullPrefixMeasurementConcentratesUnknownState,
+ propext,
+ Classical.choice,
+ Quot.sound]

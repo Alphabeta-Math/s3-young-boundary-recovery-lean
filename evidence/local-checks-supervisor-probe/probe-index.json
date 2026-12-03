@@ -1,0 +1,47 @@
+{
+  "scope": "Copies of old live-author development sources, with local connection/diagnostic changes. No native files or statements changed; the native author continues newer work.",
+  "probes": [
+    {
+      "source": "CongrSplit.lean",
+      "source_sha256": "81acfb51d2ec3451c0d25587da90d894277711a32656e9aa3ebd8984723ebde0",
+      "log": "CongrSplit.log",
+      "log_sha256": "d4c81d3e492cf0cb7fe5e77d3704993110a054444513d3b7a53724ed6f616f63",
+      "status": "unsuccessful development or diagnostic only; no proof credit"
+    },
+    {
+      "source": "ExprDiagnostic-expanded.lean",
+      "source_sha256": "ac4ccd6df4b66cd9cb19973afbb2f3906a878ab5e06030c3be4da30832a10334",
+      "log": "ExprDiagnostic-expanded.log",
+      "log_sha256": "d4a3b9c7db2ad880b194a134ea194f42eac318ee98f950d58a1a7f73db392f21",
+      "status": "unsuccessful development or diagnostic only; no proof credit"
+    },
+    {
+      "source": "ExprDiagnostic-proof-irrelevance.lean",
+      "source_sha256": "935fff33134986fd07be05c99b7d0abfa347e00a8236692aba46d5e548a751ab",
+      "log": "ExprDiagnostic-proof-irrelevance.log",
+      "log_sha256": "78de7564510746164c91a49b492189d6de6651f22fc55ec32414870b8d576eda",
+      "status": "unsuccessful development or diagnostic only; no proof credit"
+    },
+    {
+      "source": "ExprDiagnostic-with-context.lean",
+      "source_sha256": "f78f0474d013f80d269fe709f1592888a916b62dab66e98028fceafb0134b914",
+      "log": "ExprDiagnostic-with-context.log",
+      "log_sha256": "6849c7262ef1f94cb46ffe79e5d6c80bd0477aba08a194d57bf4f9620cec6bcb",
+      "status": "unsuccessful development or diagnostic only; no proof credit"
+    },
+    {
+      "source": "ExprDiagnostic.lean",
+      "source_sha256": "e2cb05cfd41e89d6d0db332209b85d97ca45711dc3361d2c736ba661a2d14304",
+      "log": "ExprDiagnostic.log",
+      "log_sha256": "27032ea025a752d9ea35cc899982804802ed02fc9d092f812e927edce16c97a6",
+      "status": "unsuccessful development or diagnostic only; no proof credit"
+    },
+    {
+      "source": "LocalChecksContextProbe.lean",
+      "source_sha256": "68d72c0ea118613e62ca31ed72bd940d64a46fcbb812e5144e15d654798b1215",
+      "log": "LocalChecksContextProbe.log",
+      "log_sha256": "ad3b32272b46cbb97b3a0fbd931da8f9fef91479235fa9e00e0992ed86f63fc8",
+      "status": "unsuccessful development or diagnostic only; no proof credit"
+    }
+  ]
+}

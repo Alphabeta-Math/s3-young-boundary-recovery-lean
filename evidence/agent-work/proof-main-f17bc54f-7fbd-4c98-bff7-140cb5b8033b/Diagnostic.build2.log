@@ -1,0 +1,35 @@
+Diagnostic.lean:640:4: error: Type mismatch: After simplification, term
+  fun i => ⟨LocalChecks13.input_selfAdjoint i, LocalChecks13.input_idempotent i⟩
+ [Error pretty printing: maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information]
+Diagnostic.lean:648:4: error: maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+Diagnostic.lean:655:4: error: Type mismatch: After simplification, term
+  fun i => ⟨LocalChecks13.output_selfAdjoint i, LocalChecks13.output_idempotent i⟩
+ [Error pretty printing: maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information]
+Diagnostic.lean:664:4: error: maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+Diagnostic.lean:672:4: error: maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+Diagnostic.lean:680:4: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (1000000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+Diagnostic.lean:692:2: error: (deterministic) timeout at `«tactic execution»`, maximum number of heartbeats (1000000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+Diagnostic.lean:546:0: error: (deterministic) timeout at `isDefEq`, maximum number of heartbeats (1000000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+'endpointConnection' does not depend on any axioms

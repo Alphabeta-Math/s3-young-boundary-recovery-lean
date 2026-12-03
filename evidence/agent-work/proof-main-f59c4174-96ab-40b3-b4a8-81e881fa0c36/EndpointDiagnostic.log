@@ -1,0 +1,226 @@
+EndpointDiagnostic.lean:126:0: warning: automatically included section variable(s) unused in theorem `PrefixWitness.insert_isometry`:
+  [Group Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Group Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+EndpointDiagnostic.lean:146:15: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+EndpointDiagnostic.lean:146:26: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+EndpointDiagnostic.lean:149:15: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+EndpointDiagnostic.lean:149:26: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+[diag] Diagnostics
+  [reduction] unfolded declarations (max: 45, num: 1):
+    [reduction] Matrix ↦ 45
+  [reduction] unfolded reducible declarations (max: 250, num: 5):
+    [reduction] Equiv.Perm ↦ 250
+    [reduction] semiOutParam ↦ 222
+    [reduction] outParam ↦ 186
+    [reduction] FunLike ↦ 78
+    [reduction] DecidableEq ↦ 65
+  [type_class] used instances (max: 25, num: 3):
+    [type_class] instCoeTC ↦ 25
+    [type_class] instCoeTCOfCoe_1 ↦ 25
+    [type_class] instCoeTCOfCoe ↦ 24
+  use `set_option diagnostics.threshold <num>` to control threshold for reporting counters
+entered proof
+introduced n
+unfolded lets
+proved swap nonidentity
+proved cardinality
+[diag] Diagnostics
+  [reduction] unfolded declarations (max: 2424122, num: 82):
+    [reduction] DFunLike.coe ↦ 2424122
+    [reduction] EquivLike.coe ↦ 2414370
+    [reduction] Equiv.swapCore ↦ 243386
+    [reduction] BEq.beq ↦ 230062
+    [reduction] List.rec ↦ 158211
+    [reduction] Nat.rec ↦ 145627
+    [reduction] Equiv.trans ↦ 127056
+    [reduction] Equiv.swap ↦ 114270
+    [reduction] Bool.rec ↦ 106025
+    [reduction] Multiset.ofList ↦ 71969
+    [reduction] Mul.mul ↦ 68034
+    [reduction] HMul.hMul ↦ 67996
+    [reduction] Finset.univ ↦ 65487
+    [reduction] Fintype.elems ↦ 65487
+    [reduction] List.findIdx ↦ 56742
+    [reduction] List.idxOf ↦ 56742
+    [reduction] List.findIdx.go ↦ 56742
+    [reduction] Eq.rec ↦ 56229
+    [reduction] Add.add ↦ 50633
+    [reduction] HAdd.hAdd ↦ 50633
+    [reduction] Quot.lift ↦ 45788
+    [reduction] Fin.foldr.loop ↦ 24006
+    [reduction] Fin.foldr ↦ 24003
+    [reduction] List.ofFn ↦ 24003
+    [reduction] List.Nodup.getEquivOfForallMemList ↦ 17044
+    [reduction] Multiset.attach ↦ 14093
+    [reduction] Multiset.pmap ↦ 14093
+    [reduction] permsOfList ↦ 12310
+    [reduction] Quotient ↦ 11265
+    [reduction] Multiset ↦ 11262
+    [reduction] Multiset.map ↦ 11117
+    [reduction] Append.append ↦ 9232
+    [reduction] HAppend.hAppend ↦ 9232
+    [reduction] Equiv.equivCongr ↦ 8866
+    [reduction] Fin.rec ↦ 7664
+    [reduction] Fintype.truncEquivFin ↦ 5740
+    [reduction] Multiset.decidableForallMultiset ↦ 4712
+    [reduction] Finset.map ↦ 4133
+    [reduction] Setoid.r ↦ 3156
+    [reduction] permsOfFinset ↦ 3074
+    [reduction] Trunc.mk ↦ 2750
+    [reduction] List.foldr ↦ 2640
+    [reduction] Multiset.add ↦ 2520
+    [reduction] Multiset.Pi.cons ↦ 2280
+    [reduction] RowWitness.perm ↦ 1589
+    [reduction] Finset.card ↦ 1586
+    [reduction] Fintype.card ↦ 1586
+    [reduction] Trunc.rec ↦ 1578
+    [reduction] Trunc.recOnSubsingleton ↦ 1578
+    [reduction] PrefixWitness.project ↦ 1056
+    [reduction] Quotient.map₂ ↦ 722
+    [reduction] Function.update ↦ 596
+    [reduction] Real.rec ↦ 450
+    [reduction] PrefixWitness.rowPrefix ↦ 384
+    [reduction] Neg.neg ↦ 248
+    [reduction] Finset.pi ↦ 216
+    [reduction] OfNat.ofNat ↦ 199
+    [reduction] Multiset.pi ↦ 196
+    [reduction] Multiset.rec ↦ 196
+    [reduction] Multiset.recOn ↦ 196
+    [reduction] Quot.map ↦ 192
+    [reduction] Quotient.map ↦ 192
+    [reduction] RowWitness.hol ↦ 182
+    [reduction] List.prod ↦ 175
+    [reduction] Multiset.foldr ↦ 158
+    [reduction] Multiset.sum ↦ 158
+    [reduction] Real.mul✝ ↦ 150
+    [reduction] Fintype.piFinset ↦ 122
+    [reduction] Zero.zero ↦ 122
+    [reduction] Multiset.bind ↦ 120
+    [reduction] Multiset.join ↦ 120
+    [reduction] Multiset.zero ↦ 120
+    [reduction] HSMul.hSMul ↦ 100
+    [reduction] SMul.smul ↦ 100
+    [reduction] Matrix ↦ 56
+    [reduction] Complex.mulAux ↦ 50
+    [reduction] HSub.hSub ↦ 50
+    [reduction] Sub.sub ↦ 50
+    [reduction] Real.add✝ ↦ 50
+    [reduction] Real.neg✝ ↦ 50
+    [reduction] dotProduct ↦ 42
+    [reduction] Finset.sum ↦ 40
+  [reduction] unfolded reducible declarations (max: 2438681, num: 38):
+    [reduction] Equiv.toFun ↦ 2438681
+    [reduction] Fin.val ↦ 2116887
+    [reduction] Nat.casesOn ↦ 1234832
+    [reduction] Nat.decEq ↦ 1057542
+    [reduction] Bool.casesOn ↦ 556236
+    [reduction] Equiv.invFun ↦ 504331
+    [reduction] List.casesOn ↦ 178154
+    [reduction] Finset.val ↦ 142500
+    [reduction] PSigma.fst ↦ 62385
+    [reduction] Quot.indep ↦ 41827
+    [reduction] Eq.recOn ↦ 33434
+    [reduction] Eq.ndrec ↦ 32869
+    [reduction] Eq.ndrecOn ↦ 29393
+    [reduction] Quot.rec ↦ 29393
+    [reduction] PSigma.snd ↦ 26403
+    [reduction] Quot.recOn ↦ 17363
+    [reduction] decidable_of_decidable_of_iff ↦ 15228
+    [reduction] decidable_of_iff ↦ 15228
+    [reduction] Quot.liftOn ↦ 11036
+    [reduction] Quot.recOnSubsingleton ↦ 10452
+    [reduction] Function.Embedding.toFun ↦ 9722
+    [reduction] Fin.casesOn ↦ 7664
+    [reduction] Equiv.Perm ↦ 4886
+    [reduction] Quotient.recOnSubsingleton ↦ 4712
+    [reduction] Quotient.lift ↦ 4204
+    [reduction] Quot.hrecOn ↦ 3270
+    [reduction] Quotient.hrecOn ↦ 3270
+    [reduction] Quotient.lift₂ ↦ 3242
+    [reduction] Quotient.liftOn₂ ↦ 2520
+    [reduction] Real.cauchy ↦ 2178
+    [reduction] DecidableEq ↦ 962
+    [reduction] Real.casesOn ↦ 450
+    [reduction] Complex.re ↦ 318
+    [reduction] outParam ↦ 316
+    [reduction] semiOutParam ↦ 232
+    [reduction] FunLike ↦ 133
+    [reduction] Complex.im ↦ 118
+    [reduction] OneHom.toFun ↦ 24
+  [type_class] used instances (max: 25, num: 3):
+    [type_class] instCoeTC ↦ 25
+    [type_class] instCoeTCOfCoe_1 ↦ 25
+    [type_class] instCoeTCOfCoe ↦ 24
+  [def_eq] heuristic for solving `f a =?= f b` (max: 166219, num: 49):
+    [def_eq] dite ↦ 166219
+    [def_eq] ite ↦ 164979
+    [def_eq] Equiv.swapCore ↦ 73093
+    [def_eq] Equiv.trans ↦ 46301
+    [def_eq] Equiv.swap ↦ 32540
+    [def_eq] List.map ↦ 25527
+    [def_eq] Not ↦ 23216
+    [def_eq] List.findIdx ↦ 20707
+    [def_eq] List.idxOf ↦ 20707
+    [def_eq] List.findIdx.go ↦ 20707
+    [def_eq] List.append ↦ 12294
+    [def_eq] List.Nodup.getEquivOfForallMemList ↦ 8521
+    [def_eq] instBEqOfDecidableEq ↦ 7617
+    [def_eq] Equiv.symm ↦ 6733
+    [def_eq] permsOfList ↦ 6148
+    [def_eq] List.flatMap ↦ 6148
+    [def_eq] List.flatten ↦ 6148
+    [def_eq] Multiset.ofList ↦ 4479
+    [def_eq] List.get ↦ 3832
+    [def_eq] Multiset.map ↦ 2949
+    [def_eq] Equiv.equivCongr ↦ 1933
+    [def_eq] Finset.map ↦ 1815
+    [def_eq] Fintype.ofBijective ↦ 1734
+    [def_eq] Fintype.ofEquiv ↦ 1734
+    [def_eq] Finset.univ ↦ 1638
+    [def_eq] Multiset.card ↦ 1578
+    [def_eq] permsOfFinset ↦ 1536
+    [def_eq] Multiset.Pi.cons ↦ 1140
+    [def_eq] Trunc.rec ↦ 787
+    [def_eq] Trunc.recOnSubsingleton ↦ 787
+    [def_eq] fintypePerm ↦ 768
+    [def_eq] Quot.indep ↦ 762
+    [def_eq] Fintype.truncEquivFin ↦ 585
+    [def_eq] Trunc.mk ↦ 585
+    [def_eq] instHAdd ↦ 413
+    [def_eq] List.foldr ↦ 360
+    [def_eq] Multiset.add ↦ 360
+    [def_eq] List.prod ↦ 304
+    [def_eq] Quotient.map₂ ↦ 123
+    [def_eq] Equiv.instFintype ↦ 102
+    [def_eq] Multiset.sum ↦ 65
+    [def_eq] Multiset.foldr ↦ 64
+    [def_eq] Multiset.bind ↦ 60
+    [def_eq] Multiset.join ↦ 60
+    [def_eq] Real.mul✝ ↦ 31
+    [def_eq] Complex.mulAux ↦ 28
+    [def_eq] Real.add✝ ↦ 28
+    [def_eq] Quot.map ↦ 24
+    [def_eq] Quotient.map ↦ 24
+  [reduction] Axioms (possibly imported non-exposed defs) that were tried to be unfolded (max: 2715386, num: 1):
+    [reduction] Classical.choice ↦ 2715386
+  use `set_option diagnostics.threshold <num>` to control threshold for reporting counters
+EndpointDiagnostic.lean:187:0: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (2000000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+'FullPrefixMeasurementConcentratesUnknownState' does not depend on any axioms
+'PrefixWitness.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]

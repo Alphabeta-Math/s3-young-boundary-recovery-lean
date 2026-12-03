@@ -4779,7 +4779,7 @@ Files: [reviewed translation](translations/RightBoundaryTranslationOfPotentials.
 
 ## FixedRecordSelectedTupleBijection: The fixed-record selected input tuples are in bijection with the output orbit
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -12375,7 +12375,7 @@ Files: [reviewed translation](translations/RowOnlyHolonomyEncodingHasWeightOneLo
 
 ## FullPrefixMeasurementConcentratesUnknownState: Full group-basis prefix measurement can concentrate the unknown state on one unprotected edge
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 

@@ -1,0 +1,25 @@
+Final6.lean:260:16: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Final6.lean:290:59: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Final6.lean:291:6: warning: Unused tactic linter: `(apply indicator_congr; rfl)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Final6.lean:291:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Final6.lean:260:16: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Final6.lean:344:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'PrefixWitness.article_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullPrefixMeasurementConcentratesUnknownState' depends on axioms: [propext, Classical.choice, Quot.sound]

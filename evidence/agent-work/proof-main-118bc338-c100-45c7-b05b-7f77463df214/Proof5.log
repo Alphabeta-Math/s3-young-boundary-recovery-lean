@@ -1,0 +1,46 @@
+FixedTuple13.configuration_eq (s₁ s₂ r g : G) (hr : r ∈ {1, Equiv.swap 1 2, Equiv.swap 0 2}) (q : Q) :
+  branchConfiguration s₁ s₂ r g q = z (g * r⁻¹) (forward s₁ s₂ r q)
+FixedTuple13.output_card : output.card = 5184
+FixedTuple13.ket_sum_inner.{u_1, u_2} {A : Type u_1} {B : Type u_2} [Fintype B] [DecidableEq A] [DecidableEq B]
+  (s : Finset A) (f : A → B) (hinj : Function.Injective f) :
+  inner ℂ (∑ p ∈ s, EuclideanSpace.single (f p) 1) (∑ p ∈ s, EuclideanSpace.single (f p) 1) = ↑s.card
+FixedTuple13.output_norm (h : G) : ‖outputVector h‖ = 1
+FixedTuple13.selected_card (s₁ s₂ r g : G) (hg : g ∈ coset r) : (selected s₁ s₂ r g).card = 5184
+FixedTuple13.selected_empty (s₁ s₂ r g : G) (hg : g ∉ coset r) : selected s₁ s₂ r g = ∅
+typeclass inference of DecidableEq took 147ms
+Proof5.lean:270:0: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (200000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+simp took 116ms
+tactic execution of Lean.Parser.Tactic.simpa took 10.3s
+'FixedRecordSelectedTupleBijection' does not depend on any axioms
+elaboration took 13.6s
+'FixedTuple13.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	attribute application 0.47ms
+	compilation (IR) 5.22ms
+	compilation (LCNF base) 72.9ms
+	compilation (LCNF impure) 3.06ms
+	compilation (LCNF mono) 14ms
+	congr simp thm 8.46ms
+	declTypeLinter 32.8ms
+	dsimp 11.5ms
+	elaboration 13.8s
+	fix level params 1.21ms
+	instantiate metavars 7.5ms
+	interpretation 0.388ms
+	let-to-have transformation 3.21ms
+	linting 207ms
+	module linting 1.85ms
+	norm_num 10.5ms
+	parsing 13.1ms
+	process pre-definitions 17.8ms
+	ring 4.18ms
+	share common exprs 9.11ms
+	simp 1.02s
+	tactic execution 10.6s
+	tacticAnalysis 9.37ms
+	type checking 107ms
+	typeclass inference 468ms

@@ -1,0 +1,115 @@
+{
+  "status": "Generated only, not compiled yet",
+  "item_count": 27,
+  "snapshots": {
+    "YoungSubgroupHasNoSubnormalChain": {
+      "source_sha256": "50e4746f79ee3a1cc4319e6291cb5291e83b00db5346fd793ee086fde9705c54",
+      "reviewed_type_sha256": "000f4bf39ab6426e8004f18d8821dfcb544695c9a1166bd9574f9ae6ea896d6d"
+    },
+    "RightCosetPartitionAndPhasePreservingBranch": {
+      "source_sha256": "315339b001ff36da621318ffa93906ee75a75c5f738933b6fe79a2b1a5117e11",
+      "reviewed_type_sha256": "0af5aa3460f8fca0cdf7fa7c07774a9891d1c20d560ab598cc07e04e151e6efe"
+    },
+    "ActualParabolicSpecialization": {
+      "source_sha256": "c1416fae2dd2eb35fe1237862d9d1980df6cc51b28a52ec177d8ddf176c64f48",
+      "reviewed_type_sha256": "4ac214a3f7ccd3f652556b179fa5cebe7f050185ea12e6de18c2940fe8ae9af9"
+    },
+    "ParabolicCellStabilizerEvaluation": {
+      "source_sha256": "b543f5005ac61133f2279f6bb2c45bf851e443591a71414f2b60d1c1f3e1c4d3",
+      "reviewed_type_sha256": "8798d84b8679c0ecf07d6ccddce85a9995065a2a0b4f4cec9789b8acce248835"
+    },
+    "IdentitySectorOrbitNormalization": {
+      "source_sha256": "7cc91076898e178170d6f0ce497b42f005c33f62b743616a4a5bb22f713f4323",
+      "reviewed_type_sha256": "a0958a7032eaaf0f740153168c90dbb998ddfc4195246b5dadf43d81539d19c3"
+    },
+    "EligibleTrivialSourceDotAndIneligibleSubgroupDot": {
+      "source_sha256": "b2559f52327559bd7fbebc4a85c2cec503e700d6fc03a6021bbea6396952546b",
+      "reviewed_type_sha256": "f963d1e4e3b9d22dbe53d42c0f2e78838a62d2b6d921ce271fff6864e935082d"
+    },
+    "DiagramDualAndHilbertAdjointDifferForComplexDots": {
+      "source_sha256": "e4079288adf4ffe00bf7594abb0286196157123356d7867238e67edc8b639c82",
+      "reviewed_type_sha256": "2ca911659161d0d6bb922c3672de9d765c1fd1a7ea91f2e93baa8d4009db92f8"
+    },
+    "ExplicitFlatBasisConfiguration": {
+      "source_sha256": "c67e04cacd4da4f3f719287457b2119c8046998cbfaaa8e7a54505ca10c08c3a",
+      "reviewed_type_sha256": "a680b20fd5fee8538ec52bd1ba1ca4d0f651130ed4eeae171bcdab5ce1534d67"
+    },
+    "EndpointOrbitSizesAndAmplitudes": {
+      "source_sha256": "9e650860f16ccf8786a8c2ae2982384a9df9bb1a2d8f72a4ba36199a3766bb81",
+      "reviewed_type_sha256": "efbd207026bf8d43e87d1a4fc4e1c518315fe16a2a1526886d8638e600d306dd"
+    },
+    "TopVertexPotentialUpdate": {
+      "source_sha256": "c67572d0361a2bfe2312d559302cdc0d5ae06e5e101122d486365ec4f75abfb9",
+      "reviewed_type_sha256": "a27bbdc8a232a16e2640b98ed86d9fe9271df6a22b324e1c5a17b994d022b240"
+    },
+    "UniqueFlatPotentialReconstruction": {
+      "source_sha256": "11425c217aec6e6936240566b1b49d62b923fc81abcdbd98ed41e6ae786d7d60",
+      "reviewed_type_sha256": "384b4b3e9ef395e42c88aef0cf56a13a7cfba224924545a21b20088c1d8bc18e"
+    },
+    "VertexGaugePotentialActionAndEndpointOrbits": {
+      "source_sha256": "f04939601baff1f45ffa63464ab3f5814fb785922223c688a7f11cea9bf20c64",
+      "reviewed_type_sha256": "19ed1a47eda549fcf292022bdff2a970f74063135cd62c10a14f950aaff7a469"
+    },
+    "TwoEdgeErasureGraphProperties": {
+      "source_sha256": "3f3e691973e5a6836fe7fee6eae34846f439eb0b79ba0f7b81310e448d795fdf",
+      "reviewed_type_sha256": "8068333544f34cc986a8a0345b1f7569552d5c573532d95af1fcc4ad67857e37"
+    },
+    "QutritCosetReadoutIsUnitary": {
+      "source_sha256": "644b22ccf1e6241490affa3f61cf88be52d66a73c475105be169ca63afb5a24e",
+      "reviewed_type_sha256": "c2b95bb77853fcaef80e6fed597f14dc1de72be51fae7982b06c6ecffb23e551"
+    },
+    "RightBoundaryTranslationOfPotentials": {
+      "source_sha256": "0d0bead6d501bf5318e2bbe5f9d6f87cf5e5946eb82941bdd0c6a79d526cfe25",
+      "reviewed_type_sha256": "019307317f2bc8d71199aca460ca6bf6e16faa2397ef8f2ca02703750629a9f5"
+    },
+    "ParallelAndSequentialPreverificationResourceCounts": {
+      "source_sha256": "e196aea7c5be1df13c437343030b8cd39497c87ddf2c43b1ace073dea6c5c3bc",
+      "reviewed_type_sha256": "970d12897f4a4274687489b3bf3e322b9861c598874db8d174c2ba89aac663d0"
+    },
+    "TriangularFluxAncillaExtraction": {
+      "source_sha256": "24d7c650a57a1de3ceb6d8a202af59622f53cf67c1565a3d4bf1361c135f2717",
+      "reviewed_type_sha256": "3a82ca515bbd0994e27a531da52e0f27d2e6004701f9a5ae39897c450e1ab819"
+    },
+    "RowOnlyHolonomyEncodingHasWeightOneLogicalTranslation": {
+      "source_sha256": "3afc56890e464b70b0e1a0605bf2e68ea4a3fb4b66d6da46a6c058bb9b1c9ed2",
+      "reviewed_type_sha256": "1c68f415f6c0703a724ce00fcb6d06fcbe25fb5ce1e6427ba6ca15ba16b8e895"
+    },
+    "QuantumCodeEncoding": {
+      "source_sha256": "c2912a8d31571caf1252cdc562c104084b47d2509d24719c6212945d62551f29",
+      "reviewed_type_sha256": "9b6bca09145db13d6d6bc3f07d407e93d0b3e5f1f660008fec65c077e0e359a1"
+    },
+    "LocalOperatorSupport": {
+      "source_sha256": "05c92b385ce08cf10a22d8a42f84d87fabaa1923e2119fcf74046f52cee75b42",
+      "reviewed_type_sha256": "b490bb3e9cd73e1b491a1c908f1daf160b8163652a2748f27ecfe651e8498be0"
+    },
+    "QuantumCodeDistance": {
+      "source_sha256": "4450df4d2166c1636f1513513d68046816a58726eacc95030b9bf9ce7e53c47a",
+      "reviewed_type_sha256": "1377664281996f4075ebd906b2bd7774fd784d633f9cae065c68e291e9974e2f"
+    },
+    "FiniteKrausRepresentation": {
+      "source_sha256": "20b6f8e8da39a0e99804e977d1656bf02712f2821a23e93c5a3eda800500e6de",
+      "reviewed_type_sha256": "f1d544b5e1fb0142b42b2945b9c6fb1ae348a71b9364773bf62e61fed85dc594"
+    },
+    "KnillLaflammeSyndromeRecovery": {
+      "source_sha256": "7c2dff290d0e2890cf2e136495cb052fb16a01e580ea56194e4f30d41e2349a4",
+      "reviewed_type_sha256": "cd6abedbb214291b8a0a970229fa6376c2d705818c6ed70acbccbfad35151708"
+    },
+    "FiniteProjectiveMeasurement": {
+      "source_sha256": "2faedc99cad24417d9e4ae862a94fae2a9bb4c69a78afed226578fe098b6f868",
+      "reviewed_type_sha256": "3ee7e5c9b29172a204c40be6ca3bdd603fa48ca83a4613c1c9ad143760aa22e6"
+    },
+    "FiniteQuantumInstrument": {
+      "source_sha256": "5b9d3cc4168c78402728f7a9d08c6e6f5ea6138a1d21afe794dc4149c53bcfe0",
+      "reviewed_type_sha256": "750aca06532022ea0cbfde21ec7655718514c06312f2091de579aa2063e5da55"
+    },
+    "HeraldedVerificationContract": {
+      "source_sha256": "e2be97f59ced5ff64334724670b96a6e983f848dc58f6c5781fb56ebff177cd4",
+      "reviewed_type_sha256": "6f773ec7540bde056da98f7422480574c9033debb433fa03476481a74e29dd6b"
+    },
+    "FiniteKrausQuantumOperations": {
+      "source_sha256": "09ff69481144d84a0353d21760faf047244d0568724c7cbcd2db8dcc2cf824fa",
+      "reviewed_type_sha256": "cce38f4c25465f750fa0d68d2107f3f08b1069c0c9cb06a63822dd296ec59ef3"
+    }
+  },
+  "audit_source_sha256": "774265e0ef8074764bdb1d6b13fe230b00267c15704d61b96ba1dde58550e335"
+}

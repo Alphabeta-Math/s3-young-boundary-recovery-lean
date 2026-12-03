@@ -1,0 +1,28 @@
+{
+  "started": "2026-12-03T22:42:10.625789+00:00",
+  "finished": "2026-12-03T22:43:57.626109+00:00",
+  "command": [
+    "systemd-run",
+    "--user",
+    "--scope",
+    "--quiet",
+    "--slice=leanworkflow-fbf3fbaca44fd3f4.slice",
+    "bash",
+    "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh",
+    "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock",
+    "timeout",
+    "--kill-after=8s",
+    "180s",
+    "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lake",
+    "env",
+    "lean",
+    "-j1",
+    "evidence/partial-endpoint-type-audit/Checked.lean"
+  ],
+  "exit_code": 0,
+  "item_count": 27,
+  "source_sha256": "774265e0ef8074764bdb1d6b13fe230b00267c15704d61b96ba1dde58550e335",
+  "log_sha256": "ebf28ecdc38bdbb69ae46008f0753359c2699e9b10712c5c16bb2e778157d05a",
+  "status": "passed closed-type checks for this registered subset only",
+  "not_final": true
+}

@@ -1,0 +1,9 @@
+{
+  "time": "2026-12-03T22:30:53.600386+00:00",
+  "item": "FullPrefixMeasurementConcentratesUnknownState",
+  "inspection": "Initial long worker completed 22:27:25 and its new context /tmp/lean-agent-kAy1Ya requests: A substantial chain requires four helper tasks. Return four concrete tasks.",
+  "candidate_support_bytes": 17490,
+  "candidate_proof_bytes": 614,
+  "disposition": "Native decomposition protocol, not a native compiler error. Allow four concrete checks through the controller within the existing three actual-worker slots. No theorem weakening, new prerequisite or source defect.",
+  "root_probe_note": "An attempted scratch adapter copy referenced the already-cleaned initial worker directory and therefore never created a Lean source. Its subsequent missing-file command supplied no mathematical evidence and changed no native file/state. The retained native candidate is authoritative."
+}

@@ -1,0 +1,2 @@
+import Proofs.FixedRecordSelectedTupleBijection
+#print axioms FixedRecordSelectedTupleBijection

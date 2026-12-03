@@ -1,0 +1,41 @@
+research/physical-density-bridge/Bridge.lean:20:0: warning: automatically included section variable(s) unused in theorem `PhysicalDensityBridge.encoded_branch`:
+  [DecidableEq C]
+  [DecidableEq G]
+  [DecidableEq M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq C] [DecidableEq G] [DecidableEq M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+research/physical-density-bridge/Bridge.lean:36:0: warning: automatically included section variable(s) unused in theorem `PhysicalDensityBridge.isometry_trace`:
+  [DecidableEq C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+research/physical-density-bridge/Bridge.lean:77:12: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  DecidablePred fun rec => rec ∉ Set.range accepted
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+research/physical-density-bridge/Bridge.lean:91:2: error: linarith failed to find a contradiction
+case h1
+R : Type u_4
+inst✝¹ : Fintype R
+Record : Type u_5
+inst✝ : Fintype Record
+accepted : R → Record
+haccepted : Function.Injective accepted
+weight : Record → ℝ
+htotal : ∑ rec, weight rec = 1
+hpass : ∑ r, weight (accepted r) = 1 / 9
+himage : {rec | rec ∈ Set.range accepted} = Finset.image accepted Finset.univ
+hsum : ∑ rec with rec ∈ Set.range accepted, weight rec = 1 / 9
+partition : 1 / 9 + ∑ x with x ∉ Set.range accepted, weight x = 1
+a✝ : ∑ rec ∈ sorry, weight rec < 8 / 9
+⊢ False
+failed
+'PhysicalDensityBridge.encoded_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicalDensityBridge.isometry_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicalDensityBridge.isometry_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicalDensityBridge.encoded_branch_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicalDensityBridge.total_accepted_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicalDensityBridge.rejected_weight' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

@@ -1,0 +1,8 @@
+'PrefixWitness.insert_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrefixWitness.insert_isometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrefixWitness.amp_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrefixWitness.insert_intertwine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrefixWitness.left_nonscalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrefixWitness.scaled_insert_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrefixWitness.scaled_insert_intertwine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrefixWitness.zero_prefix_gram' depends on axioms: [propext, Classical.choice, Quot.sound]

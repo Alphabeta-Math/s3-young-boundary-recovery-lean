@@ -1,0 +1,8 @@
+'FixedTuple13.ket_sum_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedTuple13.normalized_orbit_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedTuple13.physical_ket_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedTuple13.normalized_physical_ket_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedTuple13.branch_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedTuple13.selected_logical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedTuple13.selected_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedTuple13.zero_physical_branch' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,1746 @@
+theorem FixedTuple13.W0_z : ∀ (s g : FixedTuple13.G) (q : FixedTuple13.Q),
+  FixedTuple13.W 0 s (FixedTuple13.z g q) = FixedTuple13.z g (Function.update q (0, 2) (s * q (0, 2))) :=
+fun s g q => Eq.symm (TopVertexPotentialUpdate.left g q s)
+'FixedTuple13.W0_z' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem FixedTuple13.W1_z : ∀ (s g : FixedTuple13.G) (q : FixedTuple13.Q),
+  FixedTuple13.W 1 s (FixedTuple13.z g q) = FixedTuple13.z g (Function.update q (1, 2) (s * q (1, 2))) :=
+fun s g q =>
+  Prod.ext
+    (funext fun v =>
+      Prod.casesOn v fun x y =>
+        List.Mem.casesOn (motive := fun a x_1 =>
+          List.finRange 3 = a →
+            Fintype.complete x ≍ x_1 →
+              (FixedTuple13.W 1 s (FixedTuple13.z g q)).1 (x, y) =
+                (FixedTuple13.z g (Function.update q (1, 2) (s * q (1, 2)))).1 (x, y))
+          (Fintype.complete x)
+          (fun as h =>
+            List.cons.noConfusion h fun head_eq =>
+              Eq.ndrec (motive := fun x =>
+                ∀ (this : x ∈ Fintype.elems),
+                  (fun x1 x2 => (fun i => i) x1 :: x2) ⟨1, Nat.le_of_lt (Nat.le_refl 3)⟩
+                        ((fun x1 x2 => (fun i => i) x1 :: x2) ⟨2, Nat.le_refl 3⟩ []) ≍
+                      as →
+                    this ≍ List.Mem.head as →
+                      (FixedTuple13.W 1 s (FixedTuple13.z g q)).1 (x, y) =
+                        (FixedTuple13.z g (Function.update q (1, 2) (s * q (1, 2)))).1 (x, y))
+                (fun this tail_eq =>
+                  Eq.ndrec (motive := fun as =>
+                    this ≍ List.Mem.head as →
+                      (FixedTuple13.W 1 s (FixedTuple13.z g q)).1
+                          ((fun i => i) ⟨0, Nat.le_of_lt (Nat.le_of_lt (Nat.le_refl 3))⟩, y) =
+                        (FixedTuple13.z g (Function.update q (1, 2) (s * q (1, 2)))).1
+                          ((fun i => i) ⟨0, Nat.le_of_lt (Nat.le_of_lt (Nat.le_refl 3))⟩, y))
+                    (fun h =>
+                      List.Mem.casesOn (motive := fun a x =>
+                        List.finRange 3 = a →
+                          Fintype.complete y ≍ x →
+                            (FixedTuple13.W 1 s (FixedTuple13.z g q)).1
+                                ((fun i => i) ⟨0, Nat.le_of_lt (Nat.le_of_lt (Nat.le_refl 3))⟩, y) =
+                              (FixedTuple13.z g (Function.update q (1, 2) (s * q (1, 2)))).1
+                                ((fun i => i) ⟨0, Nat.le_of_lt (Nat.le_of_lt (Nat.le_refl 3))⟩, y))
+                        (Fintype.complete y)
+                        (fun as h =>
+                          List.cons.noConfusion h fun head_eq =>
+                            Eq.ndrec (motive := fun y =>
+                              ∀ (this : y ∈ Fintype.elems),
+                                (fun x1 x2 => (fun i => i) x1 :: x2) ⟨1, Nat.le_of_lt (Nat.le_refl 3)⟩
+                                      ((fun x1 x2 => (fun i => i) x1 :: x2) ⟨2, Nat.le_refl 3⟩ []) ≍
+                                    as →
+                                  this ≍ List.Mem.head as →
+                                    (FixedTuple13.W 1 s (FixedTuple13.z g q)).1
+                                        ((fun i => i) ⟨0, Nat.le_of_lt (Nat.le_of_lt (Nat.le_refl 3))⟩, y) =
+                                      (FixedTuple13.z g (Function.update q (1, 2) (s * q (1, 2)))).1
+                                        ((fun i => i) ⟨0, Nat.le_of_lt (Nat.le_of_lt (Nat.le_refl 3))⟩, y))
+                              (fun this tail_eq =>
+                                Eq.ndrec (motive := fun as =>
+                                  this ≍ List.Mem.head as →
+                                    (FixedTuple13.W 1 s (FixedTuple13.z g q)).1
+                                        ((fun i => i) ⟨0, Nat.le_of_lt (Nat.le_of_lt (Nat.le_refl 3))⟩,
+                                          (fun i => i) ⟨0, Nat.le_of_lt (Nat.le_of_lt (Nat.le_refl 3))⟩) =
+                                      (FixedTuple13.z g (Function.update q (1, 2) (s * q (1, 2)))).1
+                                        ((fun i => i) ⟨0, Nat.le_of_lt (Nat.le_of_lt (Nat.le_refl 3))⟩,
+                                          (fun i => i) ⟨0, Nat.le_of_lt (Nat.le_of_lt (Nat.le_refl 3))⟩))
+                                  (fun h =>
+                                    of_eq_true
+                                      (Eq.trans
+                                        (congr
+                                          (congrArg Eq
+                                            (Eq.trans
+                                              (congrFun'
+                                                (congrArg Prod.fst
+                                                  (congr
+                                                    (congrArg Prod.mk
+                                                      (funext fun v =>
+                                                        ite.congr_simp (v = (Fin.castSucc 1, 2)) (v = (1, 2))
+                                                          (id (Eq.refl (v = (1, 2)))) ((FixedTuple13.z g q).1 v * s⁻¹)
+                                                          (if v.1 = 0 then g * ((q (0, v.2))⁻¹ * s⁻¹)
+                                                          else
+                                                            if v.1 = 1 then q (0, v.2) * ((q (1, v.2))⁻¹ * s⁻¹)
+                                                            else q (1, v.2) * s⁻¹)
+                                                          (Eq.trans
+                                                            (ite_mul (v.1 = 0) (g * (q (0, v.2))⁻¹)
+                                                              (if v.1 = 1 then q (0, v.2) * (q (1, v.2))⁻¹
+                                                              else q (1, v.2))
+                                                              s⁻¹)
+                                                            (ite_congr (Eq.refl (v.1 = 0))
+                                                              (fun a => mul_assoc g (q (0, v.2))⁻¹ s⁻¹) fun a =>
+                                                              Eq.trans
+                                                                (ite_mul (v.1 = 1) (q (0, v.2) * (q (1, v.2))⁻¹)
+                                                                  (q (1, v.2)) s⁻¹)
+                                                                (ite_congr (Eq.refl (v.1 = 1))
+                                                                  (fun a => mul_assoc (q (0, v.2)) (q (1, v.2))⁻¹ s⁻¹)
+                                                                  fun a => Eq.refl (q (1, v.2) * s⁻¹))))
+                                                          (if v = (Fin.succ 1, 2) then s * (FixedTuple13.z g q).1 v
+                                                          else (FixedTuple13.z g q).1 v)
+                                                          (if v = (2, 2) then
+                                                            if v.1 = 0 then s * (g * (q (0, v.2))⁻¹)
+                                                            else
+                                                              if v.1 = 1 then s * (q (0, v.2) * (q (1, v.2))⁻¹)
+                                                              else s * q (1, v.2)
+                                                          else
+                                                            if v.1 = 0 then g * (q (0, v.2))⁻¹
+                                                            else
+                                                              if v.1 = 1 then q (0, v.2) * (q (1, v.2))⁻¹
+                                                              else q (1, v.2))
+                                                          (ite.congr_simp (v = (Fin.succ 1, 2)) (v = (2, 2))
+                                                            (id (Eq.refl (v = (2, 2)))) (s * (FixedTuple13.z g q).1 v)
+                                                            (if v.1 = 0 then s * (g * (q (0, v.2))⁻¹)
+                                                            else
+                                                              if v.1 = 1 then s * (q (0, v.2) * (q (1, v.2))⁻¹)
+                                                              else s * q (1, v.2))
+                                                            (Eq.trans
+                                                              (mul_ite (v.1 = 0) s (g * (q (0, v.2))⁻¹)
+                                                                (if v.1 = 1 then q (0, v.2) * (q (1, v.2))⁻¹
+                                                                else q (1, v.2)))
+                                                              (ite_congr (Eq.refl (v.1 = 0))
+                                                                (fun a => Eq.refl (s * (g * (q (0, v.2))⁻¹))) fun a =>
+                                                                mul_ite (v.1 = 1) s (q (0, v.2) * (q (1, v.2))⁻¹)
+                                                                  (q (1, v.2))))
+                                                            ((FixedTuple13.z g q).1 v)
+                                                            (if v.1 = 0 then g * (q (0, v.2))⁻¹
+                                                            else
+                                                              if v.1 = 1 then q (0, v.2) * (q (1, v.2))⁻¹
+                                                              else q (1, v.2))
+                                                            (id
+                                                              (Eq.refl
+                                                                (if v.1 = 0 then g * (q (0, v.2))⁻¹
+                                                                else
+                                                                  if v.1 = 1 then q (0, v.2) * (q (1, v.2))⁻¹
+                                                                  else q (1, v.2)))))))
+                                                    (funext fun v =>
+                                                      ite.congr_simp (v = (1, 1)) (v = (1, 1)) (Eq.refl (v = (1, 1)))
+                                                        ((FixedTuple13.z g q).2 v * s⁻¹)
+                                                        (q (v.1, v.2.castSucc) * ((q (v.1, v.2.succ))⁻¹ * s⁻¹))
+                                                        (mul_assoc (q (v.1, v.2.castSucc)) (q (v.1, v.2.succ))⁻¹ s⁻¹)
+                                                        ((FixedTuple13.z g q).2 v)
+                                                        (q (v.1, v.2.castSucc) * (q (v.1, v.2.succ))⁻¹)
+                                                        (id
+                                                          (Eq.refl (q (v.1, v.2.castSucc) * (q (v.1, v.2.succ))⁻¹))))))
+                                                (0, 0))
+                                              (Eq.trans
+                                                (ite_eq_right_of_eq_false
+                                                  (if (0, 0).1 = 0 then g * ((q (0, (0, 0).2))⁻¹ * s⁻¹)
+                                                  else
+                                                    if (0, 0).1 = 1 then q (0, (0, 0).2) * ((q (1, (0, 0).2))⁻¹ * s⁻¹)
+                                                    else q (1, (0, 0).2) * s⁻¹)
+                                                  (if (0, 0) = (2, 2) then
+                                                    if (0, 0).1 = 0 then s * (g * (q (0, (0, 0).2))⁻¹)
+                                                    else
+                                                      if (0, 0).1 = 1 then s * (q (0, (0, 0).2) * (q (1, (0, 0).2))⁻¹)
+                                                      else s * q (1, (0, 0).2)
+                                                  else
+                                                    if (0, 0).1 = 0 then g * (q (0, (0, 0).2))⁻¹
+                                                    else
+                                                      if (0, 0).1 = 1 then q (0, (0, 0).2) * (q (1, (0, 0).2))⁻¹
+                                                      else q (1, (0, 0).2))
+                                                  (Eq.trans (Prod.mk.injEq 0 0 1 2)
+                                                    (Eq.trans
+                                                      (congr (congrArg And zero_ne_one._simp_1)
+                                                        (eq_false_of_decide (Eq.refl false)))
+                                                      (and_self False))))
+                                                (Eq.trans
+                                                  (ite_eq_right_of_eq_false
+                                                    (if (0, 0).1 = 0 then s * (g * (q (0, (0, 0).2))⁻¹)
+                                                    else
+                                                      if (0, 0).1 = 1 then s * (q (0, (0, 0).2) * (q (1, (0, 0).2))⁻¹)
+                                                      else s * q (1, (0, 0).2))
+                                                    (if (0, 0).1 = 0 then g * (q (0, (0, 0).2))⁻¹
+                                                    else
+                                                      if (0, 0).1 = 1 then q (0, (0, 0).2) * (q (1, (0, 0).2))⁻¹
+                                                      else q (1, (0, 0).2))
+                                                    (Eq.trans (Prod.mk.injEq 0 0 2 2)
+                                                      (Eq.trans
+                                                        (congr (congrArg And (eq_false_of_decide (Eq.refl false)))
+                                                          (eq_false_of_decide (Eq.refl false)))
+                                                        (and_self False))))
+                                                  (ite_eq_left_of_eq_true (g * (q (0, (0, 0).2))⁻¹)
+                                                    (if (0, 0).1 = 1 then q (0, (0, 0).2) * (q (1, (0, 0).2))⁻¹
+                                                    else q (1, (0, 0).2))
+                                                    (eq_self 0))))))
+                                          (Eq.trans
+                                            (congrFun'
+                                              (congrArg Prod.fst
+                                                (congrFun'
+                                                  (congrArg Prod.mk
+                                                    (funext fun v =>
+                                                      ite_congr (Eq.refl (v.1 = 0))
+                                                        (fun a =>
+                                                          congrArg (HMul.hMul g)
+                                                            (congrArg Inv.inv
+                                                              (Function.update_of_ne
+                                                                (of_eq_true
+                                                                  (Eq.trans
+                                                                    (congrArg Not
+                                                                      (Eq.trans (Prod.mk.injEq 0 v.2 1 2)
+                                                                        (Eq.trans
+                                                                          (congrFun' (congrArg And zero_ne_one._simp_1)
+                                                                            (v.2 = 2))
+                                                                          (false_and (v.2 = 2)))))
+                                                                    not_false_eq_true))
+                                                                (s * q (1, 2)) q)))
+                                                        fun a =>
+                                                        ite_congr (Eq.refl (v.1 = 1))
+                                                          (fun a =>
+                                                            congrFun'
+                                                              (congrArg HMul.hMul
+                                                                (Function.update_of_ne
+                                                                  (of_eq_true
+                                                                    (Eq.trans
+                                                                      (congrArg Not
+                                                                        (Eq.trans (Prod.mk.injEq 0 v.2 1 2)
+                                                                          (Eq.trans
+                                                                            (congrFun'
+                                                                              (congrArg And zero_ne_one._simp_1)
+                                                                              (v.2 = 2))
+                                                                            (false_and (v.2 = 2)))))
+                                                                      not_false_eq_true))
+                                                                  (s * q (1, 2)) q))
+                                                              (Function.update q (1, 2) (s * q (1, 2)) (1, v.2))⁻¹)
+                                                          fun a =>
+                                                          Eq.refl (Function.update q (1, 2) (s * q (1, 2)) (1, v.2))))
+                                                  fun v =>
+                                                  Function.update q (1, 2) (s * q (1, 2)) (v.1, v.2.castSucc) *
+                                                    (Function.update q (1, 2) (s * q (1, 2)) (v.1, v.2.succ))⁻¹))
+                                              (0, 0))
+                                            (ite_eq_left_of_eq_true (g * (q (0, (0, 0).2))⁻¹)
+                                              (if (0, 0).1 = 1 then
+                                                q (0, (0, 0).2) *
+                                                  (Function.update q (1, 2) (s * q (1, 2)) (1, (0, 0).2))⁻¹
+                                              else Function.update q (1, 2) (s * q (1, 2)) (1, (0, 0).2))
+                                              (eq_self 0))))
+                                        (eq_self (g * (q (0, 0))⁻¹))))
+                                  (eq_of_heq tail_eq))
+                              (eq_of_heq head_eq) (Fintype.complete y))
+                        (fun b {as} a h =>
+                          List.cons.noConfusion h fun head_eq =>
+                            Eq.ndrec (motive := fun b =>
+                              (fun x1 x2 => (fun i => i) x1 :: x2) ⟨1, Nat.le_of_lt (Nat.le_refl 3)⟩
+                                    ((fun x1 x2 => (fun i => i) x1 :: x2) ⟨2, Nat.le_refl 3⟩ []) ≍
+                                  as →
+                                Fintype.complete y ≍ List.Mem.tail b a →
+                                  (FixedTuple13.W 1 s (FixedTuple13.z g q)).1
+                                      ((fun i => i) ⟨0, Nat.le_of_lt (Nat.le_of_lt (Nat.le_refl 3))⟩, y) =
+                                    (FixedTuple13.z g (Function.update q (1, 2) (s * q (1, 2)))).1
+                                      ((fun i => i) ⟨0, Nat.le_of_lt (Nat.le_of_lt (Nat.le_refl 3))⟩, y))
+                              (fun tail_eq =>
+                                Eq.ndrec (motive := fun {as} =>
+                                  ∀ (a : List.Mem y as),
+                                    Fintype.complete y ≍
+                                        List.Mem.tail ((fun i => i) ⟨0, Nat.le_of_lt (Nat.le_of_lt (Nat.le_refl 3))⟩)
+                                          a →
+                                      (FixedTuple13.W 1 s (FixedTuple13.z g q)).1
+                                          ((fun i => i) ⟨0, Nat.le_of_lt (Nat.le_of_lt (Nat.le_refl 3))⟩, y) =
+                                        (FixedTuple13.z g (Function.update q (1, 2) (s * q (1, 2)))).1
+                                          ((fun i => i) ⟨0, Nat.le_of_lt (Nat.le_of_lt (Nat.le_refl 3))⟩, y))
+                                  (fun a h =>
+                                    List.Mem.casesOn (motive := fun a_1 x =>
+                                      (fun x1 x2 => (fun i => i) x1 :: x2) ⟨1, Nat.le_of_lt (Nat.le_refl 3)⟩
+                                            ((fun x1 x2 => (fun i => i) x1 :: x2) ⟨2, Nat.le_refl 3⟩ []) =
+                                          a_1 →
+                                        a ≍ x →
+                                          (FixedTuple13.W 1 s (FixedTuple13.z g q)).1
+                                              ((fun i => i) ⟨0, Nat.le_of_lt (Nat.le_of_lt (Nat.le_refl 3))⟩, y) =
+                                            (FixedTuple13.z g (Function.update q (1, 2) (s * q (1, 2)))).1
+                                              ((fun i => i) ⟨0, Nat.le_of_lt (Nat.le_of_lt (Nat.le_refl 3))⟩, y))
+                                      a
+                                      (fun as h =>
+                                        List.cons.noConfusion h fun head_eq =>
+                                          Eq.ndrec (motive := fun y =>
+                                            ∀
+                                              (a :
+                                                List.Mem y
+                                                  ((fun x1 x2 => (fun i => i) x1 :: x2)
+                                                    ⟨1, Nat.le_of_lt (Nat.le_refl 3)⟩
+                                                    ((fun x1 x2 => (fun i => i) x1 :: x2) ⟨2, Nat.le_refl 3⟩ []))),
+                                              (fun x1 x2 => (fun i => i) x1 :: x2) ⟨2, Nat.le_refl 3⟩ [] ≍ as →
+                                                a ≍ List.Mem.head as →
+                                                  (FixedTuple13.W 1 s (FixedTuple13.z g q)).1
+                                                      ((fun i => i) ⟨0, Nat.le_of_lt (Nat.le_of_lt (Nat.le_refl 3))⟩,
+                                                        y) =
+                                                    (FixedTuple13.z g (Function.update q (1, 2) (s * q (1, 2)))).1
+                                                      ((fun i => i) ⟨0, Nat.le_of_lt (Nat.le_of_lt (Nat.le_refl 3))⟩,
+                                                        y))
+                                            (fun a tail_eq =>
+                                              Eq.ndrec (motive := fun as =>
+                                                a ≍ List.Mem.head as →
+                                                  (FixedTuple13.W 1 s (FixedTuple13.z g q)).1
+                                                      ((fun i => i) ⟨0, Nat.le_of_lt (Nat.le_of_lt (Nat.le_refl 3))⟩,
+                                                        (fun i => i) ⟨1, Nat.le_of_lt (Nat.le_refl 3)⟩) =
+                                                    (FixedTuple13.z g (Function.update q (1, 2) (s * q (1, 2)))).1
+                                                      ((fun i => i) ⟨0, Nat.le_of_lt (Nat.le_of_lt (Nat.le_refl 3))⟩,
+                                                        (fun i => i) ⟨1, Nat.le_of_lt (Nat.le_refl 3)⟩))
+                                                (fun h =>
+                                                  of_eq_true
+                                                    (Eq.trans
+                                                      (congr
+                                                        (congrArg Eq
+                                                          (Eq.trans
+                                                            (congrFun'
+                                                              (congrArg Prod.fst
+                                                                (congr
+                                                                  (congrArg Prod.mk
+                                                                    (funext fun v =>
+                                                                      ite.congr_simp (v = (Fin.castSucc 1, 2))
+                                                                        (v = (1, 2)) (id (Eq.refl (v = (1, 2))))
+                                                                        ((FixedTuple13.z g q).1 v * s⁻¹)
+                                                                        (if v.1 = 0 then g * ((q (0, v.2))⁻¹ * s⁻¹)
+                                                                        else
+                                                                          if v.1 = 1 then
+                                                                            q (0, v.2) * ((q (1, v.2))⁻¹ * s⁻¹)
+                                                                          else q (1, v.2) * s⁻¹)
+                                                                        (Eq.trans
+                                                                          (ite_mul (v.1 = 0) (g * (q (0, v.2))⁻¹)
+                                                                            (if v.1 = 1 then q (0, v.2) * (q (1, v.2))⁻¹
+                                                                            else q (1, v.2))
+                                                                            s⁻¹)
+                                                                          (ite_congr (Eq.refl (v.1 = 0))
+                                                                            (fun a => mul_assoc g (q (0, v.2))⁻¹ s⁻¹)
+                                                                            fun a =>
+                                                                            Eq.trans
+                                                                              (ite_mul (v.1 = 1)
+                                                                                (q (0, v.2) * (q (1, v.2))⁻¹)
+                                                                                (q (1, v.2)) s⁻¹)
+                                                                              (ite_congr (Eq.refl (v.1 = 1))
+                                                                                (fun a =>
+                                                                                  mul_assoc (q (0, v.2)) (q (1, v.2))⁻¹
+                                                                                    s⁻¹)
+                                                                                fun a => Eq.refl (q (1, v.2) * s⁻¹))))
+                                                                        (if v = (Fin.succ 1, 2) then
+                                                                          s * (FixedTuple13.z g q).1 v
+                                                                        else (FixedTuple13.z g q).1 v)
+                                                                        (if v = (2, 2) then
+                                                                          if v.1 = 0 then s * (g * (q (0, v.2))⁻¹)
+                                                                          else
+                                                                            if v.1 = 1 then
+                                                                              s * (q (0, v.2) * (q (1, v.2))⁻¹)
+                                                                            else s * q (1, v.2)
+                                                                        else
+                                                                          if v.1 = 0 then g * (q (0, v.2))⁻¹
+                                                                          else
+                                                                            if v.1 = 1 then q (0, v.2) * (q (1, v.2))⁻¹
+                                                                            else q (1, v.2))
+                                                                        (ite.congr_simp (v = (Fin.succ 1, 2))
+                                                                          (v = (2, 2)) (id (Eq.refl (v = (2, 2))))
+                                                                          (s * (FixedTuple13.z g q).1 v)
+                                                                          (if v.1 = 0 then s * (g * (q (0, v.2))⁻¹)
+                                                                          else
+                                                                            if v.1 = 1 then
+                                                                              s * (q (0, v.2) * (q (1, v.2))⁻¹)
+                                                                            else s * q (1, v.2))
+                                                                          (Eq.trans
+                                                                            (mul_ite (v.1 = 0) s (g * (q (0, v.2))⁻¹)
+                                                                              (if v.1 = 1 then
+                                                                                q (0, v.2) * (q (1, v.2))⁻¹
+                                                                              else q (1, v.2)))
+                                                                            (ite_congr (Eq.refl (v.1 = 0))
+                                                                              (fun a =>
+                                                                                Eq.refl (s * (g * (q (0, v.2))⁻¹)))
+                                                                              fun a =>
+                                                                              mul_ite (v.1 = 1) s
+                                                                                (q (0, v.2) * (q (1, v.2))⁻¹)
+                                                                                (q (1, v.2))))
+                                                                          ((FixedTuple13.z g q).1 v)
+                                                                          (if v.1 = 0 then g * (q (0, v.2))⁻¹
+                                                                          else
+                                                                            if v.1 = 1 then q (0, v.2) * (q (1, v.2))⁻¹
+                                                                            else q (1, v.2))
+                                                                          (id
+                                                                            (Eq.refl
+                                                                              (if v.1 = 0 then g * (q (0, v.2))⁻¹
+                                                                              else
+                                                                                if v.1 = 1 then
+                                                                                  q (0, v.2) * (q (1, v.2))⁻¹
+                                                                                else q (1, v.2)))))))
+                                                                  (funext fun v =>
+                                                                    ite.congr_simp (v = (1, 1)) (v = (1, 1))
+                                                                      (Eq.refl (v = (1, 1)))
+                                                                      ((FixedTuple13.z g q).2 v * s⁻¹)
+                                                                      (q (v.1, v.2.castSucc) *
+                                                                        ((q (v.1, v.2.succ))⁻¹ * s⁻¹))
+                                                                      (mul_assoc (q (v.1, v.2.castSucc))
+                                                                        (q (v.1, v.2.succ))⁻¹ s⁻¹)
+                                                                      ((FixedTuple13.z g q).2 v)
+                                                                      (q (v.1, v.2.castSucc) * (q (v.1, v.2.succ))⁻¹)
+                                                                      (id
+                                                                        (Eq.refl
+                                                                          (q (v.1, v.2.castSucc) *
+                                                                            (q (v.1, v.2.succ))⁻¹))))))
+                                                              (0, 1))
+                                                            (Eq.trans
+                                                              (ite_eq_right_of_eq_false
+                                                                (if (0, 1).1 = 0 then g * ((q (0, (0, 1).2))⁻¹ * s⁻¹)
+                                                                else
+                                                                  if (0, 1).1 = 1 then
+                                                                    q (0, (0, 1).2) * ((q (1, (0, 1).2))⁻¹ * s⁻¹)
+                                                                  else q (1, (0, 1).2) * s⁻¹)
+                                                                (if (0, 1) = (2, 2) then
+                                                                  if (0, 1).1 = 0 then s * (g * (q (0, (0, 1).2))⁻¹)
+                                                                  else
+                                                                    if (0, 1).1 = 1 then
+                                                                      s * (q (0, (0, 1).2) * (q (1, (0, 1).2))⁻¹)
+                                                                    else s * q (1, (0, 1).2)
+                                                                else
+                                                                  if (0, 1).1 = 0 then g * (q (0, (0, 1).2))⁻¹
+                                                                  else
+                                                                    if (0, 1).1 = 1 then
+                                                                      q (0, (0, 1).2) * (q (1, (0, 1).2))⁻¹
+                                                                    else q (1, (0, 1).2))
+                                                                (Eq.trans (Prod.mk.injEq 0 1 1 2)
+                                                                  (Eq.trans
+                                                                    (congr (congrArg And zero_ne_one._simp_1)
+                                                                      (eq_false_of_decide (Eq.refl false)))
+                                                                    (and_self False))))
+                                                              (Eq.trans
+                                                                (ite_eq_right_of_eq_false
+                                                                  (if (0, 1).1 = 0 then s * (g * (q (0, (0, 1).2))⁻¹)
+                                                                  else
+                                                                    if (0, 1).1 = 1 then
+                                                                      s * (q (0, (0, 1).2) * (q (1, (0, 1).2))⁻¹)
+                                                                    else s * q (1, (0, 1).2))
+                                                                  (if (0, 1).1 = 0 then g * (q (0, (0, 1).2))⁻¹
+                                                                  else
+                                                                    if (0, 1).1 = 1 then
+                                                                      q (0, (0, 1).2) * (q (1, (0, 1).2))⁻¹
+                                                                    else q (1, (0, 1).2))
+                                                                  (Eq.trans (Prod.mk.injEq 0 1 2 2)
+                                                                    (Eq.trans
+                                                                      (congr
+                                                                        (congrArg And
+                                                                          (eq_false_of_decide (Eq.refl false)))
+                                                                        (eq_false_of_decide (Eq.refl false)))
+                                                                      (and_self False))))
+                                                                (ite_eq_left_of_eq_true (g * (q (0, (0, 1).2))⁻¹)
+                                                                  (if (0, 1).1 = 1 then
+                                                                    q (0, (0, 1).2) * (q (1, (0, 1).2))⁻¹
+                                                                  else q (1, (0, 1).2))
+                                                                  (eq_self 0))))))
+                                                        (Eq.trans
+                                                          (congrFun'
+                                                            (congrArg Prod.fst
+                                                              (congrFun'
+                                                                (congrArg Prod.mk
+                                                                  (funext fun v =>
+                                                                    ite_congr (Eq.refl (v.1 = 0))
+                                                                      (fun a =>
+                                                                        congrArg (HMul.hMul g)
+                                                                          (congrArg Inv.inv
+                                                                            (Function.update_of_ne
+                                                                              (of_eq_true
+                                                                                (Eq.trans
+                                                                                  (congrArg Not
+                                                                                    (Eq.trans (Prod.mk.injEq 0 v.2 1 2)
+                                                                                      (Eq.trans (congrFun' ⋯ (v.2 = 2))
+                                                                                        (false_and (v.2 = 2)))))
+                                                                                  not_false_eq_true))
+                                                                              (s * q (1, 2)) q)))
+                                                                      fun a =>
+                                                                      ite_congr (Eq.refl (v.1 = 1))
+                                                                        (fun a =>
+                                                                          congrFun'
+                                                                            (congrArg HMul.hMul
+                                                                              (Function.update_of_ne
+                                                                                (of_eq_true
+                                                                                  (Eq.trans
+                                                                                    (congrArg Not
+                                                                                      (Eq.trans
+                                                                                        (Prod.mk.injEq 0 v.2 1 2) ⋯))
+                                                                                    not_false_eq_true))
+                                                                                (s * q (1, 2)) q))
+                                                                            (Function.update q (1, 2) (s * q (1, 2))
+                                                                                (1, v.2))⁻¹)
+                                                                        fun a =>
+                                                                        Eq.refl
+                                                                          (Function.update q (1, 2) (s * q (1, 2))
+                                                                            (1, v.2))))
+                                                                fun v =>
+                                                                Function.update q (1, 2) (s * q (1, 2))
+                                                                    (v.1, v.2.castSucc) *
+                                                                  (Function.update q (1, 2) (s * q (1, 2))
+                                                                      (v.1, v.2.succ))⁻¹))
+                                                            (0, 1))
+                                                          (ite_eq_left_of_eq_true (g * (q (0, (0, 1).2))⁻¹)
+                                                            (if (0, 1).1 = 1 then
+                                                              q (0, (0, 1).2) *
+                                                                (Function.update q (1, 2) (s * q (1, 2))
+                                                                    (1, (0, 1).2))⁻¹
+                                                            else Function.update q (1, 2) (s * q (1, 2)) (1, (0, 1).2))
+                                                            (eq_self 0))))
+                                                      (eq_self (g * (q (0, 1))⁻¹))))
+                                                (eq_of_heq tail_eq))
+                                            (eq_of_heq head_eq) a)
+                                      (fun b {as} a_1 h =>
+                                        List.cons.noConfusion h fun head_eq =>
+                                          Eq.ndrec (motive := fun b =>
+                                            (fun x1 x2 => (fun i => i) x1 :: x2) ⟨2, Nat.le_refl 3⟩ [] ≍ as →
+                                              a ≍ List.Mem.tail b a_1 →
+                                                (FixedTuple13.W 1 s (FixedTuple13.z g q)).1
+                                                    ((fun i => i) ⟨0, Nat.le_of_lt (Nat.le_of_lt (Nat.le_refl 3))⟩, y) =
+                                                  (FixedTuple13.z g (Function.update q (1, 2) (s * q (1, 2)))).1
+                                                    ((fun i => i) ⟨0, Nat.le_of_lt (Nat.le_of_lt (Nat.le_refl 3))⟩, y))
+                                            (fun tail_eq =>
+                                              Eq.ndrec (motive := fun {as} =>
+                                                ∀ (a_2 : List.Mem y as),
+                                                  a ≍
+                                                      List.Mem.tail ((fun i => i) ⟨1, Nat.le_of_lt (Nat.le_refl 3)⟩)
+                                                        a_2 →
+                                                    (FixedTuple13.W 1 s (FixedTuple13.z g q)).1
+                                                        ((fun i => i) ⟨0, Nat.le_of_lt (Nat.le_of_lt (Nat.le_refl 3))⟩,
+                                                          y) =
+                                                      (FixedTuple13.z g (Function.update q (1, 2) (s * q (1, 2)))).1
+                                                        ((fun i => i) ⟨0, Nat.le_of_lt (Nat.le_of_lt (Nat.le_refl 3))⟩,
+                                                          y))
+                                                (fun a_2 h =>
+                                                  List.Mem.casesOn (motive := fun a x =>
+                                                    (fun x1 x2 => (fun i => i) x1 :: x2) ⟨2, Nat.le_refl 3⟩ [] = a →
+                                                      a_2 ≍ x →
+                                                        (FixedTuple13.W 1 s (FixedTuple13.z g q)).1
+                                                            ((fun i => i)
+                                                                ⟨0, Nat.le_of_lt (Nat.le_of_lt (Nat.le_refl 3))⟩,
+                                                              y) =
+                                                          (FixedTuple13.z g (Function.update q (1, 2) (s * q (1, 2)))).1
+                                                            ((fun i => i)
+                                                                ⟨0, Nat.le_of_lt (Nat.le_of_lt (Nat.le_refl 3))⟩,
+                                                              y))
+                                                    a_2
+                                                    (fun as h =>
+                                                      List.cons.noConfusion h fun head_eq =>
+                                                        Eq.ndrec (motive := fun y =>
+                                                          ∀
+                                                            (a :
+                                                              List.Mem y
+                                                                ((fun x1 x2 => (fun i => i) x1 :: x2) ⟨2, Nat.le_refl 3⟩
+                                                                  [])),
+                                                            [] ≍ as →
+                                                              a ≍ List.Mem.head as →
+                                                                (FixedTuple13.W 1 s (FixedTuple13.z g q)).1
+                                                                    ((fun i => i)
+                                                                        ⟨0,
+                                                                          Nat.le_of_lt (Nat.le_of_lt (Nat.le_refl 3))⟩,
+                                                                      y) =
+                                                                  (FixedTuple13.z g
+                                                                        (Function.update q (1, 2) (s * q (1, 2)))).1
+                                                                    ((fun i => i)
+                                                                        ⟨0,
+                                                                          Nat.le_of_lt (Nat.le_of_lt (Nat.le_refl 3))⟩,
+                                                                      y))
+                                                          (fun a tail_eq =>
+                                                            Eq.ndrec (motive := fun as =>
+                                                              a ≍ List.Mem.head as →
+                                                                (FixedTuple13.W 1 s (FixedTuple13.z g q)).1
+                                                                    ((fun i => i)
+                                                                        ⟨0,
+                                                                          Nat.le_of_lt (Nat.le_of_lt (Nat.le_refl 3))⟩,
+                                                                      (fun i => i) ⟨2, Nat.le_refl 3⟩) =
+                                                                  (FixedTuple13.z g
+                                                                        (Function.update q (1, 2) (s * q (1, 2)))).1
+                                                                    ((fun i => i)
+                                                                        ⟨0,
+                                                                          Nat.le_of_lt (Nat.le_of_lt (Nat.le_refl 3))⟩,
+                                                                      (fun i => i) ⟨2, Nat.le_refl 3⟩))
+                                                              (fun h =>
+                                                                of_eq_true
+                                                                  (Eq.trans
+                                                                    (congr
+                                                                      (congrArg Eq
+                                                                        (Eq.trans
+                                                                          (congrFun'
+                                                                            (congrArg Prod.fst
+                                                                              (congr
+                                                                                (congrArg Prod.mk
+                                                                                  (funext fun v =>
+                                                                                    ite.congr_simp
+                                                                                      (v = (Fin.castSucc 1, 2)) (v = ⋯)
+                                                                                      (id ⋯)
+                                                                                      ((FixedTuple13.z g q).1 v * s⁻¹)
+                                                                                      (if v.1 = 0 then ⋯ else ⋯)
+                                                                                      (Eq.trans ⋯ ⋯)
+                                                                                      (if ⋯ then ⋯
+                                                                                      else (FixedTuple13.z g q).1 v)
+                                                                                      (if ⋯ then ⋯ else ⋯)
+                                                                                      (ite.congr_simp ⋯ ⋯ ⋯ ⋯ ⋯ ⋯
+                                                                                        ((FixedTuple13.z g q).1 v) ⋯
+                                                                                        ⋯)))
+                                                                                (funext fun v =>
+                                                                                  ite.congr_simp (v = (1, 1))
+                                                                                    (v = (1, 1)) (Eq.refl (v = (1, 1)))
+                                                                                    ((FixedTuple13.z g q).2 v * s⁻¹)
+                                                                                    (q (v.1, v.2.castSucc) *
+                                                                                      ((q (v.1, v.2.succ))⁻¹ * s⁻¹))
+                                                                                    (mul_assoc (q (v.1, v.2.castSucc))
+                                                                                      (q (v.1, v.2.succ))⁻¹ s⁻¹)
+                                                                                    ((FixedTuple13.z g q).2 v)
+                                                                                    (q (v.1, v.2.castSucc) *
+                                                                                      (q (v.1, v.2.succ))⁻¹)
+                                                                                    (id (Eq.refl ⋯)))))
+                                                                            (0, 2))
+                                                                          (Eq.trans
+                                                                            (ite_eq_right_of_eq_false
+                                                                              (if (0, 2).1 = 0 then
+                                                                                g * ((q (0, ⋯))⁻¹ * s⁻¹)
+                                                                              else
+                                                                                if (0, 2).1 = 1 then
+                                                                                  q (0, ⋯.2) * ((q ⋯)⁻¹ * s⁻¹)
+                                                                                else q (1, ⋯.2) * s⁻¹)
+                                                                              (if (0, 2) = (2, 2) then
+                                                                                if (0, 2).1 = 0 then s * (g * (q ⋯)⁻¹)
+                                                                                else
+                                                                                  if (0, 2).1 = 1 then s * (q ⋯ * ⋯⁻¹)
+                                                                                  else s * q (1, ⋯)
+                                                                              else
+                                                                                if (0, 2).1 = 0 then g * (q (0, ⋯))⁻¹
+                                                                                else
+                                                                                  if (0, 2).1 = 1 then
+                                                                                    q (0, ⋯) * (q ⋯)⁻¹
+                                                                                  else q (1, ⋯.2))
+                                                                              (Eq.trans (Prod.mk.injEq 0 2 1 2)
+                                                                                (Eq.trans
+                                                                                  (congr
+                                                                                    (congrArg And zero_ne_one._simp_1)
+                                                                                    (eq_self 2))
+                                                                                  (and_true False))))
+                                                                            (Eq.trans
+                                                                              (ite_eq_right_of_eq_false
+                                                                                (if (0, 2).1 = 0 then s * (g * (q ⋯)⁻¹)
+                                                                                else
+                                                                                  if (0, 2).1 = 1 then s * (q ⋯ * ⋯⁻¹)
+                                                                                  else s * q (1, ⋯))
+                                                                                (if (0, 2).1 = 0 then g * (q (0, ⋯))⁻¹
+                                                                                else
+                                                                                  if (0, 2).1 = 1 then
+                                                                                    q (0, ⋯) * (q ⋯)⁻¹
+                                                                                  else q (1, ⋯.2))
+                                                                                (Eq.trans (Prod.mk.injEq 0 2 2 2)
+                                                                                  (Eq.trans
+                                                                                    (congr
+                                                                                      (congrArg And
+                                                                                        (eq_false_of_decide
+                                                                                          (Eq.refl false)))
+                                                                                      (eq_self 2))
+                                                                                    (and_true False))))
+                                                                              (ite_eq_left_of_eq_true
+                                                                                (g * (q (0, ⋯.2))⁻¹)
+                                                                                (if (0, 2).1 = 1 then
+                                                                                  q (0, ⋯.2) * (q (1, ⋯))⁻¹
+                                                                                else q (1, (0, 2).2))
+                                                                                (eq_self 0))))))
+                                                                      (Eq.trans
+                                                                        (congrFun'
+                                                                          (congrArg Prod.fst
+                                                                            (congrFun'
+                                                                              (congrArg Prod.mk
+                                                                                (funext fun v =>
+                                                                                  ite_congr (Eq.refl (v.1 = 0))
+                                                                                    (fun a => congrArg (HMul.hMul g) ⋯)
+                                                                                    fun a =>
+                                                                                    ite_congr (Eq.refl (v.1 = 1)) ⋯ ⋯))
+                                                                              fun v =>
+                                                                              Function.update q (1, 2) (s * q (1, 2))
+                                                                                  (v.1, v.2.castSucc) *
+                                                                                (Function.update q (1, 2) (s * q (1, 2))
+                                                                                    (v.1, v.2.succ))⁻¹))
+                                                                          (0, 2))
+                                                                        (ite_eq_left_of_eq_true
+                                                                          (g * (q (0, (0, 2).2))⁻¹)
+                                                                          (if (0, 2).1 = 1 then
+                                                                            q (0, (0, 2).2) *
+                                                                              (Function.update q (1, 2) (s * q (1, 2))
+                                                                                  (1, (0, 2).2))⁻¹
+                                                                          else
+                                                                            Function.update q (1, 2) (s * q (1, 2))
+                                                                              (1, (0, 2).2))
+                                                                          (eq_self 0))))
+                                                                    (eq_self (g * (q (0, 2))⁻¹))))
+                                                              (eq_of_heq tail_eq))
+                                                          (eq_of_heq head_eq) a_2)
+                                                    (fun b {as} a h =>
+                                                      List.cons.noConfusion h fun head_eq =>
+                                                        Eq.ndrec (motive := fun b =>
+                                                          [] ≍ as →
+                                                            a_2 ≍ List.Mem.tail b a →
+                                                              (FixedTuple13.W 1 s (FixedTuple13.z g q)).1
+                                                                  ((fun i => i)
+                                                                      ⟨0, Nat.le_of_lt (Nat.le_of_lt (Nat.le_refl 3))⟩,
+                                                                    y) =
+                                                                (FixedTuple13.z g
+                                                                      (Function.update q (1, 2) (s * q (1, 2)))).1
+                                                                  ((fun i => i)
+                                                                      ⟨0, Nat.le_of_lt (Nat.le_of_lt (Nat.le_refl 3))⟩,
+                                                                    y))
+                                                          (fun tail_eq =>
+                                                            Eq.ndrec (motive := fun {as} =>
+                                                              ∀ (a : List.Mem y as),
+                                                                a_2 ≍
+                                                                    List.Mem.tail ((fun i => i) ⟨2, Nat.le_refl 3⟩) a →
+                                                                  (FixedTuple13.W 1 s (FixedTuple13.z g q)).1
+                                                                      ((fun i => i)
+                                                                          ⟨0,
+                                                                            Nat.le_of_lt
+                                                                              (Nat.le_of_lt (Nat.le_refl 3))⟩,
+                                                                        y) =
+                                                                    (FixedTuple13.z g
+                                                                          (Function.update q (1, 2) (s * q (1, 2)))).1
+                                                                      ((fun i => i)
+                                                                          ⟨0,
+                                                                            Nat.le_of_lt
+                                                                              (Nat.le_of_lt (Nat.le_refl 3))⟩,
+                                                                        y))
+                                                              (fun a h =>
+                                                                List.Mem.casesOn (motive := fun a_3 x =>
+                                                                  [] = a_3 →
+                                                                    a ≍ x →
+                                                                      (FixedTuple13.W 1 s (FixedTuple13.z g q)).1
+                                                                          ((fun i => i)
+                                                                              ⟨0,
+                                                                                Nat.le_of_lt
+                                                                                  (Nat.le_of_lt (Nat.le_refl 3))⟩,
+                                                                            y) =
+                                                                        (FixedTuple13.z g
+                                                                              (Function.update q (1, 2)
+                                                                                (s * q (1, 2)))).1
+                                                                          ((fun i => i)
+                                                                              ⟨0,
+                                                                                Nat.le_of_lt
+                                                                                  (Nat.le_of_lt (Nat.le_refl 3))⟩,
+                                                                            y))
+                                                                  a
+                                                                  (fun as h =>
+                                                                    False.elim (noConfusion_of_Nat List.ctorIdx h))
+                                                                  (fun b {as} a_3 h =>
+                                                                    False.elim (noConfusion_of_Nat List.ctorIdx h))
+                                                                  (Eq.refl []) (HEq.refl a))
+                                                              (eq_of_heq tail_eq) a)
+                                                          (eq_of_heq head_eq))
+                                                    (Eq.refl
+                                                      ((fun x1 x2 => (fun i => i) x1 :: x2) ⟨2, Nat.le_refl 3⟩ []))
+                                                    (HEq.refl a_2))
+                                                (eq_of_heq tail_eq) a_1)
+                                            (eq_of_heq head_eq))
+                                      (Eq.refl
+                                        ((fun x1 x2 => (fun i => i) x1 :: x2) ⟨1, Nat.le_of_lt (Nat.le_refl 3)⟩
+                                          ((fun x1 x2 => (fun i => i) x1 :: x2) ⟨2, Nat.le_refl 3⟩ [])))
+                                      (HEq.refl a))
+                                  (eq_of_heq tail_eq) a)
+                              (eq_of_heq head_eq))
+                        (Eq.refl (List.finRange 3)) (HEq.refl (Fintype.complete y)))
+                    (eq_of_heq tail_eq))
+                (eq_of_heq head_eq) (Fintype.complete x))
+          (fun b {as} a h =>
+            List.cons.noConfusion h fun head_eq =>
+              Eq.ndrec (motive := fun b =>
+                (fun x1 x2 => (fun i => i) x1 :: x2) ⟨1, Nat.le_of_lt (Nat.le_refl 3)⟩
+                      ((fun x1 x2 => (fun i => i) x1 :: x2) ⟨2, Nat.le_refl 3⟩ []) ≍
+                    as →
+                  Fintype.complete x ≍ List.Mem.tail b a →
+                    (FixedTuple13.W 1 s (FixedTuple13.z g q)).1 (x, y) =
+                      (FixedTuple13.z g (Function.update q (1, 2) (s * q (1, 2)))).1 (x, y))
+                (fun tail_eq =>
+                  Eq.ndrec (motive := fun {as} =>
+                    ∀ (a : List.Mem x as),
+                      Fintype.complete x ≍
+                          List.Mem.tail ((fun i => i) ⟨0, Nat.le_of_lt (Nat.le_of_lt (Nat.le_refl 3))⟩) a →
+                        (FixedTuple13.W 1 s (FixedTuple13.z g q)).1 (x, y) =
+                          (FixedTuple13.z g (Function.update q (1, 2) (s * q (1, 2)))).1 (x, y))
+                    (fun a h =>
+                      List.Mem.casesOn (motive := fun a_1 x_1 =>
+                        (fun x1 x2 => (fun i => i) x1 :: x2) ⟨1, Nat.le_of_lt (Nat.le_refl 3)⟩
+                              ((fun x1 x2 => (fun i => i) x1 :: x2) ⟨2, Nat.le_refl 3⟩ []) =
+                            a_1 →
+                          a ≍ x_1 →
+                            (FixedTuple13.W 1 s (FixedTuple13.z g q)).1 (x, y) =
+                              (FixedTuple13.z g (Function.update q (1, 2) (s * q (1, 2)))).1 (x, y))
+                        a
+                        (fun as h =>
+                          List.cons.noConfusion h fun head_eq =>
+                            Eq.ndrec (motive := fun x =>
+                              ∀
+                                (a :
+                                  List.Mem x
+                                    ((fun x1 x2 => (fun i => i) x1 :: x2) ⟨1, Nat.le_of_lt (Nat.le_refl 3)⟩
+                                      ((fun x1 x2 => (fun i => i) x1 :: x2) ⟨2, Nat.le_refl 3⟩ []))),
+                                (fun x1 x2 => (fun i => i) x1 :: x2) ⟨2, Nat.le_refl 3⟩ [] ≍ as →
+                                  a ≍ List.Mem.head as →
+                                    (FixedTuple13.W 1 s (FixedTuple13.z g q)).1 (x, y) =
+                                      (FixedTuple13.z g (Function.update q (1, 2) (s * q (1, 2)))).1 (x, y))
+                              (fun a tail_eq =>
+                                Eq.ndrec (motive := fun as =>
+                                  a ≍ List.Mem.head as →
+                                    (FixedTuple13.W 1 s (FixedTuple13.z g q)).1
+                                        ((fun i => i) ⟨1, Nat.le_of_lt (Nat.le_refl 3)⟩, y) =
+                                      (FixedTuple13.z g (Function.update q (1, 2) (s * q (1, 2)))).1
+                                        ((fun i => i) ⟨1, Nat.le_of_lt (Nat.le_refl 3)⟩, y))
+                                  (fun h =>
+                                    List.Mem.casesOn (motive := fun a x =>
+                                      List.finRange 3 = a →
+                                        Fintype.complete y ≍ x →
+                                          (FixedTuple13.W 1 s (FixedTuple13.z g q)).1
+                                              ((fun i => i) ⟨1, Nat.le_of_lt (Nat.le_refl 3)⟩, y) =
+                                            (FixedTuple13.z g (Function.update q (1, 2) (s * q (1, 2)))).1
+                                              ((fun i => i) ⟨1, Nat.le_of_lt (Nat.le_refl 3)⟩, y))
+                                      (Fintype.complete y) ⋯ ⋯ ⋯ ⋯)
+                                  ⋯)
+                              ⋯ ⋯)
+                        ⋯ ⋯ ⋯)
+                    ⋯ ⋯)
+                ⋯)
+          ⋯ ⋯)
+    ⋯
+'FixedTuple13.W1_z' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem FixedTuple13.WW_z : ∀ (s₁ s₂ g : FixedTuple13.G) (q : FixedTuple13.Q),
+  FixedTuple13.W 1 s₂ (FixedTuple13.W 0 s₁ (FixedTuple13.z g q)) = FixedTuple13.z g (FixedTuple13.updated s₁ s₂ q) :=
+fun s₁ s₂ g q =>
+  Eq.mpr
+    (id
+      (congrArg (fun _a => FixedTuple13.W 1 s₂ _a = FixedTuple13.z g (FixedTuple13.updated s₁ s₂ q))
+        (FixedTuple13.W0_z s₁ g q)))
+    (Eq.mpr
+      (id
+        (congrArg (fun _a => _a = FixedTuple13.z g (FixedTuple13.updated s₁ s₂ q))
+          (FixedTuple13.W1_z s₂ g (Function.update q (0, 2) (s₁ * q (0, 2))))))
+      ((fun g g_1 e_g =>
+          Eq.rec (motive := fun g_2 e_g =>
+            ∀ (q q_1 : FixedTuple13.Q), q = q_1 → FixedTuple13.z g q = FixedTuple13.z g_2 q_1)
+            (fun q q_1 e_q => e_q ▸ Eq.refl (FixedTuple13.z g q)) e_g)
+        g g (Eq.refl g)
+        (Function.update (Function.update q (0, 2) (s₁ * q (0, 2))) (1, 2)
+          (s₂ * Function.update q (0, 2) (s₁ * q (0, 2)) (1, 2)))
+        (FixedTuple13.updated s₁ s₂ q)
+        (funext fun v =>
+          Prod.casesOn v fun x y =>
+            List.Mem.casesOn (motive := fun a x_1 =>
+              List.finRange 2 = a →
+                Fintype.complete x ≍ x_1 →
+                  Function.update (Function.update q (0, 2) (s₁ * q (0, 2))) (1, 2)
+                      (s₂ * Function.update q (0, 2) (s₁ * q (0, 2)) (1, 2)) (x, y) =
+                    FixedTuple13.updated s₁ s₂ q (x, y))
+              (Fintype.complete x)
+              (fun as h =>
+                List.cons.noConfusion h fun head_eq =>
+                  Eq.ndrec (motive := fun x =>
+                    ∀ (this : x ∈ Fintype.elems),
+                      (fun x1 x2 => (fun i => i) x1 :: x2) ⟨1, Nat.le_refl 2⟩ [] ≍ as →
+                        this ≍ List.Mem.head as →
+                          Function.update (Function.update q (0, 2) (s₁ * q (0, 2))) (1, 2)
+                              (s₂ * Function.update q (0, 2) (s₁ * q (0, 2)) (1, 2)) (x, y) =
+                            FixedTuple13.updated s₁ s₂ q (x, y))
+                    (fun this tail_eq =>
+                      Eq.ndrec (motive := fun as =>
+                        this ≍ List.Mem.head as →
+                          Function.update (Function.update q (0, 2) (s₁ * q (0, 2))) (1, 2)
+                              (s₂ * Function.update q (0, 2) (s₁ * q (0, 2)) (1, 2))
+                              ((fun i => i) ⟨0, Nat.le_of_lt (Nat.le_refl 2)⟩, y) =
+                            FixedTuple13.updated s₁ s₂ q ((fun i => i) ⟨0, Nat.le_of_lt (Nat.le_refl 2)⟩, y))
+                        (fun h =>
+                          List.Mem.casesOn (motive := fun a x =>
+                            List.finRange 3 = a →
+                              Fintype.complete y ≍ x →
+                                Function.update (Function.update q (0, 2) (s₁ * q (0, 2))) (1, 2)
+                                    (s₂ * Function.update q (0, 2) (s₁ * q (0, 2)) (1, 2))
+                                    ((fun i => i) ⟨0, Nat.le_of_lt (Nat.le_refl 2)⟩, y) =
+                                  FixedTuple13.updated s₁ s₂ q ((fun i => i) ⟨0, Nat.le_of_lt (Nat.le_refl 2)⟩, y))
+                            (Fintype.complete y)
+                            (fun as h =>
+                              List.cons.noConfusion h fun head_eq =>
+                                Eq.ndrec (motive := fun y =>
+                                  ∀ (this : y ∈ Fintype.elems),
+                                    (fun x1 x2 => (fun i => i) x1 :: x2) ⟨1, Nat.le_of_lt (Nat.le_refl 3)⟩
+                                          ((fun x1 x2 => (fun i => i) x1 :: x2) ⟨2, Nat.le_refl 3⟩ []) ≍
+                                        as →
+                                      this ≍ List.Mem.head as →
+                                        Function.update (Function.update q (0, 2) (s₁ * q (0, 2))) (1, 2)
+                                            (s₂ * Function.update q (0, 2) (s₁ * q (0, 2)) (1, 2))
+                                            ((fun i => i) ⟨0, Nat.le_of_lt (Nat.le_refl 2)⟩, y) =
+                                          FixedTuple13.updated s₁ s₂ q
+                                            ((fun i => i) ⟨0, Nat.le_of_lt (Nat.le_refl 2)⟩, y))
+                                  (fun this tail_eq =>
+                                    Eq.ndrec (motive := fun as =>
+                                      this ≍ List.Mem.head as →
+                                        Function.update (Function.update q (0, 2) (s₁ * q (0, 2))) (1, 2)
+                                            (s₂ * Function.update q (0, 2) (s₁ * q (0, 2)) (1, 2))
+                                            ((fun i => i) ⟨0, Nat.le_of_lt (Nat.le_refl 2)⟩,
+                                              (fun i => i) ⟨0, Nat.le_of_lt (Nat.le_of_lt (Nat.le_refl 3))⟩) =
+                                          FixedTuple13.updated s₁ s₂ q
+                                            ((fun i => i) ⟨0, Nat.le_of_lt (Nat.le_refl 2)⟩,
+                                              (fun i => i) ⟨0, Nat.le_of_lt (Nat.le_of_lt (Nat.le_refl 3))⟩))
+                                      (fun h =>
+                                        of_eq_true
+                                          (Eq.trans
+                                            (congr
+                                              (congrArg Eq
+                                                (Eq.trans
+                                                  (Eq.trans
+                                                    (Function.update_congr
+                                                      (Eq.refl (Function.update q (0, 2) (s₁ * q (0, 2))))
+                                                      (Eq.refl (1, 2))
+                                                      (congrArg (HMul.hMul s₂)
+                                                        (Function.update_of_ne
+                                                          (of_eq_true
+                                                            (Eq.trans
+                                                              (congrArg Not
+                                                                (Eq.trans (Prod.mk.injEq 1 2 0 2)
+                                                                  (Eq.trans
+                                                                    (congr (congrArg And one_ne_zero._simp_1)
+                                                                      (eq_self 2))
+                                                                    (and_true False))))
+                                                              not_false_eq_true))
+                                                          (s₁ * q (0, 2)) q))
+                                                      (Eq.refl (0, 0)))
+                                                    (Function.update_of_ne
+                                                      (of_eq_true
+                                                        (Eq.trans
+                                                          (congrArg Not
+                                                            (Eq.trans (Prod.mk.injEq 0 0 1 2)
+                                                              (Eq.trans
+                                                                (congr (congrArg And zero_ne_one._simp_1)
+                                                                  (eq_false_of_decide (Eq.refl false)))
+                                                                (and_self False))))
+                                                          not_false_eq_true))
+                                                      (s₂ * q (1, 2)) (Function.update q (0, 2) (s₁ * q (0, 2)))))
+                                                  (Function.update_of_ne
+                                                    (of_eq_true
+                                                      (Eq.trans
+                                                        (congrArg Not
+                                                          (Eq.trans (Prod.mk.injEq 0 0 0 2)
+                                                            (Eq.trans
+                                                              (congr (congrArg And (eq_self 0))
+                                                                (eq_false_of_decide (Eq.refl false)))
+                                                              (and_false True))))
+                                                        not_false_eq_true))
+                                                    (s₁ * q (0, 2)) q)))
+                                              (ite_eq_right_of_eq_false
+                                                ((if
+                                                      ((fun i => i) ⟨0, Nat.le_of_lt (Nat.le_refl 2)⟩,
+                                                            (fun i => i)
+                                                              ⟨0, Nat.le_of_lt (Nat.le_of_lt (Nat.le_refl 3))⟩).1 =
+                                                        0 then
+                                                    s₁
+                                                  else s₂) *
+                                                  q
+                                                    ((fun i => i) ⟨0, Nat.le_of_lt (Nat.le_refl 2)⟩,
+                                                      (fun i => i) ⟨0, Nat.le_of_lt (Nat.le_of_lt (Nat.le_refl 3))⟩))
+                                                (q
+                                                  ((fun i => i) ⟨0, Nat.le_of_lt (Nat.le_refl 2)⟩,
+                                                    (fun i => i) ⟨0, Nat.le_of_lt (Nat.le_of_lt (Nat.le_refl 3))⟩))
+                                                (eq_false_of_decide (Eq.refl false))))
+                                            (eq_self (q (0, 0)))))
+                                      (eq_of_heq tail_eq))
+                                  (eq_of_heq head_eq) (Fintype.complete y))
+                            (fun b {as} a h =>
+                              List.cons.noConfusion h fun head_eq =>
+                                Eq.ndrec (motive := fun b =>
+                                  (fun x1 x2 => (fun i => i) x1 :: x2) ⟨1, Nat.le_of_lt (Nat.le_refl 3)⟩
+                                        ((fun x1 x2 => (fun i => i) x1 :: x2) ⟨2, Nat.le_refl 3⟩ []) ≍
+                                      as →
+                                    Fintype.complete y ≍ List.Mem.tail b a →
+                                      Function.update (Function.update q (0, 2) (s₁ * q (0, 2))) (1, 2)
+                                          (s₂ * Function.update q (0, 2) (s₁ * q (0, 2)) (1, 2))
+                                          ((fun i => i) ⟨0, Nat.le_of_lt (Nat.le_refl 2)⟩, y) =
+                                        FixedTuple13.updated s₁ s₂ q
+                                          ((fun i => i) ⟨0, Nat.le_of_lt (Nat.le_refl 2)⟩, y))
+                                  (fun tail_eq =>
+                                    Eq.ndrec (motive := fun {as} =>
+                                      ∀ (a : List.Mem y as),
+                                        Fintype.complete y ≍
+                                            List.Mem.tail
+                                              ((fun i => i) ⟨0, Nat.le_of_lt (Nat.le_of_lt (Nat.le_refl 3))⟩) a →
+                                          Function.update (Function.update q (0, 2) (s₁ * q (0, 2))) (1, 2)
+                                              (s₂ * Function.update q (0, 2) (s₁ * q (0, 2)) (1, 2))
+                                              ((fun i => i) ⟨0, Nat.le_of_lt (Nat.le_refl 2)⟩, y) =
+                                            FixedTuple13.updated s₁ s₂ q
+                                              ((fun i => i) ⟨0, Nat.le_of_lt (Nat.le_refl 2)⟩, y))
+                                      (fun a h =>
+                                        List.Mem.casesOn (motive := fun a_1 x =>
+                                          (fun x1 x2 => (fun i => i) x1 :: x2) ⟨1, Nat.le_of_lt (Nat.le_refl 3)⟩
+                                                ((fun x1 x2 => (fun i => i) x1 :: x2) ⟨2, Nat.le_refl 3⟩ []) =
+                                              a_1 →
+                                            a ≍ x →
+                                              Function.update (Function.update q (0, 2) (s₁ * q (0, 2))) (1, 2)
+                                                  (s₂ * Function.update q (0, 2) (s₁ * q (0, 2)) (1, 2))
+                                                  ((fun i => i) ⟨0, Nat.le_of_lt (Nat.le_refl 2)⟩, y) =
+                                                FixedTuple13.updated s₁ s₂ q
+                                                  ((fun i => i) ⟨0, Nat.le_of_lt (Nat.le_refl 2)⟩, y))
+                                          a
+                                          (fun as h =>
+                                            List.cons.noConfusion h fun head_eq =>
+                                              Eq.ndrec (motive := fun y =>
+                                                ∀
+                                                  (a :
+                                                    List.Mem y
+                                                      ((fun x1 x2 => (fun i => i) x1 :: x2)
+                                                        ⟨1, Nat.le_of_lt (Nat.le_refl 3)⟩
+                                                        ((fun x1 x2 => (fun i => i) x1 :: x2) ⟨2, Nat.le_refl 3⟩ []))),
+                                                  (fun x1 x2 => (fun i => i) x1 :: x2) ⟨2, Nat.le_refl 3⟩ [] ≍ as →
+                                                    a ≍ List.Mem.head as →
+                                                      Function.update (Function.update q (0, 2) (s₁ * q (0, 2))) (1, 2)
+                                                          (s₂ * Function.update q (0, 2) (s₁ * q (0, 2)) (1, 2))
+                                                          ((fun i => i) ⟨0, Nat.le_of_lt (Nat.le_refl 2)⟩, y) =
+                                                        FixedTuple13.updated s₁ s₂ q
+                                                          ((fun i => i) ⟨0, Nat.le_of_lt (Nat.le_refl 2)⟩, y))
+                                                (fun a tail_eq =>
+                                                  Eq.ndrec (motive := fun as =>
+                                                    a ≍ List.Mem.head as →
+                                                      Function.update (Function.update q (0, 2) (s₁ * q (0, 2))) (1, 2)
+                                                          (s₂ * Function.update q (0, 2) (s₁ * q (0, 2)) (1, 2))
+                                                          ((fun i => i) ⟨0, Nat.le_of_lt (Nat.le_refl 2)⟩,
+                                                            (fun i => i) ⟨1, Nat.le_of_lt (Nat.le_refl 3)⟩) =
+                                                        FixedTuple13.updated s₁ s₂ q
+                                                          ((fun i => i) ⟨0, Nat.le_of_lt (Nat.le_refl 2)⟩,
+                                                            (fun i => i) ⟨1, Nat.le_of_lt (Nat.le_refl 3)⟩))
+                                                    (fun h =>
+                                                      of_eq_true
+                                                        (Eq.trans
+                                                          (congr
+                                                            (congrArg Eq
+                                                              (Eq.trans
+                                                                (Eq.trans
+                                                                  (Function.update_congr
+                                                                    (Eq.refl (Function.update q (0, 2) (s₁ * q (0, 2))))
+                                                                    (Eq.refl (1, 2))
+                                                                    (congrArg (HMul.hMul s₂)
+                                                                      (Function.update_of_ne
+                                                                        (of_eq_true
+                                                                          (Eq.trans
+                                                                            (congrArg Not
+                                                                              (Eq.trans (Prod.mk.injEq 1 2 0 2)
+                                                                                (Eq.trans
+                                                                                  (congr
+                                                                                    (congrArg And one_ne_zero._simp_1)
+                                                                                    (eq_self 2))
+                                                                                  (and_true False))))
+                                                                            not_false_eq_true))
+                                                                        (s₁ * q (0, 2)) q))
+                                                                    (Eq.refl (0, 1)))
+                                                                  (Function.update_of_ne
+                                                                    (of_eq_true
+                                                                      (Eq.trans
+                                                                        (congrArg Not
+                                                                          (Eq.trans (Prod.mk.injEq 0 1 1 2)
+                                                                            (Eq.trans
+                                                                              (congr (congrArg And zero_ne_one._simp_1)
+                                                                                (eq_false_of_decide (Eq.refl false)))
+                                                                              (and_self False))))
+                                                                        not_false_eq_true))
+                                                                    (s₂ * q (1, 2))
+                                                                    (Function.update q (0, 2) (s₁ * q (0, 2)))))
+                                                                (Function.update_of_ne
+                                                                  (of_eq_true
+                                                                    (Eq.trans
+                                                                      (congrArg Not
+                                                                        (Eq.trans (Prod.mk.injEq 0 1 0 2)
+                                                                          (Eq.trans
+                                                                            (congr (congrArg And (eq_self 0))
+                                                                              (eq_false_of_decide (Eq.refl false)))
+                                                                            (and_false True))))
+                                                                      not_false_eq_true))
+                                                                  (s₁ * q (0, 2)) q)))
+                                                            (ite_eq_right_of_eq_false
+                                                              ((if
+                                                                    ((fun i => i) ⟨0, Nat.le_of_lt (Nat.le_refl 2)⟩,
+                                                                          (fun i => i)
+                                                                            ⟨1, Nat.le_of_lt (Nat.le_refl 3)⟩).1 =
+                                                                      0 then
+                                                                  s₁
+                                                                else s₂) *
+                                                                q
+                                                                  ((fun i => i) ⟨0, Nat.le_of_lt (Nat.le_refl 2)⟩,
+                                                                    (fun i => i) ⟨1, Nat.le_of_lt (Nat.le_refl 3)⟩))
+                                                              (q
+                                                                ((fun i => i) ⟨0, Nat.le_of_lt (Nat.le_refl 2)⟩,
+                                                                  (fun i => i) ⟨1, Nat.le_of_lt (Nat.le_refl 3)⟩))
+                                                              (eq_false_of_decide (Eq.refl false))))
+                                                          (eq_self (q (0, 1)))))
+                                                    (eq_of_heq tail_eq))
+                                                (eq_of_heq head_eq) a)
+                                          (fun b {as} a_1 h =>
+                                            List.cons.noConfusion h fun head_eq =>
+                                              Eq.ndrec (motive := fun b =>
+                                                (fun x1 x2 => (fun i => i) x1 :: x2) ⟨2, Nat.le_refl 3⟩ [] ≍ as →
+                                                  a ≍ List.Mem.tail b a_1 →
+                                                    Function.update (Function.update q (0, 2) (s₁ * q (0, 2))) (1, 2)
+                                                        (s₂ * Function.update q (0, 2) (s₁ * q (0, 2)) (1, 2))
+                                                        ((fun i => i) ⟨0, Nat.le_of_lt (Nat.le_refl 2)⟩, y) =
+                                                      FixedTuple13.updated s₁ s₂ q
+                                                        ((fun i => i) ⟨0, Nat.le_of_lt (Nat.le_refl 2)⟩, y))
+                                                (fun tail_eq =>
+                                                  Eq.ndrec (motive := fun {as} =>
+                                                    ∀ (a_2 : List.Mem y as),
+                                                      a ≍
+                                                          List.Mem.tail ((fun i => i) ⟨1, Nat.le_of_lt (Nat.le_refl 3)⟩)
+                                                            a_2 →
+                                                        Function.update (Function.update q (0, 2) (s₁ * q (0, 2)))
+                                                            (1, 2)
+                                                            (s₂ * Function.update q (0, 2) (s₁ * q (0, 2)) (1, 2))
+                                                            ((fun i => i) ⟨0, Nat.le_of_lt (Nat.le_refl 2)⟩, y) =
+                                                          FixedTuple13.updated s₁ s₂ q
+                                                            ((fun i => i) ⟨0, Nat.le_of_lt (Nat.le_refl 2)⟩, y))
+                                                    (fun a_2 h =>
+                                                      List.Mem.casesOn (motive := fun a x =>
+                                                        (fun x1 x2 => (fun i => i) x1 :: x2) ⟨2, Nat.le_refl 3⟩ [] = a →
+                                                          a_2 ≍ x →
+                                                            Function.update (Function.update q (0, 2) (s₁ * q (0, 2)))
+                                                                (1, 2)
+                                                                (s₂ * Function.update q (0, 2) (s₁ * q (0, 2)) (1, 2))
+                                                                ((fun i => i) ⟨0, Nat.le_of_lt (Nat.le_refl 2)⟩, y) =
+                                                              FixedTuple13.updated s₁ s₂ q
+                                                                ((fun i => i) ⟨0, Nat.le_of_lt (Nat.le_refl 2)⟩, y))
+                                                        a_2
+                                                        (fun as h =>
+                                                          List.cons.noConfusion h fun head_eq =>
+                                                            Eq.ndrec (motive := fun y =>
+                                                              ∀
+                                                                (a :
+                                                                  List.Mem y
+                                                                    ((fun x1 x2 => (fun i => i) x1 :: x2)
+                                                                      ⟨2, Nat.le_refl 3⟩ [])),
+                                                                [] ≍ as →
+                                                                  a ≍ List.Mem.head as →
+                                                                    Function.update
+                                                                        (Function.update q (0, 2) (s₁ * q (0, 2)))
+                                                                        (1, 2)
+                                                                        (s₂ *
+                                                                          Function.update q (0, 2) (s₁ * q (0, 2))
+                                                                            (1, 2))
+                                                                        ((fun i => i) ⟨0, Nat.le_of_lt (Nat.le_refl 2)⟩,
+                                                                          y) =
+                                                                      FixedTuple13.updated s₁ s₂ q
+                                                                        ((fun i => i) ⟨0, Nat.le_of_lt (Nat.le_refl 2)⟩,
+                                                                          y))
+                                                              (fun a tail_eq =>
+                                                                Eq.ndrec (motive := fun as =>
+                                                                  a ≍ List.Mem.head as →
+                                                                    Function.update
+                                                                        (Function.update q (0, 2) (s₁ * q (0, 2)))
+                                                                        (1, 2)
+                                                                        (s₂ *
+                                                                          Function.update q (0, 2) (s₁ * q (0, 2))
+                                                                            (1, 2))
+                                                                        ((fun i => i) ⟨0, Nat.le_of_lt (Nat.le_refl 2)⟩,
+                                                                          (fun i => i) ⟨2, Nat.le_refl 3⟩) =
+                                                                      FixedTuple13.updated s₁ s₂ q
+                                                                        ((fun i => i) ⟨0, Nat.le_of_lt (Nat.le_refl 2)⟩,
+                                                                          (fun i => i) ⟨2, Nat.le_refl 3⟩))
+                                                                  (fun h =>
+                                                                    of_eq_true
+                                                                      (Eq.trans
+                                                                        (congr
+                                                                          (congrArg Eq
+                                                                            (Eq.trans
+                                                                              (Eq.trans
+                                                                                (Function.update_congr
+                                                                                  (Eq.refl
+                                                                                    (Function.update q (0, 2)
+                                                                                      (s₁ * q (0, 2))))
+                                                                                  (Eq.refl (1, 2))
+                                                                                  (congrArg (HMul.hMul s₂)
+                                                                                    (Function.update_of_ne
+                                                                                      (of_eq_true
+                                                                                        (Eq.trans ⋯ not_false_eq_true))
+                                                                                      (s₁ * q (0, 2)) q))
+                                                                                  (Eq.refl (0, 2)))
+                                                                                (Function.update_of_ne
+                                                                                  (of_eq_true
+                                                                                    (Eq.trans
+                                                                                      (congrArg Not (Eq.trans ⋯ ⋯))
+                                                                                      not_false_eq_true))
+                                                                                  (s₂ * q (1, 2))
+                                                                                  (Function.update q (0, 2)
+                                                                                    (s₁ * q (0, 2)))))
+                                                                              (Function.update_self (0, 2)
+                                                                                (s₁ * q (0, 2)) q)))
+                                                                          (Eq.trans
+                                                                            (ite_eq_left_of_eq_true
+                                                                              ((if
+                                                                                    ((fun i => i)
+                                                                                            ⟨0,
+                                                                                              Nat.le_of_lt
+                                                                                                (Nat.le_refl 2)⟩,
+                                                                                          (fun i => i)
+                                                                                            ⟨2, Nat.le_refl 3⟩).1 =
+                                                                                      0 then
+                                                                                  s₁
+                                                                                else s₂) *
+                                                                                q
+                                                                                  ((fun i => i)
+                                                                                      ⟨0, Nat.le_of_lt (Nat.le_refl 2)⟩,
+                                                                                    (fun i => i) ⟨2, Nat.le_refl 3⟩))
+                                                                              (q
+                                                                                ((fun i => i)
+                                                                                    ⟨0, Nat.le_of_lt (Nat.le_refl 2)⟩,
+                                                                                  (fun i => i) ⟨2, Nat.le_refl 3⟩))
+                                                                              (eq_self 2))
+                                                                            (congrFun'
+                                                                              (congrArg HMul.hMul
+                                                                                (ite_eq_left_of_eq_true s₁ s₂
+                                                                                  (eq_self 0)))
+                                                                              (q (0, 2)))))
+                                                                        (eq_self (s₁ * q (0, 2)))))
+                                                                  (eq_of_heq tail_eq))
+                                                              (eq_of_heq head_eq) a_2)
+                                                        (fun b {as} a h =>
+                                                          List.cons.noConfusion h fun head_eq =>
+                                                            Eq.ndrec (motive := fun b =>
+                                                              [] ≍ as →
+                                                                a_2 ≍ List.Mem.tail b a →
+                                                                  Function.update
+                                                                      (Function.update q (0, 2) (s₁ * q (0, 2))) (1, 2)
+                                                                      (s₂ *
+                                                                        Function.update q (0, 2) (s₁ * q (0, 2)) (1, 2))
+                                                                      ((fun i => i) ⟨0, Nat.le_of_lt (Nat.le_refl 2)⟩,
+                                                                        y) =
+                                                                    FixedTuple13.updated s₁ s₂ q
+                                                                      ((fun i => i) ⟨0, Nat.le_of_lt (Nat.le_refl 2)⟩,
+                                                                        y))
+                                                              (fun tail_eq =>
+                                                                Eq.ndrec (motive := fun {as} =>
+                                                                  ∀ (a : List.Mem y as),
+                                                                    a_2 ≍
+                                                                        List.Mem.tail ((fun i => i) ⟨2, Nat.le_refl 3⟩)
+                                                                          a →
+                                                                      Function.update
+                                                                          (Function.update q (0, 2) (s₁ * q (0, 2)))
+                                                                          (1, 2)
+                                                                          (s₂ *
+                                                                            Function.update q (0, 2) (s₁ * q (0, 2))
+                                                                              (1, 2))
+                                                                          ((fun i => i)
+                                                                              ⟨0, Nat.le_of_lt (Nat.le_refl 2)⟩,
+                                                                            y) =
+                                                                        FixedTuple13.updated s₁ s₂ q
+                                                                          ((fun i => i)
+                                                                              ⟨0, Nat.le_of_lt (Nat.le_refl 2)⟩,
+                                                                            y))
+                                                                  (fun a h =>
+                                                                    List.Mem.casesOn (motive := fun a_3 x =>
+                                                                      [] = a_3 →
+                                                                        a ≍ x →
+                                                                          Function.update
+                                                                              (Function.update q (0, 2) (s₁ * q (0, 2)))
+                                                                              (1, 2)
+                                                                              (s₂ *
+                                                                                Function.update q (0, 2) (s₁ * q (0, 2))
+                                                                                  (1, 2))
+                                                                              ((fun i => i)
+                                                                                  ⟨0, Nat.le_of_lt (Nat.le_refl 2)⟩,
+                                                                                y) =
+                                                                            FixedTuple13.updated s₁ s₂ q
+                                                                              ((fun i => i)
+                                                                                  ⟨0, Nat.le_of_lt (Nat.le_refl 2)⟩,
+                                                                                y))
+                                                                      a
+                                                                      (fun as h =>
+                                                                        False.elim (noConfusion_of_Nat List.ctorIdx h))
+                                                                      (fun b {as} a_3 h =>
+                                                                        False.elim (noConfusion_of_Nat List.ctorIdx h))
+                                                                      (Eq.refl []) (HEq.refl a))
+                                                                  (eq_of_heq tail_eq) a)
+                                                              (eq_of_heq head_eq))
+                                                        (Eq.refl
+                                                          ((fun x1 x2 => (fun i => i) x1 :: x2) ⟨2, Nat.le_refl 3⟩ []))
+                                                        (HEq.refl a_2))
+                                                    (eq_of_heq tail_eq) a_1)
+                                                (eq_of_heq head_eq))
+                                          (Eq.refl
+                                            ((fun x1 x2 => (fun i => i) x1 :: x2) ⟨1, Nat.le_of_lt (Nat.le_refl 3)⟩
+                                              ((fun x1 x2 => (fun i => i) x1 :: x2) ⟨2, Nat.le_refl 3⟩ [])))
+                                          (HEq.refl a))
+                                      (eq_of_heq tail_eq) a)
+                                  (eq_of_heq head_eq))
+                            (Eq.refl (List.finRange 3)) (HEq.refl (Fintype.complete y)))
+                        (eq_of_heq tail_eq))
+                    (eq_of_heq head_eq) (Fintype.complete x))
+              (fun b {as} a h =>
+                List.cons.noConfusion h fun head_eq =>
+                  Eq.ndrec (motive := fun b =>
+                    (fun x1 x2 => (fun i => i) x1 :: x2) ⟨1, Nat.le_refl 2⟩ [] ≍ as →
+                      Fintype.complete x ≍ List.Mem.tail b a →
+                        Function.update (Function.update q (0, 2) (s₁ * q (0, 2))) (1, 2)
+                            (s₂ * Function.update q (0, 2) (s₁ * q (0, 2)) (1, 2)) (x, y) =
+                          FixedTuple13.updated s₁ s₂ q (x, y))
+                    (fun tail_eq =>
+                      Eq.ndrec (motive := fun {as} =>
+                        ∀ (a : List.Mem x as),
+                          Fintype.complete x ≍ List.Mem.tail ((fun i => i) ⟨0, Nat.le_of_lt (Nat.le_refl 2)⟩) a →
+                            Function.update (Function.update q (0, 2) (s₁ * q (0, 2))) (1, 2)
+                                (s₂ * Function.update q (0, 2) (s₁ * q (0, 2)) (1, 2)) (x, y) =
+                              FixedTuple13.updated s₁ s₂ q (x, y))
+                        (fun a h =>
+                          List.Mem.casesOn (motive := fun a_1 x_1 =>
+                            (fun x1 x2 => (fun i => i) x1 :: x2) ⟨1, Nat.le_refl 2⟩ [] = a_1 →
+                              a ≍ x_1 →
+                                Function.update (Function.update q (0, 2) (s₁ * q (0, 2))) (1, 2)
+                                    (s₂ * Function.update q (0, 2) (s₁ * q (0, 2)) (1, 2)) (x, y) =
+                                  FixedTuple13.updated s₁ s₂ q (x, y))
+                            a
+                            (fun as h =>
+                              List.cons.noConfusion h fun head_eq =>
+                                Eq.ndrec (motive := fun x =>
+                                  ∀ (a : List.Mem x ((fun x1 x2 => (fun i => i) x1 :: x2) ⟨1, Nat.le_refl 2⟩ [])),
+                                    [] ≍ as →
+                                      a ≍ List.Mem.head as →
+                                        Function.update (Function.update q (0, 2) (s₁ * q (0, 2))) (1, 2)
+                                            (s₂ * Function.update q (0, 2) (s₁ * q (0, 2)) (1, 2)) (x, y) =
+                                          FixedTuple13.updated s₁ s₂ q (x, y))
+                                  (fun a tail_eq =>
+                                    Eq.ndrec (motive := fun as =>
+                                      a ≍ List.Mem.head as →
+                                        Function.update (Function.update q (0, 2) (s₁ * q (0, 2))) (1, 2)
+                                            (s₂ * Function.update q (0, 2) (s₁ * q (0, 2)) (1, 2))
+                                            ((fun i => i) ⟨1, Nat.le_refl 2⟩, y) =
+                                          FixedTuple13.updated s₁ s₂ q ((fun i => i) ⟨1, Nat.le_refl 2⟩, y))
+                                      (fun h =>
+                                        List.Mem.casesOn (motive := fun a x =>
+                                          List.finRange 3 = a →
+                                            Fintype.complete y ≍ x →
+                                              Function.update (Function.update q (0, 2) (s₁ * q (0, 2))) (1, 2)
+                                                  (s₂ * Function.update q (0, 2) (s₁ * q (0, 2)) (1, 2))
+                                                  ((fun i => i) ⟨1, Nat.le_refl 2⟩, y) =
+                                                FixedTuple13.updated s₁ s₂ q ((fun i => i) ⟨1, Nat.le_refl 2⟩, y))
+                                          (Fintype.complete y)
+                                          (fun as h =>
+                                            List.cons.noConfusion h fun head_eq =>
+                                              Eq.ndrec (motive := fun y =>
+                                                ∀ (this : y ∈ Fintype.elems),
+                                                  (fun x1 x2 => (fun i => i) x1 :: x2) ⟨1, Nat.le_of_lt (Nat.le_refl 3)⟩
+                                                        ((fun x1 x2 => (fun i => i) x1 :: x2) ⟨2, Nat.le_refl 3⟩ []) ≍
+                                                      as →
+                                                    this ≍ List.Mem.head as →
+                                                      Function.update (Function.update q (0, 2) (s₁ * q (0, 2))) (1, 2)
+                                                          (s₂ * Function.update q (0, 2) (s₁ * q (0, 2)) (1, 2))
+                                                          ((fun i => i) ⟨1, Nat.le_refl 2⟩, y) =
+                                                        FixedTuple13.updated s₁ s₂ q
+                                                          ((fun i => i) ⟨1, Nat.le_refl 2⟩, y))
+                                                (fun this tail_eq =>
+                                                  Eq.ndrec (motive := fun as =>
+                                                    this ≍ List.Mem.head as →
+                                                      Function.update (Function.update q (0, 2) (s₁ * q (0, 2))) (1, 2)
+                                                          (s₂ * Function.update q (0, 2) (s₁ * q (0, 2)) (1, 2))
+                                                          ((fun i => i) ⟨1, Nat.le_refl 2⟩,
+                                                            (fun i => i)
+                                                              ⟨0, Nat.le_of_lt (Nat.le_of_lt (Nat.le_refl 3))⟩) =
+                                                        FixedTuple13.updated s₁ s₂ q
+                                                          ((fun i => i) ⟨1, Nat.le_refl 2⟩,
+                                                            (fun i => i)
+                                                              ⟨0, Nat.le_of_lt (Nat.le_of_lt (Nat.le_refl 3))⟩))
+                                                    (fun h =>
+                                                      of_eq_true
+                                                        (Eq.trans
+                                                          (congr
+                                                            (congrArg Eq
+                                                              (Eq.trans
+                                                                (Eq.trans
+                                                                  (Function.update_congr
+                                                                    (Eq.refl (Function.update q (0, 2) (s₁ * q (0, 2))))
+                                                                    (Eq.refl (1, 2))
+                                                                    (congrArg (HMul.hMul s₂)
+                                                                      (Function.update_of_ne
+                                                                        (of_eq_true
+                                                                          (Eq.trans
+                                                                            (congrArg Not
+                                                                              (Eq.trans (Prod.mk.injEq 1 2 0 2)
+                                                                                (Eq.trans
+                                                                                  (congr
+                                                                                    (congrArg And one_ne_zero._simp_1)
+                                                                                    (eq_self 2))
+                                                                                  (and_true False))))
+                                                                            not_false_eq_true))
+                                                                        (s₁ * q (0, 2)) q))
+                                                                    (Eq.refl (1, 0)))
+                                                                  (Function.update_of_ne
+                                                                    (of_eq_true
+                                                                      (Eq.trans
+                                                                        (congrArg Not
+                                                                          (Eq.trans (Prod.mk.injEq 1 0 1 2)
+                                                                            (Eq.trans
+                                                                              (congr (congrArg And (eq_self 1))
+                                                                                (eq_false_of_decide (Eq.refl false)))
+                                                                              (and_false True))))
+                                                                        not_false_eq_true))
+                                                                    (s₂ * q (1, 2))
+                                                                    (Function.update q (0, 2) (s₁ * q (0, 2)))))
+                                                                (Function.update_of_ne
+                                                                  (of_eq_true
+                                                                    (Eq.trans
+                                                                      (congrArg Not
+                                                                        (Eq.trans (Prod.mk.injEq 1 0 0 2)
+                                                                          (Eq.trans
+                                                                            (congr (congrArg And one_ne_zero._simp_1)
+                                                                              (eq_false_of_decide (Eq.refl false)))
+                                                                            (and_self False))))
+                                                                      not_false_eq_true))
+                                                                  (s₁ * q (0, 2)) q)))
+                                                            (ite_eq_right_of_eq_false
+                                                              ((if
+                                                                    ((fun i => i) ⟨1, Nat.le_refl 2⟩,
+                                                                          (fun i => i)
+                                                                            ⟨0,
+                                                                              Nat.le_of_lt
+                                                                                (Nat.le_of_lt (Nat.le_refl 3))⟩).1 =
+                                                                      0 then
+                                                                  s₁
+                                                                else s₂) *
+                                                                q
+                                                                  ((fun i => i) ⟨1, Nat.le_refl 2⟩,
+                                                                    (fun i => i)
+                                                                      ⟨0, Nat.le_of_lt (Nat.le_of_lt (Nat.le_refl 3))⟩))
+                                                              (q
+                                                                ((fun i => i) ⟨1, Nat.le_refl 2⟩,
+                                                                  (fun i => i)
+                                                                    ⟨0, Nat.le_of_lt (Nat.le_of_lt (Nat.le_refl 3))⟩))
+                                                              (eq_false_of_decide (Eq.refl false))))
+                                                          (eq_self (q (1, 0)))))
+                                                    (eq_of_heq tail_eq))
+                                                (eq_of_heq head_eq) (Fintype.complete y))
+                                          (fun b {as} a h =>
+                                            List.cons.noConfusion h fun head_eq =>
+                                              Eq.ndrec (motive := fun b =>
+                                                (fun x1 x2 => (fun i => i) x1 :: x2) ⟨1, Nat.le_of_lt (Nat.le_refl 3)⟩
+                                                      ((fun x1 x2 => (fun i => i) x1 :: x2) ⟨2, Nat.le_refl 3⟩ []) ≍
+                                                    as →
+                                                  Fintype.complete y ≍ List.Mem.tail b a →
+                                                    Function.update (Function.update q (0, 2) (s₁ * q (0, 2))) (1, 2)
+                                                        (s₂ * Function.update q (0, 2) (s₁ * q (0, 2)) (1, 2))
+                                                        ((fun i => i) ⟨1, Nat.le_refl 2⟩, y) =
+                                                      FixedTuple13.updated s₁ s₂ q ((fun i => i) ⟨1, Nat.le_refl 2⟩, y))
+                                                (fun tail_eq =>
+                                                  Eq.ndrec (motive := fun {as} =>
+                                                    ∀ (a : List.Mem y as),
+                                                      Fintype.complete y ≍
+                                                          List.Mem.tail
+                                                            ((fun i => i)
+                                                              ⟨0, Nat.le_of_lt (Nat.le_of_lt (Nat.le_refl 3))⟩)
+                                                            a →
+                                                        Function.update (Function.update q (0, 2) (s₁ * q (0, 2)))
+                                                            (1, 2)
+                                                            (s₂ * Function.update q (0, 2) (s₁ * q (0, 2)) (1, 2))
+                                                            ((fun i => i) ⟨1, Nat.le_refl 2⟩, y) =
+                                                          FixedTuple13.updated s₁ s₂ q
+                                                            ((fun i => i) ⟨1, Nat.le_refl 2⟩, y))
+                                                    (fun a h =>
+                                                      List.Mem.casesOn (motive := fun a_1 x =>
+                                                        (fun x1 x2 => (fun i => i) x1 :: x2)
+                                                              ⟨1, Nat.le_of_lt (Nat.le_refl 3)⟩
+                                                              ((fun x1 x2 => (fun i => i) x1 :: x2) ⟨2, Nat.le_refl 3⟩
+                                                                []) =
+                                                            a_1 →
+                                                          a ≍ x →
+                                                            Function.update (Function.update q (0, 2) (s₁ * q (0, 2)))
+                                                                (1, 2)
+                                                                (s₂ * Function.update q (0, 2) (s₁ * q (0, 2)) (1, 2))
+                                                                ((fun i => i) ⟨1, Nat.le_refl 2⟩, y) =
+                                                              FixedTuple13.updated s₁ s₂ q
+                                                                ((fun i => i) ⟨1, Nat.le_refl 2⟩, y))
+                                                        a
+                                                        (fun as h =>
+                                                          List.cons.noConfusion h fun head_eq =>
+                                                            Eq.ndrec (motive := fun y =>
+                                                              ∀
+                                                                (a :
+                                                                  List.Mem y
+                                                                    ((fun x1 x2 => (fun i => i) x1 :: x2)
+                                                                      ⟨1, Nat.le_of_lt (Nat.le_refl 3)⟩
+                                                                      ((fun x1 x2 => (fun i => i) x1 :: x2)
+                                                                        ⟨2, Nat.le_refl 3⟩ []))),
+                                                                (fun x1 x2 => (fun i => i) x1 :: x2) ⟨2, Nat.le_refl 3⟩
+                                                                      [] ≍
+                                                                    as →
+                                                                  a ≍ List.Mem.head as →
+                                                                    Function.update
+                                                                        (Function.update q (0, 2) (s₁ * q (0, 2)))
+                                                                        (1, 2)
+                                                                        (s₂ *
+                                                                          Function.update q (0, 2) (s₁ * q (0, 2))
+                                                                            (1, 2))
+                                                                        ((fun i => i) ⟨1, Nat.le_refl 2⟩, y) =
+                                                                      FixedTuple13.updated s₁ s₂ q
+                                                                        ((fun i => i) ⟨1, Nat.le_refl 2⟩, y))
+                                                              (fun a tail_eq =>
+                                                                Eq.ndrec (motive := fun as =>
+                                                                  a ≍ List.Mem.head as →
+                                                                    Function.update
+                                                                        (Function.update q (0, 2) (s₁ * q (0, 2)))
+                                                                        (1, 2)
+                                                                        (s₂ *
+                                                                          Function.update q (0, 2) (s₁ * q (0, 2))
+                                                                            (1, 2))
+                                                                        ((fun i => i) ⟨1, Nat.le_refl 2⟩,
+                                                                          (fun i => i)
+                                                                            ⟨1, Nat.le_of_lt (Nat.le_refl 3)⟩) =
+                                                                      FixedTuple13.updated s₁ s₂ q
+                                                                        ((fun i => i) ⟨1, Nat.le_refl 2⟩,
+                                                                          (fun i => i)
+                                                                            ⟨1, Nat.le_of_lt (Nat.le_refl 3)⟩))
+                                                                  (fun h =>
+                                                                    of_eq_true
+                                                                      (Eq.trans
+                                                                        (congr
+                                                                          (congrArg Eq
+                                                                            (Eq.trans
+                                                                              (Eq.trans
+                                                                                (Function.update_congr
+                                                                                  (Eq.refl
+                                                                                    (Function.update q (0, 2)
+                                                                                      (s₁ * q (0, 2))))
+                                                                                  (Eq.refl (1, 2))
+                                                                                  (congrArg (HMul.hMul s₂)
+                                                                                    (Function.update_of_ne
+                                                                                      (of_eq_true
+                                                                                        (Eq.trans ⋯ not_false_eq_true))
+                                                                                      (s₁ * q (0, 2)) q))
+                                                                                  (Eq.refl (1, 1)))
+                                                                                (Function.update_of_ne
+                                                                                  (of_eq_true
+                                                                                    (Eq.trans
+                                                                                      (congrArg Not (Eq.trans ⋯ ⋯))
+                                                                                      not_false_eq_true))
+                                                                                  (s₂ * q (1, 2))
+                                                                                  (Function.update q (0, 2)
+                                                                                    (s₁ * q (0, 2)))))
+                                                                              (Function.update_of_ne
+                                                                                (of_eq_true
+                                                                                  (Eq.trans
+                                                                                    (congrArg Not
+                                                                                      (Eq.trans (Prod.mk.injEq 1 1 0 2)
+                                                                                        (Eq.trans ⋯ (and_self False))))
+                                                                                    not_false_eq_true))
+                                                                                (s₁ * q (0, 2)) q)))
+                                                                          (ite_eq_right_of_eq_false
+                                                                            ((if
+                                                                                  ((fun i => i) ⟨1, Nat.le_refl 2⟩,
+                                                                                        (fun i => i)
+                                                                                          ⟨1,
+                                                                                            Nat.le_of_lt
+                                                                                              (Nat.le_refl 3)⟩).1 =
+                                                                                    0 then
+                                                                                s₁
+                                                                              else s₂) *
+                                                                              q
+                                                                                ((fun i => i) ⟨1, Nat.le_refl 2⟩,
+                                                                                  (fun i => i)
+                                                                                    ⟨1, Nat.le_of_lt (Nat.le_refl 3)⟩))
+                                                                            (q
+                                                                              ((fun i => i) ⟨1, Nat.le_refl 2⟩,
+                                                                                (fun i => i)
+                                                                                  ⟨1, Nat.le_of_lt (Nat.le_refl 3)⟩))
+                                                                            (eq_false_of_decide (Eq.refl false))))
+                                                                        (eq_self (q (1, 1)))))
+                                                                  (eq_of_heq tail_eq))
+                                                              (eq_of_heq head_eq) a)
+                                                        (fun b {as} a_1 h =>
+                                                          List.cons.noConfusion h fun head_eq =>
+                                                            Eq.ndrec (motive := fun b =>
+                                                              (fun x1 x2 => (fun i => i) x1 :: x2) ⟨2, Nat.le_refl 3⟩
+                                                                    [] ≍
+                                                                  as →
+                                                                a ≍ List.Mem.tail b a_1 →
+                                                                  Function.update
+                                                                      (Function.update q (0, 2) (s₁ * q (0, 2))) (1, 2)
+                                                                      (s₂ *
+                                                                        Function.update q (0, 2) (s₁ * q (0, 2)) (1, 2))
+                                                                      ((fun i => i) ⟨1, Nat.le_refl 2⟩, y) =
+                                                                    FixedTuple13.updated s₁ s₂ q
+                                                                      ((fun i => i) ⟨1, Nat.le_refl 2⟩, y))
+                                                              (fun tail_eq =>
+                                                                Eq.ndrec (motive := fun {as} =>
+                                                                  ∀ (a_2 : List.Mem y as),
+                                                                    a ≍
+                                                                        List.Mem.tail
+                                                                          ((fun i => i)
+                                                                            ⟨1, Nat.le_of_lt (Nat.le_refl 3)⟩)
+                                                                          a_2 →
+                                                                      Function.update
+                                                                          (Function.update q (0, 2) (s₁ * q (0, 2)))
+                                                                          (1, 2)
+                                                                          (s₂ *
+                                                                            Function.update q (0, 2) (s₁ * q (0, 2))
+                                                                              (1, 2))
+                                                                          ((fun i => i) ⟨1, Nat.le_refl 2⟩, y) =
+                                                                        FixedTuple13.updated s₁ s₂ q
+                                                                          ((fun i => i) ⟨1, Nat.le_refl 2⟩, y))
+                                                                  (fun a_2 h =>
+                                                                    List.Mem.casesOn (motive := fun a x =>
+                                                                      (fun x1 x2 => (fun i => i) x1 :: x2)
+                                                                            ⟨2, Nat.le_refl 3⟩ [] =
+                                                                          a →
+                                                                        a_2 ≍ x →
+                                                                          Function.update
+                                                                              (Function.update q (0, 2) (s₁ * q (0, 2)))
+                                                                              (1, 2)
+                                                                              (s₂ *
+                                                                                Function.update q (0, 2) (s₁ * q (0, 2))
+                                                                                  (1, 2))
+                                                                              ((fun i => i) ⟨1, Nat.le_refl 2⟩, y) =
+                                                                            FixedTuple13.updated s₁ s₂ q
+                                                                              ((fun i => i) ⟨1, Nat.le_refl 2⟩, y))
+                                                                      a_2
+                                                                      (fun as h =>
+                                                                        List.cons.noConfusion h fun head_eq =>
+                                                                          Eq.ndrec (motive := fun y =>
+                                                                            ∀
+                                                                              (a :
+                                                                                List.Mem y
+                                                                                  ((fun x1 x2 => (fun i => i) x1 :: x2)
+                                                                                    ⟨2, Nat.le_refl 3⟩ [])),
+                                                                              [] ≍ as →
+                                                                                a ≍ List.Mem.head as →
+                                                                                  Function.update ⋯ (1, 2) ⋯
+                                                                                      ((fun i => i) ⟨1, Nat.le_refl 2⟩,
+                                                                                        y) =
+                                                                                    FixedTuple13.updated s₁ s₂ q
+                                                                                      ((fun i => i) ⟨1, Nat.le_refl 2⟩,
+                                                                                        y))
+                                                                            (fun a tail_eq =>
+                                                                              Eq.ndrec (motive := fun as =>
+                                                                                a ≍ List.Mem.head as →
+                                                                                  Function.update ⋯ (1, 2) ⋯
+                                                                                      ((fun i => i) ⟨1, Nat.le_refl 2⟩,
+                                                                                        (fun i => i)
+                                                                                          ⟨2, Nat.le_refl 3⟩) =
+                                                                                    FixedTuple13.updated s₁ s₂ q
+                                                                                      ((fun i => i) ⟨1, Nat.le_refl 2⟩,
+                                                                                        (fun i => i)
+                                                                                          ⟨2, Nat.le_refl 3⟩))
+                                                                                (fun h =>
+                                                                                  of_eq_true
+                                                                                    (Eq.trans (congr ⋯ ⋯)
+                                                                                      (eq_self (s₂ * q (1, 2)))))
+                                                                                (eq_of_heq tail_eq))
+                                                                            (eq_of_heq head_eq) a_2)
+                                                                      (fun b {as} a h =>
+                                                                        List.cons.noConfusion h fun head_eq =>
+                                                                          Eq.ndrec (motive := fun b =>
+                                                                            [] ≍ as →
+                                                                              a_2 ≍ List.Mem.tail b a →
+                                                                                Function.update
+                                                                                    (Function.update q (0, 2)
+                                                                                      (s₁ * q (0, 2)))
+                                                                                    (1, 2) (s₂ * ⋯)
+                                                                                    ((fun i => i) ⟨1, Nat.le_refl 2⟩,
+                                                                                      y) =
+                                                                                  FixedTuple13.updated s₁ s₂ q
+                                                                                    ((fun i => i) ⟨1, Nat.le_refl 2⟩,
+                                                                                      y))
+                                                                            (fun tail_eq =>
+                                                                              Eq.ndrec (motive := fun {as} =>
+                                                                                ∀ (a : List.Mem y as),
+                                                                                  a_2 ≍
+                                                                                      List.Mem.tail
+                                                                                        ((fun i => i)
+                                                                                          ⟨2, Nat.le_refl 3⟩)
+                                                                                        a →
+                                                                                    ⋯ =
+                                                                                      FixedTuple13.updated s₁ s₂ q
+                                                                                        ((fun i => i)
+                                                                                            ⟨1, Nat.le_refl 2⟩,
+                                                                                          y))
+                                                                                (fun a h =>
+                                                                                  List.Mem.casesOn (motive :=
+                                                                                    fun a_3 x => [] = a_3 → ⋯) a
+                                                                                    (fun as h =>
+                                                                                      False.elim
+                                                                                        (noConfusion_of_Nat List.ctorIdx
+                                                                                          h))
+                                                                                    (fun b {as} a_3 h =>
+                                                                                      False.elim
+                                                                                        (noConfusion_of_Nat List.ctorIdx
+                                                                                          h))
+                                                                                    (Eq.refl []) (HEq.refl a))
+                                                                                (eq_of_heq tail_eq) a)
+                                                                            (eq_of_heq head_eq))
+                                                                      (Eq.refl
+                                                                        ((fun x1 x2 => (fun i => i) x1 :: x2)
+                                                                          ⟨2, Nat.le_refl 3⟩ []))
+                                                                      (HEq.refl a_2))
+                                                                  (eq_of_heq tail_eq) a_1)
+                                                              (eq_of_heq head_eq))
+                                                        (Eq.refl
+                                                          ((fun x1 x2 => (fun i => i) x1 :: x2)
+                                                            ⟨1, Nat.le_of_lt (Nat.le_refl 3)⟩
+                                                            ((fun x1 x2 => (fun i => i) x1 :: x2) ⟨2, Nat.le_refl 3⟩
+                                                              [])))
+                                                        (HEq.refl a))
+                                                    (eq_of_heq tail_eq) a)
+                                                (eq_of_heq head_eq))
+                                          (Eq.refl (List.finRange 3)) (HEq.refl (Fintype.complete y)))
+                                      (eq_of_heq tail_eq))
+                                  (eq_of_heq head_eq) a)
+                            (fun b {as} a_1 h =>
+                              List.cons.noConfusion h fun head_eq =>
+                                Eq.ndrec (motive := fun b =>
+                                  [] ≍ as →
+                                    a ≍ List.Mem.tail b a_1 →
+                                      Function.update (Function.update q (0, 2) (s₁ * q (0, 2))) (1, 2)
+                                          (s₂ * Function.update q (0, 2) (s₁ * q (0, 2)) (1, 2)) (x, y) =
+                                        FixedTuple13.updated s₁ s₂ q (x, y))
+                                  (fun tail_eq =>
+                                    Eq.ndrec (motive := fun {as} =>
+                                      ∀ (a_2 : List.Mem x as),
+                                        a ≍ List.Mem.tail ((fun i => i) ⟨1, Nat.le_refl 2⟩) a_2 →
+                                          Function.update (Function.update q (0, 2) (s₁ * q (0, 2))) (1, 2)
+                                              (s₂ * Function.update q (0, 2) (s₁ * q (0, 2)) (1, 2)) (x, y) =
+                                            FixedTuple13.updated s₁ s₂ q (x, y))
+                                      (fun a_2 h =>
+                                        List.Mem.casesOn (motive := fun a x_1 =>
+                                          [] = a →
+                                            a_2 ≍ x_1 →
+                                              Function.update (Function.update q (0, 2) (s₁ * q (0, 2))) (1, 2)
+                                                  (s₂ * Function.update q (0, 2) (s₁ * q (0, 2)) (1, 2)) (x, y) =
+                                                FixedTuple13.updated s₁ s₂ q (x, y))
+                                          a_2 (fun as h => False.elim (noConfusion_of_Nat List.ctorIdx h))
+                                          (fun b {as} a h => False.elim (noConfusion_of_Nat List.ctorIdx h))
+                                          (Eq.refl []) (HEq.refl a_2))
+                                      (eq_of_heq tail_eq) a_1)
+                                  (eq_of_heq head_eq))
+                            (Eq.refl ((fun x1 x2 => (fun i => i) x1 :: x2) ⟨1, Nat.le_refl 2⟩ [])) (HEq.refl a))
+                        (eq_of_heq tail_eq) a)
+                    (eq_of_heq head_eq))
+              (Eq.refl (List.finRange 2)) (HEq.refl (Fintype.complete x)))))
+'FixedTuple13.WW_z' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem FixedTuple13.configuration_eq : ∀ (s₁ s₂ r g : FixedTuple13.G),
+  r ∈ {1, Equiv.swap 1 2, Equiv.swap 0 2} →
+    ∀ (q : FixedTuple13.Q),
+      FixedTuple13.branchConfiguration s₁ s₂ r g q = FixedTuple13.z (g * r⁻¹) (FixedTuple13.forward s₁ s₂ r q) :=
+fun s₁ s₂ r g hr q =>
+  Eq.mpr
+    (id
+      (congrArg (fun _a => _a = FixedTuple13.z (g * r⁻¹) (FixedTuple13.forward s₁ s₂ r q))
+        (FixedTuple13.branchConfiguration.eq_1 s₁ s₂ r g q)))
+    (Eq.mpr
+      (id
+        (congrArg (fun _a => FixedTuple13.T r _a = FixedTuple13.z (g * r⁻¹) (FixedTuple13.forward s₁ s₂ r q))
+          (FixedTuple13.WW_z s₁ s₂ g q)))
+      (have hr' :=
+        Eq.mpr
+          (id
+            (Eq.trans Set.mem_insert_iff._simp_1
+              (congrArg (Or (r = 1))
+                (Eq.trans Set.mem_insert_iff._simp_1
+                  (congrArg (Or (r = Equiv.swap 1 2)) Set.mem_singleton_iff._simp_1)))))
+          (Eq.mp
+            (Eq.trans Finset.mem_insert._simp_1
+              (congrArg (Or (r = 1))
+                (Eq.trans Finset.mem_insert._simp_1 (congrArg (Or (r = Equiv.swap 1 2)) Finset.mem_singleton._simp_1))))
+            hr);
+      Eq.symm (RightBoundaryTranslationOfPotentials g (FixedTuple13.updated s₁ s₂ q) r hr').left))
+'FixedTuple13.configuration_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TopVertexPotentialUpdate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RightBoundaryTranslationOfPotentials' depends on axioms: [propext, Classical.choice, Quot.sound]

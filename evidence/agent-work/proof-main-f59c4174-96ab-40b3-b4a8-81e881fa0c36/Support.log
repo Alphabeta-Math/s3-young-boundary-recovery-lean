@@ -1,0 +1,69 @@
+Support.lean:19:3: error: unexpected token 'prefix'; expected identifier
+Support.lean:21:23: error: unexpected token 'prefix'; expected term
+Support.lean:21:30: error: unexpected identifier; expected ':'
+Support.lean:23:15: error: unexpected token 'prefix'; expected '_', 'let', identifier or term
+Support.lean:23:22: error: unexpected identifier; expected ':'
+Support.lean:24:60: error: unexpected token 'prefix'; expected term
+Support.lean:25:10: error: unexpected token '('; expected ':'
+Support.lean:25:37: error: unexpected identifier; expected ':'
+Support.lean:27:14: error: unexpected token ','; expected ':'
+Support.lean:28:65: error: unexpected token 'prefix'; expected term
+Support.lean:29:10: error: unexpected token '('; expected ':'
+Support.lean:29:44: error: unexpected identifier; expected ':'
+Support.lean:31:14: error: unexpected token ','; expected ':'
+Support.lean:33:35: error: unexpected token 'prefix'; expected '_', 'let', identifier or term
+Support.lean:33:42: error: unexpected identifier; expected ':'
+Support.lean:41:12: error: unexpected token 'prefix'; expected '_', 'let', identifier or term
+Support.lean:41:19: error: unexpected token '('; expected ':'
+Support.lean:44:22: error: unexpected identifier; expected ':'
+Support.lean:47:35: error: unexpected token '('; expected ':'
+Support.lean:55:11: error: unexpected token 'prefix'; expected term
+Support.lean:54:58: error: unsolved goals
+case hh
+Q : Type
+inst✝² : Group Q
+inst✝¹ : Fintype Q
+inst✝ : DecidableEq Q
+n : ℕ
+x : Fin n → Q
+y : Fin (n + 1) → Q
+g : Q
+⊢ sorry
+
+Q : Type
+inst✝² : Group Q
+inst✝¹ : Fintype Q
+inst✝ : DecidableEq Q
+n : ℕ
+x : Fin n → Q
+y : Fin (n + 1) → Q
+g : Q
+hh : sorry
+⊢ insert n x y g = if y = Fin.snoc x g then 1 else 0
+Support.lean:55:18: error: unexpected identifier; expected ':'
+Support.lean:61:21: error: unexpected token ']'; expected ':'
+Support.lean:62:36: error: unexpected token ']'; expected ':'
+Support.lean:67:38: error: Application type mismatch: The argument
+  h
+has type
+  Q
+but is expected to have type
+  ?m.26 (Fin.last ?m.25)
+in the application
+  Fin.snoc ?m.34 h
+Support.lean:81:12: error: unexpected token 'prefix'; expected '_', 'let', identifier or term
+Support.lean:80:13: warning: declaration uses `sorry`
+Support.lean:81:19: error: unexpected identifier; expected ':'
+Support.lean:82:14: error: unexpected identifier; expected ':'
+Support.lean:84:0: warning: automatically included section variable(s) unused in theorem `PrefixWitness.left_nonscalar`:
+  [Fintype Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Support.lean:89:0: warning: automatically included section variable(s) unused in theorem `PrefixWitness.amp_square`:
+  [DecidableEq Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`

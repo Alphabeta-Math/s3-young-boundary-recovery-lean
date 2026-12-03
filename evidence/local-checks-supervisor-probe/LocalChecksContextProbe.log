@@ -1,0 +1,11 @@
+.cache/LocalChecksContextProbe.lean:626:2: error: Type mismatch: After simplification, term
+  LocalChecks13.endpoint
+ [Error pretty printing: maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information]
+'endpointConnection' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'LocalChecks13.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+.cache/LocalChecksContextProbe.lean:637:0: warning: Definition `RootLocalExactType` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'RootLocalExactType' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

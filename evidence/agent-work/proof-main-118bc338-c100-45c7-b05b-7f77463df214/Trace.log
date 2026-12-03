@@ -1,0 +1,89 @@
+BEGIN H
+BEGIN coset
+BEGIN z
+BEGIN W
+BEGIN T
+BEGIN output
+BEGIN selected
+BEGIN updated
+BEGIN forward
+BEGIN backward
+BEGIN branchConfiguration
+BEGIN outputVector
+BEGIN branchVector
+BEGIN memH
+BEGIN hmul
+BEGIN hinv
+BEGIN mem_coset
+BEGIN mem_output
+BEGIN W0_z
+BEGIN W1_z
+BEGIN WW_z
+elaboration took 799ms
+BEGIN backward_forward
+BEGIN forward_backward
+BEGIN forward_injective
+BEGIN selection_iff
+BEGIN selected_logical
+BEGIN selected_forward
+BEGIN backward_selected
+BEGIN bijOn
+BEGIN configuration_eq
+BEGIN z_injective
+FixedTuple13.configuration_eq (s₁ s₂ r g : G) (hr : r ∈ {1, Equiv.swap 1 2, Equiv.swap 0 2}) (q : Q) :
+  branchConfiguration s₁ s₂ r g q = z (g * r⁻¹) (forward s₁ s₂ r q)
+BEGIN output_card
+FixedTuple13.output_card : output.card = 5184
+BEGIN ket_sum_inner
+FixedTuple13.ket_sum_inner.{u_1, u_2} {A : Type u_1} {B : Type u_2} [Fintype B] [DecidableEq A] [DecidableEq B]
+  (s : Finset A) (f : A → B) (hinj : Function.Injective f) :
+  inner ℂ (∑ p ∈ s, EuclideanSpace.single (f p) 1) (∑ p ∈ s, EuclideanSpace.single (f p) 1) = ↑s.card
+BEGIN output_norm
+Trace.lean:236:61: error: unsolved goals
+h : G
+⊢ 1 / 72 * (((starRingEnd ℂ) 72)⁻¹ * 5184) = 1
+FixedTuple13.output_norm (h : G) : ‖outputVector h‖ = 1
+BEGIN selected_card
+elaboration took 150ms
+FixedTuple13.selected_card (s₁ s₂ r g : G) (hg : g ∈ coset r) : (selected s₁ s₂ r g).card = 5184
+BEGIN ket_sum_reindex
+BEGIN branch_vector_eq
+BEGIN selected_empty
+FixedTuple13.selected_empty (s₁ s₂ r g : G) (hg : g ∉ coset r) : selected s₁ s₂ r g = ∅
+BEGIN endpoint
+BEGIN FixedRecordSelectedTupleBijection
+Trace.lean:310:0: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (100000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+tactic execution of Lean.Parser.Tactic.exact took 5.69s
+'FixedRecordSelectedTupleBijection' does not depend on any axioms
+elaboration took 5.71s
+'FixedTuple13.endpoint' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+cumulative profiling times:
+	attribute application 0.546ms
+	compilation (IR) 3.09ms
+	compilation (LCNF base) 52.3ms
+	compilation (LCNF impure) 12.7ms
+	compilation (LCNF mono) 20.8ms
+	congr simp thm 7.19ms
+	declTypeLinter 8.9ms
+	dsimp 12.1ms
+	elaboration 7.65s
+	fix level params 1.39ms
+	instantiate metavars 7.4ms
+	interpretation 1.07ms
+	let-to-have transformation 2.09ms
+	linting 209ms
+	module linting 0.232ms
+	norm_num 9.53ms
+	parsing 13.5ms
+	process pre-definitions 21.6ms
+	ring 4.08ms
+	share common exprs 9.76ms
+	simp 858ms
+	tactic execution 5.97s
+	tacticAnalysis 7.9ms
+	type checking 53.2ms
+	typeclass inference 313ms

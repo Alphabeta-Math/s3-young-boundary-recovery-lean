@@ -1,0 +1,31 @@
+Adapter2.lean:79:0: warning: automatically included section variable(s) unused in theorem `PrefixWitness.insert_isometry`:
+  [Group Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Group Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Adapter2.lean:165:46: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+Q : Type
+inst✝¹ : Group Q
+inst✝ : Fintype Q
+n k : ℕ
+a : Q
+ha : a ≠ 1
+hc : Fintype.card Q = k
+dec : Type := Fin (n + 1) → Q
+C : Type := Fin n → Q
+X : dec → C := fun y i => y i.castSucc
+pref : dec → Q := fun y => (List.ofFn y).prod
+hol : C → Q := fun x => (List.ofFn x).prod
+prod : ℂ := (↑√(↑k ^ n))⁻¹
+amp : Matrix dec Q ℂ := fun y g => if pref y = g then prod else 0
+V : C → Matrix dec dec ℂ := fun x out inp => if out = inp ∧ X inp = x then 1 else 0
+P : C → Matrix dec dec ℂ :=
+  fun x out inp => if out = Function.update inp (Fin.last n) (hol x * inp (Fin.last n)) then 1 else 0
+U : C → Matrix dec Q ℂ := fun x y g => if X y = x ∧ y (Fin.last n) = g then 1 else 0
+J : C → Matrix dec Q ℂ := fun x => P x * V x * amp
+B : Matrix dec dec ℂ := fun out inp => if out = Function.update inp (Fin.last n) (a * inp (Fin.last n)) then 1 else 0
+T : Matrix Q Q ℂ := fun h g => if h = a * g then 1 else 0
+⊢ (∀ (x : C), J x = prod • U x ∧ (J x).conjTranspose * J x = (↑k ^ n)⁻¹ • 1 ∧ B * J x = J x * T) ∧ ¬∃ c, T = c • 1
+'PrefixWitness.article_form' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+{
+  "time": "2026-12-03T22:15:56.424927+00:00",
+  "item": "FixedRecordSelectedTupleBijection",
+  "inspection": "The initial long call produced a complete proof/support candidate. The next worker context feedback is: A substantial chain requires four helper tasks. Return four concrete tasks.",
+  "disposition": "Required native decomposition gate; no native compiler failure occurred for this candidate. Let the continuing native author provide four concrete checks, within the three actual-process slots. Do not bypass this gate with an unreviewed queue injection or weaken the endpoint.",
+  "observed_activity": "Live sources Proof10 through Proof14 and compiler probes were updated during the long call. The source geometry and output cardinality were preserved; no mathematical contradiction was reported."
+}

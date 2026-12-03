@@ -1,0 +1,6 @@
+{
+  "exit_code": 1,
+  "source_sha256": "8fbe6311d4373f1e0410fe1857e38c826888660dd0b5c6576bb551f2d3f6af2f",
+  "log_sha256": "e3d292fedfb565efa218005187c950f3d8052a315f7fe3d4585af8ad433e6f86",
+  "status": "all six declarations audit to standard axioms, but final section-closing command is syntactically wrong; whole check unsuccessful"
+}

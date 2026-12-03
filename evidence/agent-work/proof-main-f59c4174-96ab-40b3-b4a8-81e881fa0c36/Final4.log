@@ -1,0 +1,56 @@
+Final4.lean:285:4: error: No goals to be solved
+Final4.lean:289:4: error: 'change' tactic failed, pattern
+  U x * P x * V = ?m.406
+is not definitionally equal to target
+  B x = RowWitness.perm (leftShift n (RowWitness.hol x)) * project n x * RowWitness.enc n
+Final4.lean:295:20: error: Application type mismatch: The argument
+  h3
+has type
+  @HMul.hMul (Matrix (Fin (n + 1) → Q) (Fin (n + 1) → Q) ℂ) (Matrix (Fin (n + 1) → Q) Q ℂ)
+      (Matrix (Fin (n + 1) → Q) Q ℂ)
+      (@Matrix.instHMulOfFintypeOfMulOfAddCommMonoid (Fin (n + 1) → Q) (Fin (n + 1) → Q) Q ℂ
+        (@Pi.instFintype (Fin (n + 1)) (fun a => Q) (instDecidableEqFin (n + 1)) (Fin.fintype (n + 1)) fun a => inst✝)
+        Complex.instMul Complex.instAddCommMonoid)
+      (RowWitness.perm (leftShift n a))
+      (RowWitness.perm (leftShift n (RowWitness.hol x)) * project n x * RowWitness.enc n) =
+    RowWitness.perm (leftShift n (RowWitness.hol x)) * project n x * RowWitness.enc n * RowWitness.perm (left a)
+but is expected to have type
+  @HMul.hMul (Matrix C C ℂ) (Matrix C Q ℂ) (Matrix C Q ℂ)
+      (@Matrix.instHMulOfFintypeOfMulOfAddCommMonoid C C Q ℂ
+        (@Pi.instFintype (Fin (n + 1)) (fun a => Q) (fun a b => Classical.propDecidable (a = b)) (Fin.fintype (n + 1))
+          fun a => inst✝)
+        Complex.instMul Complex.instAddCommMonoid)
+      (RowWitness.perm (leftShift n a))
+      (RowWitness.perm (leftShift n (RowWitness.hol x)) * project n x * RowWitness.enc n) =
+    RowWitness.perm (leftShift n (RowWitness.hol x)) * project n x * RowWitness.enc n * RowWitness.perm (left a)
+in the application
+  ⟨?m.451, h3⟩
+Final4.lean:297:4: error: Type mismatch
+  h2
+has type
+  @HMul.hMul (Matrix Q (Fin (n + 1) → Q) ℂ) (Matrix (Fin (n + 1) → Q) Q ℂ) (Matrix Q Q ℂ)
+      (@Matrix.instHMulOfFintypeOfMulOfAddCommMonoid Q (Fin (n + 1) → Q) Q ℂ
+        (@Pi.instFintype (Fin (n + 1)) (fun a => Q) (instDecidableEqFin (n + 1)) (Fin.fintype (n + 1)) fun a => inst✝)
+        Complex.instMul Complex.instAddCommMonoid)
+      (RowWitness.perm (leftShift n (RowWitness.hol x)) * project n x * RowWitness.enc n).conjTranspose
+      (RowWitness.perm (leftShift n (RowWitness.hol x)) * project n x * RowWitness.enc n) =
+    (↑(Fintype.card Q) ^ n)⁻¹ • 1
+but is expected to have type
+  @HMul.hMul (Matrix Q C ℂ) (Matrix C Q ℂ) (Matrix Q Q ℂ)
+      (@Matrix.instHMulOfFintypeOfMulOfAddCommMonoid Q C Q ℂ
+        (@Pi.instFintype (Fin (n + 1)) (fun a => Q) (fun a b => Classical.propDecidable (a = b)) (Fin.fintype (n + 1))
+          fun a => inst✝)
+        Complex.instMul Complex.instAddCommMonoid)
+      (RowWitness.perm (leftShift n (RowWitness.hol x)) * project n x * RowWitness.enc n).conjTranspose
+      (RowWitness.perm (leftShift n (RowWitness.hol x)) * project n x * RowWitness.enc n) =
+    (↑(Fintype.card Q) ^ n)⁻¹ • 1
+Final4.lean:338:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'PrefixWitness.article_form' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'FullPrefixMeasurementConcentratesUnknownState' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

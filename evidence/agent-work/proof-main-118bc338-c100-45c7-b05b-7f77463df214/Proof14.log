@@ -1,0 +1,120 @@
+FixedTuple13.configuration_eq (s₁ s₂ r g : G) (hr : r ∈ {1, Equiv.swap 1 2, Equiv.swap 0 2}) (q : Q) :
+  branchConfiguration s₁ s₂ r g q = z (g * r⁻¹) (forward s₁ s₂ r q)
+FixedTuple13.output_card : output.card = 5184
+FixedTuple13.ket_sum_inner.{u_1, u_2} {A : Type u_1} {B : Type u_2} [Fintype B] [DecidableEq A] [DecidableEq B]
+  (s : Finset A) (f : A → B) (hinj : Function.Injective f) :
+  inner ℂ (∑ p ∈ s, EuclideanSpace.single (f p) 1) (∑ p ∈ s, EuclideanSpace.single (f p) 1) = ↑s.card
+FixedTuple13.output_norm (h : G) : ‖outputVector h‖ = 1
+FixedTuple13.selected_card (s₁ s₂ r g : G) (hg : g ∈ coset r) : (selected s₁ s₂ r g).card = 5184
+FixedTuple13.selected_empty (s₁ s₂ r g : G) (hg : g ∉ coset r) : selected s₁ s₂ r g = ∅
+[diag] Diagnostics
+  [reduction] unfolded reducible declarations (max: 329, num: 5):
+    [reduction] Equiv.Perm ↦ 329
+    [reduction] DecidableEq ↦ 208
+    [reduction] EuclideanSpace ↦ 190
+    [reduction] PiLp ↦ 158
+    [reduction] outParam ↦ 131
+  [type_class] used instances (max: 32, num: 1):
+    [type_class] Lean.Grind.CommRing.OfCommSemiring.instOfNatQ ↦ 32
+  use `set_option diagnostics.threshold <num>` to control threshold for reporting counters
+elaboration took 3.49s
+Proof14.lean:390:6: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (50000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+[diag] Diagnostics
+  [reduction] unfolded declarations (max: 73182, num: 30):
+    [reduction] List.rec ↦ 73182
+    [reduction] Quot.lift ↦ 67847
+    [reduction] Multiset.ofList ↦ 65007
+    [reduction] Multiset.map ↦ 21686
+    [reduction] List.foldr ↦ 18957
+    [reduction] Add.add ↦ 16398
+    [reduction] HAdd.hAdd ↦ 16373
+    [reduction] OfNat.ofNat ↦ 16340
+    [reduction] Zero.zero ↦ 16264
+    [reduction] Multiset.add ↦ 16251
+    [reduction] Multiset.zero ↦ 16246
+    [reduction] singleton ↦ 13568
+    [reduction] Multiset.cons ↦ 13541
+    [reduction] Finset.univ ↦ 2717
+    [reduction] Fintype.elems ↦ 2717
+    [reduction] Multiset.foldr ↦ 2714
+    [reduction] Multiset.sum ↦ 2714
+    [reduction] Multiset.bind ↦ 2713
+    [reduction] Multiset.join ↦ 2713
+    [reduction] Mul.mul ↦ 202
+    [reduction] HMul.hMul ↦ 188
+    [reduction] Real.rec ↦ 94
+    [reduction] Inv.inv ↦ 73
+    [reduction] Quotient.mk ↦ 65
+    [reduction] SetLike.coe ↦ 59
+    [reduction] NatCast.natCast ↦ 57
+    [reduction] Quotient.map₂ ↦ 57
+    [reduction] insert ↦ 28
+    [reduction] Real.mul✝ ↦ 26
+    [reduction] Neg.neg ↦ 22
+  [reduction] unfolded reducible declarations (max: 56934, num: 21):
+    [reduction] List.casesOn ↦ 56934
+    [reduction] Quot.liftOn ↦ 35264
+    [reduction] Quotient.lift ↦ 32606
+    [reduction] Quotient.lift₂ ↦ 16308
+    [reduction] Quotient.liftOn₂ ↦ 16251
+    [reduction] Finset.val ↦ 2817
+    [reduction] Equiv.Perm ↦ 476
+    [reduction] DecidableEq ↦ 340
+    [reduction] EuclideanSpace ↦ 311
+    [reduction] PiLp ↦ 259
+    [reduction] FixedTuple13.G ↦ 191
+    [reduction] outParam ↦ 187
+    [reduction] Real.casesOn ↦ 94
+    [reduction] FixedTuple13.Q ↦ 62
+    [reduction] Prod.fst ↦ 47
+    [reduction] Set.Mem ↦ 38
+    [reduction] Nat.cast ↦ 37
+    [reduction] EuclideanSpace.single ↦ 32
+    [reduction] Complex.re ↦ 26
+    [reduction] FixedTuple13.C ↦ 26
+    [reduction] Real.cauchy ↦ 21
+  [type_class] used instances (max: 32, num: 2):
+    [type_class] Lean.Grind.CommRing.OfCommSemiring.instOfNatQ ↦ 32
+    [type_class] instDecidableEqFin ↦ 23
+  [def_eq] heuristic for solving `f a =?= f b` (max: 43, num: 4):
+    [def_eq] Equiv.trans ↦ 43
+    [def_eq] ite ↦ 37
+    [def_eq] Multiset.Mem ↦ 25
+    [def_eq] Fin.ofNat ↦ 21
+  use `set_option diagnostics.threshold <num>` to control threshold for reporting counters
+Proof14.lean:290:0: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (50000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+tactic execution of Lean.Parser.Tactic.congr took 1.58s
+elaboration took 307ms
+linting took 11.7s
+'FixedRecordSelectedTupleBijection' does not depend on any axioms
+'FixedTuple13.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	attribute application 0.321ms
+	compilation (IR) 1.48ms
+	compilation (LCNF base) 13.2ms
+	compilation (LCNF impure) 2.99ms
+	compilation (LCNF mono) 6.46ms
+	congr simp thm 7.13ms
+	declTypeLinter 5.86ms
+	dsimp 1.35ms
+	elaboration 3.86s
+	fix level params 1.42ms
+	instantiate metavars 7.86ms
+	interpretation 0.205ms
+	let-to-have transformation 2ms
+	linting 11.8s
+	module linting 0.0915ms
+	norm_num 14ms
+	parsing 11.3ms
+	process pre-definitions 18.9ms
+	ring 8.22ms
+	share common exprs 9.84ms
+	simp 894ms
+	tactic execution 1.92s
+	tacticAnalysis 5.64ms
+	type checking 58.5ms
+	typeclass inference 338ms

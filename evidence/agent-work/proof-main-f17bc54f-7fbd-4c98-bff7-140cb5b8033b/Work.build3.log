@@ -1,0 +1,100 @@
+Work.lean:79:6: error: Tactic `simp` failed with a nested error:
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+Work.lean:145:21: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+Work.lean:151:12: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+Work.lean:152:10: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+Work.lean:275:54: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  (avg ?v ?J).mulVec ?ψ
+in the target expression
+  VertexOrbits13.avg v J (VertexOrbits13.avg v J ψ) = VertexOrbits13.avg v J ψ
+
+v : V
+J : Finset G
+hne : J.Nonempty
+hmul : ∀ {s t : G}, s ∈ J → t ∈ J → s * t ∈ J
+hinv : ∀ {s : G}, s ∈ J → s⁻¹ ∈ J
+ψ : C → ℂ
+⊢ VertexOrbits13.avg v J (VertexOrbits13.avg v J ψ) = VertexOrbits13.avg v J ψ
+Work.lean:286:14: error(lean.unknownIdentifier): Unknown identifier `star_ite`
+Work.lean:288:2: error: Tactic `apply` failed: could not unify the conclusion of `Finset.sum_bij fun s x => s⁻¹`
+  ∑ x ∈ ?m.45, ?m.47 x = ∑ x ∈ ?m.46, ?m.48 x
+with the goal
+  ∑ x ∈ J, star (if d = action v x c then 1 else 0) = (↑J.card)⁻¹
+
+Note: The full type of `Finset.sum_bij fun s x => s⁻¹` is
+  (∀ (a : ?m.41) (ha : a ∈ ?m.45), a⁻¹ ∈ ?m.46) →
+    (∀ (a₁ : ?m.41) (ha₁ : a₁ ∈ ?m.45) (a₂ : ?m.41) (ha₂ : a₂ ∈ ?m.45), a₁⁻¹ = a₂⁻¹ → a₁ = a₂) →
+      (∀ b ∈ ?m.46, ∃ a, ∃ (ha : a ∈ ?m.45), a⁻¹ = b) →
+        (∀ (a : ?m.41) (ha : a ∈ ?m.45), ?m.47 a = ?m.48 a⁻¹) → ∑ x ∈ ?m.45, ?m.47 x = ∑ x ∈ ?m.46, ?m.48 x
+
+case e_a
+v : V
+J : Finset G
+hinv : ∀ {s : G}, s ∈ J → s⁻¹ ∈ J
+c d : C
+⊢ ∑ x ∈ J, star (if d = action v x c then 1 else 0) = (↑J.card)⁻¹
+Work.lean:286:24: warning: This simp argument is unused:
+  star_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.conjTranspose_apply, avg, star_mul, star_inv₀, star_natCast, star_sum, star_ite, star_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Work.lean:286:34: warning: This simp argument is unused:
+  star_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.conjTranspose_apply, avg, star_mul, star_inv₀, star_natCast, star_sum, star_ite, star_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Work.lean:386:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  ∑ s ∈ J, (diag P).mulVec ψ (action v s⁻¹ c)
+in the target expression
+  (if P c then (↑J.card)⁻¹ * ∑ s ∈ J, ψ (VertexOrbits13.A v s⁻¹ c) else 0) =
+    (↑J.card)⁻¹ * ∑ x ∈ J, if P (VertexOrbits13.A v x⁻¹ c) then ψ (VertexOrbits13.A v x⁻¹ c) else 0
+
+P : C → Prop
+v : V
+J : Finset G
+hinv : ∀ s ∈ J, ∀ (c : C), P (action v s⁻¹ c) ↔ P c
+ψ : C → ℂ
+c : C
+hh : ∑ s ∈ J, (diag P).mulVec ψ (action v s⁻¹ c) = ∑ s ∈ J, if P c then ψ (action v s⁻¹ c) else 0
+⊢ (if P c then (↑J.card)⁻¹ * ∑ s ∈ J, ψ (VertexOrbits13.A v s⁻¹ c) else 0) =
+    (↑J.card)⁻¹ * ∑ x ∈ J, if P (VertexOrbits13.A v x⁻¹ c) then ψ (VertexOrbits13.A v x⁻¹ c) else 0
+Work.lean:414:16: error: Type mismatch
+  hc
+has type
+  s * word p c * s⁻¹ = 1 ↔ word p c = 1
+but is expected to have type
+  word p c = 1 ↔ word p c = 1
+Work.lean:414:16: error: Type mismatch
+  hc
+has type
+  s * word p c * s⁻¹ = 1 ↔ word p c = 1
+but is expected to have type
+  word p c = 1 ↔ word p c = 1
+Work.lean:414:16: error: Type mismatch
+  hc
+has type
+  s * word p c * s⁻¹ = 1 ↔ word p c = 1
+but is expected to have type
+  word p c = 1 ↔ word p c = 1
+Work.lean:432:39: warning: This simp argument is unused:
+  Prod.snd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [VertexOrbits13.allowed, Fin.isValue] at hs
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

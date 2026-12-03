@@ -1,0 +1,157 @@
+FixedTuple13.configuration_eq (s₁ s₂ r g : G) (hr : r ∈ {1, Equiv.swap 1 2, Equiv.swap 0 2}) (q : Q) :
+  branchConfiguration s₁ s₂ r g q = z (g * r⁻¹) (forward s₁ s₂ r q)
+FixedTuple13.output_card : output.card = 5184
+FixedTuple13.ket_sum_inner.{u_1, u_2} {A : Type u_1} {B : Type u_2} [Fintype B] [DecidableEq A] [DecidableEq B]
+  (s : Finset A) (f : A → B) (hinj : Function.Injective f) :
+  inner ℂ (∑ p ∈ s, EuclideanSpace.single (f p) 1) (∑ p ∈ s, EuclideanSpace.single (f p) 1) = ↑s.card
+FixedTuple13.output_norm (h : G) : ‖outputVector h‖ = 1
+FixedTuple13.selected_card (s₁ s₂ r g : G) (hg : g ∈ coset r) : (selected s₁ s₂ r g).card = 5184
+FixedTuple13.selected_empty (s₁ s₂ r g : G) (hg : g ∉ coset r) : selected s₁ s₂ r g = ∅
+[diag] Diagnostics
+  [reduction] unfolded reducible declarations (max: 329, num: 5):
+    [reduction] Equiv.Perm ↦ 329
+    [reduction] DecidableEq ↦ 208
+    [reduction] EuclideanSpace ↦ 190
+    [reduction] PiLp ↦ 158
+    [reduction] outParam ↦ 131
+  [type_class] used instances (max: 32, num: 1):
+    [type_class] Lean.Grind.CommRing.OfCommSemiring.instOfNatQ ↦ 32
+  use `set_option diagnostics.threshold <num>` to control threshold for reporting counters
+elaboration took 4.48s
+Proof11.lean:371:12: error: (deterministic) timeout at `isDefEq`, maximum number of heartbeats (50000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+[diag] Diagnostics
+  [reduction] unfolded declarations (max: 27011, num: 40):
+    [reduction] Bool.rec ↦ 27011
+    [reduction] List.rec ↦ 24757
+    [reduction] Eq.rec ↦ 10579
+    [reduction] Multiset.ofList ↦ 9391
+    [reduction] Decidable.rec ↦ 7935
+    [reduction] Quot.lift ↦ 7860
+    [reduction] Multiset.Pi.cons ↦ 6810
+    [reduction] List.elem ↦ 4870
+    [reduction] Nat.rec ↦ 4396
+    [reduction] BEq.beq ↦ 3640
+    [reduction] Multiset.attach ↦ 3614
+    [reduction] Multiset.pmap ↦ 3614
+    [reduction] Multiset.decidableForallMultiset ↦ 3613
+    [reduction] DFunLike.coe ↦ 3537
+    [reduction] Multiset.ndinsert ↦ 2047
+    [reduction] HAdd.hAdd ↦ 1665
+    [reduction] Add.add ↦ 1657
+    [reduction] List.filter ↦ 1454
+    [reduction] OfNat.ofNat ↦ 1393
+    [reduction] Mul.mul ↦ 652
+    [reduction] HMul.hMul ↦ 612
+    [reduction] Inv.inv ↦ 508
+    [reduction] List.foldr ↦ 441
+    [reduction] PiLp.single ↦ 394
+    [reduction] HSMul.hSMul ↦ 156
+    [reduction] SMul.smul ↦ 156
+    [reduction] EquivLike.coe ↦ 78
+    [reduction] star ↦ 72
+    [reduction] Multiset.map ↦ 59
+    [reduction] Multiset.add ↦ 40
+    [reduction] SetLike.coe ↦ 38
+    [reduction] Neg.neg ↦ 36
+    [reduction] Append.append ↦ 32
+    [reduction] HAppend.hAppend ↦ 32
+    [reduction] Fin.rec ↦ 27
+    [reduction] List.findIdx.go ↦ 27
+    [reduction] singleton ↦ 26
+    [reduction] norm ↦ 24
+    [reduction] insert ↦ 22
+    [reduction] Zero.zero ↦ 21
+  [reduction] unfolded reducible declarations (max: 27003, num: 44):
+    [reduction] Bool.casesOn ↦ 27003
+    [reduction] List.casesOn ↦ 24752
+    [reduction] PSigma.fst ↦ 16507
+    [reduction] decidable_of_decidable_of_iff ↦ 15906
+    [reduction] decidable_of_iff ↦ 15906
+    [reduction] Finset.val ↦ 12965
+    [reduction] Eq.ndrec ↦ 10579
+    [reduction] Eq.ndrecOn ↦ 9277
+    [reduction] Quot.rec ↦ 9277
+    [reduction] PSigma.snd ↦ 9276
+    [reduction] Decidable.casesOn ↦ 7937
+    [reduction] Equiv.toFun ↦ 5930
+    [reduction] Nat.decEq ↦ 5862
+    [reduction] Quot.indep ↦ 5661
+    [reduction] Quot.recOnSubsingleton ↦ 5659
+    [reduction] isFalse ↦ 5575
+    [reduction] isTrue ↦ 5384
+    [reduction] Nat.casesOn ↦ 4396
+    [reduction] Fin.val ↦ 4278
+    [reduction] Quot.recOn ↦ 3616
+    [reduction] Quotient.recOnSubsingleton ↦ 3613
+    [reduction] Quot.liftOn ↦ 2123
+    [reduction] Function.Embedding.toFun ↦ 2048
+    [reduction] Complex.re ↦ 896
+    [reduction] WithLp.ofLp ↦ 864
+    [reduction] Equiv.Perm ↦ 635
+    [reduction] Equiv.invFun ↦ 509
+    [reduction] DecidableEq ↦ 490
+    [reduction] EuclideanSpace.single ↦ 430
+    [reduction] FixedTuple13.G ↦ 344
+    [reduction] EuclideanSpace ↦ 336
+    [reduction] PiLp ↦ 286
+    [reduction] outParam ↦ 209
+    [reduction] FixedTuple13.C ↦ 114
+    [reduction] FixedTuple13.Q ↦ 114
+    [reduction] Complex.im ↦ 108
+    [reduction] Quotient.lift ↦ 79
+    [reduction] OneHom.toFun ↦ 76
+    [reduction] Prod.fst ↦ 47
+    [reduction] Quotient.liftOn₂ ↦ 40
+    [reduction] Quotient.lift₂ ↦ 40
+    [reduction] ZeroHom.toFun ↦ 36
+    [reduction] Set.Mem ↦ 32
+    [reduction] Fin.casesOn ↦ 27
+  [type_class] used instances (max: 32, num: 2):
+    [type_class] Lean.Grind.CommRing.OfCommSemiring.instOfNatQ ↦ 32
+    [type_class] instDecidableEqFin ↦ 23
+  [def_eq] heuristic for solving `f a =?= f b` (max: 240, num: 9):
+    [def_eq] Equiv.trans ↦ 240
+    [def_eq] instHAdd ↦ 221
+    [def_eq] Real.add✝ ↦ 215
+    [def_eq] FixedTuple13.z ↦ 202
+    [def_eq] Pi.single ↦ 197
+    [def_eq] ite ↦ 43
+    [def_eq] Complex.mulAux ↦ 38
+    [def_eq] Real.mul✝ ↦ 36
+    [def_eq] Fin.ofNat ↦ 21
+  use `set_option diagnostics.threshold <num>` to control threshold for reporting counters
+Proof11.lean:290:0: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (50000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+tactic execution of Lean.Parser.Tactic.exact took 2.37s
+elaboration took 567ms
+'FixedRecordSelectedTupleBijection' does not depend on any axioms
+'FixedTuple13.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	attribute application 0.369ms
+	compilation (IR) 0.919ms
+	compilation (LCNF base) 27ms
+	compilation (LCNF impure) 2.93ms
+	compilation (LCNF mono) 8.13ms
+	congr simp thm 7.17ms
+	declTypeLinter 6.4ms
+	dsimp 1.85ms
+	elaboration 5.18s
+	fix level params 1.41ms
+	instantiate metavars 7.94ms
+	interpretation 0.219ms
+	let-to-have transformation 1.99ms
+	linting 183ms
+	module linting 2.14ms
+	norm_num 14.1ms
+	parsing 12.9ms
+	process pre-definitions 37.4ms
+	ring 9.32ms
+	share common exprs 10ms
+	simp 889ms
+	tactic execution 2.79s
+	tacticAnalysis 6.51ms
+	type checking 64.5ms
+	typeclass inference 455ms

@@ -1,0 +1,8 @@
+Final.lean:366:2: warning: Try this: intro G a b c H R coset Q C z W T output outputVector s₁ _ s₂ _ r hr selected forward branchConfiguration
+  branchVector
+
+Note: This linter can be disabled with `set_option linter.tacticAnalysis.introMerge false`
+'FixedRecordSelectedTupleBijection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedTuple13.bijOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedTuple13.configuration_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedTuple13.normalized_orbit_norm' depends on axioms: [propext, Classical.choice, Quot.sound]

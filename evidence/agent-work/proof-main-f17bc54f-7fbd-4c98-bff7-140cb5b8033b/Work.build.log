@@ -1,0 +1,67 @@
+Work.lean:59:11: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  VertexOrbits13.A ?v ?s⁻¹ (VertexOrbits13.A ?v ?s ?c)
+in the target expression
+  d = action v s⁻¹ (action v s d)
+
+case mp
+v : V
+s : G
+c d : C
+h : c = action v s d
+⊢ d = action v s⁻¹ (action v s d)
+Work.lean:73:13: warning: Possibly looping simp theorem: `action_eq_iff`
+
+Hint: You can disable a simp theorem from the default simp set by passing `- theoremName` to `simp`.
+Work.lean:73:2: error: Tactic `simp` failed with a nested error:
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+Work.lean:78:68: error: unsolved goals
+h : M
+c : C
+⊢ (1 / 72 * ∑ q with VertexOrbits13.permitted q, if c = z (↑h) q then 1 else 0) =
+    1 / 72 * ∑ q with ∀ (x : Fin 2), q (x, 2) ∈ H, if c = z (↑h) q then 1 else 0
+Work.lean:134:21: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+Work.lean:140:12: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+Work.lean:141:10: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+Work.lean:142:0: error: Not a definitional equality: the left-hand side
+  B p
+is not definitionally equal to the right-hand side
+  diag fun c => word p c = 1
+Work.lean:142:64: error: Type mismatch
+  rfl
+has type
+  ?m.7 = ?m.7
+but is expected to have type
+  B p = diag fun c => word p c = 1
+Work.lean:143:0: error: Not a definitional equality: the left-hand side
+  membership x
+is not definitionally equal to the right-hand side
+  diag fun c => c (Sum.inl (x, 2)) ∈ H
+Work.lean:144:61: error: Type mismatch
+  rfl
+has type
+  ?m.15 = ?m.15
+but is expected to have type
+  membership x = diag fun c => c (Sum.inl (x, 2)) ∈ H
+Work.lean:149:20: error: Type mismatch: After simplification, term
+  (h y).left
+ has type
+  c (Sum.inl (0, y.castSucc)) * c (Sum.inr (0, y)) * (c (Sum.inl (0, y.succ)))⁻¹ = 1
+but is expected to have type
+  c (Sum.inl (1, y.castSucc)) * c (Sum.inr (1, y)) * (c (Sum.inl (1, y.succ)))⁻¹ * (c (Sum.inr (0, y)))⁻¹ = 1
+Work.lean:149:20: error: Type mismatch: After simplification, term
+  (h y).left
+ has type
+  c (Sum.inl (0, y.castSucc)) * c (Sum.inr (0, y)) * (c (Sum.inl (0, y.succ)))⁻¹ = 1
+but is expected to have type
+  c (Sum.inl (2, y.castSucc)) * (c (Sum.inl (2, y.succ)))⁻¹ * (c (Sum.inr (1, y)))⁻¹ = 1

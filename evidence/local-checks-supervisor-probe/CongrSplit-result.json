@@ -1,0 +1,27 @@
+{
+  "started": "2026-12-03T22:44:46.146062+00:00",
+  "finished": "2026-12-03T22:45:31.354391+00:00",
+  "command": [
+    "systemd-run",
+    "--user",
+    "--scope",
+    "--quiet",
+    "--slice=leanworkflow-fbf3fbaca44fd3f4.slice",
+    "bash",
+    "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh",
+    "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock",
+    "timeout",
+    "--kill-after=8s",
+    "180s",
+    "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lake",
+    "env",
+    "lean",
+    "-j1",
+    "evidence/local-checks-supervisor-probe/CongrSplit.lean"
+  ],
+  "exit_code": 1,
+  "source_sha256": "81acfb51d2ec3451c0d25587da90d894277711a32656e9aa3ebd8984723ebde0",
+  "log_sha256": "d4c81d3e492cf0cb7fe5e77d3704993110a054444513d3b7a53724ed6f616f63",
+  "status": "scratch connection only; no native proof credit",
+  "contains_sorryAx": true
+}

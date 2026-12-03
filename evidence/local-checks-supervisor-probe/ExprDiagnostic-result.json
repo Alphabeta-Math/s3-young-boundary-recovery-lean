@@ -1,0 +1,26 @@
+{
+  "started": "2026-12-03T22:47:03.432670+00:00",
+  "finished": "2026-12-03T22:47:08.953713+00:00",
+  "command": [
+    "systemd-run",
+    "--user",
+    "--scope",
+    "--quiet",
+    "--slice=leanworkflow-fbf3fbaca44fd3f4.slice",
+    "bash",
+    "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh",
+    "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock",
+    "timeout",
+    "--kill-after=8s",
+    "180s",
+    "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lake",
+    "env",
+    "lean",
+    "-j1",
+    "evidence/local-checks-supervisor-probe/ExprDiagnostic.lean"
+  ],
+  "exit_code": 1,
+  "source_sha256": "e2cb05cfd41e89d6d0db332209b85d97ca45711dc3361d2c736ba661a2d14304",
+  "log_sha256": "27032ea025a752d9ea35cc899982804802ed02fc9d092f812e927edce16c97a6",
+  "status": "diagnostic only; no native proof credit"
+}

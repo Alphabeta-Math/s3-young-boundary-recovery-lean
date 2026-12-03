@@ -32,3 +32,16 @@ The reviewed `LocalOperatorSupport` and `QuantumCodeDistance` values reference t
 ## Full-import matrix inference connection
 
 The row-only counterexample initially compiled in narrow helper workspaces but failed in the real header after importing `Proofs.LocalOperatorSupport`, which imports the full Mathlib closure. The pinned `CStarMatrix` default heterogeneous-multiplication instance competed with ordinary rectangular `Matrix` inference. This was an elaboration-context mismatch, not a mathematical or article defect. The successful repair in registered `Proofs/RowOnlyHolonomyEncodingHasWeightOneLogicalTranslation.lean` uses the explicitly indexed finite-sum product `RowWitness.mm`, with its associativity and identity proved symbolically. It changes no source hypothesis, operator or endpoint and mutates no global instances. The exact byte-identical reviewed target compiled through the native controller with only standard axioms. Full failed and successful probes are retained in `evidence/row-only-context-repair/`. Future matrix helpers should be checked under their consumer's real dependency/import header; an isolated narrower-import success is conditional connection evidence. Do not rebuild upstream or weaken a theorem to fix this inference issue.
+
+
+## Checked density-operator helper for Appendix A.2
+
+`research/physical-density-bridge/Bridge.lean` supplies six checked generic
+local lemmas for the unchanged physical-instrument endpoint: exact encoded
+branch density, isometry trace and density, accepted Born weight, total
+accepted weight, and residual rejected weight. The accepted-total lemma
+actually reuses the ported Physlib outcome law.
+See its README, successful compiler log and source-bound receipt. These
+helpers do not supply the physical branch identity or Kraus completeness;
+those hypotheses must be connected to the actual registered construction.
+No new planned result, hypothesis or endpoint replacement is proposed.

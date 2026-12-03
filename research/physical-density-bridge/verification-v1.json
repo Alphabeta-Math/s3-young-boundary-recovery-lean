@@ -1,0 +1,26 @@
+{
+  "started": "2026-12-03T22:45:15.437936+00:00",
+  "finished": "2026-12-03T22:45:55.806806+00:00",
+  "command": [
+    "systemd-run",
+    "--user",
+    "--scope",
+    "--quiet",
+    "--slice=leanworkflow-fbf3fbaca44fd3f4.slice",
+    "bash",
+    "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh",
+    "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock",
+    "timeout",
+    "--kill-after=8s",
+    "180s",
+    "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lake",
+    "env",
+    "lean",
+    "-j1",
+    "research/physical-density-bridge/Bridge.lean"
+  ],
+  "exit_code": 0,
+  "source_sha256": "d8990d172a5f8a144d789ade682d6b2966ff9b8624386057c06a8009834b817e",
+  "log_sha256": "4de90ad3823f81504405751e67754522677833e5f4d83f0f22aea28c90000309",
+  "status": "compiled generic lemmas only; not actual physical endpoint"
+}

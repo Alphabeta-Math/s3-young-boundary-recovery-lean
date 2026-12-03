@@ -1,0 +1,18 @@
+research/physical-density-bridge/Bridge.lean:20:0: warning: automatically included section variable(s) unused in theorem `PhysicalDensityBridge.encoded_branch`:
+  [DecidableEq C]
+  [DecidableEq G]
+  [DecidableEq M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq C] [DecidableEq G] [DecidableEq M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+research/physical-density-bridge/Bridge.lean:36:0: warning: automatically included section variable(s) unused in theorem `PhysicalDensityBridge.isometry_trace`:
+  [DecidableEq C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'PhysicalDensityBridge.encoded_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicalDensityBridge.isometry_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicalDensityBridge.encoded_branch_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicalDensityBridge.total_accepted_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
