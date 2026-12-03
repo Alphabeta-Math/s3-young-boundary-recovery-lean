@@ -1,0 +1,14 @@
+import MackeyDiagrams.LinearDots
+import Mathlib.LinearAlgebra.Matrix.ConjTranspose
+import Mathlib.Data.Complex.Basic
+import Mathlib.GroupTheory.Perm.Basic
+#check Complex.conj
+#check star
+#check Matrix.mulVec
+#check Finset.sum
+#check Finsupp.sum
+#check MackeyDiagrams.Diagram.eval_linearDownDot_single
+#check Equiv.Perm
+#check Complex.I
+#check Matrix.conjTranspose_apply
+#check EuclideanSpace

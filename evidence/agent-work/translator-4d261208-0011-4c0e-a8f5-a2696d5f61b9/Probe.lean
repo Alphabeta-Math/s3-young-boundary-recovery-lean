@@ -1,0 +1,15 @@
+import MackeyDiagrams.Diagram
+import Mathlib.Analysis.InnerProductSpace.Adjoint
+import Mathlib.Analysis.InnerProductSpace.PiL2
+import Mathlib.Algebra.Group.Subgroup.ZPowers.Basic
+#check Finsupp.linearEquivFunOnFinite
+#check WithLp.linearEquiv
+#check EuclideanSpace.equiv
+#check Matrix.toEuclideanLin
+#check LinearMap.adjoint
+#check MackeyDiagrams.Diagram.eval
+#check Subgroup.inclusion
+#check Subgroup.mem_bot
+#check MackeyDiagrams.Dot.evalUp_apply
+#check MackeyDiagrams.Generator.traceBasis_image
+#check MackeyDiagrams.Generator.traceBasis_outside

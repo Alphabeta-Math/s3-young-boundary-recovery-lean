@@ -1,0 +1,9 @@
+{
+  "type": "let H : Subgroup (Equiv.Perm (Fin 3)) := Subgroup.closure ({Equiv.swap (0 : Fin 3) (1 : Fin 3)} : Set (Equiv.Perm (Fin 3))); IsCoatom H ∧ ¬ Subgroup.Normal H ∧ ¬ Subgroup.IsSubnormal H",
+  "value": null,
+  "source": "article",
+  "sourceReason": "Article §1, p. 1, subgroup obstruction, with Definition 2.1 conventions on p. 2: https://github.com/Alphabeta-Math/s3-young-boundary-recovery-lean/raw/7d66f623ff4fb45163f11ce7e13ab5f98733b3d1/english/s3-young-boundary-recovery.pdf#page=1. Checked the PDF and matching TeX. The report at input.defectReport contains no defect or correction for this endpoint. Fin 3 labels 0,1,2 represent article labels 1,2,3; permutation multiplication composes right to left. IsCoatom expresses maximal properness. The conclusion excludes subnormal chains, without excluding arbitrary parallel protocols. No owner amendment applies. The type elaborated successfully through the required shared compilation slot.",
+  "artifacts": [
+    "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/evidence/agent-work/translator-d2f36d81-2322-4d7d-9883-29dbc69eb90d/EndpointCheck.lean"
+  ]
+}
