@@ -1,0 +1,14 @@
+{
+  "time": "2026-12-03T19:21:12.036655+00:00",
+  "action": "configuration-only imports for newly admitted quantum-foundation endpoint",
+  "item": "FiniteKrausQuantumOperations",
+  "imports": [
+    "Proofs.PhyslibCompat.Kraus"
+  ],
+  "reason": "Materially reuse the already kernel-checked, source-attributed Physlib compatibility module in the new foundation theorem. All 67 existing item import headers and all proof/review credit fields are unchanged. Native controller is stopped; it will independently review and compile both added endpoints.",
+  "before_state_sha256": "04cc089a7b855a0d3d9310172cdad3fe8ceb18e950184139d00f4dff1698038c",
+  "after_state_sha256": "1cf4c423509b774c1e917d4a88707e6c2833ded7392af0567c729a6ffb689c4c",
+  "coordinator_session": "01a23d59-36df-7813-b34f-31685a8b1864",
+  "existing_translations": 67,
+  "registered_proofs": 0
+}

@@ -1,0 +1,71 @@
+import Mathlib.GroupTheory.Perm.Fin
+import Mathlib.Basic.Complex.Basic
+import Mathlib.LinearAlgebra.Matrix.ConjTranspose
+import Mathlib.LinearAlgebra.Span.Basic
+
+noncomputable def ReviewedEndpoint : Prop :=
+letI : (p : Prop) → Decidable p := Classical.propDecidable
+let G := Equiv.Perm (Fin 3)
+let a : G := Equiv.swap 0 1
+let H : Finset G := {1, a}
+let M := {h : G // h ∈ H}
+let Potential := Fin 2 × Fin 3 → G
+let Edge := Sum (Fin 3 × Fin 3) (Fin 2 × Fin 2)
+let Configuration := Edge → G
+let Operator := Matrix Configuration Configuration Complex
+let z : G → Potential → Configuration := fun g q edge =>
+  match edge with
+  | Sum.inl (x, y) =>
+    if x = 0 then g * (q (0, y))⁻¹
+    else if x = 1 then q (0, y) * (q (1, y))⁻¹
+    else q (1, y)
+  | Sum.inr (x, y) =>
+    q (x, Fin.castSucc y) * (q (x, Fin.succ y))⁻¹
+let mixedTuples : Finset Potential :=
+  Finset.filter (fun q => ∀ x : Fin 2, q (x, 2) ∈ H) Finset.univ
+let VG : Matrix Configuration G Complex := fun out g =>
+  (1 / 216 : Complex) * Finset.sum Finset.univ (fun q : Potential =>
+    if out = z g q then 1 else 0)
+let VM : Matrix Configuration M Complex := fun out h =>
+  (1 / 72 : Complex) * Finset.sum mixedTuples (fun q =>
+    if out = z (Subtype.val h) q then 1 else 0)
+let supported : Finset Edge → Operator → Prop := fun S O =>
+  ∃ A : Matrix ({f : Edge // f ∈ S} → G) ({f : Edge // f ∈ S} → G) Complex,
+    ∀ out inp : Configuration,
+      O out inp =
+        if ∀ f : Edge, f ∉ S → out f = inp f
+        then A (fun f => out (Subtype.val f)) (fun f => inp (Subtype.val f))
+        else 0
+let oneEdgeErrors : Submodule Complex Operator :=
+  Submodule.span Complex {O : Operator | ∃ S : Finset Edge,
+    Finset.card S ≤ 1 ∧ supported S O}
+let detectable := fun (L : Type) [Fintype L] [DecidableEq L]
+    (V : Matrix Configuration L Complex) (O : Operator) =>
+  ∃ c : Complex, Matrix.conjTranspose V * O * V = c • (1 : Matrix L L Complex)
+let distance := fun (L : Type) [Fintype L] [DecidableEq L]
+    (V : Matrix Configuration L Complex) =>
+  sInf {k : Nat | ∃ (S : Finset Edge) (O : Operator),
+    Finset.card S = k ∧ supported S O ∧ ¬ detectable L V O}
+let correctsOneEdge := fun (L : Type) [Fintype L] [DecidableEq L]
+    (V : Matrix Configuration L Complex) =>
+  ∃ (k : Nat) (D : Fin k → Operator),
+    Finset.sum Finset.univ (fun j : Fin k =>
+      Matrix.conjTranspose (D j) * D j) = (1 : Operator) ∧
+    ∀ (m : Nat) (E : Fin m → Operator),
+      (∀ i : Fin m, E i ∈ oneEdgeErrors) →
+      Finset.sum Finset.univ (fun i : Fin m =>
+        Matrix.conjTranspose (E i) * E i) = (1 : Operator) →
+      ∀ ρ : Matrix L L Complex,
+        Finset.sum Finset.univ (fun j : Fin k =>
+          Finset.sum Finset.univ (fun i : Fin m =>
+            (D j * (E i * V)) * ρ * Matrix.conjTranspose (D j * (E i * V)))) =
+            V * ρ * Matrix.conjTranspose V
+(∀ (S : Finset Edge) (O : Operator),
+  Finset.card S ≤ 2 → supported S O →
+  ∃ lambda mu : Complex,
+    Matrix.conjTranspose VG * O * VG = lambda • (1 : Matrix G G Complex) ∧
+    Matrix.conjTranspose VM * O * VM = mu • (1 : Matrix M M Complex)) ∧
+correctsOneEdge G VG ∧ correctsOneEdge M VM ∧
+distance G VG = 3 ∧ distance M VM = 3
+
+#print axioms ReviewedEndpoint

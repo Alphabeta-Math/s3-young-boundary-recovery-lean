@@ -480,6 +480,9 @@
       "MackeyDiagrams.Mixed",
       "MackeyDiagrams.MackeyDirectSum",
       "MackeyDiagrams.LinearDots"
+    ],
+    "FiniteKrausQuantumOperations": [
+      "Proofs.PhyslibCompat.Kraus"
     ]
   }
 }

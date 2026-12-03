@@ -1,0 +1,11 @@
+{
+  "time": "2026-12-03T19:20:47.191437+00:00",
+  "action": "stop-only-initial-coordinator-worker-for-owner-requested-appendix-admission",
+  "reason": "Owner requested Physicslib use and explicit quantum-mechanical postulates; admit the two already written appendix results before proof authoring. All accepted translations and the existing coordinator session are preserved. No proof credit is granted by this checkpoint.",
+  "coordinator_session": "01a23d59-36df-7813-b34f-31685a8b1864",
+  "worker_scope": "leanworker-519fdf3a-7ec8-4180-a205-0f36e8014837.scope",
+  "state_sha256": "e8bb13c6f1c6409f67df908b32b687293de0796cc1ade88623f5b1e9b048966e",
+  "reviewed": 67,
+  "proved": 0,
+  "step4Started": false
+}

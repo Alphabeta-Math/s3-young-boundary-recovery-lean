@@ -1,0 +1,10 @@
+{
+  "status": "safe-initial-coordinator-checkpoint",
+  "reviewed": 67,
+  "proved": 0,
+  "coordinator_session": "01a23d59-36df-7813-b34f-31685a8b1864",
+  "wrapper_pid": 723413,
+  "worker_scope": "leanworker-519fdf3a-7ec8-4180-a205-0f36e8014837.scope",
+  "workspace": "/tmp/lean-agent-vrageO",
+  "state_sha256": "e8bb13c6f1c6409f67df908b32b687293de0796cc1ade88623f5b1e9b048966e"
+}

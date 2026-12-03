@@ -16,5 +16,7 @@
     "english/s3-young-boundary-recovery.pdf": "4d54bd712558e2e97f8333baf36cae5c9d1f00522d5ccd60341d1c445f05b4ee"
   },
   "unchanged": "All six included original mathematical sections and all main article body text before the bibliography are byte-identical to the original core. Changes are bibliography layout/Physlib citation and AppendixA.",
-  "native_scope": "Existing59mains+8prerequisites remain in active native review. AppendixA TheoremA.1 and ExampleA.2 are owner-requested additions pending native append-article-results at a safe controller checkpoint, then independent reviews/compiler/axiom/continuing-coordinator checks. No overall Lean verified claim yet."
+  "native_scope": "The original59 article mains and8 prerequisites remain unchanged. AppendixA TheoremA.1 and ExampleA.2 were admitted through native append-article-results after all67 original statements passed both reviews, before any proof authoring. The active inventory is now61 article mains+8 prerequisites. The two added statements still require independent endpoint reviews, compiled proofs, axiom checks, and the continuing coordinator's actual-link audit. No overall Lean verified claim yet.",
+  "native_admission_evidence": "evidence/owner-quantum-foundations-checkpoint.json",
+  "native_admission_recorded_at": "2026-12-03T19:21:43.021615+00:00"
 }

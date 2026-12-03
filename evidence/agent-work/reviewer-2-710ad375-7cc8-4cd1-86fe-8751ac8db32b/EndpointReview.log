@@ -1,0 +1,66 @@
+HeraldedVerificationContract (H K : Type) [NormedAddCommGroup H] [InnerProductSpace ℂ H] [FiniteDimensional ℂ H]
+  [Nontrivial H] [NormedAddCommGroup K] [InnerProductSpace ℂ K] [FiniteDimensional ℂ K] (Ω : Type) [Fintype Ω]
+  [Nonempty Ω] :
+  let EndH := H →ₗ[ℂ] H;
+  let EndK := K →ₗ[ℂ] K;
+  have bH := stdOrthonormalBasis ℂ H;
+  have bK := stdOrthonormalBasis ℂ K;
+  have blockH := fun n X p q => (LinearMap.toMatrix bH.toBasis bH.toBasis) (X p.1 q.1) p.2 q.2;
+  have blockK := fun n Y p q => (LinearMap.toMatrix bK.toBasis bK.toBasis) (Y p.1 q.1) p.2 q.2;
+  let Instrument :=
+    { maps //
+      (∀ (a : Ω) (n : ℕ) (X : Matrix (Fin n) (Fin n) EndH),
+          Matrix.PosSemidef (blockH n X) → Matrix.PosSemidef (blockK n fun i j => (maps a) (X i j))) ∧
+        ∀ (X : EndH), ∑ a, (LinearMap.trace ℂ K) ((maps a) X) = (LinearMap.trace ℂ H) X };
+  let DensityH := { ρ // LinearMap.IsPositive ρ ∧ (LinearMap.trace ℂ H) ρ = 1 };
+  let DensityK := { σ // LinearMap.IsPositive σ ∧ (LinearMap.trace ℂ K) σ = 1 };
+  have OutputDeclaration :=
+    (C : Type) ×' (C → List Bool) × (Ω → C) ⊕ (A : Type) ×' Fintype A × (A → List Bool) × (Ω → A) ⊕ String;
+  (I : Instrument) →
+    (success failure : Ω) →
+      success ≠ failure →
+        (declaredOutput : OutputDeclaration) →
+          (declaredResourceCosts : DensityH → Ω → Fin 17 → Option NNReal) →
+            (declaredVerificationCost declaredSuccessFlagCost : DensityH → Ω → NNReal) →
+              (branch : DensityH → Ω → EndK) ×'
+                (outcomeProbability : DensityH → Ω → ℂ) ×'
+                  (conditionalState : DensityH → Ω → Option DensityK) ×'
+                    (successProbability : DensityH → ℂ) ×'
+                      (outputDeclaration : OutputDeclaration) ×'
+                        (resourceCosts : DensityH → Ω → Fin 17 → Option NNReal) ×'
+                          (verificationCost : DensityH → Ω → NNReal) ×'
+                            (successFlagCost : DensityH → Ω → NNReal) ×'
+                              (conditionalGuarantee : DensityH → DensityK → Prop) ×'
+                                (unconditionalGuarantee :
+                                  Option
+                                    ((guarantee : DensityH → (Ω → EndK) → (Ω → ℂ) → (Ω → Option DensityK) → Prop) ×'
+                                      ∀ (ρ : DensityH),
+                                        guarantee ρ (branch ρ) (outcomeProbability ρ) (conditionalState ρ))) ×'
+                                  (∀ (ρ : DensityH) (a : Ω), branch ρ a = (↑I a) ↑ρ) ∧
+                                    (∀ (ρ : DensityH) (a : Ω), LinearMap.IsPositive (branch ρ a)) ∧
+                                      (∀ (ρ : DensityH) (a : Ω),
+                                          outcomeProbability ρ a = (LinearMap.trace ℂ K) (branch ρ a)) ∧
+                                        (∀ (ρ : DensityH) (a : Ω), 0 ≤ outcomeProbability ρ a) ∧
+                                          (∀ (ρ : DensityH), Finset.univ.sum (outcomeProbability ρ) = 1) ∧
+                                            (∀ (ρ : DensityH) (a : Ω), (outcomeProbability ρ a).re ≤ 1) ∧
+                                              (∀ (ρ : DensityH) (a : Ω),
+                                                  0 < (outcomeProbability ρ a).re →
+                                                    Option.map Subtype.val (conditionalState ρ a) =
+                                                      some ((outcomeProbability ρ a)⁻¹ • branch ρ a)) ∧
+                                                (∀ (ρ : DensityH) (a : Ω),
+                                                    outcomeProbability ρ a = 0 → conditionalState ρ a = none) ∧
+                                                  (∀ (ρ : DensityH),
+                                                      successProbability ρ = outcomeProbability ρ success) ∧
+                                                    outputDeclaration = declaredOutput ∧
+                                                      resourceCosts = declaredResourceCosts ∧
+                                                        verificationCost = declaredVerificationCost ∧
+                                                          successFlagCost = declaredSuccessFlagCost ∧
+                                                            (∀ (ρ : DensityH) (σ : DensityK),
+                                                                conditionalGuarantee ρ σ ↔
+                                                                  ↑σ = (successProbability ρ)⁻¹ • branch ρ success) ∧
+                                                              (∀ (ρ : DensityH) (σ : DensityK),
+                                                                  0 < (successProbability ρ).re →
+                                                                    conditionalState ρ success = some σ →
+                                                                      conditionalGuarantee ρ σ) ∧
+                                                                unconditionalGuarantee = none
+'HeraldedVerificationContract' depends on axioms: [propext, Classical.choice, Quot.sound]
