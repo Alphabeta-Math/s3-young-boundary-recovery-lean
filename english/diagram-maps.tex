@@ -1,0 +1,257 @@
+\section{Evaluated bimodule diagrams and microscopic Kraus operators}
+\label{sec:diagram-bridge}
+
+We use Xiao's \emph{Bimodule String Diagrams and the Generalized Mackey
+Decomposition}~\cite{XiaoMackey}, specifically its source-centralizer
+strand labels, trace caps, induction splits, explicit Mackey maps, and
+ordered-block description of finite parabolic subgroups.
+An equality of evaluated diagrams is an equality of linear maps with
+specified bimodule boundaries. To connect such an equality to a quantum
+instrument, we give the Hilbert metrics, Kraus operators, complete measurement
+records, and the microscopic code isometries. None of these identifications
+follows from a resemblance between drawings.
+
+\subsection{The Young subgroup and the two Mackey sectors}
+
+\begin{definition}[Conventions and coset branches]
+Compose permutations right to left and set
+\[
+ G=S_3,\qquad a=(12),\quad b=(23),\quad c=(13),\qquad
+ H=\{e,a\},\quad \mathcal R=\{e,b,c\}.
+\]
+The group $H$ is the Young subgroup for the ordered blocks
+$A_1=\{1,2\}$, $A_2=\{3\}$, of shape $(2,1)$.
+All group-basis vectors are orthonormal. For $r\in\mathcal R$ define
+\[
+ J_r:\mathbb C[H]\longrightarrow\mathbb C[G],\quad
+ J_r|h\rangle=|hr\rangle,\qquad
+ K_r=J_r^\dagger=\sum_{h\in H}|h\rangle\langle hr|.
+\]
+The outcome is the right coset $Hr$.
+\end{definition}
+\begin{example}
+The cosets are $H=\{e,a\}$, $Hb=\{b,ab\}$ and
+$Hc=\{c,ac\}$, where $ab=(123)$, $ba=(132)$ and $ba=ac$.
+Thus $K_b(\alpha|b\rangle+\beta|ab\rangle)
+=\alpha|e\rangle+\beta|a\rangle$. In particular its relative phase is retained.
+\end{example}
+
+\begin{proposition}[Actual parabolic specialization]
+The ordered-block intersection matrix
+$\bigl(|A_i\cap\sigma A_j|\bigr)_{ij}$ takes exactly the two values
+\[
+ \sigma=e:\begin{pmatrix}2&0\\0&1\end{pmatrix},\qquad
+ \sigma=b:\begin{pmatrix}1&1\\1&0\end{pmatrix}.
+\]
+They classify $H\backslash G/H$ and have intersections
+$L_0=H\cap eHe^{-1}=H$ and $L_1=H\cap bHb^{-1}=\{e\}$.
+The two double cosets have sizes $2$ and $4$.
+\end{proposition}
+\begin{example}
+For $\sigma=b$, the four cells are respectively
+$\{1\},\{2\},\{3\},\varnothing$. Their symmetric groups are trivial,
+so the common block stabilizer is trivial. For $\sigma=e$, the cell
+$\{1,2\}$ contributes exactly $\langle(12)\rangle$.
+\end{example}
+\begin{proof}
+A nonnegative $2\times2$ matrix with both margins $(2,1)$ has
+lower right entry either $0$ or $1$; the other entries are then forced as
+displayed. Xiao's ordered block matching sends the first block elements
+in order to the corresponding row slots, yielding representatives $b$ and
+$e$, respectively. Directly, $bHb^{-1}=\{e,c\}$, so its intersection
+with $H$ is trivial. The four elements $kbh$, $k,h\in H$, are distinct:
+an equality $kbh=k'bh'$ implies
+$k'^{-1}k\in H\cap bHb^{-1}=1$. They are precisely the complement of $H$.
+This also verifies the classification without relying on a dimension count.
+\end{proof}
+
+\begin{theorem}[Evaluated Mackey inclusion and projection maps]
+As an $(H,H)$-bimodule, $M=\mathbb C[G]$ has the decomposition
+\[
+ M_0=\mathbb C[H]\otimes_{\mathbb C[H]}\mathbb C[H]
+       \simeq\mathbb C[H],\qquad
+ M_1=\mathbb C[H]\otimes_{\mathbb C}\mathbb C[H],\qquad
+ M\simeq M_0\oplus M_1.
+\]
+Xiao's inclusion and projection diagrams evaluate to
+\begin{align*}
+ \iota_0([k\otimes h])&=kh,&
+ p_0(g)&=\begin{cases}[g\otimes e],&g\in H,\\0,&g\notin H,\end{cases}\\
+ \iota_1(k\otimes h)&=kbh,&
+ p_1(g)&=\sum_{\substack{u\in H\\gu^{-1}b^{-1}\in H}}
+                 (gu^{-1}b^{-1})\otimes u.
+\end{align*}
+They satisfy $p_i\iota_j=\delta_{ij}$ and
+$\iota_0p_0+\iota_1p_1=\mathrm{id}_M$.
+\end{theorem}
+\begin{example}[The full six-vector evaluation]
+Identifying $M_0$ with $\mathbb C[H]$, the complete table is
+\[
+\begin{array}{c|c|c|c}
+ g&p_0(g)&p_1(g)&(r,K_r|g\rangle)\\\hline
+ e&e&0&(e,|e\rangle)\\
+ a&a&0&(e,|a\rangle)\\
+ b&0&e\otimes e&(b,|e\rangle)\\
+ ab&0&a\otimes e&(b,|a\rangle)\\
+ ba&0&e\otimes a&(c,|a\rangle)\\
+ c=aba&0&a\otimes a&(c,|e\rangle)
+\end{array}
+\]
+The four-dimensional Mackey sector therefore contains two distinct
+two-dimensional logical coset outcomes.
+\end{example}
+\begin{proof}
+These are Xiao's explicit maps with ordinary embeddings, representatives
+$e,b$ and intersections $H,1$. For $g\in HbH$, uniqueness of $g=kbu$
+shows that the displayed sum has exactly one term $k\otimes u$; for
+$g\in H$ it has none. This proves the table and all composite identities
+on the six basis vectors. The inclusion is balanced because
+$\ell\sigma=\sigma(\sigma^{-1}\ell\sigma)$ for $\ell\in L_i$.
+The formulas commute with both exterior $H$ actions, hence are bimodule maps.
+\end{proof}
+
+\begin{definition}[Hilbert metric on a balanced summand]
+For representative $\sigma$, put $L=H\cap\sigma H\sigma^{-1}$,
+$\lambda(\ell)=\ell$ and $\mu(\ell)=\sigma^{-1}\ell\sigma$,
+so the balanced relation uses these two embeddings into $H$.
+Give the balanced quotient classes $[k,h]$ their orthonormal basis metric.
+Alternatively, realize such a class inside the ordinary tensor Hilbert space
+by the normalized orbit vector
+\[
+ |[k,h]\rangle=\frac1{\sqrt{|L|}}\sum_{\ell\in L}
+ |k\lambda(\ell)^{-1}\rangle\otimes|\mu(\ell)h\rangle.
+\]
+For the latter realization, physical inclusion into $\mathbb C[G]$ is
+$m_\sigma/\sqrt{|L|}$, where
+$m_\sigma(|k\rangle\otimes|h\rangle)=|k\sigma h\rangle$.
+\end{definition}
+\begin{example}
+For the identity sector,
+$|[e,e]\rangle=(|e,e\rangle+|a,a\rangle)/\sqrt2$ and
+$m_e|[e,e]\rangle=\sqrt2|e\rangle$. Its physical inclusion has factor
+$1/\sqrt2$. The nonidentity sector has $L=1$ and no such factor.
+\end{example}
+The normalization follows because all $|L|$ summands have the same
+multiplication image. With the quotient-basis metric, $\iota_i$ is already
+an isometry, $p_i=\iota_i^\dagger$, and $(p_0,p_1)$ is unitary.
+
+\subsection{Three logical coset outcomes and legal dots}
+
+\begin{theorem}[Refinement to the desired instrument]
+Let $R_a|h\rangle=|ha\rangle$. Under the preceding identifications,
+\[
+ K_e=p_0,\qquad K_b=(\mathrm{id}\otimes\langle e|)p_1,\qquad
+ K_c=R_a(\mathrm{id}\otimes\langle a|)p_1.
+\]
+Writing $P_{Hr}=\sum_{g\in Hr}|g\rangle\langle g|$,
+we have $K_r^\dagger K_r=P_{Hr}$,
+$\sum_rK_r^\dagger K_r=\mathrm{id}$ and
+\[
+ W=\sum_{r\in\mathcal R}|r\rangle\otimes K_r:
+ \mathbb C[G]\longrightarrow\mathbb C[\mathcal R]\otimes\mathbb C[H]
+\]
+is unitary. Measuring its first output is the coset instrument.
+\end{theorem}
+\begin{example}
+$p_1(c)=|a\rangle|a\rangle$; the refinement first selects the second
+$|a\rangle$ and then uses $R_a$, giving $K_c|c\rangle=|e\rangle$.
+Omitting $R_a$ would give the wrong retained qubit frame.
+\end{example}
+\begin{proof}
+The table proves the refinements, using $ba=ac$. The cosets partition $G$,
+so $P_{Hr}$ are orthogonal projectors summing to the identity. The map
+$(r,h)\mapsto hr$ is a bijection, and $W|hr\rangle=|r\rangle|h\rangle$.
+This proves unitarity and the Kraus identities.
+\end{proof}
+
+Xiao's finite sums of diagrams and actual direct sums are distinct.
+For example,
+\[
+ (\textstyle\sum_rK_r)(\textstyle\sum_rK_r)^\dagger=3\mathrm{id}.
+\]
+Replacing
+the coherent register $|r\rangle$ by an undecorated sum is not this unitary.
+The two Mackey sectors must likewise not be mislabeled as three coset outcomes.
+
+\begin{definition}[Eligible dots and the trace composite]
+For source embeddings $\alpha,\beta:H\to G$, a group dot $d$ is eligible
+when $\alpha(h)d=d\beta(h)$ for every $h\in H$. For unchanged ordinary
+labels this means $d\in C_G(H)=H$. A linear dot requires every supported
+group element to be individually eligible.
+
+To represent $K_r$, instead use the exterior boundary $(H,1)$ and
+\[
+ X=\mathsf D_1^{H,G}\otimes_{\mathbb C[G]}\mathsf I_1^{G,1}
+       \simeq {}_H\mathbb C[G]_1.
+\]
+Let $\mathsf D_r:X\to\mathsf I_1^{H,1}$ be the composite: an up-dot
+$r^{-1}$ on $\mathsf I_1^{G,1}$, the induction split through $H$, the
+trace cap $E_H$ on $\mathsf D_1^{H,G}\otimes\mathsf I_1^{G,H}$, and
+the unit identification on $\mathsf I_1^{H,1}$.
+\end{definition}
+\begin{example}
+The dot $b$ is not eligible on unchanged $H\to G$ labels, since
+$ab\ne ba$. It is eligible on $1\to G$, since $C_G(1)=G$.
+For the Mackey nonidentity crossing its source is also $L_1=1$, so the
+dot inserting $b$ there is legal.
+\end{example}
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[scale=1.0,>=stealth]
+ % All pictures are read bottom to top; arrows specify strand types.
+ \draw[->,thick] (0,1.9)--(0,0);
+ \draw[->,thick] (2,0)--(2,.82);
+ \fill (2,.48) circle (.055);
+ \node[right] at (2.05,.48) {$r^{-1}$};
+ \draw[thick] (2,.82) .. controls (2,1.02) and (1.2,1.08) .. (1.2,1.36);
+ \draw[->,thick] (1.2,1.36)--(1.2,1.9);
+ \draw[thick] (2,.82) .. controls (2,1.02) and (3,1.08) .. (3,1.36);
+ \draw[->,thick] (3,1.36)--(3,2.8);
+ \draw[thick] (0,1.9) .. controls (0,2.35) and (1.2,2.35) .. (1.2,1.9);
+ \node at (.6,2.55) {$E_H$};
+ \node at (-.45,1.2) {$H$};
+ \node at (.57,1.3) {$G$};
+ \node at (2.14,1.8) {$H$};
+ \node at (3.45,1.25) {$1$};
+ \node at (1,-.3) {$\mathsf D_1^{H,G}\otimes_G\mathsf I_1^{G,1}$};
+ \node[right] at (3.15,2.75) {$\mathsf I_1^{H,1}$};
+ \node at (2,-.8) {$g\longmapsto gr^{-1}\longmapsto
+                         gr^{-1}\otimes1\longmapsto E_H(gr^{-1})$};
+\end{tikzpicture}
+\caption{The legal composite $\mathsf D_r$, read bottom to top.
+The marked node is on the strand induced from the trivial source.
+The two upper induction strands are the inverse-merge split; the left
+induction strand contracts with the restriction strand at the trace cap.
+Region labels and the retained exterior boundary are shown explicitly.}
+\label{fig:eligible-trace-diagram}
+\end{figure}
+
+\begin{theorem}[Exact evaluated diagram]
+The diagram in Figure~\ref{fig:eligible-trace-diagram} is admissible and
+\[
+ \operatorname{ev}(\mathsf D_r)(g)=E_H(gr^{-1})=K_r|g\rangle.
+\]
+This is an equality of $(H,1)$-bimodule maps.
+\end{theorem}
+\begin{example}
+For $r=c$, $\operatorname{ev}(\mathsf D_c)(c)=e$ and
+$\operatorname{ev}(\mathsf D_c)(ba)=a$, since $ba=ac$;
+$\operatorname{ev}(\mathsf D_c)(b)=0$ since $bc\notin H$.
+\end{example}
+\begin{proof}
+The dot is eligible because its source group is trivial. The split is the
+inverse of the induction merge and maps $z$ to $z\otimes1$. Xiao's trace
+cap is $E_H(xy)$, where $E_H(g)=g$ for $g\in H$ and zero otherwise.
+Thus the composite sends $g$ to $E_H(gr^{-1})$. This equals $h$ precisely
+when $g=hr$. Each step has matching indicated boundaries. Left multiplication
+by $H$ commutes with the composite, and the right boundary is trivial.
+It is not an equality retaining the old right $H$ action on $M$.
+\end{proof}
+
+For complex linear dots, Xiao's downward dual replaces $d$ by $d^{-1}$
+\emph{without} conjugating coefficients. A Hilbert adjoint also conjugates
+coefficients. The group-element dots here have real coefficient one, so
+inverse translation is their adjoint; the two notions must not be conflated
+for a general linear combination.
+

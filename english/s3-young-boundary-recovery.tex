@@ -1,0 +1,160 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,tikz,booktabs}
+\usepackage[margin=1in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\usepackage{microtype}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newcommand{\ket}[1]{|#1\rangle}
+\newcommand{\bra}[1]{\langle#1|}
+\title{Heralded boundary restriction on a thirteen-edge $S_3$ quantum code}
+\author{Ian Xiao\\\small Computational research with Codex and GPT-6.1 Sol}
+\date{4 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We construct a finite microscopic boundary-restriction instrument for
+$G=S_3$ and the nonnormal Young subgroup $H=S_{\{1,2\}}$.
+The input code encodes a six-dimensional group degree of freedom into
+thirteen six-level edge systems; the mixed-boundary output encodes a qubit
+on the same edges. We prove that both codes have quantum distance exactly
+three. A simultaneous layer of two subgroup-membership tests and one
+coset measurement, followed by three parallel single-edge permutations,
+has accepted branches $D_rV_G=V_MK_r/3$, where
+$K_r=\sum_{h\in H}|h\rangle\langle hr|$.
+Its ideal success probability is exactly $1/9$, independently of the
+input and any external reference. We use Xiao's bimodule string-diagram
+language to evaluate each $K_r$ by an eligible dot, induction split and
+trace cap. His ordered-block parabolic theory gives the two Mackey
+sectors; an explicit refinement and frame correction produce the three
+physical coset outcomes. With fifteen trusted terminal local checks and
+reliable classical control, every accepted branch containing one arbitrary
+preverification one-edge fault is a scalar multiple of the intended
+coherent branch. We specify an ideal check-extraction circuit, give an
+undetected common-controller counterexample, and evaluate a supplied
+Fourier-input application. The result is a heralded, distance-three
+prototype; noisy terminal-check protection and deterministic parallel
+recovery remain further problems.
+\end{abstract}
+\section*{AI usage disclaimer}
+All proof ideas are generated with the assistance of Codex and GPT-6.1 Sol, using theories developed in Bimodule String Diagrams and the Generalized Mackey Decomposition~\cite{XiaoMackey}.
+
+\section{Objective and relation to the open problem}
+The practical objective is to transfer coherent quantum information across
+an interface between an Abelian and a non-Abelian group surface code,
+without decoding the retained qubit onto one unprotected physical system.
+Such interfaces are relevant to implementing operations beyond those
+available in a single topological code. General ideal boundary surgery
+and a sequential correction mechanism already exist: Ding, Chen and
+Huang~\cite{smoothHybrid2610}, Appendix E.2.1. Their Appendix E.1.1 gives
+sufficient parallelization conditions using subnormal chains. Section VI
+identifies fault tolerance and resource analysis as further work.
+We do not present that established sequential mechanism as a new open
+problem solution. Instead we build and prove a finite heralded parallel
+component with protected endpoint codes and a specified conditional
+fault certificate.
+
+Here $H=\langle(12)\rangle$ is maximal proper in $S_3$ and not normal,
+so it admits no subnormal chain to $S_3$. This rules out that particular
+sufficient construction, not every parallel protocol. Our fast path
+retains only one of the nine internal sequential records. It reduces
+measurement dependency at the cost of an explicit $1/9$ yield.
+The code geometry, amplitudes, measurements, all acceptance conditions,
+and noise assumptions are specified below. A code-distance statement
+and a circuit fault-tolerance statement are separate obligations.
+
+The string diagrams here are bimodule diagrams with evaluated linear
+maps; they are not drawings of physical data wires. The connection to
+physical operations is established by the exact branch identity on the
+specified lattice, including normalization. The parabolic calculation
+also detects a genuine distinction: two double-coset sectors cannot be
+identified with three coset measurement outcomes.
+
+\input{diagram-maps.tex}
+\input{physical-construction.tex}
+\input{complete-instrument.tex}
+\input{fault-certificate.tex}
+\input{trusted-verifier.tex}
+\input{fourier-application.tex}
+
+\section{Checks, failed routes, and remaining research}
+Two independent exact-integer implementations accompany the paper.
+\path{research/construction/explore_ladder.py} checks the actual
+potential configurations and branch maps.
+\path{research/fault-testing/microscopic_audit.py} independently
+checks all $279936=6^7$ input configurations, the 54 nonzero sequential
+branch columns, all 92 edge supports of size at most two, and 1296
+valid-trit readout-fault cases. For the parallel instrument there are
+31104 accepted input configurations and six nonzero logical branch
+columns, each covering all 5184 configurations of its output orbit.
+The scripts also check all 10368 mixed-code configurations under the
+common-controller counterexample. These finite checks supplement the
+proofs; arbitrary Kraus operators and arbitrary reference systems are
+handled algebraically, rather than by sampling noise channels.
+
+Several tempting simplifications fail. A row-only product-holonomy
+encoding has a weight-one logical translation on its last edge, so it
+cannot replace the protected lattice. Measuring a full group-basis
+prefix can concentrate the unknown state on one unprotected edge. The mixed code's two-edge marginals are not
+all product states, as the explicit example following the distance
+theorem shows. Finally, a shared command fault can implement a weight-three
+logical operation despite valid endpoint code checks. These are
+counterexamples to candidate arguments in this project, not errors
+attributed to the cited literature.
+
+For known, repeatably preparable inputs the mean nine attempts and the
+Fourier example's mean $54/5$ preparations are honest heralded costs.
+An aborted unknown input cannot be replaced by a fresh copy. The
+construction therefore does not solve deterministic parallel recovery
+of an arbitrary unknown state. It also supplies no threshold or
+asymptotic advantage: keeping only identity internal records in a
+width-$w$ analogue gives yield $3^{-(w-1)}$.
+The next substantive objective is a noisy extraction circuit and
+protected classical control whose accepted branch retains the same
+single-fault guarantee. A later scalable family would need a
+nonvanishing useful yield or a proved recovery procedure for aborted
+unknown inputs.
+
+\paragraph{Source status.}
+Our primary-source comparison uses the versions and locations recorded
+in the bibliography and \path{source/status-and-corrections.md}.
+The code conventions are consistent with the potential/gauge description
+of group surface codes in~\cite{groupSurface}.
+Appendix F of~\cite{smoothHybrid2610} distinguishes coset projection
+and right-translation recovery; its comparison with an identity outcome
+has an invariant-input qualification. We do not drop that qualification
+or assume that different coset branches agree on arbitrary inputs.
+No confirmed error in consulted literature was established. Statements
+about the absence of a prior construction are bounded by this source
+review; we make no claim that this finite prototype settles the full
+fault-tolerance problem or has worldwide priority.
+
+\begin{thebibliography}{9}
+\bibitem{XiaoMackey} Ian Xiao,
+\emph{Bimodule String Diagrams and the Generalized Mackey Decomposition},
+paper and Lean companion repository,
+\url{https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean}.
+The compiled supplier snapshot and exact declarations used in this
+project are recorded in the repository's provenance evidence.
+\bibitem{smoothHybrid2610} Ding, Chen and Huang,
+\emph{Hybrid Lattice Surgery between Smooth Boundaries},
+arXiv:2610.27556v1, 20 October 2026,
+Sections II--IV and VI, Appendices C, E.1.1, E.2.1 and F,
+\url{https://arxiv.org/abs/2610.27556v1}.
+\bibitem{groupSurface} Manjunath, Mattei, Tiwari and Ellison,
+\emph{Universal quantum computation with group surface codes},
+arXiv:2603.05502v2, 11 September 2026,
+\url{https://arxiv.org/abs/2603.05502v2}.
+\bibitem{HybridRough} Sheng-Jie Huang, Alison Warman, Sakura Sch\"afer-Nameki,
+and Yanzhu Chen,
+\emph{Hybrid Lattice Surgery: Non-Clifford Gates via Non-Abelian Surface Codes},
+arXiv:2510.20890v3, 16 September 2026,
+Section 6.6.2, equations (6.45)--(6.52),
+\url{https://arxiv.org/abs/2510.20890v3}.
+\end{thebibliography}
+\end{document}

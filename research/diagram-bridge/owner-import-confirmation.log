@@ -1,0 +1,18 @@
+MackeyDiagrams.Dot.evalUp.{u_1, u_2} {U : Type u_1} [Group U] {H G : Subgroup U}
+  {a b : MackeyDiagrams.ConjEmbedding H G} (R : Type u_2) [CommSemiring R] (d : MackeyDiagrams.Dot a b) :
+  MonoidAlgebra R ↥G →ₗ[R] MonoidAlgebra R ↥G
+MackeyDiagrams.Generator.traceBasis.{u, v} {U : Type u} [Group U] {A B : Subgroup U} (R : Type v) [CommSemiring R]
+  (a : MackeyDiagrams.ConjEmbedding A B) (x : ↥B) : ↥A →₀ R
+MackeyDiagrams.Generator.mixedMultiplicationBasis.{u} {U : Type u} [Group U] {H K G L : Subgroup U}
+  (a : MackeyDiagrams.ConjEmbedding K G) (b : MackeyDiagrams.ConjEmbedding H G) (l : MackeyDiagrams.ConjEmbedding L K)
+  (r : MackeyDiagrams.ConjEmbedding L H) (d : MackeyDiagrams.Dot (a.comp l) (b.comp r)) :
+  ((MackeyDiagrams.Biset.induction l).tensor (MackeyDiagrams.Biset.restriction r)).carrier →
+    ((MackeyDiagrams.Biset.restriction a).tensor (MackeyDiagrams.Biset.induction b)).carrier
+MackeyDiagrams.orthogonalDirectSum.{u, v, w} {R : Type v} [CommSemiring R] {J : Type w} {V : Type u} [AddCommMonoid V]
+  [Module R V] {W : J → Type u} [(j : J) → AddCommMonoid (W j)] [(j : J) → Module R (W j)] (inc : (j : J) → W j →ₗ[R] V)
+  (proj : (j : J) → V →ₗ[R] W j) (finite : ∀ (x : V), (Function.support fun j => (inc j) ((proj j) x)).Finite)
+  (sum : ∀ (x : V), x = ∑ j ∈ ⋯.toFinset, (inc j) ((proj j) x))
+  (diagonal : ∀ (j : J) (y : W j), (proj j) ((inc j) y) = y)
+  (offDiagonal : ∀ (i j : J), i ≠ j → ∀ (y : W i), (proj j) ((inc i) y) = 0) : V ≃ₗ[R] Π₀ (j : J), W j
+'MackeyDiagrams.Dot.evalUp_then' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MackeyDiagrams.Biset.Hom.sum_partition_projections' depends on axioms: [propext, Classical.choice, Quot.sound]

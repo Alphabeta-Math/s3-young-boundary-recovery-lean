@@ -1,0 +1,29 @@
+{
+  "recorded_at": "2026-12-03T16:10:11.055400+00:00",
+  "engine_directory": "/home/lazyinspirit/Projects/workflow-engines",
+  "engine_head": "e0b2e567658357b87cb398040fc99274eab493f1",
+  "selected_engine_files": {
+    "tools/lean-workflow/runtime.mts": "97f3cd008df157c08dc9ee44aa4cffd3552da094f35eb3a6dc3fcb6ebd4dd364",
+    "tools/lean-workflow/supervise.mts": "8047f171fe09d55396491398d919cd1998ba271952cce4c7933d424493e9bc37",
+    "tools/lean-workflow/connection-queue.mts": "0502aa19c41086908a4c0fbb88ed4aa9a5ebfee29c2800c686122e4ee4684e07",
+    "tools/lean-workflow/review-queue.mts": "57c4b37659d5c7f26165edea9283bf412cdf6f937d7459a5395d2c7afb8244ef",
+    "tools/lean-workflow/external.mts": "29f6d3448d8dbd00710c35799502101bc5ec1ca57ed051ea71caba45cb476178",
+    "tools/lean-workflow/dependency-overview.mts": "3713ccd7f9a5a4fd430b4f362e519ca53fb6e46238547d0c0dc7a643da6ab962",
+    "tools/lean-workflow/engine.mts": "c353a9e5d169374436792e3b150cd15322df819076696b37fc6e81e58b237961",
+    "tools/lean-workflow/types.mts": "f5c123c8da158f0b24646ac628972e9a5c11443a4688ec593968c5073fbffe76",
+    "tools/lean-workflow/lean-format.mts": "3e23ada61c58e1ca18227150475e7ccd61baf5b57702b12a19e9548205a9e966",
+    "tools/lean-workflow/test.mts": "bb8e3181643eaac8e11da6a8037916d39e37bc2068c99470b483af0c7c7a2f89",
+    "tools/lean-workflow/supervision-progress.mts": "2e57193fa6dc4dd33093533ccac0fd856a8203b3eeecca477a52ce0b670c40d1",
+    "tools/lean-workflow/coordination.mts": "4c34fe41776181beab65da7b935738f0d467c60b02c7230dfb30ba3115b96028",
+    "tools/lean-workflow/cli.mts": "0a285b0026f0d9cebd584c26c119671af1be06a9b01707a977b0d64965f05c39",
+    "tools/lean-workflow/connection.mts": "9a5bd5427f0c28bd0887c919e99d9613064a8f2815e8245d68210759f4c2b8ac",
+    "tools/lean-workflow/workspaces.mts": "68461c80727c41af9e92649087f60d90ee6224cfa3fb12467e2ac047a3417abb",
+    "tools/lean-workflow/smoke.mts": "603228cb7dc601cc4f4d074848cb4c11922c20056e9de09aa5eb323f11f78570",
+    "tools/lean-workflow/supervision-progress.test.mts": "23197433f161d7c101e9c9c71d715d6933c040bbe18b0dfc607487b98f3b9869",
+    "tools/lean-workflow/docs.mts": "4de5f5ca3cb0fbb23d2b9559d386db43ad50e254cd9b0e24675cc3392ebe5faf",
+    "tools/lean-workflow/dependency-repair.mts": "2c656628b1adb153015f69f6ecb18cbd14a694ef2fc1afe1084d1145c4d1b214",
+    "tools/lean-workflow/article-extension.mts": "ca377facf9dc82182b00e7f02288dff5114389343a2d18089b932d64aab1638e",
+    "tools/lean-workflow/article-review.mts": "20ba115e434cf63978e25637acc3e29263720241534490d4b91c52d7c0acb355"
+  },
+  "note": "Preexisting engine working-tree modifications are preserved. Driver owns all transitions and verification. Owner explicitly selects GPT-6.1 Sol/high and at most three concurrent assistant processes; local launcher enforces cap."
+}

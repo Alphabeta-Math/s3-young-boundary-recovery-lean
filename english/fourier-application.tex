@@ -1,0 +1,70 @@
+\section{Worked application to a supplied Fourier input}
+
+\begin{example}[A completely evaluated nonstabilizer output]
+Let $G$ permute the coordinates of the zero-sum plane in $\mathbb R^3$,
+with orthonormal basis
+\[
+ v_1=(2,-1,-1)/\sqrt6,\qquad v_2=(0,1,-1)/\sqrt2.
+\]
+The standard representation's real matrix coefficient
+$f(g)=\langle v_1,gv_1\rangle$ is $1$ when $g$ fixes coordinate $1$,
+and $-1/2$ otherwise. Thus, in our six-element convention,
+\[
+\begin{array}{c|rrrrrr}
+g&e&a&b&ab&ba&c\\\hline
+f(g)&1&-1/2&1&-1/2&-1/2&-1/2
+\end{array}
+\]
+Indeed, a permutation fixing that coordinate leaves $v_1$ fixed; otherwise
+the dot product of two permutations of $(2,-1,-1)$ is $-3$, divided by $6$.
+The vector
+\[
+ |F\rangle=\frac1{\sqrt3}\sum_{g\in G}f(g)|g\rangle
+\]
+has norm one since $\sum_gf(g)^2=2+4/4=3$. The exact branch table is
+\[
+\begin{array}{c|c|c}
+ r&K_r|F\rangle&\|K_r|F\rangle\|^2\\\hline
+ e&( |e\rangle-\tfrac12|a\rangle)/\sqrt3&5/12\\
+ b&( |e\rangle-\tfrac12|a\rangle)/\sqrt3&5/12\\
+ c&-(|e\rangle+|a\rangle)/(2\sqrt3)&1/6
+\end{array}
+\]
+The amplitudes sum in squared norm to one, with the $c$ branch also equal
+to $-|+\rangle/\sqrt6$. On records $e$ and $b$, the normalized retained
+state is
+\[
+ |M\rangle=(2|0\rangle-|1\rangle)/\sqrt5,
+ \qquad (\langle X\rangle,\langle Y\rangle,\langle Z\rangle)
+          =(-4/5,0,3/5),
+\]
+where $|0\rangle=|e\rangle$, $|1\rangle=|a\rangle$.
+For a pure one-qubit stabilizer state the Bloch vector lies on a coordinate
+axis. This vector does not; more strongly its absolute-coordinate sum
+is $7/5>1$, outside the convex stabilizer octahedron.
+
+In the parallel thirteen-edge prototype, accepting the herald and retaining
+only $r=e,b$ has total probability
+\[
+ \frac19\left(\frac5{12}+\frac5{12}\right)=\frac5{54}.
+\]
+Independent preparations of the \emph{known} encoded input $V_G|F\rangle$
+therefore require a mean $54/5$ preparations per such output. The remaining
+probability is not free: it includes abort data and accepted $c$ outputs
+which this application does not retain.
+
+The encoded Fourier input is a supplied resource. Its preparation cost,
+verification, and noise are not established by this calculation, so this
+example does not create magic from pure Clifford resources for free.
+Prior $S_3$-based magic extraction appears in Huang, Warman,
+Sch\"afer-Nameki and Chen~\cite{HybridRough}, arXiv:2510.20890v3,
+\S6.6.2, equations (6.45)--(6.52). That construction starts from a
+$\mathbb Z_3$ Fourier stabilizer, transfers to an $S_3$ input by a rough
+interface, then uses diagonal-$\mathbb Z_2$ gauging, another boundary
+gauging and postselection. Its displayed final state is
+$(|0\rangle+e^{2\pi i/3}|1\rangle)/\sqrt2$, a different state from $|M\rangle$.
+The present calculation is an application of the explicitly evaluated
+boundary-restriction instrument to a specified input; no new magic-state
+or protocol-priority claim is made.
+\end{example}
+

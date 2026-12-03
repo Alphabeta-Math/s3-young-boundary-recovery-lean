@@ -1,0 +1,715 @@
+% Includable section. Requires amsmath, amssymb, amsthm, tikz.
+% Bibliography key: XiaoMackey. No additional TikZ libraries required.
+\newtheorem{dbdefinition}{Definition}[section]
+\newtheorem{dbtheorem}[dbdefinition]{Theorem}
+\newtheorem{dbproposition}[dbdefinition]{Proposition}
+\newtheorem{dbexample}[dbdefinition]{Example}
+
+\section{Evaluated bimodule diagrams and microscopic Kraus operators}
+\label{sec:diagram-bridge}
+
+We use Xiao's \emph{Bimodule String Diagrams and the Generalized Mackey
+Decomposition}~\cite{XiaoMackey}, specifically its source-centralizer
+strand labels, trace caps, induction splits, explicit Mackey maps, and
+ordered-block description of finite parabolic subgroups.
+An equality of evaluated diagrams is an equality of linear maps with
+specified bimodule boundaries. To connect such an equality to a quantum
+instrument, we give the Hilbert metrics, Kraus operators, complete measurement
+records, and the microscopic code isometries. None of these identifications
+follows from a resemblance between drawings.
+
+\subsection{The Young subgroup and the two Mackey sectors}
+
+\begin{dbdefinition}[Conventions and coset branches]
+Compose permutations right to left and set
+\[
+ G=S_3,\qquad a=(12),\quad b=(23),\quad c=(13),\qquad
+ H=\{e,a\},\quad T=\{e,c,b\}.
+\]
+The group $H$ is the Young subgroup for the ordered blocks
+$A_1=\{1,2\}$, $A_2=\{3\}$, of shape $(2,1)$.
+All group-basis vectors are orthonormal. For $r\in T$ define
+\[
+ J_r:\mathbb C[H]\longrightarrow\mathbb C[G],\quad
+ J_r|h\rangle=|hr\rangle,\qquad
+ K_r=J_r^\dagger=\sum_{h\in H}|h\rangle\langle hr|.
+\]
+The outcome is the right coset $Hr$.
+\end{dbdefinition}
+\begin{dbexample}
+The cosets are $H=\{e,a\}$, $Hb=\{b,ab\}$ and
+$Hc=\{c,ac\}$, where $ab=(123)$, $ba=(132)$ and $ba=ac$.
+Thus $K_b(\alpha|b\rangle+\beta|ab\rangle)
+=\alpha|e\rangle+\beta|a\rangle$. In particular its relative phase is retained.
+\end{dbexample}
+
+\begin{dbproposition}[Actual parabolic specialization]
+The ordered-block intersection matrix
+$\bigl(|A_i\cap\sigma A_j|\bigr)_{ij}$ takes exactly the two values
+\[
+ \sigma=e:\begin{pmatrix}2&0\\0&1\end{pmatrix},\qquad
+ \sigma=b:\begin{pmatrix}1&1\\1&0\end{pmatrix}.
+\]
+They classify $H\backslash G/H$ and have intersections
+$L_0=H\cap eHe^{-1}=H$ and $L_1=H\cap bHb^{-1}=\{e\}$.
+The two double cosets have sizes $2$ and $4$.
+\end{dbproposition}
+\begin{dbexample}
+For $\sigma=b$, the four cells are respectively
+$\{1\},\{2\},\{3\},\varnothing$. Their symmetric groups are trivial,
+so the common block stabilizer is trivial. For $\sigma=e$, the cell
+$\{1,2\}$ contributes exactly $\langle(12)\rangle$.
+\end{dbexample}
+\begin{proof}
+A nonnegative $2\times2$ matrix with both margins $(2,1)$ has
+lower right entry either $0$ or $1$; the other entries are then forced as
+displayed. Xiao's ordered block matching sends the first block elements
+in order to the corresponding row slots, yielding representatives $b$ and
+$e$, respectively. Directly, $bHb^{-1}=\{e,c\}$, so its intersection
+with $H$ is trivial. The four elements $kbh$, $k,h\in H$, are distinct:
+an equality $kbh=k'bh'$ implies
+$k'^{-1}k\in H\cap bHb^{-1}=1$. They are precisely the complement of $H$.
+This also verifies the classification without relying on a dimension count.
+\end{proof}
+
+\begin{dbtheorem}[Evaluated Mackey inclusion and projection maps]
+As an $(H,H)$-bimodule, $M=\mathbb C[G]$ has the decomposition
+\[
+ M_0=\mathbb C[H]\otimes_{\mathbb C[H]}\mathbb C[H]
+       \simeq\mathbb C[H],\qquad
+ M_1=\mathbb C[H]\otimes_{\mathbb C}\mathbb C[H],\qquad
+ M\simeq M_0\oplus M_1.
+\]
+Xiao's inclusion and projection diagrams evaluate to
+\begin{align*}
+ \iota_0([k\otimes h])&=kh,&
+ p_0(g)&=\begin{cases}[g\otimes e],&g\in H,\\0,&g\notin H,\end{cases}\\
+ \iota_1(k\otimes h)&=kbh,&
+ p_1(g)&=\sum_{\substack{u\in H\\gu^{-1}b^{-1}\in H}}
+                 (gu^{-1}b^{-1})\otimes u.
+\end{align*}
+They satisfy $p_i\iota_j=\delta_{ij}$ and
+$\iota_0p_0+\iota_1p_1=\mathrm{id}_M$.
+\end{dbtheorem}
+\begin{dbexample}[The full six-vector evaluation]
+Identifying $M_0$ with $\mathbb C[H]$, the complete table is
+\[
+\begin{array}{c|c|c|c}
+ g&p_0(g)&p_1(g)&(r,K_r|g\rangle)\\\hline
+ e&e&0&(e,|e\rangle)\\
+ a&a&0&(e,|a\rangle)\\
+ b&0&e\otimes e&(b,|e\rangle)\\
+ ab&0&a\otimes e&(b,|a\rangle)\\
+ ba&0&e\otimes a&(c,|a\rangle)\\
+ c=aba&0&a\otimes a&(c,|e\rangle)
+\end{array}
+\]
+The four-dimensional Mackey sector therefore contains two distinct
+two-dimensional logical coset outcomes.
+\end{dbexample}
+\begin{proof}
+These are Xiao's explicit maps with ordinary embeddings, representatives
+$e,b$ and intersections $H,1$. For $g\in HbH$, uniqueness of $g=kbu$
+shows that the displayed sum has exactly one term $k\otimes u$; for
+$g\in H$ it has none. This proves the table and all composite identities
+on the six basis vectors. The inclusion is balanced because
+$\ell\sigma=\sigma(\sigma^{-1}\ell\sigma)$ for $\ell\in L_i$.
+The formulas commute with both exterior $H$ actions, hence are bimodule maps.
+\end{proof}
+
+\begin{dbdefinition}[Hilbert metric on a balanced summand]
+Give the balanced quotient classes $[k,h]$ their orthonormal basis metric.
+Alternatively, realize such a class inside the ordinary tensor Hilbert space
+by the normalized orbit vector
+\[
+ |[k,h]\rangle=\frac1{\sqrt{|L|}}\sum_{\ell\in L}
+ |k\lambda(\ell)^{-1}\rangle\otimes|\mu(\ell)h\rangle.
+\]
+For the latter realization, physical inclusion into $\mathbb C[G]$ is
+$m_\sigma/\sqrt{|L|}$, where
+$m_\sigma(|k\rangle\otimes|h\rangle)=|k\sigma h\rangle$.
+\end{dbdefinition}
+\begin{dbexample}
+For the identity sector,
+$|[e,e]\rangle=(|e,e\rangle+|a,a\rangle)/\sqrt2$ and
+$m_e|[e,e]\rangle=\sqrt2|e\rangle$. Its physical inclusion has factor
+$1/\sqrt2$. The nonidentity sector has $L=1$ and no such factor.
+\end{dbexample}
+The normalization follows because all $|L|$ summands have the same
+multiplication image. With the quotient-basis metric, $\iota_i$ is already
+an isometry, $p_i=\iota_i^\dagger$, and $(p_0,p_1)$ is unitary.
+
+\subsection{Three logical coset outcomes and legal dots}
+
+\begin{dbtheorem}[Refinement to the desired instrument]
+Let $R_a|h\rangle=|ha\rangle$. Under the preceding identifications,
+\[
+ K_e=p_0,\qquad K_b=(\mathrm{id}\otimes\langle e|)p_1,\qquad
+ K_c=R_a(\mathrm{id}\otimes\langle a|)p_1.
+\]
+Moreover $K_r^\dagger K_r=P_{Hr}$,
+$\sum_rK_r^\dagger K_r=\mathrm{id}$ and
+\[
+ W=\sum_{r\in T}|r\rangle\otimes K_r:
+ \mathbb C[G]\longrightarrow\mathbb C[T]\otimes\mathbb C[H]
+\]
+is unitary. Measuring its first output is the coset instrument.
+\end{dbtheorem}
+\begin{dbexample}
+$p_1(c)=|a\rangle|a\rangle$; the refinement first selects the second
+$|a\rangle$ and then uses $R_a$, giving $K_c|c\rangle=|e\rangle$.
+Omitting $R_a$ would give the wrong retained qubit frame.
+\end{dbexample}
+\begin{proof}
+The table proves the refinements, using $ba=ac$. The cosets partition $G$,
+so $P_{Hr}$ are orthogonal projectors summing to the identity. The map
+$(r,h)\mapsto hr$ is a bijection, and $W|hr\rangle=|r\rangle|h\rangle$.
+This proves unitarity and the Kraus identities.
+\end{proof}
+
+Xiao's finite sums of diagrams and actual direct sums are distinct.
+For example,
+\[
+ (\textstyle\sum_rK_r)(\textstyle\sum_rK_r)^\dagger=3\mathrm{id}.
+\]
+Replacing
+the coherent register $|r\rangle$ by an undecorated sum is not this unitary.
+The two Mackey sectors must likewise not be mislabeled as three coset outcomes.
+
+\begin{dbdefinition}[Eligible dots and the trace composite]
+For source embeddings $\alpha,\beta:H\to G$, a group dot $d$ is eligible
+when $\alpha(h)d=d\beta(h)$ for every $h\in H$. For unchanged ordinary
+labels this means $d\in C_G(H)=H$. A linear dot requires every supported
+group element to be individually eligible.
+
+To represent $K_r$, instead use the exterior boundary $(H,1)$ and
+\[
+ X=\mathsf D_1^{H,G}\otimes_{\mathbb C[G]}\mathsf I_1^{G,1}
+       \simeq {}_H\mathbb C[G]_1.
+\]
+Let $\mathsf D_r:X\to\mathsf I_1^{H,1}$ be the composite: an up-dot
+$r^{-1}$ on $\mathsf I_1^{G,1}$, the induction split through $H$, the
+trace cap $E_H$ on $\mathsf D_1^{H,G}\otimes\mathsf I_1^{G,H}$, and
+the unit identification on $\mathsf I_1^{H,1}$.
+\end{dbdefinition}
+\begin{dbexample}
+The dot $b$ is not eligible on unchanged $H\to G$ labels, since
+$ab\ne ba$. It is eligible on $1\to G$, since $C_G(1)=G$.
+For the Mackey nonidentity crossing its source is also $L_1=1$, so the
+dot inserting $b$ there is legal.
+\end{dbexample}
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[scale=1.0,>=stealth]
+ % All pictures are read bottom to top; arrows specify strand types.
+ \draw[->,thick] (0,1.9)--(0,0);
+ \draw[->,thick] (2,0)--(2,.82);
+ \fill (2,.48) circle (.055);
+ \node[right] at (2.05,.48) {$r^{-1}$};
+ \draw[thick] (2,.82) .. controls (2,1.02) and (1.2,1.08) .. (1.2,1.36);
+ \draw[->,thick] (1.2,1.36)--(1.2,1.9);
+ \draw[thick] (2,.82) .. controls (2,1.02) and (3,1.08) .. (3,1.36);
+ \draw[->,thick] (3,1.36)--(3,2.8);
+ \draw[thick] (0,1.9) .. controls (0,2.35) and (1.2,2.35) .. (1.2,1.9);
+ \node at (.6,2.55) {$E_H$};
+ \node at (-.45,1.2) {$H$};
+ \node at (.57,1.3) {$G$};
+ \node at (2.14,1.8) {$H$};
+ \node at (3.45,1.25) {$1$};
+ \node at (1,-.3) {$\mathsf D_1^{H,G}\otimes_G\mathsf I_1^{G,1}$};
+ \node[right] at (3.15,2.75) {$\mathsf I_1^{H,1}$};
+ \node at (2,-.8) {$g\longmapsto gr^{-1}\longmapsto
+                         gr^{-1}\otimes1\longmapsto E_H(gr^{-1})$};
+\end{tikzpicture}
+\caption{The legal composite $\mathsf D_r$, read bottom to top.
+The marked node is on the strand induced from the trivial source.
+The two upper induction strands are the inverse-merge split; the left
+induction strand contracts with the restriction strand at the trace cap.
+Region labels and the retained exterior boundary are shown explicitly.}
+\label{fig:eligible-trace-diagram}
+\end{figure}
+
+\begin{dbtheorem}[Exact evaluated diagram]
+The diagram in Figure~\ref{fig:eligible-trace-diagram} is admissible and
+\[
+ \operatorname{ev}(\mathsf D_r)(g)=E_H(gr^{-1})=K_r|g\rangle.
+\]
+This is an equality of $(H,1)$-bimodule maps.
+\end{dbtheorem}
+\begin{dbexample}
+For $r=c$, $\operatorname{ev}(\mathsf D_c)(c)=e$ and
+$\operatorname{ev}(\mathsf D_c)(ba)=a$, since $ba=ac$;
+$\operatorname{ev}(\mathsf D_c)(b)=0$ since $bc\notin H$.
+\end{dbexample}
+\begin{proof}
+The dot is eligible because its source group is trivial. The split is the
+inverse of the induction merge and maps $z$ to $z\otimes1$. Xiao's trace
+cap is $E_H(xy)$, where $E_H(g)=g$ for $g\in H$ and zero otherwise.
+Thus the composite sends $g$ to $E_H(gr^{-1})$. This equals $h$ precisely
+when $g=hr$. Each step has matching indicated boundaries. Left multiplication
+by $H$ commutes with the composite, and the right boundary is trivial.
+It is not an equality retaining the old right $H$ action on $M$.
+\end{proof}
+
+For complex linear dots, Xiao's downward dual replaces $d$ by $d^{-1}$
+\emph{without} conjugating coefficients. A Hilbert adjoint also conjugates
+coefficients. The group-element dots here have real coefficient one, so
+inverse translation is their adjoint; the two notions must not be conflated
+for a general linear combination.
+
+\subsection{The full thirteen-edge gauge-variable construction}
+
+\begin{dbdefinition}[Oriented graph and normalized code isometries]
+Take vertices $(x,y)$ for $0\le x\le3$, $0\le y\le2$, identifying the
+three $x=0$ vertices as a rough boundary $L$ and the three $x=3$ vertices
+as a rough boundary $R$. Include the nine horizontal edges
+$(x,y)\to(x+1,y)$ and the four vertical edges
+$(x,y)\to(x,y+1)$ for $x=1,2$ and $y=0,1$.
+Let $p=(1,2)$ and $t=(2,2)$ be the top free vertices.
+For the six free potentials $q_v\in G$, set $u_L=g$, $u_R=e$,
+$u_v=q_v$, and let the edge configuration be
+\[
+ F(g,q)_{v\to w}=u_vu_w^{-1}.
+\]
+In the physical Hilbert space $\bigotimes_{13}\mathbb C[G]$ define
+\begin{align*}
+ V_G|g\rangle&=6^{-3}\sum_{q\in G^6}|F(g,q)\rangle,\\
+ V_{\rm mix}|h\rangle&=(2^2 6^4)^{-1/2}
+       \sum_{\substack{q_p,q_t\in H\\q_v\in G\ (v\ne p,t)}}
+                           |F(h,q)\rangle,\qquad h\in H.
+\end{align*}
+\end{dbdefinition}
+\begin{dbexample}
+If $g=a$ and all free potentials equal $e$, each leftmost horizontal edge
+has label $a$ and every other edge has label $e$.
+This configuration appears in both relevant input and mixed-domain orbit
+definitions, with amplitudes $1/216$ and $1/72$, respectively.
+\end{dbexample}
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[scale=1.1,>=stealth]
+ \foreach \y in {0,1,2}{
+   \foreach \x in {0,1,2}{\draw[->] (\x*1.6,\y*1.1)--(\x*1.6+1.6,\y*1.1);}
+   \node[left] at (0,\y*1.1) {$L$};
+   \node[right] at (4.8,\y*1.1) {$R$};
+ }
+ \foreach \x in {1,2}{
+   \foreach \y in {0,1}{\draw[->] (\x*1.6,\y*1.1)--(\x*1.6,\y*1.1+1.1);}
+   \foreach \y in {0,1,2}{\fill (\x*1.6,\y*1.1) circle (.04);}
+ }
+ \node[below left] at (1.6,2.2) {$p$};\node[below left] at (3.2,2.2) {$t$};
+ \node[above] at (.8,2.35) {$Q_1(s_1)$};
+ \node[above] at (2.4,2.35) {$Q_2(s_2)$};
+ \node[above] at (4,2.35) {$Q_3(r)$};
+ \node at (2.4,-.55) {six free potentials; thirteen physical edges};
+\end{tikzpicture}
+\caption{The actual oriented graph. The repeated $L$ and $R$ labels denote
+identified rough-boundary vertices. Full vertex corrections at $p,t$ act
+on the vertical edges as well as the top row.}
+\end{figure}
+
+\begin{dbproposition}[Isometry and no duplicate orbit configurations]
+Both displayed code maps are isometries. The input orbit has $6^6=46656$
+configurations for each $g$, and the mixed orbit has $2^2 6^4=5184$
+configurations for each $h$.
+\end{dbproposition}
+\begin{dbexample}
+In row $y$, the rightmost edge is $q_{(2,y)}$. Multiplying the middle
+edge by it recovers $q_{(1,y)}$, and multiplying the leftmost edge by
+$q_{(1,y)}$ recovers the common boundary label $g$.
+\end{dbexample}
+\begin{proof}
+The recovery just described reconstructs every free potential and the
+logical boundary label from the edge configuration. Consequently each
+parameter tuple gives a distinct orthonormal basis vector and different
+logical labels have disjoint supports. The stated normalization factors
+therefore give unit norm and mutual orthogonality.
+\end{proof}
+
+\begin{dbdefinition}[Complete physical branch]
+Let $Q_j(s)$ project the $j$th top edge onto its right coset $Hs$.
+Let $\mathcal G_v(s)$ be the full vertex permutation: left multiply all
+outgoing edges by $s$ and right multiply all incoming edges by $s^{-1}$.
+Let $U_r$ right multiply the three rightmost horizontal edges by $r^{-1}$.
+For the complete record $(s_1,s_2,r)\in T^3$ set
+\[
+ A_{s_1,s_2,r}=U_r Q_3(r)\mathcal G_t(s_2)Q_2(s_2)
+                                      \mathcal G_p(s_1)Q_1(s_1).
+\]
+Thus $s_1,s_2$ are sequential internal coset records, and $r$ is the final
+logical coset record. All unitaries are permutations of the full microscopic
+group basis, and all coset measurements are complete projective measurements.
+\end{dbdefinition}
+\begin{dbexample}
+The correction $\mathcal G_p(s_1)$ sends $q_p$ to $s_1q_p$ and changes
+every incident edge. Applying it only to the two top horizontal edges would
+not be this operator and would not have the branch identity below.
+\end{dbexample}
+
+\begin{dbtheorem}[Microscopic branch-to-diagram equality]
+For every $(s_1,s_2,r)\in T^3$,
+\begin{equation}
+ A_{s_1,s_2,r}V_G=\frac13V_{\rm mix}K_r
+               =\frac13V_{\rm mix}\operatorname{ev}(\mathsf D_r).
+ \label{eq:db-physical-bridge}
+\end{equation}
+There is no leakage outside the mixed code on these encoded inputs.
+For fixed $r$, each internal pair $(s_1,s_2)$ occurs with conditional
+probability $1/9$, independently of the retained qubit.
+\end{dbtheorem}
+\begin{dbexample}
+For $g=c$ and all $q_v=e$, the record is $(c,c,c)$. The output logical
+label is $e$, the two top potentials are $e$, and the four lower potentials
+are $c$. The nontrivial lower and vertical labels are part of the actual
+microscopic output. Each fixed record has 5184 such surviving orbit vectors;
+their amplitude ratio is $72/216=1/3$.
+\end{dbexample}
+\begin{proof}
+The three successive measured labels are
+\[
+ gq_p^{-1}\in Hs_1,\qquad
+ s_1q_pq_t^{-1}\in Hs_2,\qquad s_2q_t\in Hr.
+\]
+Put $h=gr^{-1}$ and define
+\[
+ q'_v=q_vr^{-1}\quad(v\ne p,t),\qquad
+ q'_p=s_1q_pr^{-1},\qquad q'_t=s_2q_tr^{-1}.
+\]
+Every transformed physical edge is exactly $F(h,q')$: on internal edges
+the common $r^{-1}$ factors cancel, on leftmost edges the new boundary
+potential is $gr^{-1}$, and on rightmost edges the prescribed $U_r$
+provides the right factor $r^{-1}$. This verifies all thirteen edges.
+The third test implies $q'_t\in H$; the second is
+$q'_p(q'_t)^{-1}\in H$, so $q'_p\in H$; the first is
+$h(q'_p)^{-1}\in H$, so $h\in H$.
+
+Conversely, fix arbitrary $h\in H$, arbitrary four lower potentials
+$q'_v\in G$ and arbitrary $q'_p,q'_t\in H$. The unique inverse is
+\[
+ g=hr,\qquad q_v=q'_vr\ (v\ne p,t),\qquad
+ q_p=s_1^{-1}q'_pr,\quad q_t=s_2^{-1}q'_tr.
+\]
+Its tested labels are respectively
+$h(q'_p)^{-1}s_1$, $q'_p(q'_t)^{-1}s_2$, $q'_tr$, which belong to
+$Hs_1,Hs_2,Hr$. Thus for every fixed record and $g\in Hr$ we have a
+bijection onto the entire mixed orbit for $h=gr^{-1}$. When $g\notin Hr$
+there are no survivors. The input coefficient is $1/216$ and the normalized
+mixed coefficient is $1/72$, proving the factor $1/3$ on all basis vectors.
+Linearity proves the operator equality, including absence of leakage.
+The probability claim follows by taking squared norms and summing the nine
+internal pairs for each $r$.
+\end{proof}
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[>=stealth]
+ \node (a) at (0,1.5) {$\mathbb C[G]$};
+ \node (b) at (6,1.5) {$\mathbb C[H]$};
+ \node (c) at (0,0) {$\mathcal H_{13}$};
+ \node (d) at (6,0) {$\mathcal H_{13}$};
+ \draw[->] (a)--node[above] {$\frac13\operatorname{ev}(\mathsf D_r)=\frac13K_r$}(b);
+ \draw[->] (a)--node[left] {$V_G$}(c);
+ \draw[->] (b)--node[right] {$V_{\rm mix}$}(d);
+ \draw[->] (c)--node[below] {$A_{s_1,s_2,r}$}(d);
+\end{tikzpicture}
+\caption{The proved physical evaluation square. Compression equality alone
+would not establish absence of leakage; equation~\eqref{eq:db-physical-bridge}
+establishes both. The top arrow uses a legal diagram with $(H,1)$ boundaries.}
+\end{figure}
+
+\begin{dbproposition}[Coherent record factorization and composition]
+Define $|+_9\rangle=\frac13\sum_{s_1,s_2}|s_1,s_2\rangle$.
+Keeping all records coherently gives
+\[
+ \sum_{s_1,s_2,r}|s_1,s_2,r\rangle A_{s_1,s_2,r}V_G
+ =|+_9\rangle\otimes(\mathrm{id}_T\otimes V_{\rm mix})W.
+\]
+If a subsequent corrected branch obeys
+$B_mV_{\rm mix}=d_mV_{\rm next}L_m$, then
+\[
+ B_mA_{s_1,s_2,r}V_G=(d_m/3)V_{\rm next}L_mK_r.
+\]
+\end{dbproposition}
+\begin{dbexample}
+For input $(|b\rangle+i|ab\rangle)/\sqrt2$, the logical record is $b$,
+the retained state is $(|e\rangle+i|a\rangle)/\sqrt2$, and the internal
+record is the independent vector $|+_9\rangle$. Discarding the internal
+register leaves this retained pure state unchanged.
+\end{dbexample}
+\begin{proof}
+Substitute~\eqref{eq:db-physical-bridge} into each side and distribute the
+finite sums. The composition formula is ordinary linear-map composition;
+the stated scalar factors multiply.
+\end{proof}
+
+\subsection{A parallel heralded branch with an explicit abort instrument}
+
+\begin{dbdefinition}[Parallel prototype and abort completion]
+Measure the three original top-edge cosets simultaneously. For outcomes
+$(u,v,w)\in T^3$ put $P_{u,v,w}=Q_1(u)Q_2(v)Q_3(w)$.
+Accept exactly when $u=v=e$. The accepted corrected branch is
+\[
+ D_r=U_r Q_1(e)Q_2(e)Q_3(r).
+\]
+Keep the record $(\mathrm{accept},r)$ on acceptance; otherwise keep
+$(\mathrm{abort},u,v,w)$ and the postmeasurement lattice state. A complete
+flagged Kraus family consists of
+\[
+ |\mathrm{accept},r\rangle\otimes D_r\quad(r\in T),\qquad
+ |\mathrm{abort},u,v,w\rangle\otimes P_{u,v,w}
+           \quad((u,v)\ne(e,e)).
+\]
+Here the classical flags occupy mutually orthogonal register states.
+\end{dbdefinition}
+\begin{dbexample}
+The outcome $(e,e,c)$ is accepted and corrected by $U_c$.
+The outcome $(b,e,c)$ is flagged abort and retains the uncorrected
+postmeasurement lattice state. It is not silently reclassified as an ideal
+coset branch or removed by renormalizing the overall operation.
+\end{dbexample}
+
+\begin{dbtheorem}[Exact success probability and conditional unknown-qubit action]
+The flagged operation is trace preserving on the full physical Hilbert space.
+On the input code,
+\[
+ D_rV_G=\frac13V_{\rm mix}K_r,\qquad
+ \Pr(\mathrm{accept})=\frac19,
+\]
+for every normalized logical input. Conditioned on acceptance and $r$, its
+retained state is exactly the normalized $K_r$ branch, and
+$\Pr(r\mid\mathrm{accept})=\|K_r\psi\|^2$ for a pure input $\psi$.
+These conclusions also hold for inputs entangled with a reference.
+\end{dbtheorem}
+\begin{dbexample}
+For $(|b\rangle+i|ab\rangle)/\sqrt2$, success has probability $1/9$,
+its logical record is $b$, and the retained qubit is
+$(|e\rangle+i|a\rangle)/\sqrt2$. Abort has probability $8/9$.
+The successful state alone does not describe the full deterministic channel.
+\end{dbexample}
+\begin{proof}
+The $P_{u,v,w}$ are mutually orthogonal projectors summing to the identity,
+because the three coset measurements act on distinct edges. The successful
+unitaries $U_r$ do not change Kraus effects, so the effects of the complete
+flagged family sum to the identity. For internal record $(e,e)$ the two
+vertex corrections in $A_{s_1,s_2,r}$ are identities; its remaining three
+projectors commute. Consequently $D_r=A_{e,e,r}$, and
+equation~\eqref{eq:db-physical-bridge} applies. Summing its squared norm
+over $r$ gives $(1/9)\sum_r\|K_r\psi\|^2=1/9$.
+The operator equality itself proves preservation of the retained amplitudes
+and of correlations with a reference. Dividing by the nonzero branch
+probability gives the stated conditional state and distribution.
+\end{proof}
+
+The abort branches are physical outcomes with postmeasurement data. No
+restoration to $V_G\psi$, and no repeat-until-success operation on a unique
+unknown input, is established here. If the input is reproducibly prepared
+and the protocol sacrifices each aborted encoded block, independent restart
+uses a mean of nine preparations and produces a mean of eight aborted
+blocks. After $N$ independent preparations its failure probability is
+$(8/9)^N$. In such a resource accounting the three coset readouts, full
+encoded input preparations, classical records, accepted transversal
+correction and any subsequent terminal verification must all be counted.
+The prototype supplies a concrete parallel heralded operation; it does not
+establish scalable fault-tolerant parallel recovery.
+
+\subsection{Worked application to a supplied Fourier input}
+
+\begin{dbexample}[A completely evaluated nonstabilizer output]
+Let $G$ permute the coordinates of the zero-sum plane in $\mathbb R^3$,
+with orthonormal basis
+\[
+ v_1=(2,-1,-1)/\sqrt6,\qquad v_2=(0,1,-1)/\sqrt2.
+\]
+The standard representation's real matrix coefficient
+$f(g)=\langle v_1,gv_1\rangle$ is $1$ when $g$ fixes coordinate $1$,
+and $-1/2$ otherwise. Thus, in our six-element convention,
+\[
+\begin{array}{c|rrrrrr}
+g&e&a&b&ab&ba&c\\\hline
+f(g)&1&-1/2&1&-1/2&-1/2&-1/2
+\end{array}
+\]
+Indeed, a permutation fixing that coordinate leaves $v_1$ fixed; otherwise
+the dot product of two permutations of $(2,-1,-1)$ is $-3$, divided by $6$.
+The vector
+\[
+ |F\rangle=\frac1{\sqrt3}\sum_{g\in G}f(g)|g\rangle
+\]
+has norm one since $\sum_gf(g)^2=2+4/4=3$. The exact branch table is
+\[
+\begin{array}{c|c|c}
+ r&K_r|F\rangle&\|K_r|F\rangle\|^2\\\hline
+ e&( |e\rangle-\tfrac12|a\rangle)/\sqrt3&5/12\\
+ b&( |e\rangle-\tfrac12|a\rangle)/\sqrt3&5/12\\
+ c&-(|e\rangle+|a\rangle)/(2\sqrt3)&1/6
+\end{array}
+\]
+The amplitudes sum in squared norm to one, with the $c$ branch also equal
+to $-|+\rangle/\sqrt6$. On records $e$ and $b$, the normalized retained
+state is
+\[
+ |M\rangle=(2|0\rangle-|1\rangle)/\sqrt5,
+ \qquad (\langle X\rangle,\langle Y\rangle,\langle Z\rangle)
+          =(-4/5,0,3/5),
+\]
+where $|0\rangle=|e\rangle$, $|1\rangle=|a\rangle$.
+For a pure one-qubit stabilizer state the Bloch vector lies on a coordinate
+axis. This vector does not; more strongly its absolute-coordinate sum
+is $7/5>1$, outside the convex stabilizer octahedron.
+
+In the parallel thirteen-edge prototype, accepting the herald and retaining
+only $r=e,b$ has total probability
+\[
+ \frac19\left(\frac5{12}+\frac5{12}\right)=\frac5{54}.
+\]
+Independent preparations of the \emph{known} encoded input $V_G|F\rangle$
+therefore require a mean $54/5$ preparations per such output. The remaining
+probability is not free: it includes abort data and accepted $c$ outputs
+which this application does not retain.
+
+The encoded Fourier input is a supplied resource. Its preparation cost,
+verification, and noise are not established by this calculation, so this
+example does not create magic from pure Clifford resources for free.
+Prior $S_3$-based magic extraction appears in Huang, Warman,
+Sch\"afer-Nameki and Chen~\cite{HybridRough}, arXiv:2510.20890v3,
+\S6.6.2, equations (6.45)--(6.52). That construction starts from a
+$\mathbb Z_3$ Fourier stabilizer, transfers to an $S_3$ input by a rough
+interface, then uses diagonal-$\mathbb Z_2$ gauging, another boundary
+gauging and postselection. Its displayed final state is
+$(|0\rangle+e^{2\pi i/3}|1\rangle)/\sqrt2$, a different state from $|M\rangle$.
+The present calculation is an application of the explicitly evaluated
+boundary-restriction instrument to a specified input; no new magic-state
+or protocol-priority claim is made.
+\end{dbexample}
+
+\subsection{An instrument check and the precise remaining protection scope}
+
+\begin{dbproposition}[Rank-one branch criterion]
+Suppose a candidate's complete corrected physical Kraus family
+$A_{r,m}$ obeys
+\[
+ A_{r,m}V_{\rm in}=c_{r,m}V_{\rm out}K_r,
+ \qquad\sum_m|c_{r,m}|^2=1.
+\]
+Then the encoded CP branch is exactly $\rho\mapsto K_r\rho K_r^\dagger$,
+including on inputs entangled with a reference. Conversely, after absence
+of output leakage is proved, equality with this rank-one CP branch forces
+every induced Kraus operator to be proportional to $K_r$.
+\end{dbproposition}
+\begin{dbexample}
+The operators $|e\rangle\langle r|$ and $|a\rangle\langle ar|$
+give the correct coset probabilities on basis vectors, but erase
+$|r\rangle\langle ar|$. Their Choi sum has rank two. They fail the
+criterion even though their probabilities agree with the desired branch.
+\end{dbexample}
+\begin{proof}
+Substitution proves sufficiency, also after tensoring every operator with
+an identity on a reference. For necessity vectorize the induced Kraus maps.
+Their Choi operator is a sum $\sum_m|v_m\rangle\langle v_m|$, equal to
+$|\operatorname{vec}K_r\rangle\langle\operatorname{vec}K_r|$.
+For any vector $w$ perpendicular to $\operatorname{vec}K_r$, the corresponding
+quadratic form is $\sum_m|\langle w,v_m\rangle|^2=0$. Each term is zero,
+so every $v_m$ is in its one-dimensional span. The scalar squared norms
+then sum to one.
+\end{proof}
+
+The thirteen-edge theorem proves a microscopic ideal branch construction
+with a mixed output boundary. It does not assume branch preservation, nor
+does it decode the logical state onto a single physical edge. A positive
+distance or fault result still needs its own proof. In particular, equal
+diagonal two-edge marginals alone do not prove Knill--Laflamme: one must
+also exclude off-diagonal local transitions between distinct orbit vectors
+by proving recovery from the complementary edges. A final ideal code
+projector is not a circuit for extracting its stabilizers with noisy ancillas.
+
+The parallel restriction of Ding--Chen--Huang Appendix E.1.1 requires a
+subnormal chain. Here $H$ is maximal proper of index three and is not normal,
+so no such chain exists. This excludes that supplied procedure, not all
+parallel quantum constructions. Appendix E.2.1 supplies the sequential
+ordered-product mechanism used above. Appendix F's right-translation
+identity is valid without normality, but its identity-output recovery
+condition is restricted to suitable invariant inputs; it is not a theorem
+that arbitrary unknown inputs have identical coset branches.
+
+\subsection{Concrete formalization endpoints and supplier status}
+
+The following numbered endpoints retain the actual graph and operators.
+Each is a statement to prove, not an assumption to discharge by renaming it.
+\begin{enumerate}
+ \item Define $S_3$ as \texttt{Equiv.Perm (Fin 3)}, the explicit Young
+ subgroup, three cosets and two margin matrices. Prove the full membership,
+ intersection and six-vector Mackey table. The installed mathlib supplies
+ \begin{quote}\raggedright\small
+ \texttt{Equiv.swap},\\
+ \texttt{DoubleCoset.mem\_doubleCoset},\\
+ \texttt{DoubleCoset.disjoint\_out}.
+ \end{quote}
+ \item Define the six-by-two inclusion matrices and their adjoints and prove
+ completeness, the $p_1$ refinement, and unitarity of $W$. Use matrix
+ extensionality and \texttt{Matrix.conjTranspose\_mul}; normalization belongs
+ in the statement when using invariant tensors rather than quotient bases.
+ \item Prove the legal diagram connection with the trivial right source,
+ not an ineligible fixed-$H$ dot. Owner candidates are
+ \begin{quote}\raggedright\small
+ \texttt{MackeyDiagrams.Dot.evalUp},\\
+ \texttt{MackeyDiagrams.Generator.traceBasis\_image},\\
+ \texttt{traceBasis\_outside} and \texttt{traceCap}.
+ \end{quote}
+ For Mackey crossings the inspected declarations are
+ \begin{quote}\raggedright\small
+ \texttt{mixedMultiplicationBasis}, \texttt{mixedProjection},\\
+ \texttt{injective\_mixedMultiplicationBasis},\\
+ \texttt{mixedRange\_eq\_doubleCoset}.
+ \end{quote}
+ The parabolic connection is supplied in source by
+ \begin{quote}\raggedright\small
+ \texttt{ParabolicDoubleCosetRepresentatives},\\
+ \texttt{ParabolicMackeyIntersectionBlocks}.
+ \end{quote}
+ \item Define all thirteen oriented edges, six free potentials,
+ $F,V_G,V_{\rm mix},Q_j,\mathcal G_v,U_r$ and $A_{s_1,s_2,r}$ concretely.
+ Prove potential recovery, injectivity and normalization. Do not replace
+ this endpoint by an arbitrary isometry satisfying the desired theorem.
+ \item Prove the explicit forward and inverse branch bijections on these
+ graph definitions, then equation~\eqref{eq:db-physical-bridge}, uniform
+ internal records and coherent composition. An unnormalized finite-sum
+ equality may precede the real square-root normalization lemma.
+ \item Define the simultaneous local-coset instrument and all 24 abort
+ records as well as its three accepted records. Prove the Kraus completeness
+ identity, $D_rV_G=V_{\rm mix}K_r/3$, input-independent acceptance $1/9$,
+ and conditional record probabilities. Do not assume a retry channel on
+ the postmeasurement abort data. A reproducible-input restart resource
+ lemma must explicitly include the sacrificed blocks.
+ \item State code-distance and single-fault endpoints only for an explicit
+ microscopic code, supported operator model, circuit location set, full
+ classical records and specified acceptance/decoder. Prove complementary
+ configuration recovery and all needed marginal identities before asserting
+ local detection. Any ideal-projector certificate must say that its final
+ projector is ideal; a noisy extraction circuit requires a separate proof.
+\end{enumerate}
+
+The installed compiled mathlib is commit
+\texttt{048fffa1dbcd080d3058fab41d8c188168595c22}, Lean
+\texttt{v4.36.0-rc2}, Apache--2.0. A direct import probe succeeded without
+upstream rebuilding; Gram positivity and double-coset disjointness had only
+\texttt{propext}, \texttt{Classical.choice}, \texttt{Quot.sound} as axioms.
+The owner repository is pinned to
+\texttt{e365e037251b6961dd46aad7dd37066d28745dcf}, also rc2 but with a
+different mathlib pin \texttt{65d730f7\ldots}. Its inspected declarations are
+source candidates until their exact compatible compiled closure is checked.
+No general root license was declared in the inspected owner repository.
+
+Physlib's relevant finite-dimensional channel API includes
+\texttt{MatrixMap.of\_kraus}, \texttt{choi\_matrix},
+\texttt{choi\_PSD\_iff\_CP\_map} and
+\texttt{of\_kraus\_isCompletelyPositive}. Its inspected master
+\texttt{1b49d81f\ldots} uses Lean \texttt{v4.36.0} and mathlib
+\texttt{fc4f59e5\ldots}, so it is not presently compatible compiled proof
+evidence for the selected rc2 graph. Physicslib4 now redirects to the
+different Hilbert6 project; the two supplier claims must not be conflated.
+Both current projects declare Apache--2.0. The exact pins, source paths,
+probe output and evidence qualifications are retained in the research
+supplier inventory. No general channel-library rebuild is needed for the
+finite operator equalities above.

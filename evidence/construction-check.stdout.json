@@ -1,0 +1,58 @@
+{
+  "group_order": 6,
+  "edges": 13,
+  "gauge_vertices": 6,
+  "input_orbit_size": 46656,
+  "output_orbit_size": 5184,
+  "graph_supports_verified": 92,
+  "mixed_marginals_verified": 92,
+  "physical_branch_cases_verified": 54,
+  "input_configurations_verified": 279936,
+  "branch_amplitude": "1/3",
+  "parallel_accepted_configurations": 31104,
+  "parallel_success_probability": "1/9",
+  "fixed_two-prefix_solutions": [],
+  "mackey_H_H_dimensions": [
+    2,
+    4
+  ],
+  "transversal_conversion": {
+    "(0, 1, 2)": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        1,
+        2
+      ]
+    ],
+    "(2, 1, 0)": [
+      [
+        1,
+        0,
+        2
+      ],
+      [
+        2,
+        0,
+        1
+      ]
+    ],
+    "(0, 2, 1)": [
+      [
+        1,
+        0,
+        2
+      ],
+      [
+        1,
+        2,
+        0
+      ]
+    ]
+  },
+  "scope": "Exact finite algebra/code calculations; no check-circuit fault-tolerance or Lean certification."
+}

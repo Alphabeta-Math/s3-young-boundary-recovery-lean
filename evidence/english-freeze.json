@@ -1,0 +1,21 @@
+{
+  "time": "2026-12-03T16:13:08.492987+00:00",
+  "pages": 17,
+  "inputs": {
+    "english/complete-instrument.tex": "964eb6967c8ab57a2db2e373e65654f51f19fd43a055a77c2b973953c1e94db1",
+    "english/diagram-maps.tex": "c0549cf225a3e8d86a4178569d4fe324287e805d5ced6c2cce2ed8087950b256",
+    "english/fault-certificate.tex": "403c1fee84243d5ec2c7b51f7e9ba9aed0ceebd516eeb45d153928ac98a53d37",
+    "english/fourier-application.tex": "9ded2074b158b813778cc0467e615b03e440aa9369f79fe75c74cdaa020a3864",
+    "english/physical-construction.tex": "4f8073dfba3f9512165e78ea31a04db1f4204bfa4f0cec31f5bdbf8aefbb9280",
+    "english/s3-young-boundary-recovery.tex": "f65598b3caf8ce18b37dbb9f7d6e656a5c0569f0d93089ef52939a1b5ed30b18",
+    "english/trusted-verifier.tex": "018f0f7e4672867894bdc70143ac81826b80a45c33fa030e3b6a93b302e68679",
+    "english/s3-young-boundary-recovery.pdf": "2425db2fceff2daca7296558ed2f9d5df8b34d62ed924c1d0f0508c6081418d1"
+  },
+  "review_reports": [
+    "research/construction/ENGLISH_REVIEW.md",
+    "research/fault-testing/ENGLISH_REVIEW.md",
+    "research/diagram-bridge/ENGLISH_REVIEW.md"
+  ],
+  "editorial_resolution": "Defined balanced embeddings and coset projectors; named predicate/coset gate primitives; clarified counted all-pass vs abstract PVM completion and fine-record storage; corrected typo and prefix-protection description; placed examples immediately after statements.",
+  "scope": "Complete English proofs; not a claim of completed Lean verification or a fully noisy fault-tolerance theorem."
+}

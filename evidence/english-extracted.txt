@@ -1,0 +1,1065 @@
+Heralded boundary restriction on a thirteen-edge S3 quantum code
+Ian Xiao
+Computational research with Codex and GPT-6.1 Sol
+4 December 2026
+Abstract
+We construct a finite microscopic boundary-restriction instrument for G = S3 and the
+nonnormal Young subgroup H = S{1,2}. The input code encodes a six-dimensional group degree
+of freedom into thirteen six-level edge systems; the mixed-boundary output encodes a qubit on
+the same edges. We prove that both codes have quantum distance exactly three. A simultaneous
+layer of two subgroup-membership tests and one coset measurement, followed by three parallel
+single-edge permutations, has accepted branches DrVG = VMKr/3, where Kr = P
+h∈H |h⟩⟨hr|.
+Its ideal success probability is exactly 1/9, independently of the input and any external reference.
+We use Xiao’s bimodule string-diagram language to evaluate each Kr by an eligible dot, induction
+split and trace cap. His ordered-block parabolic theory gives the two Mackey sectors; an explicit
+refinement and frame correction produce the three physical coset outcomes. With fifteen trusted
+terminal local checks and reliable classical control, every accepted branch containing one arbitrary
+preverification one-edge fault is a scalar multiple of the intended coherent branch. We specify
+an ideal check-extraction circuit, give an undetected common-controller counterexample, and
+evaluate a supplied Fourier-input application. The result is a heralded, distance-three prototype;
+noisy terminal-check protection and deterministic parallel recovery remain further problems.
+AI usage disclaimer
+All proof ideas are generated with the assistance of Codex and GPT-6.1 Sol, using theories developed
+in Bimodule String Diagrams and the Generalized Mackey Decomposition [1].
+1
+Objective and relation to the open problem
+The practical objective is to transfer coherent quantum information across an interface between
+an Abelian and a non-Abelian group surface code, without decoding the retained qubit onto one
+unprotected physical system. Such interfaces are relevant to implementing operations beyond those
+available in a single topological code. General ideal boundary surgery and a sequential correction
+mechanism already exist: Ding, Chen and Huang [2], Appendix E.2.1. Their Appendix E.1.1 gives
+sufficient parallelization conditions using subnormal chains. Section VI identifies fault tolerance and
+resource analysis as further work. We do not present that established sequential mechanism as a
+new open problem solution. Instead we build and prove a finite heralded parallel component with
+protected endpoint codes and a specified conditional fault certificate.
+Here H = ⟨(12)⟩is maximal proper in S3 and not normal, so it admits no subnormal chain to
+S3. This rules out that particular sufficient construction, not every parallel protocol. Our fast path
+retains only one of the nine internal sequential records. It reduces measurement dependency at
+the cost of an explicit 1/9 yield. The code geometry, amplitudes, measurements, all acceptance
+1
+
+
+conditions, and noise assumptions are specified below. A code-distance statement and a circuit
+fault-tolerance statement are separate obligations.
+The string diagrams here are bimodule diagrams with evaluated linear maps; they are not
+drawings of physical data wires.
+The connection to physical operations is established by the
+exact branch identity on the specified lattice, including normalization. The parabolic calculation
+also detects a genuine distinction: two double-coset sectors cannot be identified with three coset
+measurement outcomes.
+2
+Evaluated bimodule diagrams and microscopic Kraus operators
+We use Xiao’s Bimodule String Diagrams and the Generalized Mackey Decomposition [1], specifically
+its source-centralizer strand labels, trace caps, induction splits, explicit Mackey maps, and ordered-
+block description of finite parabolic subgroups. An equality of evaluated diagrams is an equality
+of linear maps with specified bimodule boundaries. To connect such an equality to a quantum
+instrument, we give the Hilbert metrics, Kraus operators, complete measurement records, and the
+microscopic code isometries. None of these identifications follows from a resemblance between
+drawings.
+2.1
+The Young subgroup and the two Mackey sectors
+Definition 2.1 (Conventions and coset branches). Compose permutations right to left and set
+G = S3,
+a = (12),
+b = (23),
+c = (13),
+H = {e, a},
+R = {e, b, c}.
+The group H is the Young subgroup for the ordered blocks A1 = {1, 2}, A2 = {3}, of shape (2, 1).
+All group-basis vectors are orthonormal. For r ∈R define
+Jr : C[H] −→C[G],
+Jr|h⟩= |hr⟩,
+Kr = J†
+r =
+X
+h∈H
+|h⟩⟨hr|.
+The outcome is the right coset Hr.
+Example 2.2. The cosets are H = {e, a}, Hb = {b, ab} and Hc = {c, ac}, where ab = (123),
+ba = (132) and ba = ac. Thus Kb(α|b⟩+ β|ab⟩) = α|e⟩+ β|a⟩. In particular its relative phase is
+retained.
+Proposition 2.3 (Actual parabolic specialization). The ordered-block intersection matrix
+|Ai ∩
+σAj|
+
+ij takes exactly the two values
+σ = e :
+ 
+2
+0
+0
+1
+!
+,
+σ = b :
+ 
+1
+1
+1
+0
+!
+.
+They classify H\G/H and have intersections L0 = H ∩eHe−1 = H and L1 = H ∩bHb−1 = {e}.
+The two double cosets have sizes 2 and 4.
+Example 2.4. For σ = b, the four cells are respectively {1}, {2}, {3}, ∅. Their symmetric groups
+are trivial, so the common block stabilizer is trivial. For σ = e, the cell {1, 2} contributes exactly
+⟨(12)⟩.
+2
+
+
+Proof. A nonnegative 2 × 2 matrix with both margins (2, 1) has lower right entry either 0 or 1;
+the other entries are then forced as displayed. Xiao’s ordered block matching sends the first block
+elements in order to the corresponding row slots, yielding representatives b and e, respectively.
+Directly, bHb−1 = {e, c}, so its intersection with H is trivial. The four elements kbh, k, h ∈H, are
+distinct: an equality kbh = k′bh′ implies k′−1k ∈H ∩bHb−1 = 1. They are precisely the complement
+of H. This also verifies the classification without relying on a dimension count.
+Theorem 2.5 (Evaluated Mackey inclusion and projection maps). As an (H, H)-bimodule, M =
+C[G] has the decomposition
+M0 = C[H] ⊗C[H] C[H] ≃C[H],
+M1 = C[H] ⊗C C[H],
+M ≃M0 ⊕M1.
+Xiao’s inclusion and projection diagrams evaluate to
+ι0([k ⊗h]) = kh,
+p0(g) =
+(
+[g ⊗e],
+g ∈H,
+0,
+g /∈H,
+ι1(k ⊗h) = kbh,
+p1(g) =
+X
+u∈H
+gu−1b−1∈H
+(gu−1b−1) ⊗u.
+They satisfy piιj = δij and ι0p0 + ι1p1 = idM.
+Example 2.6 (The full six-vector evaluation). Identifying M0 with C[H], the complete table is
+g
+p0(g)
+p1(g)
+(r, Kr|g⟩)
+e
+e
+0
+(e, |e⟩)
+a
+a
+0
+(e, |a⟩)
+b
+0
+e ⊗e
+(b, |e⟩)
+ab
+0
+a ⊗e
+(b, |a⟩)
+ba
+0
+e ⊗a
+(c, |a⟩)
+c = aba
+0
+a ⊗a
+(c, |e⟩)
+The four-dimensional Mackey sector therefore contains two distinct two-dimensional logical coset
+outcomes.
+Proof. These are Xiao’s explicit maps with ordinary embeddings, representatives e, b and intersections
+H, 1. For g ∈HbH, uniqueness of g = kbu shows that the displayed sum has exactly one term
+k ⊗u; for g ∈H it has none. This proves the table and all composite identities on the six basis
+vectors. The inclusion is balanced because ℓσ = σ(σ−1ℓσ) for ℓ∈Li. The formulas commute with
+both exterior H actions, hence are bimodule maps.
+Definition 2.7 (Hilbert metric on a balanced summand). For representative σ, put L = H ∩σHσ−1,
+λ(ℓ) = ℓand µ(ℓ) = σ−1ℓσ, so the balanced relation uses these two embeddings into H. Give the
+balanced quotient classes [k, h] their orthonormal basis metric. Alternatively, realize such a class
+inside the ordinary tensor Hilbert space by the normalized orbit vector
+|[k, h]⟩=
+1
+p
+|L|
+X
+ℓ∈L
+|kλ(ℓ)−1⟩⊗|µ(ℓ)h⟩.
+For the latter realization, physical inclusion into C[G] is mσ/
+p
+|L|, where mσ(|k⟩⊗|h⟩) = |kσh⟩.
+Example 2.8. For the identity sector, |[e, e]⟩= (|e, e⟩+ |a, a⟩)/
+√
+2 and me|[e, e]⟩=
+√
+2|e⟩. Its
+physical inclusion has factor 1/
+√
+2. The nonidentity sector has L = 1 and no such factor.
+The normalization follows because all |L| summands have the same multiplication image. With
+the quotient-basis metric, ιi is already an isometry, pi = ι†
+i, and (p0, p1) is unitary.
+3
+
+
+2.2
+Three logical coset outcomes and legal dots
+Theorem 2.9 (Refinement to the desired instrument). Let Ra|h⟩= |ha⟩. Under the preceding
+identifications,
+Ke = p0,
+Kb = (id ⊗⟨e|)p1,
+Kc = Ra(id ⊗⟨a|)p1.
+Writing PHr = P
+g∈Hr |g⟩⟨g|, we have K†
+rKr = PHr, P
+r K†
+rKr = id and
+W =
+X
+r∈R
+|r⟩⊗Kr : C[G] −→C[R] ⊗C[H]
+is unitary. Measuring its first output is the coset instrument.
+Example 2.10. p1(c) = |a⟩|a⟩; the refinement first selects the second |a⟩and then uses Ra, giving
+Kc|c⟩= |e⟩. Omitting Ra would give the wrong retained qubit frame.
+Proof. The table proves the refinements, using ba = ac. The cosets partition G, so PHr are orthogonal
+projectors summing to the identity. The map (r, h) 7→hr is a bijection, and W|hr⟩= |r⟩|h⟩. This
+proves unitarity and the Kraus identities.
+Xiao’s finite sums of diagrams and actual direct sums are distinct. For example,
+(P
+r Kr)(P
+r Kr)† = 3id.
+Replacing the coherent register |r⟩by an undecorated sum is not this unitary. The two Mackey
+sectors must likewise not be mislabeled as three coset outcomes.
+Definition 2.11 (Eligible dots and the trace composite). For source embeddings α, β : H →G, a
+group dot d is eligible when α(h)d = dβ(h) for every h ∈H. For unchanged ordinary labels this
+means d ∈CG(H) = H. A linear dot requires every supported group element to be individually
+eligible.
+To represent Kr, instead use the exterior boundary (H, 1) and
+X = DH,G
+1
+⊗C[G] IG,1
+1
+≃HC[G]1.
+Let Dr : X →IH,1
+1
+be the composite: an up-dot r−1 on IG,1
+1
+, the induction split through H, the trace
+cap EH on DH,G
+1
+⊗IG,H
+1
+, and the unit identification on IH,1
+1
+.
+Example 2.12. The dot b is not eligible on unchanged H →G labels, since ab ̸= ba. It is eligible
+on 1 →G, since CG(1) = G. For the Mackey nonidentity crossing its source is also L1 = 1, so the
+dot inserting b there is legal.
+Theorem 2.13 (Exact evaluated diagram). The diagram in Figure 1 is admissible and
+ev(Dr)(g) = EH(gr−1) = Kr|g⟩.
+This is an equality of (H, 1)-bimodule maps.
+Example 2.14. For r = c, ev(Dc)(c) = e and ev(Dc)(ba) = a, since ba = ac; ev(Dc)(b) = 0 since
+bc /∈H.
+4
+
+
+r−1
+EH
+H
+G
+H
+1
+DH,G
+1
+⊗G IG,1
+1
+IH,1
+1
+g 7−→gr−1 7−→gr−1 ⊗1 7−→EH(gr−1)
+Figure 1: The legal composite Dr, read bottom to top. The marked node is on the strand induced
+from the trivial source. The two upper induction strands are the inverse-merge split; the left
+induction strand contracts with the restriction strand at the trace cap. Region labels and the
+retained exterior boundary are shown explicitly.
+Proof. The dot is eligible because its source group is trivial. The split is the inverse of the induction
+merge and maps z to z ⊗1. Xiao’s trace cap is EH(xy), where EH(g) = g for g ∈H and zero
+otherwise. Thus the composite sends g to EH(gr−1). This equals h precisely when g = hr. Each
+step has matching indicated boundaries. Left multiplication by H commutes with the composite,
+and the right boundary is trivial. It is not an equality retaining the old right H action on M.
+For complex linear dots, Xiao’s downward dual replaces d by d−1 without conjugating coefficients.
+A Hilbert adjoint also conjugates coefficients. The group-element dots here have real coefficient one,
+so inverse translation is their adjoint; the two notions must not be conflated for a general linear
+combination.
+3
+A thirteen-edge Young-boundary restriction gadget
+The sequential correction mechanism in this section specializes Appendix E.2 of [2] to an explicitly
+specified finite patch. Our additional assertions are the exact normalized physical branch identity,
+the distance-three proof for the mixed output code, and the heralded parallel specialization. These
+assertions do not establish fault tolerance of a noisy terminal verifier. In particular, the parallel
+construction succeeds with probability 1/9 and permits abort; it is not a deterministic parallel
+recovery procedure.
+3.1
+Physical lattice and its two endpoint codes
+Definition 3.1 (The oriented thirteen-edge patch). Let G = S3, a = (12), b = (23), c = (13),
+H = {e, a}, and R = {e, b, c}. Permutations multiply by right-to-left composition. The patch has
+horizontal edges
+hx,y : (x, y) −→(x + 1, y),
+0 ≤x ≤2,
+0 ≤y ≤2,
+and vertical edges
+vx,y : (x, y) −→(x, y + 1),
+x ∈{1, 2},
+y ∈{0, 1}.
+Its six gauge vertices are (x, y) with x ∈{1, 2} and y ∈{0, 1, 2}. Its left and right boundaries are
+rough; its top and bottom boundaries are smooth. Every edge has physical Hilbert space C[G] with
+5
+
+
+orthonormal group basis. There are four triangular truncated plaquettes at the rough boundaries
+and two quadrilateral plaquettes in the middle column.
+For g ∈G and six potentials q = (qx,y), assign potentials u0,y = g, u3,y = e, and ux,y = qx,y
+internally, and write z(g, q) for the edge configuration
+zs→t(g, q) = usu−1
+t .
+(1)
+Thus
+h0,y = gq−1
+1,y,
+h1,y = q1,yq−1
+2,y,
+h2,y = q2,y,
+vx,y = qx,yq−1
+x,y+1.
+Example 3.2. If g = b and all six internal potentials are e, each horizontal row is (b, e, e) and every
+vertical edge is e. Every plaquette is flat and every horizontal row has ordered holonomy b. This is
+one basis configuration, not an encoded protected state: an encoded state will uniformly sum its
+permitted gauge orbit.
+For complete specificity, define the plaquette projectors diagonally by the following words, each
+required to equal e:
+h0,yv1,yh−1
+0,y+1 = e,
+y = 0, 1,
+(2)
+h1,yv2,yh−1
+1,y+1v−1
+1,y = e,
+y = 0, 1,
+(3)
+h2,yh−1
+2,y+1v−1
+2,y = e,
+y = 0, 1.
+(4)
+These are oriented products of the actual triangular and quadrilateral plaquettes. Their identity
+conditions are unchanged by a cyclic change of basepoint. For s ∈G, the vertex permutation A(s)
+v
+applies Ls|x⟩= |sx⟩on outgoing edges and Rs|x⟩= |xs−1⟩on incoming edges. For a subgroup
+J ≤G, put
+AJ
+v = |J|−1 X
+s∈J
+A(s)
+v ,
+PH,f =
+X
+h∈H
+|h⟩f⟨h|.
+L
+R
+L
+R
+L
+R
+p
+t
+Q1(s1)
+Q2(s2)
+Q3(r)
+six free potentials; thirteen physical edges
+Figure 2: The actual oriented graph. The repeated L and R labels denote identified rough-boundary
+vertices. Full vertex corrections at p, t act on the vertical edges as well as the top row.
+Definition 3.3 (Input and mixed output encodings). The input encoding and output encoding are
+VG|g⟩=
+1
+216
+X
+q∈G6
+|z(g, q)⟩,
+g ∈G,
+(5)
+VM|h⟩= 1
+72
+X
+q1,2,q2,2∈H
+q1,0,q2,0,q1,1,q2,1∈G
+|z(h, q)⟩,
+h ∈H.
+(6)
+6
+
+
+The input checks are the six flatness projectors and all six AG
+v . The mixed output checks are the
+same six flatness projectors, AH
+(1,2), AH
+(2,2), the other four AG
+v , and PH,h0,2, PH,h1,2, PH,h2,2.
+Example 3.4. The input VG|e⟩has 66 = 46656 distinct basis configurations, each with amplitude
+1/216. The output VM|e⟩has 2264 = 5184 distinct configurations, each with amplitude 1/72. Its
+top three horizontal edges lie in H; its four lower gauge potentials still range over S3. This is a
+planar mixed code carrying one protected qubit, not a homogeneous D(H) patch and not a qubit
+placed on one physical edge.
+Theorem 3.5 (The local checks specify exactly the endpoint codes). The operators in each of the
+two check lists are commuting orthogonal projectors. Their common ranges are respectively im VG
+and im VM. Both encodings are isometries.
+Example 3.6. At the top-left gauge vertex (1, 2) the three physical actions are
+h0,2 7→h0,2s−1,
+h1,2 7→sh1,2,
+v1,1 7→v1,1s−1.
+They are exactly the potential update q1,2 7→sq1,2. For s ∈H this preserves each adjacent top-edge
+membership constraint. This is why the output uses the H average at that vertex, rather than the
+G average.
+Proof. Each subgroup average is an orthogonal projector because the A(s)
+v
+form a unitary represen-
+tation of the subgroup. Distinct vertices commute: on a shared edge one acts by left multiplication
+and the other by right multiplication. Gauge permutations preserve the identity-flux constraints, so
+they commute with the flatness projectors. The membership projectors commute with each other
+and with flatness, all being diagonal. Only top vertices act on the three top horizontal edges; their
+permitted multipliers belong to H and therefore preserve both H and its complement. Thus they
+commute with the membership projectors as well.
+Every configuration in (1) is flat by cancellation in (4). Conversely, in a flat configuration set
+q2,y = h2,y and q1,y = h1,yh2,y. The right triangular relation gives v2,y = q2,yq−1
+2,y+1; the middle
+quadrilateral relation then gives v1,y = q1,yq−1
+1,y+1. Write gy = h0,yq1,y. The left triangular relation
+makes gy = gy+1, so the common value g produces exactly (1). This also proves uniqueness of g, q.
+A vertex permutation replaces qv by sqv and leaves all other potentials and g fixed. For a fixed g,
+the input gauge group G6 therefore acts freely and transitively on its potential tuples. The invariant
+vectors are exactly the uniform sums (5). For the output, the top membership constraints imply
+q2,2 = h2,2 ∈H, q1,2 = h1,2h2,2 ∈H, and g = h0,2h1,2h2,2 ∈H. Conversely these three conditions
+imply all top memberships. For fixed h = g ∈H, the permitted gauge group H2 × G4 acts freely
+and transitively on exactly those tuples, so its invariant vectors are exactly (6). Distinct tuples give
+distinct orthogonal basis configurations, and distinct g have distinct row holonomies. The stated
+normalizations make both encodings isometric and prove the two common-range statements.
+Definition 3.7 (Edge support and code distance). An operator has support in an edge set S if
+it is an arbitrary linear operator on those tensor factors and identity on the other factors. For an
+isometric encoding V , an operator is detectable when V ∗OV is a scalar multiple of identity. The
+quantum distance is the least size of a support of a nondetectable operator. Arbitrary unknown
+one-edge noise means the linear span of all operators supported on any one edge; its correction
+requires the Knill–Laflamme condition for all pairs of such errors.
+Example 3.8. The rank-one edge projector |e⟩⟨e| on a top horizontal edge compresses to I/6 for VG
+and I/2 for VM: every input potential is uniform in G, while the two top output potentials and the
+logical value lie in H, giving a uniform top label in H. Detectability concerns logical independence
+of this probability, rather than equality of these two physical probabilities for different codes.
+7
+
+
+Theorem 3.9 (Both endpoint codes have quantum distance three). For every operator O supported
+on at most two data edges, there are scalars λO, µO such that
+V ∗
+GOVG = λOIC[G],
+V ∗
+MOVM = µOIC[H].
+Consequently each code corrects arbitrary unknown one-edge errors, and each has distance exactly
+three.
+Example 3.10 (A genuine correlation that does not reveal the qubit). Take the two edges h0,1 and
+v1,1. In the output their labels x, y satisfy
+xy = (hq−1
+1,1)(q1,1q−1
+1,2) = hq−1
+1,2 ∈H.
+For either logical value h = e or h = a, each of the twelve pairs (x, y) ∈G2 with xy ∈H occurs
+exactly 432 times in the 5184-term orbit: determine q1,1 = x−1h and q1,2 = y−1q1,1 ∈H, choose
+q2,2 ∈H in two ways, and choose the other three unrestricted G potentials in 63 ways. Thus
+the two-edge marginal is
+1
+12
+P
+xy∈H |x, y⟩⟨x, y|. It is independent of h but is not a product of two
+maximally mixed G edges. A product-marginal argument would be incorrect.
+Proof. Collapse all left rough boundary vertices to L and all right rough vertices to R, retaining
+the six internal vertices and thirteen edges. Let S contain at most two edges. The complement
+of S is connected, as follows. If at most one horizontal edge has been removed from each row,
+every remaining row segment reaches L or R, and an intact row connects L to R. Such an intact
+row exists because there are three rows and at most two removals. If instead two horizontal edges
+were removed from a single row, both other rows and all vertical edges are intact. The intact rows
+connect L and R, and any isolated middle segment of the damaged row joins one of them by a
+vertical edge. This exhausts all cases. Also S contains no L–R path: the shortest such path has
+three edges, whereas |S| ≤2.
+Suppose two potential configurations agree on every edge outside S. For a remaining edge s →t,
+equality usu−1
+t
+= u′
+s(u′
+t)−1 implies (u′
+s)−1us = (u′
+t)−1ut. Complement connectivity makes this right
+multiplier constant over all vertices. At R both potentials are e, so it is identity. All potentials,
+including the logical value, agree. It follows that each reduced density matrix on S is diagonal in
+the edge group basis and that reduced cross-logical matrices are zero.
+It remains to compare the diagonal marginal counts for two logical values h, h′ ∈H. In the
+graph containing only edges S, let C be the connected component of L and put k = h−1h′ ∈H. The
+vertex R does not lie in C. Right-multiply every potential in C by k, leaving the others fixed. Each
+S edge has both endpoints in the same component, so its label is unchanged: (usk)(utk)−1 = usu−1
+t .
+This sends the left boundary potential h to h′. Every internal domain is preserved bijectively, since
+both H and G are closed under right multiplication by k. It is therefore a bijection between tuples
+with a prescribed S-edge label for the two logical values. Their diagonal marginals coincide. For the
+input encoding use any g, g′ ∈G and the same argument with k = g−1g′ ∈G; all input domains are
+G. This proves both operator identities.
+If Fi, Fj are arbitrary one-edge errors, F ∗
+i Fj has support on at most two edges. The identities
+just proved are precisely the Knill–Laflamme conditions for this error family, so arbitrary one-edge
+errors are correctable. To see the distance is at most three, apply the diagonal single-edge sign
+operator Z|x⟩= sgn(x)|x⟩to all three top horizontal edges. Their product acts by sgn(g), since row
+holonomy is g. This is a non-scalar logical operator for either code, of weight three.
+8
+
+
+3.2
+The exact sequential microscopic instrument
+Definition 3.11 (Coarse readout and corrected branches). For s ∈R put Qs = P
+x∈Hs |x⟩⟨x|. A
+native coarse readout can be implemented with a qutrit: choose f : G →Z/3 labeling the three
+right cosets, initialize |0⟩, apply
+Uf|x, z⟩= |x, z + f(x)⟩,
+and measure the qutrit in its computational basis. This formula defines a unitary without treating
+R as a group. Let Wj(s) = A(s)
+(j,2), for j = 1, 2, and put
+T(r) =
+2
+Y
+y=0
+Rr
+h2,y.
+For s1, s2, r ∈R the sequential physical branch is
+Bs1,s2,r = T(r)Qr,h2,2W2(s2)Qs2,h1,2W1(s1)Qs1,h0,2.
+(7)
+The logical Kraus maps Kr are those of Section 2.
+Example 3.12. The coset readout on α|b⟩+ β|ab⟩records only Hb: both terms produce the same
+qutrit state. It preserves their relative phase. A full group-basis readout would record b or ab and
+destroy this coherence. The group has the disjoint right cosets H, Hb, Hc, so P
+r K∗
+r Kr = IG and
+KrK∗
+r = IH.
+Theorem 3.13 (Exact full-lattice branch identity). For every s1, s2, r ∈R,
+Bs1,s2,rVG = 1
+3VMKr.
+(8)
+Thus the two internal coarse records are uniform over nine possibilities and independent of the
+retained qubit. Summing over those records implements exactly the logical instrument ρ 7→KrρK∗
+r ,
+encoded by VM.
+Example 3.14. Start with the microscopic configuration g = b, q = e6. Its top row is (b, e, e). The
+first record s1 = b changes that row to (e, b, e); the second record s2 = b changes it to (e, e, b). The
+last record is r = b, and T(b) makes the top row (e, e, e). Its final logical value is e, its top potentials
+are both e, and the four lower potentials are b. For the encoded unknown state VG(α|b⟩+ β|ab⟩),
+each internal record pair has probability 1/9 and its normalized output is VM(α|e⟩+ β|a⟩).
+Proof. The first two corrected top labels are in H, since their measured current labels lie in Hs1, Hs2
+respectively and are right-multiplied by s−1
+1 , s−1
+2 . Full vertex transformations preserve row holonomy.
+Hence the final top label lies in Hr if and only if g ∈Hr. Before T(r), the two top potentials
+therefore belong to Hg. Directly from (1), applying T(r) changes the potential description to
+g′ = gr−1,
+q′
+v = qvr−1
+for every internal v.
+All internal edge products and the leftmost horizontal products are unchanged, while the three
+rightmost horizontal labels are right-multiplied by r−1, as required. Thus g′ ∈H, both top potentials
+are in H, and all lower potentials are in G.
+For completeness, the tuple correspondence is bijective. Fix h ∈H and any output tuple p in
+H2 × G4, and fix s1, s2, r. Set g = hr, set the original top potentials to
+q1,2 = s−1
+1 p1,2r,
+q2,2 = s−1
+2 p2,2r,
+9
+
+
+and set every lower original potential to qv = pvr. The original first top label is hr(s−1
+1 p1,2r)−1 =
+hp−1
+1,2s1 ∈Hs1. After the first correction the middle top label is p1,2r(s−1
+2 p2,2r)−1 = p1,2p−1
+2,2s2 ∈Hs2.
+After the second it is followed by the last top label p2,2r ∈Hr. The final translation gives exactly
+z(h, p). Inverting the stated potential updates proves uniqueness. Thus, for g ∈Hr, each branch
+takes a uniform input sub-sum of 5184 configurations with amplitude 1/216 onto the entire normalized
+output orbit with amplitude 1/72. The ratio is 1/3. For g /∈Hr it is zero. Linearity proves (8),
+including all relative phases. Taking squared norms and summing the nine internal records proves
+the remaining instrument statements.
+3.3
+A genuinely parallel heralded fast path
+Definition 3.15 (Parallel accept-or-abort instrument). In one simultaneous measurement layer,
+test PH on each of h0,2 and h1,2 and measure the three-valued coarse coset Qr on h2,2. Accept
+only if the first two binary tests have outcome “pass”. For an accepted outcome r, apply the three
+single-edge gates T(r) in parallel. Its accepted physical branch is
+Dr = T(r)Qr,h2,2PH,h1,2PH,h0,2.
+(9)
+All other measurement outcomes mean abort; they do not authorize a retry of an unknown input
+state.
+Example 3.16. For the input VG(α|b⟩+ β|ab⟩) the parallel instrument accepts only with logical
+record r = b. Its accepted unnormalized vector is 1
+3VM(α|e⟩+ β|a⟩), of squared norm 1/9 for a
+normalized input. The basis configuration with g = b, q = e6 has first top label b /∈H and therefore
+lies in an aborted component; the coherent gauge orbit nevertheless has exactly the required 1/9
+accepted component.
+Theorem 3.17 (Parallel protected-endpoint prototype with honest cost). For every r ∈R,
+DrVG = 1
+3VMKr,
+V ∗
+G
+X
+r
+D∗
+rDr
+
+VG = 1
+9IG.
+Hence the heralded success probability is exactly 1/9 for every input density operator, including one
+entangled with a reference. Conditioned on success, its logical instrument is exactly {Kr}r, and its
+output remains encoded in the distance-three mixed code of Theorem 3.9.
+Example 3.18. For the normalized reference-entangled input
+6−1/2 X
+g∈G
+|g⟩RVG|g⟩,
+each accepted r branch is
+1
+3
+√
+6
+X
+h∈H
+|hr⟩RVM|h⟩.
+It has probability 1/27, so the total success is 3/27 = 1/9. The reference retains its entanglement
+with the unknown H qubit; this directly tests coherent transfer rather than merely basis probabilities.
+Proof. The branch s1 = s2 = e in (7) has identity vertex corrections. Its three projections act
+on distinct edges and commute, so it is exactly Dr. The first identity follows from Theorem 3.13.
+Taking adjoints, multiplying and summing gives 1
+9
+P
+r K∗
+r Kr = 1
+9IG. Tensoring that identity with
+a reference identity proves the success statement for entangled inputs. After normalization the
+accepted Kraus maps are VMKr, whose range and distance have already been proved.
+10
+
+
+The parallel layer uses two binary readout ancillas and one qutrit readout ancilla simultaneously,
+with one controlled membership/coset permutation for each data edge.
+It is followed by one
+readout and classical feed-forward stage and one parallel layer of three single-edge corrections. The
+sequential all-record procedure uses three dependent coarse measurement layers, two three-gate
+vertex correction layers and the final three-gate right-boundary layer; it has no ideal abort. Both
+retain thirteen data sextits. These counts exclude the explicitly trusted verifier described next.
+For repeatably preparable known resource inputs, independent repeats of the parallel fast path
+have mean nine attempts. For an unknown input the aborted state need not be recoverable, so
+that expected retry cost is not a valid operational claim. On a width-w analogue, the all-identity
+internal-record fast path has acceptance 3−(w−1); it therefore provides no demonstrated asymptotic
+parallel recovery advantage.
+4
+Completing the physical instrument
+Definition 4.1 (Full records and terminal acceptance). Write B0 = PH, B1 = I −PH, so bit zero
+means pass, and define
+Fi,j,r = Bi,h0,2Bj,h1,2Qr,h2,2,
+i, j ∈{0, 1},
+r ∈R.
+The nine records with (i, j) ̸= (0, 0) are preverification aborts. For the other three records apply T(r),
+then measure all fifteen output checks C1, . . . , C15 from Definition 3.3. For a terminal failure-bit
+record κ ∈{0, 1}15 put
+Πκ =
+15
+Y
+j=1
+C1−κj
+j
+(I −Cj)κj.
+Accept precisely κ = 0, whose projector is P = VMV ∗
+M.
+Example 4.2. The record (1, 0, b) aborts after the first layer and has Kraus operator F1,0,b. The
+record (0, 0, b, 015) accepts with Kraus operator PDb. A binary failure coherently retains both
+nonidentity cosets; measuring them separately and forgetting the result would instead dephase
+between them. Those are different abort instruments.
+Theorem 4.3 (A complete physical quantum instrument). The nine preverification abort operators
+and the operators ΠκDr, for all r, κ, satisfy Kraus completeness on the full thirteen-edge Hilbert
+space. The ideal accepted branches on the input code remain VMKr/3.
+Example 4.4. The formal terminal record tree has 9 + 3 · 215 leaves, some possibly zero. Only
+three leaves are accepted. It is not necessary to assume that arbitrary off-code states lie in any
+endpoint code to make this a trace-preserving physical instrument.
+Proof. The three measured edges are distinct. The two binary PVMs and the three-valued coset
+PVM therefore give P
+i,j,r F ∗
+i,j,rFi,j,r = I. Since the Cj commute, their joint PVM satisfies P
+κ Πκ = I
+and Π2
+κ = Πκ. For each r,
+X
+κ
+(ΠκDr)∗(ΠκDr) = D∗
+rDr = F ∗
+0,0,rF0,0,r,
+using unitarity of T(r). Add the nine abort terms to obtain identity. The branch identity and the
+output common-range theorem give PDrVG = DrVG = VMKr/3.
+11
+
+
+5
+Fault model and conditional certificate
+Definition 5.1 (A single preverification fault). All recorded coset labels are canonical valid
+symbols in R. Classical processing is reliable and applies each recorded symbol consistently to
+the corresponding complete gauge transformation or three-edge right-boundary correction. The
+sequential reference has nine elementary one-edge data gates; the parallel fast path has three. A
+single fault before terminal verification is either:
+1. an arbitrary quantum operation on one data edge at any time, including between the one-edge
+gates comprising a gauge transformation; or
+2. replacement of one coarse-coset measurement by an arbitrary one-edge quantum instrument,
+with any valid recorded symbol in R.
+Each instrument Kraus operator and its inaccessible environment are included. A valid-symbol
+readout substitution is a special case of the second item. The terminal local checks are ideal, and
+P = VMV ∗
+M denotes their all-pass projector. In the counterexample below a = (12) is the nonidentity
+element of H. A shared controller fault affecting several data gates is excluded unless it is precisely
+the consistent valid-symbol substitution just described.
+Example 5.2. A faulty interaction of one data edge with its dedicated measurement ancilla,
+followed by an arbitrary announced valid trit, gives a one-edge instrument and is covered. A
+common controller substituting the noncanonical group element ar for r on all three final correction
+gates is not covered; it produces the undetected logical fault exhibited below.
+Lemma 5.3 (Off-diagonal fault terms are rejected). For a fixed complete classical record, an
+off-diagonal one-edge matrix unit |a⟩⟨b|, a ̸= b, occurring at any permitted fault location has zero
+accepted amplitude after P.
+Example 5.4. Changing one rightmost edge from e to a is not the three-edge logical operation: it
+breaks a neighboring rough-boundary plaquette and is rejected. Changing all three edges coherently
+would require a fault outside this single-edge quantum-fault model.
+Proof. All measurements other than the faulty operator are diagonal in the group basis, and
+every data gate is a one-edge permutation.
+Move the matrix unit to the end through these
+operations. Commuting it through a diagonal projector can modify the diagonal selection factors
+but cannot change its off-diagonal one-edge support. Conjugation by a permutation preserves
+its off-diagonal matrix-unit form. The resulting vector therefore differs on exactly one edge from
+configurations produced by the complete fixed-record permutation layer and diagonal selections.
+Every complete vertex gauge transformation and every complete right-boundary correction preserves
+flatness, whatever valid symbols were recorded.
+Diagonal selections also preserve support on
+flat configurations. Deleting that one edge leaves the collapsed graph connected, so no two flat
+configurations differ on only that edge. Terminal flatness verification annihilates the entire off-
+diagonal contribution. This argument also covers a fault between incomplete parts of a gauge
+transformation: after moving the fault to the end, the remaining full permutation is the complete
+flatness-preserving one for the fixed record.
+Theorem 5.5 (Heralded coherent correctness under one fault). For every permitted single fault,
+fixed complete record (s1, s2, r), and fixed fault/environment Kraus index α, the accepted physical
+branch Ts1,s2,r,α satisfies
+PTs1,s2,r,αVG = λs1,s2,r,αVMKr
+12
+
+
+for a scalar independent of the retained logical qubit. Thus every accepted branch preserves that
+qubit and any reference entanglement. Acceptance may depend on the logical coset r, and may be
+zero; no assertion of guaranteed success under noise is made.
+Example 5.6. If a measurement really projects onto H(13) but announces e, its subsequent
+correction leaves that top edge outside H, so terminal verification rejects. In contrast, a diagonal
+phase fault with the correct record can have nonzero accepted amplitude, but its accepted action on
+the retained qubit is scalar. The rejected part is not assumed to be correctable by the stated gadget.
+Proof. Expand the one-edge faulty Kraus operator in matrix units. The lemma rejects all off-
+diagonal terms. A diagonal term commutes with all later diagonal measurements and remains a
+one-edge diagonal operator D after conjugation through all later permutations.
+For a fault replacing a measurement, the corresponding ideal projector might initially be absent.
+It can be inserted without changing accepted amplitude. Indeed, if the first announced symbol
+is s1, the first top edge is acted on by right multiplication by s−1
+1
+and never touched again. The
+terminal H test on that edge accepts exactly its earlier labels in Hs1. Likewise the second top
+edge’s terminal H test inserts QHs2, and the last top edge’s test after normalization inserts QHr.
+Diagonal faulty terms do not change these labels. All other ideal measurements and feed-forward
+operations are those of the fixed record. A wrong valid readout symbol is therefore either rejected
+or restored to the corresponding ideal branch selection in this argument.
+After inserting the missing projector when necessary and moving the diagonal term to the end,
+the ideal branch identity gives
+PTVG = 1
+3PDVMKr = 1
+3cDVMKr,
+where the final equality is the one-edge instance of the distance theorem. Summing diagonal terms
+gives the stated scalar. The argument applies separately to every Kraus operator and hence to
+arbitrary fault environments. Tensoring every identity with an arbitrary reference identity proves
+the entanglement assertion.
+Theorem 5.7 (Single-fault certificate for the parallel fast path). In the same restricted noise model,
+allow an arbitrary one-edge instrument to replace either binary H test, with an arbitrary reported
+accept/reject bit, or to replace the final coarse-coset measurement, with any valid recorded r ∈R.
+For every accepted reported branch and every fault Kraus index α,
+PT fast
+r,α VG = µr,αVMKr.
+The same conclusion holds for one arbitrary one-edge quantum fault anywhere before terminal
+verification, including during the three separate final correction gates.
+Example 5.8. A failed first membership test could report acceptance without actually projecting.
+If its diagonal component has support outside H, the reliable terminal membership test removes
+that component. If it has an off-diagonal component, terminal flatness removes that component. Its
+remaining accepted component acts as a scalar on the protected retained qubit. This argument
+does not make a faulty terminal membership test reliable; those checks remain assumptions of the
+certificate.
+Proof. For a fixed reported accepted branch, all ideal projections are diagonal, and the complete
+three-edge correction preserves flatness. Thus the off-diagonal rejection lemma applies verbatim,
+also between incomplete parts of the correction. For a diagonal faulty operator replacing an H test,
+the corresponding top edge is not touched by the fast path; its terminal H test therefore inserts the
+13
+
+
+missing PH exactly. For a faulty final coset measurement, the terminal top-right H test after Rr
+inserts QHr. Commute the remaining one-edge diagonal operator to the end, use DrVG = 1
+3VMKr,
+and apply the one-edge scalar-compression identity. This proves the formula for each Kraus index
+and any external reference. A reported reject branch is discarded and makes no correctness claim
+about the remaining input.
+Theorem 5.9 (Shared classical control can invalidate the certificate). If one faulty common
+controller can apply Ra to all three rightmost edges after a valid normalization, that single controller
+fault passes every terminal check and acts as logical |h⟩7→|ha⟩.
+Example 5.10. On the ideal branch r = e, a command a instead of e takes the retained reference
+Bell state to its orthogonal bit-flipped Bell state, with unchanged reported coset and certain terminal
+acceptance. Protecting the output quantum code does not protect an arbitrary controller with
+unbounded data fanout.
+Proof. Right multiplication by a on all three rightmost edges changes the potential description
+to h 7→ha, qv 7→qva. This permutes each allowed output orbit onto the opposite logical orbit.
+Its image remains in the mixed code, so P accepts it with certainty.
+It is non-scalar on the
+retained qubit. Equivalently, replacing canonical r by ar in all normalization gates sends g = hr to
+g(ar)−1 = ha.
+6
+An explicit ideal implementation of the terminal verifier
+Definition 6.1 (Counted native primitives). A six-level group register, a binary flag and a three-
+valued coset register are native systems. One controlled group multiplication between two group
+registers counts as one two-system gate. A reversible controlled binary-predicate write or controlled
+coset-label addition into its smaller ancilla also counts as one two-system gate; these are distinct
+native permutations, not multiplications in S3 on a binary or ternary set. Arbitrary single-register
+basis changes, preparations and readouts are counted separately. This is a finite-group circuit
+budget, rather than a compilation into physical qubit gates. Each check has a dedicated ancilla
+during its extraction. The two H-vertex ancillas use two-dimensional H registers; the other vertex
+and flux ancillas use six-dimensional group registers. All gates and readouts in the terminal verifier
+are trusted here.
+Example 6.2. A triangular flux word xyz−1 can be accumulated into a group ancilla initially e
+using three reversible controlled multiplications. Right multiplication by x, then by y, then by z−1
+yields that word. Accepting the ancilla value e projects onto exactly the flat basis configurations
+without distinguishing their individual labels.
+Proposition 6.3 (Local check extraction and resource count). The joint all-pass operator of the
+fifteen output checks has an exact ideal ancilla implementation using 43 controlled two-system gates,
+fifteen ancilla preparations and fifteen readouts, together with six inverse basis changes before the
+vertex-ancilla readouts. The largest check touches four data edges. The parallel preverification
+part adds three controlled two-system gates, three preparations, three readouts and three single-data
+permutations.
+Example 6.4. At (1, 2) prepare (|e⟩+ |a⟩)/
+√
+2 in its group ancilla, control the three actions on
+h0,2, h1,2, v1,1, and project the ancilla back onto that same uniform vector. Its accepted data operator
+is (I + A(a)
+(1,2))/2 = AH
+(1,2). For a triangle with word a ̸= e, the group-basis flux readout rejects with
+certainty. Thus neither the gauge check nor the flux check is being replaced by a full data-basis
+readout.
+14
+
+
+Proof. For a vertex with subgroup J, prepare |+J⟩= |J|−1/2 P
+s∈J |s⟩. Control each incident
+left/right multiplication from that ancilla, then project the ancilla onto |+J⟩. The accepted Kraus
+operator is |J|−1 P
+s A(s)
+v
+= AJ
+v . An inverse preparation basis change followed by computational
+readout implements this projection. Its other readout results complete the projector measurement: if
+the ancilla is read in any orthonormal basis extending |+J⟩, the rejected Kraus operators annihilate
+the J-invariant data subspace, while the accepted operator is AJ
+v . Thus rejection can be recorded as
+failure, with its actual fine record retained if needed. For a literal two-outcome Lüders PVM of AJ
+v
+on arbitrary off-code inputs, use coherent compute–copy–uncompute as described below; the count
+here concerns the accepted verifier, which is the only terminal branch used by the certificate.
+For each plaquette, accumulate its stated oriented word into a fresh |e⟩ancilla by one controlled
+multiplication per boundary edge and accept only value e. This accepted Kraus operator is exactly
+its flatness projector. For each top membership constraint, compute the binary indicator of G \ H
+reversibly into a zero flag and accept zero, giving PH. Each construction is unitary before its ancilla
+readout. Their all-pass product equals P since the checks commute. Rejected fine records give a
+trace-preserving completion; its aggregate rejected CP map need not be a Lüders projection.
+The internal vertex degrees are four occurrences of three and two of four, giving 20 controlled
+gates. Four triangular and two square plaquettes give another 4·3+2·4 = 20. The three membership
+tests add three, yielding 43. There are six vertex, six flux and three membership ancillas. The fast
+path has two binary indicator controls and one reversible coset-label addition, followed by the three
+specified Rr gates. These give the stated extra counts.
+The six vertex readout alphabets have sizes 2, 2, 6, 6, 6, 6; the six flux readouts each have six
+outcomes, and the three membership readouts are binary. Storing every terminal fine record in
+fixed-width binary form therefore uses 10 · 3 + 5 = 35 classical bits. The fast-path record adds two
+binary bits and one trit, stored in four bits, for 39 bits in total when all records are retained. These
+storage counts do not imply uniform outcome probabilities or protection against classical faults.
+Input encoding preparation is supplied and is not included in the gadget budget.
+For clarity, the joint PVM completion in Section 4 is an abstract physical implementation with
+those projectors. The counted circuit implements precisely its all-pass operator, and a potentially
+different rejected instrument. Either completion has the same accepted branch and the same
+certificate. An exact binary Lüders measurement of a vertex projector can instead be obtained by
+coherently preparing the group ancilla, controlling the gauge action, undoing preparation, copying its
+zero/nonzero indicator to a flag, and uncomputing the entire coherent block before measuring that
+flag. If U is the coherent block, then U∗Panc=0U restricted to an initially zero ancilla is AJ
+v , because
+⟨0|U|0⟩= AJ
+v is itself a projector; the zero block and its orthogonal block have no leakage from that
+initial subspace. This version has extra gates and is not assigned the 43-gate budget. No version
+here establishes robustness to faulty verifier ancillas, faulty readout or correlated common-control
+faults.
+7
+Worked application to a supplied Fourier input
+Example 7.1 (A completely evaluated nonstabilizer output). Let G permute the coordinates of
+the zero-sum plane in R3, with orthonormal basis
+v1 = (2, −1, −1)/
+√
+6,
+v2 = (0, 1, −1)/
+√
+2.
+15
+
+
+The standard representation’s real matrix coefficient f(g) = ⟨v1, gv1⟩is 1 when g fixes coordinate 1,
+and −1/2 otherwise. Thus, in our six-element convention,
+g
+e
+a
+b
+ab
+ba
+c
+f(g)
+1
+−1/2
+1
+−1/2
+−1/2
+−1/2
+Indeed, a permutation fixing that coordinate leaves v1 fixed; otherwise the dot product of two
+permutations of (2, −1, −1) is −3, divided by 6. The vector
+|F⟩=
+1
+√
+3
+X
+g∈G
+f(g)|g⟩
+has norm one since P
+g f(g)2 = 2 + 4/4 = 3. The exact branch table is
+r
+Kr|F⟩
+∥Kr|F⟩∥2
+e
+(|e⟩−1
+2|a⟩)/
+√
+3
+5/12
+b
+(|e⟩−1
+2|a⟩)/
+√
+3
+5/12
+c
+−(|e⟩+ |a⟩)/(2
+√
+3)
+1/6
+The amplitudes sum in squared norm to one, with the c branch also equal to −|+⟩/
+√
+6. On records
+e and b, the normalized retained state is
+|M⟩= (2|0⟩−|1⟩)/
+√
+5,
+(⟨X⟩, ⟨Y ⟩, ⟨Z⟩) = (−4/5, 0, 3/5),
+where |0⟩= |e⟩, |1⟩= |a⟩. For a pure one-qubit stabilizer state the Bloch vector lies on a coordinate
+axis. This vector does not; more strongly its absolute-coordinate sum is 7/5 > 1, outside the convex
+stabilizer octahedron.
+In the parallel thirteen-edge prototype, accepting the herald and retaining only r = e, b has total
+probability
+1
+9
+ 5
+12 + 5
+12
+
+= 5
+54.
+Independent preparations of the known encoded input VG|F⟩therefore require a mean 54/5 prepa-
+rations per such output. The remaining probability is not free: it includes abort data and accepted
+c outputs which this application does not retain.
+The encoded Fourier input is a supplied resource. Its preparation cost, verification, and noise
+are not established by this calculation, so this example does not create magic from pure Clifford
+resources for free. Prior S3-based magic extraction appears in Huang, Warman, Schäfer-Nameki
+and Chen [4], arXiv:2510.20890v3, §6.6.2, equations (6.45)–(6.52). That construction starts from a
+Z3 Fourier stabilizer, transfers to an S3 input by a rough interface, then uses diagonal-Z2 gauging,
+another boundary gauging and postselection. Its displayed final state is (|0⟩+ e2πi/3|1⟩)/
+√
+2, a
+different state from |M⟩. The present calculation is an application of the explicitly evaluated
+boundary-restriction instrument to a specified input; no new magic-state or protocol-priority claim
+is made.
+8
+Checks, failed routes, and remaining research
+Two independent exact-integer implementations accompany the paper. research/construction/
+explore_ladder.py checks the actual potential configurations and branch maps.
+research/
+fault-testing/microscopic_audit.py independently checks all 279936 = 67 input configurations,
+16
+
+
+the 54 nonzero sequential branch columns, all 92 edge supports of size at most two, and 1296 valid-trit
+readout-fault cases. For the parallel instrument there are 31104 accepted input configurations and
+six nonzero logical branch columns, each covering all 5184 configurations of its output orbit. The
+scripts also check all 10368 mixed-code configurations under the common-controller counterexample.
+These finite checks supplement the proofs; arbitrary Kraus operators and arbitrary reference systems
+are handled algebraically, rather than by sampling noise channels.
+Several tempting simplifications fail. A row-only product-holonomy encoding has a weight-one
+logical translation on its last edge, so it cannot replace the protected lattice. Measuring a full
+group-basis prefix can concentrate the unknown state on one unprotected edge. The mixed code’s
+two-edge marginals are not all product states, as the explicit example following the distance theorem
+shows. Finally, a shared command fault can implement a weight-three logical operation despite
+valid endpoint code checks. These are counterexamples to candidate arguments in this project, not
+errors attributed to the cited literature.
+For known, repeatably preparable inputs the mean nine attempts and the Fourier example’s
+mean 54/5 preparations are honest heralded costs. An aborted unknown input cannot be replaced
+by a fresh copy. The construction therefore does not solve deterministic parallel recovery of an
+arbitrary unknown state. It also supplies no threshold or asymptotic advantage: keeping only
+identity internal records in a width-w analogue gives yield 3−(w−1). The next substantive objective
+is a noisy extraction circuit and protected classical control whose accepted branch retains the same
+single-fault guarantee. A later scalable family would need a nonvanishing useful yield or a proved
+recovery procedure for aborted unknown inputs.
+Source status.
+Our primary-source comparison uses the versions and locations recorded in the
+bibliography and source/status-and-corrections.md. The code conventions are consistent with
+the potential/gauge description of group surface codes in [3]. Appendix F of [2] distinguishes
+coset projection and right-translation recovery; its comparison with an identity outcome has an
+invariant-input qualification. We do not drop that qualification or assume that different coset
+branches agree on arbitrary inputs. No confirmed error in consulted literature was established.
+Statements about the absence of a prior construction are bounded by this source review; we make
+no claim that this finite prototype settles the full fault-tolerance problem or has worldwide priority.
+References
+[1] Ian
+Xiao,
+Bimodule
+String
+Diagrams
+and
+the
+Generalized
+Mackey
+Decomposi-
+tion,
+paper
+and
+Lean
+companion
+repository,
+https://github.com/Alphabeta-Math/
+mackey-bimodule-diagrams-lean. The compiled supplier snapshot and exact declarations
+used in this project are recorded in the repository’s provenance evidence.
+[2] Ding, Chen and Huang, Hybrid Lattice Surgery between Smooth Boundaries, arXiv:2610.27556v1,
+20 October 2026, Sections II–IV and VI, Appendices C, E.1.1, E.2.1 and F, https://arxiv.
+org/abs/2610.27556v1.
+[3] Manjunath, Mattei, Tiwari and Ellison, Universal quantum computation with group surface
+codes, arXiv:2603.05502v2, 11 September 2026, https://arxiv.org/abs/2603.05502v2.
+[4] Sheng-Jie Huang, Alison Warman, Sakura Schäfer-Nameki, and Yanzhu Chen, Hybrid Lattice
+Surgery: Non-Clifford Gates via Non-Abelian Surface Codes, arXiv:2510.20890v3, 16 September
+2026, Section 6.6.2, equations (6.45)–(6.52), https://arxiv.org/abs/2510.20890v3.
+17

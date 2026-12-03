@@ -9,5 +9,6 @@
   "visibility": "public",
   "lean": "leanprover/lean4:v4.36.0-rc2",
   "mathlib": "048fffa1dbcd080d3058fab41d8c188168595c22",
-  "deferCloseout": true
+  "deferCloseout": true,
+  "existing": true
 }

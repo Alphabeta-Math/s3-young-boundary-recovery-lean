@@ -1,0 +1,832 @@
+{
+  "archive_sha256": "40dc959de490588ea682e51a07417687369e85c857aaeb19483aed138df13f7c",
+  "origin_repository": "https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean",
+  "origin_revision": "80fb1c49de5f4b758a01ebb2adb0f638b4cfe81f",
+  "owner_repository": "https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean",
+  "owner_revision": "e365e037251b6961dd46aad7dd37066d28745dcf",
+  "lean": "leanprover/lean4:v4.36.0-rc2",
+  "mathlib": "048fffa1dbcd080d3058fab41d8c188168595c22",
+  "files": [
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/AlgebraDot.ilean",
+      "sha256": "1cecff2b3e9507621aa05779c8e887f42469c4ad630ffcd05aa76b2ab7a8e831",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/AlgebraDot.olean",
+      "sha256": "ab446ef288f4358501af71eca0fa2b34345f17ab7bf4bb2b17163780eff32cf5",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/AlgebraDot.trace",
+      "sha256": "37603a4d2df41657d4689466e3dca508b4b10c421a22a259657ccba27132102c",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/Associator.ilean",
+      "sha256": "eb65ddfe4b40a0ae4eaf48f91e37354df202be1f5ef8a04084eaaa6387a4bdb3",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/Associator.olean",
+      "sha256": "7e314fbd5655a9e8f6e52faa9d46b08657cb93e8e98c113c0edf7b332c9d1871",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/Associator.trace",
+      "sha256": "e675cb1556aa7c558652c8910fc26aa7f3f8c4c109737b03a5c90aa6070034c9",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/BentVertices.ilean",
+      "sha256": "bc9a1b06e3d717bbf219aeecc34d13a7722e4f05a4de501b9b760fe100cd33c9",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/BentVertices.olean",
+      "sha256": "e9f13b7843e548c0191392087509ae153c55535a609fd02cf5438f0e3a9f3116",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/BentVertices.trace",
+      "sha256": "370bf7ec0aed6b7a46faf8cc1e15cd8255040adeeae322c7de7238ef32425c16",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/Biset.ilean",
+      "sha256": "987c2d303df26f7970b33c10d19b8ab6445aec4c15bd84f20d6612a993281c94",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/Biset.olean",
+      "sha256": "45ee76650b1e75c93a164ac12a915eb602dffbd775df2ce7f201c4e51f800069",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/Biset.trace",
+      "sha256": "b006fac2670cc5fdfcd65e1db248bf0f2597ef4d56053befcd331cfe70bfe5ac",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/Boundary.ilean",
+      "sha256": "d034dc86849726ae69b44707ebc52a49144564e0cb1df004c6441caf2b44b47c",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/Boundary.olean",
+      "sha256": "3eba9f816adad5e0e3765ac8af88574e6f57b499393ff6c9824704eb8aabdda9",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/Boundary.trace",
+      "sha256": "03e9315afbf104aec2240e9debfc2b0beab3df383c5385f94ba7954957088086",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/BoundaryEvaluation.ilean",
+      "sha256": "d2f1c99d5f6933a6b18f9885ac58af60f7e33094ba28d07345eea3c59b5589b8",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/BoundaryEvaluation.olean",
+      "sha256": "2b32feec77bdf3bbba456d5d272c66a7147c1e0934bc438813cab49340b35a71",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/BoundaryEvaluation.trace",
+      "sha256": "5196f8c171f46c07a741dfcba0321d6fe3c3282a6e1e69febdf8f3ac926ed42b",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/Diagram.ilean",
+      "sha256": "7e752fcf49aedfe87891ea768ee1f8a369601308c0aa8bc7f2c3b1c65948be03",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/Diagram.olean",
+      "sha256": "15e600dd30d3bc6bf07f4e378c2cd71e0004593de4568fcf7c9bb4680ed6d3ad",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/Diagram.trace",
+      "sha256": "919d70c22b25695520aeaa872dec1015e0220b99d9adda479c58d456bc66fb51",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/Dot.ilean",
+      "sha256": "c4e0218b984095b7f93f5036a64cc60864c55e74606cf7ac047f296482c3ac82",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/Dot.olean",
+      "sha256": "df4a83ec6e05270b2004f60a1a9734d0dbfdead89a1fe0952fb5d2a6400e3201",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/Dot.trace",
+      "sha256": "47c918f823676fe6929c84ee31f95ca7563a1039e48a9e52966ccccabee06eec",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/DotChain.ilean",
+      "sha256": "7e0cc92192d8a96a8fceaa69414ff19afc6883c5ce6eae3ddbeadcb4dd99951c",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/DotChain.olean",
+      "sha256": "57af08cc905549be0f2b17f0e4597bfd40242b3554e76df3293f966a4fc2b237",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/DotChain.trace",
+      "sha256": "4be1c6e429d114194cc3988854914c3a542945cbbaaa5003f4bad82464a256d5",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/DotLabels.ilean",
+      "sha256": "35d421b18ddf5c27276d397d33d21c7ae491c54ecbf716fdf92113b6c4097e96",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/DotLabels.olean",
+      "sha256": "b3427b6c9e20223f11da135b741a25e177e46b437a82c83b10437362acad0c93",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/DotLabels.trace",
+      "sha256": "79a64b173134b29cf112e3ee5f34b0b6d17d5cfe1822db3734ee08c540adfc16",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/DrawingShape.ilean",
+      "sha256": "96ca74742823d76d555cdb81df646e781dddd10a0f757a42162a722efcef73d5",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/DrawingShape.olean",
+      "sha256": "3f65a6595584f06628f8f3f8c0cdfd3b7946cb2153fc94fb0829de7321f9aaa1",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/DrawingShape.trace",
+      "sha256": "584f876638a6555aa064b18285b6741bf46ec904c0582557b5a3875fb4472ea5",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/Embedding.ilean",
+      "sha256": "a48bdbfb0b7e4654d557398ab2d9b01d474c10bc3df4c69ce78c2cffebc95461",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/Embedding.olean",
+      "sha256": "35da15027b02711acfeca4bc4eaec3376880b632563a9d8e649958842bcdd1c1",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/Embedding.trace",
+      "sha256": "8fb7ee4d90b405e2812121ef16d94914a7b7488e4be4ba336d75bdad63a85bef",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/Generators.ilean",
+      "sha256": "283ccf0a340257b5f95c56efb2c349ca4db729f04aa97e0a336c56bcdff9e9ff",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/Generators.olean",
+      "sha256": "5f958852385460e2a4be8b5e51b67983efc58d9fe8eeff9cc9d856b875a2516b",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/Generators.trace",
+      "sha256": "5f564ddc90b9038809553332417291e54f8c34d60a9b88635d5ae99f515511aa",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/HorizontalComposition.ilean",
+      "sha256": "c62726680f3bdb5f25c974518e824b594b0783018ac7de2747252505fce16c29",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/HorizontalComposition.olean",
+      "sha256": "abbf99d5d32a6de893c773b39cda315f854de9ff5e73c19f1fd8ac93fb40e699",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/HorizontalComposition.trace",
+      "sha256": "ec700571e3c071c9efb698026b28b4816d10643161c9236a2dd3d3d55dc35933",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/Identities.ilean",
+      "sha256": "0534f25365b8c3709bb6b51d35279b59c0a9bf3e5b130f508c86f31f6de279ec",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/Identities.olean",
+      "sha256": "d6d10a82ccc55b77315e161084bc4d4716c2a49ee870721f0d870917f8c2febd",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/Identities.trace",
+      "sha256": "c4d1371fa4569c51c70a04a2924f47d3bc30bf81881e12c58a2222d3984a7247",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/IndexedDrawing.ilean",
+      "sha256": "5d252b2f396477af3061d376731d5f5cec7fc3ed7dac00755d930e0e916ab415",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/IndexedDrawing.olean",
+      "sha256": "28cd366fb074bb222e4bf35d08123a1087f136fafde643d924389e08cd8b1c57",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/IndexedDrawing.trace",
+      "sha256": "be7eaf57cae0275d8c4e6a97bae569df5be30584b24b802af9fd5fb3463d3e15",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/LanguageChecks.ilean",
+      "sha256": "e7974d336be84d0ddf733653885605cf015864eecdf6649e02e9d9166daf909a",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/LanguageChecks.olean",
+      "sha256": "ba5928cd73a19e248d0c0f60f0dfe74af0e814c307ee94b3b16962ed008b7137",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/LanguageChecks.trace",
+      "sha256": "a9016cd8e936ca3471abd5697eff875d78e54d2ae4526e0a3fc646af281fc572",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/Linear.ilean",
+      "sha256": "37672db33b7a371dc57152b8c449221d18fbc823cab4e807b11ddd722e97d2f9",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/Linear.olean",
+      "sha256": "04146dff4096269738bfbf442fa627635d836c315036731ba7fd7cecdb2906b1",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/Linear.trace",
+      "sha256": "c95c23da4efd7d9249284ccf14ac2435b843628edc2373e451e44faa872c6701",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/LinearDotComposition.ilean",
+      "sha256": "8d92f0ccf1e940cab40ebba1ac7ec8dde990183e2ea2f296f8f6247fcc5647d5",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/LinearDotComposition.olean",
+      "sha256": "a4ee60a76b5e96f379ffdc3bad4dbc664f5d789de57f0b30215066834dba8326",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/LinearDotComposition.trace",
+      "sha256": "4d85ffdc8110897789fd5be7c19aa6c775daa2e91e252bf791a93d816ce9143e",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/LinearDots.ilean",
+      "sha256": "5d7320d88f8be70a9c0e6b0c2aff44413b3f04cbb8e12de3f868c3bacd5cc7a4",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/LinearDots.olean",
+      "sha256": "ed5b143ee79984ca93c60ae2e94245de14b07a334463d75ffde2809573e8a176",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/LinearDots.trace",
+      "sha256": "fc79d3dc85b8388123c7e5fa44e7162d1a0e24900c1d33c64508c6abfee58d03",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/MackeyDirectSum.ilean",
+      "sha256": "a5cd1d8b5c2fe491c97434881511d261029eda76146eaebbe16cac20548da0d7",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/MackeyDirectSum.olean",
+      "sha256": "27677bdac7d09cae370171e3ef406fbf1df44592c73827d279590880e0512eee",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/MackeyDirectSum.trace",
+      "sha256": "07819028259c47613cfa238c7bfa42ff8cb0ebd81a24a4c95cd63f33598d1ebe",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/MackeyOrthogonality.ilean",
+      "sha256": "c5140565f805d954a2c32bb165c3096e12a8cafb1e673cd0951e11e05d8023d7",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/MackeyOrthogonality.olean",
+      "sha256": "fb86b20f9a97e4149dd2a18d5d01a05ffda736eadbdc2fdae51e758458d1e0f9",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/MackeyOrthogonality.trace",
+      "sha256": "29af94a4ac432bd4d822d686584b281bd992df7b88e7a3506522a2fb816962a8",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/MackeySummand.ilean",
+      "sha256": "5808f5edbcf38af8c9e577f3ea085749d76e671d98c8b3349b9e68c53b1b9651",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/MackeySummand.olean",
+      "sha256": "fe4642d34b0a3482b6ec5d2c288d1a2fc4cc8b0c59befdf8fa7197ead47a42e8",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/MackeySummand.trace",
+      "sha256": "ccc4ce5db2c14b4e31799468e211c5fbcab675f7392a9f3bfe45c7d774968ecd",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/Mixed.ilean",
+      "sha256": "0cc2ce9f114ab1173ce8e5c310686701ac2161cdf588d087799f213b98bb0199",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/Mixed.olean",
+      "sha256": "e778dcf787c2d277da59ab8813e0c7d30b6e1c8f233dabbae0f70b2deb9f02f8",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/Mixed.trace",
+      "sha256": "72804865b8e22368a11e503059fb710c0e96e8003ad9c4bfb29e99de0a119baa",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/MixedIdentities.ilean",
+      "sha256": "bb8066fda4d7e5c286895e1041921930c4ce77e43701240a036e0f8a8c9e0a9f",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/MixedIdentities.olean",
+      "sha256": "5420b8c6df39168e8ffdcea727a53b47e45b51cf189641fcca74d1c9c2bc8374",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/MixedIdentities.trace",
+      "sha256": "204c565f801ba88378198568e3f38b75a8fa9711dc93e22431905dca351c6b53",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/MixedProjectionExpansion.ilean",
+      "sha256": "6b6c79a1cba6063bf063702f20f997529096804e6d1648eab3b7952390ff8a4e",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/MixedProjectionExpansion.olean",
+      "sha256": "d64b17511f01aa9beb867fb2acc2da6e5bce814968b14cc6c7080d2f2236779d",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/MixedProjectionExpansion.trace",
+      "sha256": "3e4a91275607b53c4d6c370b44852a77d8af2f386a0798319a859916eade0a97",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/Parallel.ilean",
+      "sha256": "a27fc994f1c7678bf37af41bf28d6ccf1607df22247e8e2d1bebf26378ab31de",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/Parallel.olean",
+      "sha256": "0edd0ea4621ce583234f00c7290e7b81999dc0ebf84f9e825e3b360665425855",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/Parallel.trace",
+      "sha256": "a80a395a4ed75c92a5ebea5688ca32d7c3d38a73619ebfdce522f6a984c952a2",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/ParallelDotChain.ilean",
+      "sha256": "970b7774aff11ecb1eeb1166c88d14f319b3e0c5e91da43e561ebad7ef8b6fb4",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/ParallelDotChain.olean",
+      "sha256": "df8073e58443111054b0a59c5152eaa961566ae82d5602e1313dcc8946045151",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/ParallelDotChain.trace",
+      "sha256": "d3a8bb87f86ec22c5924f96dc8f292705dff54066e7f33735a83bd3ff7cb5c86",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/ParallelDown.ilean",
+      "sha256": "ad2e533d452a4d37b98eee39d81ecab0583845cc4688110afcbf4e189e443801",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/ParallelDown.olean",
+      "sha256": "40b60f5996c4f98189d731f3f4b4d30cd93f2a748f8924107d01c922685b1ee9",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/ParallelDown.trace",
+      "sha256": "e83052e1efc349da492f8d66530b123a7dac94422aadf683e62985123e67d97b",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/PlanarShape.ilean",
+      "sha256": "901e9e596b6d8ef1455676223243d0ac5d2a372cdb6c6c149f868cd33d75b4ae",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/PlanarShape.olean",
+      "sha256": "7ea7ba70d3cada14eaa96c9b2f043a804170aa1b08384d551d67521f959cf70c",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/PlanarShape.trace",
+      "sha256": "6d329361e716326fcc410a12208774584edb55cc3f1820c12bf9cd97a401b31e",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/ProjectionDotChain.ilean",
+      "sha256": "b5e5548ff67afecce97a65d2e6130a57b8347a97d0f908479ec4bf1ad5b5e1a2",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/ProjectionDotChain.olean",
+      "sha256": "6cb3e4c0d46fb75403d40503c62f7f05c729086d750bcd2bdc559dd99074464c",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/ProjectionDotChain.trace",
+      "sha256": "540ccc6917e33de5507a179ae6adc242a42d2418eaa8004941ffb75fea8e403b",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/ProjectionFiber.ilean",
+      "sha256": "641cee134986646cfdaa47cc07f99bf0c1f01162a777d7e1a26517239a5fbb6e",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/ProjectionFiber.olean",
+      "sha256": "00f4cd9f3854990be24412adebb7aa887b7adc62acee42a11e0c71994a9cb9cf",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/ProjectionFiber.trace",
+      "sha256": "3b05bf660cd1530eb317af9d9b1dc49714ff427496d8baf5173469ef64682341",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/Replacement.ilean",
+      "sha256": "7ab641d9a87defdbd8da8438ca4094dc5e4b2df3d798e631cdb7547670b83360",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/Replacement.olean",
+      "sha256": "d6b0a47dc3097454979acb111157b499929aeacd007e2663b12cec5e567dd9a5",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/Replacement.trace",
+      "sha256": "927e9e3a62f82307f264255cb23a821904b0c414ebbb501a9c1b15d572e07d50",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/RightCurlLabels.ilean",
+      "sha256": "c9b6f955dc204460326d8a756f1ca16d7fe0512c0ffae43fb2c83617bb5a4707",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/RightCurlLabels.olean",
+      "sha256": "d13dd20b6876e909f4118b87269d32fefc23fb1620f7f738ba6a5af7d5309317",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/RightCurlLabels.trace",
+      "sha256": "540a560f2d16ab062a02d665df2bce59406a953096319d8d9bce05a69d688637",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/ScopedCup.ilean",
+      "sha256": "f951a3ee8141c36cc5e950bdb693ad2723e5dddcefc45ec65a214b8e5de69b84",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/ScopedCup.olean",
+      "sha256": "6d751f178bfd0599aa09380dcabf0f96df5c40b480db2d89f2341f60bf04f8bd",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/ScopedCup.trace",
+      "sha256": "99772750e41867dce2a9cd392cb7bae04226e2823fec34ebf562ad6fa7fc36bf",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/ScopedCupEquivariance.ilean",
+      "sha256": "9b52df958fdb1cb96bbd53c13e7f578755a52b2eb262d1ca3089216e18a19d48",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/ScopedCupEquivariance.olean",
+      "sha256": "52e410f2f8b88175149562c92a7b13604b159cceceedcd39cb693a1ab44a3937",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/ScopedCupEquivariance.trace",
+      "sha256": "3272ceffcdea922f1d6d240276b47e449bc68b3dd716c0a9a50a25b4bf6abdb2",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/StructuralBasis.ilean",
+      "sha256": "ea4606d41cd7a3f85873d8132c77a8a0dcbdf67a35e215e557c6ebc0cbcb4eb3",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/StructuralBasis.olean",
+      "sha256": "a619ef315e6cd07c9b72174b0a9ea8e7f7a1f712c9c158d1548c0169c9f31c10",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/StructuralBasis.trace",
+      "sha256": "1dc8094531b197f3fdb5e5077185ccedeace43e634eca3a744c6f022338dd46f",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/Trace.ilean",
+      "sha256": "e84d2d171ae9de4835bab64286072bccb5ecf4c006a84b818972827caffe9fcc",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/Trace.olean",
+      "sha256": "dce8370db913b124abd4da5c3a1c22012398fab14207bcf9ce855faceda8840c",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/Trace.trace",
+      "sha256": "8143b94143544b4d3e00aaa422e4456c80194e5a02db0edf7d8d8af1342fb591",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/Transfer.ilean",
+      "sha256": "a5efb9472ff917a069e74c879143c4a2430756abd498be625b41d791ced1915b",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/Transfer.olean",
+      "sha256": "370cdc299bb05ae3f3c6acf27402c9959bc7b7844a93ffb784e9ec10e69cb27a",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/Transfer.trace",
+      "sha256": "c54445475d8dee496ebf506499714a7932186bd5146e0725ff93c06658b18995",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/Trivalent.ilean",
+      "sha256": "9414bf889894cd073488ec845ed5571333e7d71c3c2d1c59b5ef76cc747eb9dc",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/Trivalent.olean",
+      "sha256": "c9f5033b37f52d03367825083af34b929a619a8ce20838e138e0087011bab994",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/Trivalent.trace",
+      "sha256": "6cc9d07cb807ef97673cf75b8f37f3b049de30e547872d41f3127aa68368782c",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/Unitors.ilean",
+      "sha256": "74b7557d9c9105dc4eb85ac9dbac200f2841bb58c8e9d0cd45c3c170ecf9dd31",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/Unitors.olean",
+      "sha256": "da318c82acbdb329abe4f4d1f8797b45a48ad483e7a8bbadee1522b1fe9d6782",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": ".lake/build/lib/lean/MackeyDiagrams/Unitors.trace",
+      "sha256": "240ce2587c12d690825ecba217426a0e51e0f5d1ddfea23c018fcb1acaed6f26",
+      "kind": "compiled-artifact"
+    },
+    {
+      "path": "vendor/mackey-core/MackeyDiagrams/AlgebraDot.lean",
+      "sha256": "4be5488dedff5b8fec0b4385b805f92476a0d533124e4b15210f01b8512cf596",
+      "kind": "owner-source"
+    },
+    {
+      "path": "vendor/mackey-core/MackeyDiagrams/Associator.lean",
+      "sha256": "435ba63a12852052e15b4a0aa42800e77de61eb15d85a7ca8a36314603302403",
+      "kind": "owner-source"
+    },
+    {
+      "path": "vendor/mackey-core/MackeyDiagrams/BentVertices.lean",
+      "sha256": "6a05964d782a0700a5adc98fd158b8eab16a50931cc4e372a37feedfff6b820c",
+      "kind": "owner-source"
+    },
+    {
+      "path": "vendor/mackey-core/MackeyDiagrams/Biset.lean",
+      "sha256": "0e1469df7139a937f649a741281d0891588ec589df0b46bd122cb390b5f6b252",
+      "kind": "owner-source"
+    },
+    {
+      "path": "vendor/mackey-core/MackeyDiagrams/Boundary.lean",
+      "sha256": "e6f5f86fde88be5d72d39e4221e2543b2ad08186598f8bd4252eb2a746fb0f76",
+      "kind": "owner-source"
+    },
+    {
+      "path": "vendor/mackey-core/MackeyDiagrams/BoundaryEvaluation.lean",
+      "sha256": "0882d9b673ab860edda4bbbd4c7a04995aeec3949278fbf12415561874af39f2",
+      "kind": "owner-source"
+    },
+    {
+      "path": "vendor/mackey-core/MackeyDiagrams/Diagram.lean",
+      "sha256": "71e5520da9171f024692c5ac4cd6045b4d087785070a6781839d4addba66ba31",
+      "kind": "owner-source"
+    },
+    {
+      "path": "vendor/mackey-core/MackeyDiagrams/Dot.lean",
+      "sha256": "c19f7d943afc8d4129fc03858864eb976a4beae4b5f9552b418d0804bf9508c7",
+      "kind": "owner-source"
+    },
+    {
+      "path": "vendor/mackey-core/MackeyDiagrams/DotChain.lean",
+      "sha256": "76e11c0267eccb963b92c8ae58be5e223ab761071ccf42909ac4d1f26ac7b0ee",
+      "kind": "owner-source"
+    },
+    {
+      "path": "vendor/mackey-core/MackeyDiagrams/DotLabels.lean",
+      "sha256": "582ad650cad815bc5aa04a5381bebabafad1adc6806deeea1581370e0fe10e60",
+      "kind": "owner-source"
+    },
+    {
+      "path": "vendor/mackey-core/MackeyDiagrams/DrawingShape.lean",
+      "sha256": "551876dfe50a2f3c871d6d2230c2c919d30a4de71cf683ce1a0c1f2c3d5151dd",
+      "kind": "owner-source"
+    },
+    {
+      "path": "vendor/mackey-core/MackeyDiagrams/Embedding.lean",
+      "sha256": "aa3743ef693b2ba53a39bf55f97adcb03f9fc8330dce5203bab49b1f4a4566d5",
+      "kind": "owner-source"
+    },
+    {
+      "path": "vendor/mackey-core/MackeyDiagrams/Generators.lean",
+      "sha256": "309c9bf934e1b32d08a8c25107f66ddf7d7a5abc7601f3beeb58152a934fac98",
+      "kind": "owner-source"
+    },
+    {
+      "path": "vendor/mackey-core/MackeyDiagrams/HorizontalComposition.lean",
+      "sha256": "6f285aec79e47e8175326e915ce43e0bd6c2a2e4f9a3d15f28cc9847753551d2",
+      "kind": "owner-source"
+    },
+    {
+      "path": "vendor/mackey-core/MackeyDiagrams/Identities.lean",
+      "sha256": "7796c8e3a56f678c6fdc1f578a029d8b7258ec724d2425ac6d6f17c847aa5302",
+      "kind": "owner-source"
+    },
+    {
+      "path": "vendor/mackey-core/MackeyDiagrams/IndexedDrawing.lean",
+      "sha256": "81d91f9aceca3a90d9ac315298cd7988f57c0c22b3e6770d1ab1a5cb15afd0e6",
+      "kind": "owner-source"
+    },
+    {
+      "path": "vendor/mackey-core/MackeyDiagrams/LanguageChecks.lean",
+      "sha256": "b5b543b5e2d6dc1e3e7f2feff82d6155e66defa697762b504d34c69d48c332b7",
+      "kind": "owner-source"
+    },
+    {
+      "path": "vendor/mackey-core/MackeyDiagrams/Linear.lean",
+      "sha256": "9f22b655ebe182c336bd978ab77b26f639f504dfbd0fb2cce8f9b52f5f11413b",
+      "kind": "owner-source"
+    },
+    {
+      "path": "vendor/mackey-core/MackeyDiagrams/LinearDotComposition.lean",
+      "sha256": "8a2f2ab811886e1551011499fecf62754b0df0ce30435e43025bc4e656545eac",
+      "kind": "owner-source"
+    },
+    {
+      "path": "vendor/mackey-core/MackeyDiagrams/LinearDots.lean",
+      "sha256": "2b1254eace998a72daf1d033a892815daea97191c45b2488479fa5d8ef8f6eb8",
+      "kind": "owner-source"
+    },
+    {
+      "path": "vendor/mackey-core/MackeyDiagrams/MackeyDirectSum.lean",
+      "sha256": "3f19b122455e121d1b330e1b88b9581a6c451843b19bb8a8d2dd1b4081f3153a",
+      "kind": "owner-source"
+    },
+    {
+      "path": "vendor/mackey-core/MackeyDiagrams/MackeyOrthogonality.lean",
+      "sha256": "08004608d65ba56d85f8a5ec83737ebc5ad68314dce98ac8fb6888c5680c7f8c",
+      "kind": "owner-source"
+    },
+    {
+      "path": "vendor/mackey-core/MackeyDiagrams/MackeySummand.lean",
+      "sha256": "daadca418c06fa2a901ff571b252446e745c8d9d26dae0148282a28ed4bac788",
+      "kind": "owner-source"
+    },
+    {
+      "path": "vendor/mackey-core/MackeyDiagrams/Mixed.lean",
+      "sha256": "afcb7c755c84989ddc812d98557f501290469d6d9e1136839c3618aa55c73ce0",
+      "kind": "owner-source"
+    },
+    {
+      "path": "vendor/mackey-core/MackeyDiagrams/MixedIdentities.lean",
+      "sha256": "c739722827ee60ea5b7fc6c7ed0aa51bba24a6c551728259f89aeaf1cb4f0975",
+      "kind": "owner-source"
+    },
+    {
+      "path": "vendor/mackey-core/MackeyDiagrams/MixedProjectionExpansion.lean",
+      "sha256": "e1bfa09edeecb252601f00e384422f3b5d4d3706eaebb8b0cb2054ea38e0a04d",
+      "kind": "owner-source"
+    },
+    {
+      "path": "vendor/mackey-core/MackeyDiagrams/Parallel.lean",
+      "sha256": "4e8dfd35bb3a16e343607f728e8c990fc0b5382067970420485afe11c3aa852a",
+      "kind": "owner-source"
+    },
+    {
+      "path": "vendor/mackey-core/MackeyDiagrams/ParallelDotChain.lean",
+      "sha256": "abab81255e317f87b753f12346d3e1450b7de324d804029325392d0869c872a1",
+      "kind": "owner-source"
+    },
+    {
+      "path": "vendor/mackey-core/MackeyDiagrams/ParallelDown.lean",
+      "sha256": "3ca8424907ecc9773d95c7dccc3127f0788650a61acf7a3a2dfc7c44dc107bc1",
+      "kind": "owner-source"
+    },
+    {
+      "path": "vendor/mackey-core/MackeyDiagrams/PlanarShape.lean",
+      "sha256": "da276779707d995f477ed2a18a6cb12d20259649865f42bb583cbdac2cf147cd",
+      "kind": "owner-source"
+    },
+    {
+      "path": "vendor/mackey-core/MackeyDiagrams/ProjectionDotChain.lean",
+      "sha256": "3c83c33ef5c25d09230440fbf8b326418019eccf760e1466856306d3b912101d",
+      "kind": "owner-source"
+    },
+    {
+      "path": "vendor/mackey-core/MackeyDiagrams/ProjectionFiber.lean",
+      "sha256": "be139d4bbb1f557a41436ae45c6aed3128772c28c746e8df641a0bf7588e8f04",
+      "kind": "owner-source"
+    },
+    {
+      "path": "vendor/mackey-core/MackeyDiagrams/Replacement.lean",
+      "sha256": "f1ee53485b5f5e66e054be2da80ed8fe74f57291c9e4ed5b2a4e532b2345051b",
+      "kind": "owner-source"
+    },
+    {
+      "path": "vendor/mackey-core/MackeyDiagrams/RightCurlLabels.lean",
+      "sha256": "8d15bfa0e054f0220aac901a991b90986eccc51fc8a4037e96748099ffd2e573",
+      "kind": "owner-source"
+    },
+    {
+      "path": "vendor/mackey-core/MackeyDiagrams/ScopedCup.lean",
+      "sha256": "1089b5d24184f922dd7723d5a20b4a8b881918e23bf34634f73c1fb10a0d88e3",
+      "kind": "owner-source"
+    },
+    {
+      "path": "vendor/mackey-core/MackeyDiagrams/ScopedCupEquivariance.lean",
+      "sha256": "a5cf0830e88238eb62f8b0a4dd4b0d902f5b300176f63baab5f52a9101f6e8d6",
+      "kind": "owner-source"
+    },
+    {
+      "path": "vendor/mackey-core/MackeyDiagrams/StructuralBasis.lean",
+      "sha256": "f53bbb62a3d7bd7c5f9c9e03f813a336727759f5b6a39322a80a666585acaded",
+      "kind": "owner-source"
+    },
+    {
+      "path": "vendor/mackey-core/MackeyDiagrams/Trace.lean",
+      "sha256": "477d2b80f0dfcde88984396e9c3ac984033edb279581c6d91cc12df523796527",
+      "kind": "owner-source"
+    },
+    {
+      "path": "vendor/mackey-core/MackeyDiagrams/Transfer.lean",
+      "sha256": "61db06af9cf58c5006e39a66df497eabd06a5456c310f10bcf1df4edc83ad5eb",
+      "kind": "owner-source"
+    },
+    {
+      "path": "vendor/mackey-core/MackeyDiagrams/Trivalent.lean",
+      "sha256": "38ac3656939cb746d918084f4ebc302cf53ed089ae6c8539287452e17059a08a",
+      "kind": "owner-source"
+    },
+    {
+      "path": "vendor/mackey-core/MackeyDiagrams/Unitors.lean",
+      "sha256": "14a6e9d8aec3e8ccdbe852df20c74b351f5ca95dbf89a0d3092198f6049d4133",
+      "kind": "owner-source"
+    }
+  ],
+  "scope": "Staging only. Actual import and axiom checks are required before supplier proof credit."
+}

@@ -1,0 +1,100 @@
+\section{An explicit ideal implementation of the terminal verifier}
+\begin{definition}[Counted native primitives]
+A six-level group register, a binary flag and a three-valued coset
+register are native systems. One controlled group multiplication between
+two group registers counts as one two-system gate. A reversible controlled
+binary-predicate write or controlled coset-label addition into its smaller
+ancilla also counts as one two-system gate; these are distinct native
+permutations, not multiplications in $S_3$ on a binary or ternary set. Arbitrary single-register
+basis changes, preparations and readouts are counted separately. This is
+a finite-group circuit budget, rather than a compilation into physical
+qubit gates. Each check has a dedicated ancilla during its extraction.
+The two $H$-vertex ancillas use two-dimensional $H$ registers;
+the other vertex and flux ancillas use six-dimensional group registers.
+All gates and readouts in the terminal verifier are trusted here.
+\end{definition}
+\begin{example}
+A triangular flux word $xyz^{-1}$ can be accumulated into a group
+ancilla initially $e$ using three reversible controlled multiplications.
+Right multiplication by $x$, then by $y$, then by $z^{-1}$ yields that
+word. Accepting the ancilla value $e$ projects onto exactly the flat
+basis configurations without distinguishing their individual labels.
+\end{example}
+\begin{proposition}[Local check extraction and resource count]
+The joint all-pass operator of the fifteen output checks has an exact ideal ancilla implementation
+using 43 controlled two-system gates, fifteen ancilla preparations and
+fifteen readouts, together with six inverse basis changes before the
+vertex-ancilla readouts. The largest check touches four data edges.
+The parallel preverification part adds three controlled two-system gates,
+three preparations, three readouts and three single-data permutations.
+\end{proposition}
+\begin{example}
+At $(1,2)$ prepare $(|e\rangle+|a\rangle)/\sqrt2$ in its group
+ancilla, control the three actions on $h_{0,2},h_{1,2},v_{1,1}$,
+and project the ancilla back onto that same uniform vector. Its accepted
+data operator is $(I+A_{(1,2)}^{(a)})/2=A_{(1,2)}^H$.
+For a triangle with word $a\ne e$, the group-basis flux readout rejects
+with certainty. Thus neither the gauge check nor the flux check is
+being replaced by a full data-basis readout.
+\end{example}
+\begin{proof}
+For a vertex with subgroup $J$, prepare
+$|+_J\rangle=|J|^{-1/2}\sum_{s\in J}|s\rangle$.
+Control each incident left/right multiplication from that ancilla,
+then project the ancilla onto $|+_J\rangle$. The accepted Kraus operator
+is $|J|^{-1}\sum_sA_v^{(s)}=A_v^J$.
+An inverse preparation basis change followed by computational readout
+implements this projection. Its other readout results complete the
+projector measurement: if the ancilla is read in any orthonormal basis
+extending $|+_J\rangle$, the rejected Kraus operators annihilate the
+$J$-invariant data subspace, while the accepted operator is $A_v^J$.
+Thus rejection can be recorded as failure, with its actual fine record
+retained if needed. For a literal two-outcome L\"uders PVM of $A_v^J$
+on arbitrary off-code inputs, use coherent compute--copy--uncompute as
+described below; the count here concerns the accepted verifier, which
+is the only terminal branch used by the certificate.
+
+For each plaquette, accumulate its stated oriented word into a fresh
+$|e\rangle$ ancilla by one controlled multiplication per boundary edge
+and accept only value $e$. This accepted Kraus operator is exactly its
+flatness projector. For each top membership constraint, compute the
+binary indicator of $G\setminus H$ reversibly into a zero flag and
+accept zero, giving $P_H$. Each construction is unitary before its
+ancilla readout. Their all-pass product equals $P$ since the checks
+commute. Rejected fine records give a trace-preserving completion;
+its aggregate rejected CP map need not be a L\"uders projection.
+
+The internal vertex degrees are four occurrences of three and two of
+four, giving $20$ controlled gates. Four triangular and two square
+plaquettes give another $4\cdot3+2\cdot4=20$. The three membership
+tests add three, yielding 43. There are six vertex, six flux and three
+membership ancillas. The fast path has two binary indicator controls
+and one reversible coset-label addition, followed by the three specified
+$R^r$ gates. These give the stated extra counts.
+\end{proof}
+
+The six vertex readout alphabets have sizes $2,2,6,6,6,6$;
+the six flux readouts each have six outcomes, and the three membership
+readouts are binary. Storing every terminal fine record in fixed-width
+binary form therefore uses $10\cdot3+5=35$ classical bits.
+The fast-path record adds two binary bits and one trit, stored in four
+bits, for 39 bits in total when all records are retained. These storage
+counts do not imply uniform outcome probabilities or protection against
+classical faults. Input encoding preparation is supplied and is not
+included in the gadget budget.
+
+For clarity, the joint PVM completion in Section 4 is an
+abstract physical implementation with those projectors. The counted
+circuit implements precisely its all-pass operator, and a potentially
+different rejected instrument. Either completion has the same accepted
+branch and the same certificate. An exact binary L\"uders measurement of
+a vertex projector can instead be obtained by coherently preparing the
+group ancilla, controlling the gauge action, undoing preparation,
+copying its zero/nonzero indicator to a flag, and uncomputing the entire
+coherent block before measuring that flag. If $U$ is the coherent block,
+then $U^*P_{\mathrm{anc}=0}U$ restricted to an initially zero ancilla is
+$A_v^J$, because $\langle0|U|0\rangle=A_v^J$ is itself a projector;
+the zero block and its orthogonal block have no leakage from that initial
+subspace. This version has extra gates and is not assigned the 43-gate
+budget. No version here establishes robustness to faulty verifier
+ancillas, faulty readout or correlated common-control faults.

@@ -1,0 +1,10 @@
+{
+  "recorded_at": "2026-12-03T16:10:11.055400+00:00",
+  "checks": {
+    "research/fault-testing/microscopic_audit.py": "5f8d679e879111338cbb7b5867c090286595da7a4e0c0844c51f8a0313604333",
+    "research/fault-testing/microscopic-results.json": "de82df5d836b4631d5ed571e5b42576aa40bdf3b174165d0257388d93ca41482",
+    "research/owner-import-probe.lean": "44fa8572eb146e9e2faa9cecf425579e782757b454e6937cff547b55c1a47abf",
+    "research/owner-import-probe.log": "c9799f5f51537f4d58721d31b814b690bbbb3713180eda669709cef1556fc00c"
+  },
+  "result": "Independent root invocation of microscopic_audit.py completed successfully; exact receipt checked. Owner import probe exit zero."
+}

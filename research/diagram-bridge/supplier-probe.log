@@ -1,0 +1,20 @@
+DoubleCoset.doubleCoset.{u_2} {α : Type u_2} [Mul α] (a : α) (s t : Set α) : Set α
+DoubleCoset.mem_doubleCoset.{u_2} {α : Type u_2} [Mul α] {s t : Set α} {a b : α} :
+  b ∈ DoubleCoset.doubleCoset a s t ↔ ∃ x ∈ s, ∃ y ∈ t, b = x * a * y
+DoubleCoset.disjoint_out.{u_1} {G : Type u_1} [Group G] {H K : Subgroup G} {a b : DoubleCoset.Quotient ↑H ↑K} :
+  a ≠ b → Disjoint (DoubleCoset.doubleCoset (Quotient.out a) ↑H ↑K) (DoubleCoset.doubleCoset (Quotient.out b) ↑H ↑K)
+Equiv.swap.{u_1} {α : Sort u_1} [DecidableEq α] (a b : α) : Equiv.Perm α
+Matrix.conjTranspose_mul.{v, u_1, u_2, u_3} {l : Type u_1} {m : Type u_2} {n : Type u_3} {α : Type v} [Fintype n]
+  [NonUnitalNonAssocSemiring α] [StarRing α] (M : Matrix m n α) (N : Matrix n l α) :
+  (M * N).conjTranspose = N.conjTranspose * M.conjTranspose
+Matrix.posSemidef_conjTranspose_mul_self.{u_1, u_2, u_3} {m : Type u_1} {n : Type u_2} {R : Type u_3} [Ring R]
+  [PartialOrder R] [StarRing R] [Fintype m] [StarOrderedRing R] (A : Matrix m n R) : (A.conjTranspose * A).PosSemidef
+Matrix.posSemidef_self_mul_conjTranspose.{u_1, u_2, u_3} {m : Type u_1} {n : Type u_2} {R : Type u_3} [Ring R]
+  [PartialOrder R] [StarRing R] [Fintype n] [StarOrderedRing R] (A : Matrix m n R) : (A * A.conjTranspose).PosSemidef
+Matrix.posSemidef_vecMulVec_self_star.{u_2, u_3} {n : Type u_2} {R : Type u_3} [Ring R] [PartialOrder R] [StarRing R]
+  [StarOrderedRing R] (a : n → R) : (Matrix.vecMulVec a (star a)).PosSemidef
+Matrix.trace_mul_comm.{u_2, u_3, u_6} {m : Type u_2} {n : Type u_3} {R : Type u_6} [Fintype m] [Fintype n]
+  [AddCommMonoid R] [CommMagma R] (A : Matrix m n R) (B : Matrix n m R) : (A * B).trace = (B * A).trace
+'Matrix.posSemidef_conjTranspose_mul_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Matrix.posSemidef_self_mul_conjTranspose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoubleCoset.disjoint_out' depends on axioms: [propext, Classical.choice, Quot.sound]

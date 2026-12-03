@@ -1,0 +1,231 @@
+{
+  "arithmetic": "exact integers and fractions; exhaustive finite checks, no samples",
+  "source": "https://arxiv.org/html/2610.27556v1",
+  "ideal_kraus": {
+    "input_dimension": 6,
+    "output_dimension": 2,
+    "branches": 3,
+    "completeness_matrix_entries_checked": 36
+  },
+  "sequential_coherence": [
+    {
+      "length": 1,
+      "all_branch_columns_checked": 18,
+      "internal_outcomes": 1,
+      "relative_branch_amplitude_squared": "1"
+    },
+    {
+      "length": 2,
+      "all_branch_columns_checked": 54,
+      "internal_outcomes": 3,
+      "relative_branch_amplitude_squared": "1/3"
+    },
+    {
+      "length": 3,
+      "all_branch_columns_checked": 162,
+      "internal_outcomes": 9,
+      "relative_branch_amplitude_squared": "1/9"
+    },
+    {
+      "length": 4,
+      "all_branch_columns_checked": 486,
+      "internal_outcomes": 27,
+      "relative_branch_amplitude_squared": "1/27"
+    },
+    {
+      "length": 5,
+      "all_branch_columns_checked": 1458,
+      "internal_outcomes": 81,
+      "relative_branch_amplitude_squared": "1/81"
+    }
+  ],
+  "single_local_fault": {
+    "rows": [
+      {
+        "length": 1,
+        "operator_columns_checked": 36,
+        "row_code_distance": 1
+      },
+      {
+        "length": 2,
+        "operator_columns_checked": 36,
+        "row_code_distance": 1
+      },
+      {
+        "length": 3,
+        "operator_columns_checked": 36,
+        "row_code_distance": 1
+      },
+      {
+        "length": 4,
+        "operator_columns_checked": 36,
+        "row_code_distance": 1
+      },
+      {
+        "length": 5,
+        "operator_columns_checked": 36,
+        "row_code_distance": 1
+      }
+    ],
+    "retained_bell_fidelity_after_fault": "0",
+    "fault_changes_logical_coset": false,
+    "fault_is_rejected_by_ideal_code_projection": false
+  },
+  "internal_fault_and_herald": [
+    {
+      "length": 1,
+      "identical_transcript_fault_cases_checked": 6,
+      "heralded_complete_branch_columns_checked": 18,
+      "all_prefix_H_acceptance_probability": "1",
+      "single_fault_accepted_given_noiseless_acceptance": "1"
+    },
+    {
+      "length": 2,
+      "identical_transcript_fault_cases_checked": 36,
+      "heralded_complete_branch_columns_checked": 18,
+      "all_prefix_H_acceptance_probability": "1/3",
+      "single_fault_accepted_given_noiseless_acceptance": "1"
+    },
+    {
+      "length": 3,
+      "identical_transcript_fault_cases_checked": 216,
+      "heralded_complete_branch_columns_checked": 18,
+      "all_prefix_H_acceptance_probability": "1/9",
+      "single_fault_accepted_given_noiseless_acceptance": "1"
+    },
+    {
+      "length": 4,
+      "identical_transcript_fault_cases_checked": 1296,
+      "heralded_complete_branch_columns_checked": 18,
+      "all_prefix_H_acceptance_probability": "1/27",
+      "single_fault_accepted_given_noiseless_acceptance": "1"
+    },
+    {
+      "length": 5,
+      "identical_transcript_fault_cases_checked": 7776,
+      "heralded_complete_branch_columns_checked": 18,
+      "all_prefix_H_acceptance_probability": "1/81",
+      "single_fault_accepted_given_noiseless_acceptance": "1"
+    }
+  ],
+  "one_round_gauge_obstruction": {
+    "normalizer": [
+      "e",
+      "(12)"
+    ],
+    "outcome_patterns": [
+      {
+        "measured_cosets": [
+          "e",
+          "e"
+        ],
+        "successful_gauge_choices": 4
+      },
+      {
+        "measured_cosets": [
+          "e",
+          "(13)"
+        ],
+        "successful_gauge_choices": 4
+      },
+      {
+        "measured_cosets": [
+          "e",
+          "(23)"
+        ],
+        "successful_gauge_choices": 4
+      },
+      {
+        "measured_cosets": [
+          "(13)",
+          "e"
+        ],
+        "successful_gauge_choices": 0
+      },
+      {
+        "measured_cosets": [
+          "(13)",
+          "(13)"
+        ],
+        "successful_gauge_choices": 0
+      },
+      {
+        "measured_cosets": [
+          "(13)",
+          "(23)"
+        ],
+        "successful_gauge_choices": 0
+      },
+      {
+        "measured_cosets": [
+          "(23)",
+          "e"
+        ],
+        "successful_gauge_choices": 0
+      },
+      {
+        "measured_cosets": [
+          "(23)",
+          "(13)"
+        ],
+        "successful_gauge_choices": 0
+      },
+      {
+        "measured_cosets": [
+          "(23)",
+          "(23)"
+        ],
+        "successful_gauge_choices": 0
+      }
+    ],
+    "gauge_candidates_checked": 324,
+    "tuple_checks": 1296,
+    "naive_prefix_counterexample": {
+      "input": [
+        "(13)",
+        "(12)",
+        "[3,1,2]"
+      ],
+      "output": [
+        "e",
+        "(23)",
+        "(23)"
+      ],
+      "logical_product": "e",
+      "last_edge_subgroup_test_accepts": false
+    }
+  },
+  "full_prefix_compression": [
+    {
+      "length": 1,
+      "branch_columns_checked": 6,
+      "each_prefix_probability": "1",
+      "remaining_quantum_logical_carriers": 1
+    },
+    {
+      "length": 2,
+      "branch_columns_checked": 36,
+      "each_prefix_probability": "1/6",
+      "remaining_quantum_logical_carriers": 1
+    },
+    {
+      "length": 3,
+      "branch_columns_checked": 216,
+      "each_prefix_probability": "1/36",
+      "remaining_quantum_logical_carriers": 1
+    },
+    {
+      "length": 4,
+      "branch_columns_checked": 1296,
+      "each_prefix_probability": "1/216",
+      "remaining_quantum_logical_carriers": 1
+    },
+    {
+      "length": 5,
+      "branch_columns_checked": 7776,
+      "each_prefix_probability": "1/1296",
+      "remaining_quantum_logical_carriers": 1
+    }
+  ],
+  "scope": "Row/gauge models only; no microscopic S3 surface-code certificate."
+}

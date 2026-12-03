@@ -15,3 +15,23 @@ The project is developing an explicit thirteen-edge microscopic model, a protect
 ## Findings ledger
 
 No confirmed literature error has yet been established. Source reading and independently checked findings will be recorded here before the paper is frozen. Internal counterexamples to our own candidate protocols are research findings, not defects attributed to the literature.
+
+## Completed English construction
+
+The canonical paper is `english/s3-young-boundary-recovery.pdf`. It proves explicit distance-three endpoint codes, a normalized full-lattice branch identity, the 1/9 parallel heralded specialization, a full instrument completion, and arbitrary one-edge preverification fault detection with trusted terminal checks and reliable classical control. The ideal verifier has a counted implementation; its failed fine records can differ from the abstract joint-projector completion while its all-pass operator is identical. No full noisy-verifier or threshold claim is made.
+
+Independent exact-integer tests reproduce all 279936 input configurations and the claimed branch counts. They do not enumerate arbitrary Kraus operators; those are treated algebraically. The supplied Fourier-state application has success probability 5/54, with input preparation a supplied resource. Prior S3 magic extraction is Huang et al., arXiv:2510.20890v3, Section 6.6.2, equations (6.45)–(6.52).
+
+## Findings and dispositions
+
+Confirmed consulted-literature errors: **none**. Retained and dismissed concerns concern this project's candidate routes:
+
+- A row-only holonomy encoding has distance one: last-edge translation is a nontrivial logical operator. Replaced by the explicit lattice; not attributed to any source.
+- Full prefix basis measurement loses coherence/protection. The actual instrument uses only subgroup/coset coarse readout.
+- Original simultaneous coset records cannot always be repaired by fixed gauge corrections for nonnormal H. This excludes that proposed route, not arbitrary parallel protocols. The constructed fast path heralds instead.
+- Mixed-code two-edge marginals are not all products. The distance proof establishes logical independence by a potential-domain bijection and rules out off-diagonal transitions by complement connectivity.
+- Shared fanout command faults can implement an undetected weight-three logical operation. This is a proved limitation of the stated controller model, not covered by its single-data-edge certificate.
+- The two parabolic double-coset sectors do not equal three right-coset outcomes. The explicit refinement contains a necessary frame correction.
+- Generic complex diagram duality is not a Hilbert adjoint without conjugation. The present group dots have coefficient one, so no false general identification is used.
+
+Full third-party article snapshots remain in ignored local cache, not redistributed as project-authored research. Bibliographic versions, reading limits and hashes are retained in the research reports. Compatible selected owner Lean sources are attributed in `vendor/mackey-core/README.md`; their actual import probe succeeds without rebuilding upstream. That supplier check is not completion of this project's new formal proofs.

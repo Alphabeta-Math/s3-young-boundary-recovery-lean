@@ -1,0 +1,169 @@
+\section{Fault model and conditional certificate}
+
+\begin{definition}[A single preverification fault]
+All recorded coset labels are canonical valid symbols in $\mathcal R$. Classical
+processing is reliable and applies each recorded symbol consistently to the
+corresponding complete gauge transformation or three-edge right-boundary
+correction. The sequential reference has nine elementary one-edge data gates; the parallel fast path has three. A single
+fault before terminal verification is either:
+\begin{enumerate}
+\item an arbitrary quantum operation on one data edge at any time, including
+between the one-edge gates comprising a gauge transformation; or
+\item replacement of one coarse-coset measurement by an arbitrary one-edge
+quantum instrument, with any valid recorded symbol in $\mathcal R$.
+\end{enumerate}
+Each instrument Kraus operator and its inaccessible environment are included.
+A valid-symbol readout substitution is a special case of the second item.
+The terminal local checks are ideal, and $P=V_MV_M^*$ denotes their all-pass projector. In the counterexample below $a=(12)$ is the nonidentity element of $H$. A shared controller fault affecting
+several data gates is excluded unless it is precisely the consistent
+valid-symbol substitution just described.
+\end{definition}
+\begin{example}
+A faulty interaction of one data edge with its dedicated measurement ancilla,
+followed by an arbitrary announced valid trit, gives a one-edge instrument and
+is covered. A common controller substituting the noncanonical group element
+$ar$ for $r$ on all three final correction gates is not covered; it produces
+the undetected logical fault exhibited below.
+\end{example}
+
+\begin{lemma}[Off-diagonal fault terms are rejected]
+For a fixed complete classical record, an off-diagonal one-edge matrix unit
+$\ket a\bra b$, $a\ne b$, occurring at any permitted fault location has zero
+accepted amplitude after $P$.
+\end{lemma}
+\begin{example}
+Changing one rightmost edge from $e$ to $a$ is not the three-edge logical
+operation: it breaks a neighboring rough-boundary plaquette and is rejected.
+Changing all three edges coherently would require a fault outside this
+single-edge quantum-fault model.
+\end{example}
+\begin{proof}
+All measurements other than the faulty operator are diagonal in the group
+basis, and every data gate is a one-edge permutation. Move the matrix unit to
+the end through these operations. Commuting it through a diagonal projector
+can modify the diagonal selection factors but cannot change its off-diagonal
+one-edge support. Conjugation by a permutation preserves its off-diagonal
+matrix-unit form. The resulting vector therefore differs on exactly one edge
+from configurations produced by the complete fixed-record permutation layer
+and diagonal selections. Every complete vertex gauge transformation and every
+complete right-boundary correction preserves flatness, whatever valid symbols
+were recorded. Diagonal selections also preserve support on flat
+configurations. Deleting that one edge leaves the collapsed graph connected,
+so no two flat configurations differ on only that edge. Terminal flatness
+verification annihilates the entire off-diagonal contribution. This argument
+also covers a fault between incomplete parts of a gauge transformation:
+after moving the fault to the end, the remaining full permutation is the
+complete flatness-preserving one for the fixed record.
+\end{proof}
+
+
+\begin{theorem}[Heralded coherent correctness under one fault]
+For every permitted single fault, fixed complete record $(s_1,s_2,r)$, and
+fixed fault/environment Kraus index $\alpha$, the accepted physical branch
+$T_{s_1,s_2,r,\alpha}$ satisfies
+\[
+ P T_{s_1,s_2,r,\alpha}V_G
+   =\lambda_{s_1,s_2,r,\alpha}V_MK_r
+\]
+for a scalar independent of the retained logical qubit. Thus every accepted
+branch preserves that qubit and any reference entanglement. Acceptance may
+depend on the logical coset $r$, and may be zero; no assertion of guaranteed
+success under noise is made.
+\end{theorem}
+\begin{example}
+If a measurement really projects onto $H(13)$ but announces $e$, its subsequent
+correction leaves that top edge outside $H$, so terminal verification rejects.
+In contrast, a diagonal phase fault with the correct record can have nonzero
+accepted amplitude, but its accepted action on the retained qubit is scalar.
+The rejected part is not assumed to be correctable by the stated gadget.
+\end{example}
+\begin{proof}
+Expand the one-edge faulty Kraus operator in matrix units. The lemma rejects
+all off-diagonal terms. A diagonal term commutes with all later diagonal
+measurements and remains a one-edge diagonal operator $D$ after conjugation
+through all later permutations.
+
+For a fault replacing a measurement, the corresponding ideal projector might
+initially be absent. It can be inserted without changing accepted amplitude.
+Indeed, if the first announced symbol is $s_1$, the first top edge is acted on
+by right multiplication by $s_1^{-1}$ and never touched again. The terminal
+$H$ test on that edge accepts exactly its earlier labels in $Hs_1$.
+Likewise the second top edge's terminal $H$ test inserts $Q_{Hs_2}$, and the
+last top edge's test after normalization inserts $Q_{Hr}$. Diagonal faulty
+terms do not change these labels. All other ideal measurements and feed-forward
+operations are those of the fixed record. A wrong valid readout symbol is
+therefore either rejected or restored to the corresponding ideal branch
+selection in this argument.
+
+After inserting the missing projector when necessary and moving the diagonal
+term to the end, the ideal branch identity gives
+\[
+ P T V_G=\tfrac13 P D V_MK_r
+        =\tfrac13 c_D V_MK_r,
+\]
+where the final equality is the one-edge instance of the distance theorem.
+Summing diagonal terms gives the stated scalar. The argument applies
+separately to every Kraus operator and hence to arbitrary fault environments.
+Tensoring every identity with an arbitrary reference identity proves the
+entanglement assertion.
+\end{proof}
+
+
+\begin{theorem}[Single-fault certificate for the parallel fast path]
+In the same restricted noise model, allow an arbitrary one-edge instrument
+to replace either binary $H$ test, with an arbitrary reported accept/reject
+bit, or to replace the final coarse-coset measurement, with any valid
+recorded $r\in\mathcal R$. For every accepted reported branch and every fault Kraus
+index $\alpha$,
+\[
+ P T_{r,\alpha}^{\rm fast}V_G
+      =\mu_{r,\alpha}V_MK_r.
+\]
+The same conclusion holds for one arbitrary one-edge quantum fault anywhere
+before terminal verification, including during the three separate final
+correction gates.
+\end{theorem}
+\begin{example}
+A failed first membership test could report acceptance without actually
+projecting. If its diagonal component has support outside $H$, the reliable
+terminal membership test removes that component. If it has an off-diagonal
+component, terminal flatness removes that component. Its remaining accepted
+component acts as a scalar on the protected retained qubit. This argument
+does not make a faulty terminal membership test reliable; those checks
+remain assumptions of the certificate.
+\end{example}
+\begin{proof}
+For a fixed reported accepted branch, all ideal projections are diagonal,
+and the complete three-edge correction preserves flatness. Thus the
+off-diagonal rejection lemma applies verbatim, also between incomplete parts
+of the correction. For a diagonal faulty operator replacing an $H$ test,
+the corresponding top edge is not touched by the fast path; its terminal
+$H$ test therefore inserts the missing $P_H$ exactly. For a faulty final
+coset measurement, the terminal top-right $H$ test after $R^r$ inserts
+$Q_{Hr}$. Commute the remaining one-edge diagonal operator to the end, use
+$D_rV_G=\frac13 V_MK_r$, and apply the one-edge scalar-compression
+identity. This proves the formula for each Kraus index and any external
+reference. A reported reject branch is discarded and makes no correctness
+claim about the remaining input.
+\end{proof}
+
+
+\begin{theorem}[Shared classical control can invalidate the certificate]
+If one faulty common controller can apply $R^a$ to all three rightmost edges
+after a valid normalization, that single controller fault passes every
+terminal check and acts as logical $\ket h\mapsto\ket{ha}$.
+\end{theorem}
+\begin{example}
+On the ideal branch $r=e$, a command $a$ instead of $e$ takes the retained
+reference Bell state to its orthogonal bit-flipped Bell state, with unchanged
+reported coset and certain terminal acceptance. Protecting the output quantum
+code does not protect an arbitrary controller with unbounded data fanout.
+\end{example}
+\begin{proof}
+Right multiplication by $a$ on all three rightmost edges changes the potential description to $h\mapsto ha$, $q_v\mapsto q_va$. This permutes each allowed output orbit onto the opposite logical orbit. Its image remains in the mixed code, so $P$
+accepts it with certainty. It is non-scalar on the retained qubit.
+Equivalently, replacing canonical $r$ by $ar$ in all normalization gates sends
+$g=hr$ to $g(ar)^{-1}=ha$.
+\end{proof}
+
+

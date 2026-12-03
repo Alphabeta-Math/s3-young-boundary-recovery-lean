@@ -7,3 +7,7 @@ english/*.aux
 english/*.log
 english/*.out
 english/*.toc
+research/**/*.aux
+research/**/*.log
+research/**/compile.stdout.txt
+research/**/preview*.png

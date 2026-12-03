@@ -1,0 +1,445 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,hyperref}
+\setlength{\emergencystretch}{2em}
+\newtheorem{definition}{Definition}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem{example}{Example}
+\newcommand{\G}{S_3}
+\newcommand{\HH}{\{e,(12)\}}
+\newcommand{\ket}[1]{\lvert #1\rangle}
+\newcommand{\bra}[1]{\langle #1\rvert}
+\title{A conditional single-fault certificate for a thirteen-edge boundary conversion}
+\author{Independent fault audit}
+\date{4 December 2026}
+\begin{document}
+\maketitle
+
+This draft proves heralded coherent correctness under a specified restricted
+fault model and trusted terminal local projections. It does not certify noisy
+terminal check circuits, arbitrary shared classical-controller faults, a
+threshold, or a scalable recovery schedule. The code distance proved below is
+three; this fact alone is not a circuit-level fault-tolerance certificate.
+
+\section{Geometry, codes, and ideal instrument}
+
+\begin{definition}[The ladder and its code embeddings]
+Put $G=S_3$, $s=(12)$, $H=\{e,s\}$ and
+$R=\{e,(13),(23)\}$. There are internal vertices $(x,y)$ with
+$x\in\{1,2\}$, $y\in\{0,1,2\}$, nine horizontal edges
+$(x,y)\to(x+1,y)$ for $x=0,1,2$, and four vertical edges
+$(x,y)\to(x,y+1)$ for $x=1,2$, $y=0,1$. Every edge carries $\mathbb C[G]$.
+The left rough-boundary vertices have potential $g$, the right ones potential
+$e$, and internal vertices have potentials $q_v$. A configuration is
+\[
+ z(g,q)_{v\to w}=u_vu_w^{-1}.
+\]
+Define isometries
+\[
+ V_G\ket g=6^{-3}\sum_{q\in G^6}\ket{z(g,q)},\qquad
+ V_{\rm mix}\ket h=5184^{-1/2}
+ \sum_{q\in G^4\times H^2}\ket{z(h,q)},\quad h\in H,
+\]
+where the last two internal vertices are $(1,2),(2,2)$.
+\end{definition}
+\begin{example}
+All potentials equal to $e$ give the all-identity configuration. Replacing all
+internal potentials by $s$ and the left potential by $s$ changes exactly the
+three rightmost horizontal edge labels to $s$. This will realize a weight-three
+logical operation. The mixed-code orbit has $6^4 2^2=5184$ distinct basis states
+for each logical $h$.
+\end{example}
+
+Flatness means that the oriented product around each of the six squares is
+$e$; at a rough boundary the missing vertical boundary edge has fixed identity
+label. A flat configuration is uniquely of the form $z(g,q)$, recovered from
+the right boundary toward the left. A gauge transformation $A_v^t$ replaces
+$q_v$ by $tq_v$, acting by left multiplication on outgoing edges and right
+multiplication by $t^{-1}$ on incoming ones.
+
+Let $Q_{Hr}$ be the one-edge projector onto the right coset $Hr$. On the top
+row, measure $Q_{Hs_1}$ on its first edge and apply $A_{(1,2)}^{s_1}$;
+measure $Q_{Hs_2}$ on its second edge and apply $A_{(2,2)}^{s_2}$;
+then measure $Q_{Hr}$ on its third edge. Here $s_1,s_2,r\in R$ are recorded
+canonical representatives. Finally right-multiply each of the three rightmost
+horizontal edge labels by $r^{-1}$. Write $B_{s_1,s_2,r}$ for this branch.
+
+\begin{theorem}[Ideal branch identity]
+With
+$K_r=\sum_{h\in H}\ket h\bra{hr}$, every ideal branch obeys
+\[
+ B_{s_1,s_2,r}V_G=\frac13 V_{\rm mix}K_r.
+\]
+\end{theorem}
+\begin{proof}
+Gauge transformations preserve every horizontal ordered product. The first two
+top labels become elements of $H$, and the third becomes an element of $H$
+after the final correction precisely when $g=hr$. The final right-boundary
+correction is equivalently a change of right boundary potential to $r$.
+Right-multiply all potentials by $r^{-1}$, which changes no edge labels; the
+boundary potentials are then $hr r^{-1}=h$ and $e$. Reading the three top
+labels backward from the right boundary shows the two top potentials lie in
+$H$. For a fixed record, reverse these steps on any mixed-code configuration;
+the reversed one-edge coset labels have exactly the recorded cosets. This gives
+a bijection between the input configurations in the branch and all 5184
+mixed-code configurations. Each input coefficient is $6^{-3}=1/216$, whereas
+each normalized mixed-code coefficient is $1/72$. Their ratio is $1/3$.
+\end{proof}
+\begin{example}
+For a fixed input coset there are nine equally likely internal records
+$(s_1,s_2)$, each with squared amplitude $1/9$. The identity is an equality of
+linear operators, so it preserves an arbitrary qubit entangled with a
+reference, not just the probabilities of its computational basis labels.
+\end{example}
+
+\begin{definition}[Parallel heralded fast path]
+In one measurement layer, test membership in $H$ on the first two top
+horizontal edges and measure the right coset $Hr$ on the third top edge.
+Abort unless the first two tests accept. On acceptance, apply $R^r$ to the
+three rightmost horizontal edges, then perform trusted terminal verification.
+There are no vertex gauge gates in this fast path. Write $D_r$ for its
+accepted preverification branch.
+\end{definition}
+\begin{example}
+The accepted branch has $s_1=s_2=e$ in the sequential protocol, so its two
+vertex transformations are identities. All three coarse measurements then
+commute and can be performed simultaneously. This establishes parallelism of
+this particular heralded data operation, independently of the nonnormality
+obstruction for deterministic one-round correction.
+\end{example}
+
+\begin{theorem}[Ideal parallel instrument and yield]
+The fast path obeys
+\[
+ D_rV_G=\tfrac13 V_{\rm mix}K_r,\qquad
+ \sum_{r\in R}\|D_r V_G\ket\psi\|^2=\tfrac19
+\]
+for every normalized logical input, including inputs entangled with an
+external reference.
+\end{theorem}
+\begin{proof}
+The first identity is the $s_1=s_2=e$ case of the ideal branch theorem.
+Since $V_{\rm mix}$ is an isometry and
+$\sum_r K_r^\dagger K_r=I$, summing its squared norm gives the second.
+\end{proof}
+\begin{example}
+For input $(\ket r\ket0_R+\ket{sr}\ket1_R)/\sqrt2$, the accepted
+normalized state is
+$(V_{\rm mix}\ket e\ket0_R+V_{\rm mix}\ket s\ket1_R)/\sqrt2$.
+The probability of obtaining it is $1/9$. A failed attempt cannot be retried
+on an unknown input without a separately specified failure-recovery protocol.
+For known freshly preparable resources, independent repetitions have ideal
+mean nine attempts per accepted resource; no such retry claim is made for
+unknown quantum data.
+\end{example}
+
+\begin{definition}[Trusted terminal verification]
+The terminal projector $P$ is the product of six flatness projectors, the
+four $G$-vertex averages at the lower internal vertices, the two $H$-vertex
+averages at the top internal vertices, and three one-edge $H$ projectors on
+the top horizontal edges. These fifteen local projectors commute; their
+common range is $\operatorname{im}V_{\rm mix}$.
+\end{definition}
+\begin{example}
+The top one-edge tests restrict all top labels to $H$. Starting from right
+potential $e$, this forces both top internal potentials and the left potential
+into $H$. The vertex averages then give the uniform potential orbits in the
+definition of $V_{\rm mix}$. No nonlocal measurement of $P$ is being postulated;
+the assumption is that these individual terminal projections are reliable.
+Their noisy extraction circuits are not supplied or certified here.
+\end{example}
+
+\section{Exact code distance}
+
+\begin{theorem}[The mixed code has distance three]
+For every operator $F$ supported on at most two edges,
+\[
+ V_{\rm mix}^{\dagger}F V_{\rm mix}=c_F I_2.
+\]
+There is a non-scalar logical operator supported on three edges.
+\end{theorem}
+\begin{proof}
+Collapse each rough boundary to one vertex, called $L,R$. Deleting any two
+edges leaves this eight-vertex graph connected. Indeed, a cut separating $L$
+from $R$ crosses each of the three edge-disjoint horizontal paths. A cut with
+both boundary vertices on the same side has a nonempty internal-only side
+$C$. If $|C|\geq3$, each internal vertex contributes its own edge toward $L$
+or $R$, giving at least three cut edges. A singleton has degree at least three;
+a two-vertex set has at least $3+3-2=4$ cut edges.
+
+Consequently two distinct flat configurations cannot agree outside a support
+$S$ of at most two edges: their potentials can be reconstructed uniquely along
+the connected complement, rooted at fixed right potential $e$. Thus only the
+diagonal matrix entries of $F$ contribute to the compressed operator, and
+cross-logical matrix entries vanish.
+
+For equality of the two diagonal logical entries, note that $S$ contains no
+$L$--$R$ path, whose length is at least three. In the graph consisting only of
+$S$, right-multiply the potentials in the component of $L$ by $s$. This toggles
+the logical label $h\leftrightarrow hs$ while preserving all labels on $S$.
+It is a bijection of allowed potential assignments because both $G$ and $H$
+are invariant under right multiplication by $s$. Hence all diagonal marginals
+on $S$ are independent of $h$, proving the displayed identity.
+
+Right multiplication by $s$ on all three rightmost horizontal edges maps
+$V_{\rm mix}\ket h$ to $V_{\rm mix}\ket{hs}$. This follows by right-multiplying
+all non-right-boundary potentials by $s$. It supplies the required weight-three
+logical operator.
+\end{proof}
+\begin{example}
+The labels of the middle-left horizontal edge and the upward vertical edge
+above its internal endpoint have product in $H$. Their joint marginal is
+uniform on twelve allowed label pairs, not on all thirty-six pairs. Each
+allowed pair occurs 432 times among the 5184 configurations. Independence of
+the logical $h$, rather than independence of the two physical edges, is the
+condition used in the proof.
+\end{example}
+
+\begin{theorem}[The input group code also has distance three]
+For every operator $F$ on at most two edges,
+$V_G^\dagger F V_G=c_F I_6$, and a nontrivial logical operation has
+weight three.
+\end{theorem}
+\begin{proof}
+The connected-complement argument of the preceding theorem applies without
+change. To match diagonal marginals for arbitrary logical $g,g'\in G$,
+right-multiply potentials in the support-graph component of $L$ by
+$g^{-1}g'$. All six internal potential domains are now $G$, so this is an
+allowed bijection preserving all labels on the support. Applying $R^a$
+for any nonidentity $a\in G$ on the three rightmost horizontal edges implements
+the logical permutation $g\mapsto ga^{-1}$, giving the upper bound three.
+\end{proof}
+\begin{example}
+The isolated one-dimensional row has a weight-one logical left multiplication,
+as documented in the row audit. On the thirteen-edge patch, that one-edge
+operation violates a neighboring flatness check. The additional transverse
+edges and local constraints are precisely what changes the distance argument.
+\end{example}
+
+\section{Fault model and conditional certificate}
+
+\begin{definition}[A single preverification fault]
+All recorded coset labels are canonical valid symbols in $R$. Classical
+processing is reliable and applies each recorded symbol consistently to the
+corresponding complete gauge transformation or three-edge right-boundary
+correction. The nine data permutations are elementary one-edge gates. A single
+fault before terminal verification is either:
+\begin{enumerate}
+\item an arbitrary quantum operation on one data edge at any time, including
+between the one-edge gates comprising a gauge transformation; or
+\item replacement of one coarse-coset measurement by an arbitrary one-edge
+quantum instrument, with any valid recorded symbol in $R$.
+\end{enumerate}
+Each instrument Kraus operator and its inaccessible environment are included.
+A valid-symbol readout substitution is a special case of the second item.
+The terminal local checks are ideal. A shared controller fault affecting
+several data gates is excluded unless it is precisely the consistent
+valid-symbol substitution just described.
+\end{definition}
+\begin{example}
+A faulty interaction of one data edge with its dedicated measurement ancilla,
+followed by an arbitrary announced valid trit, gives a one-edge instrument and
+is covered. A common controller substituting the noncanonical group element
+$sr$ for $r$ on all three final correction gates is not covered; it produces
+the undetected logical fault exhibited below.
+\end{example}
+
+\begin{lemma}[Off-diagonal fault terms are rejected]
+For a fixed complete classical record, an off-diagonal one-edge matrix unit
+$\ket a\bra b$, $a\ne b$, occurring at any permitted fault location has zero
+accepted amplitude after $P$.
+\end{lemma}
+\begin{proof}
+All measurements other than the faulty operator are diagonal in the group
+basis, and every data gate is a one-edge permutation. Move the matrix unit to
+the end through these operations. Commuting it through a diagonal projector
+can modify the diagonal selection factors but cannot change its off-diagonal
+one-edge support. Conjugation by a permutation preserves its off-diagonal
+matrix-unit form. The resulting vector therefore differs on exactly one edge
+from configurations produced by the complete fixed-record permutation layer
+and diagonal selections. Every complete vertex gauge transformation and every
+complete right-boundary correction preserves flatness, whatever valid symbols
+were recorded. Diagonal selections also preserve support on flat
+configurations. Deleting that one edge leaves the collapsed graph connected,
+so no two flat configurations differ on only that edge. Terminal flatness
+verification annihilates the entire off-diagonal contribution. This argument
+also covers a fault between incomplete parts of a gauge transformation:
+after moving the fault to the end, the remaining full permutation is the
+complete flatness-preserving one for the fixed record.
+\end{proof}
+\begin{example}
+Changing one rightmost edge from $e$ to $s$ is not the three-edge logical
+operation: it breaks a neighboring rough-boundary plaquette and is rejected.
+Changing all three edges coherently would require a fault outside this
+single-edge quantum-fault model.
+\end{example}
+
+\begin{theorem}[Heralded coherent correctness under one fault]
+For every permitted single fault, fixed complete record $(s_1,s_2,r)$, and
+fixed fault/environment Kraus index $\alpha$, the accepted physical branch
+$T_{s_1,s_2,r,\alpha}$ satisfies
+\[
+ P T_{s_1,s_2,r,\alpha}V_G
+   =\lambda_{s_1,s_2,r,\alpha}V_{\rm mix}K_r
+\]
+for a scalar independent of the retained logical qubit. Thus every accepted
+branch preserves that qubit and any reference entanglement. Acceptance may
+depend on the logical coset $r$, and may be zero; no assertion of guaranteed
+success under noise is made.
+\end{theorem}
+\begin{proof}
+Expand the one-edge faulty Kraus operator in matrix units. The lemma rejects
+all off-diagonal terms. A diagonal term commutes with all later diagonal
+measurements and remains a one-edge diagonal operator $D$ after conjugation
+through all later permutations.
+
+For a fault replacing a measurement, the corresponding ideal projector might
+initially be absent. It can be inserted without changing accepted amplitude.
+Indeed, if the first announced symbol is $s_1$, the first top edge is acted on
+by right multiplication by $s_1^{-1}$ and never touched again. The terminal
+$H$ test on that edge accepts exactly its earlier labels in $Hs_1$.
+Likewise the second top edge's terminal $H$ test inserts $Q_{Hs_2}$, and the
+last top edge's test after normalization inserts $Q_{Hr}$. Diagonal faulty
+terms do not change these labels. All other ideal measurements and feed-forward
+operations are those of the fixed record. A wrong valid readout symbol is
+therefore either rejected or restored to the corresponding ideal branch
+selection in this argument.
+
+After inserting the missing projector when necessary and moving the diagonal
+term to the end, the ideal branch identity gives
+\[
+ P T V_G=\tfrac13 P D V_{\rm mix}K_r
+        =\tfrac13 c_D V_{\rm mix}K_r,
+\]
+where the final equality is the one-edge instance of the distance theorem.
+Summing diagonal terms gives the stated scalar. The argument applies
+separately to every Kraus operator and hence to arbitrary fault environments.
+Tensoring every identity with an arbitrary reference identity proves the
+entanglement assertion.
+\end{proof}
+\begin{example}
+If a measurement really projects onto $H(13)$ but announces $e$, its subsequent
+correction leaves that top edge outside $H$, so terminal verification rejects.
+In contrast, a diagonal phase fault with the correct record can have nonzero
+accepted amplitude, but its accepted action on the retained qubit is scalar.
+The rejected part is not assumed to be correctable by the stated gadget.
+\end{example}
+
+\begin{theorem}[Single-fault certificate for the parallel fast path]
+In the same restricted noise model, allow an arbitrary one-edge instrument
+to replace either binary $H$ test, with an arbitrary reported accept/reject
+bit, or to replace the final coarse-coset measurement, with any valid
+recorded $r\in R$. For every accepted reported branch and every fault Kraus
+index $\alpha$,
+\[
+ P T_{r,\alpha}^{\rm fast}V_G
+      =\mu_{r,\alpha}V_{\rm mix}K_r.
+\]
+The same conclusion holds for one arbitrary one-edge quantum fault anywhere
+before terminal verification, including during the three separate final
+correction gates.
+\end{theorem}
+\begin{proof}
+For a fixed reported accepted branch, all ideal projections are diagonal,
+and the complete three-edge correction preserves flatness. Thus the
+off-diagonal rejection lemma applies verbatim, also between incomplete parts
+of the correction. For a diagonal faulty operator replacing an $H$ test,
+the corresponding top edge is not touched by the fast path; its terminal
+$H$ test therefore inserts the missing $P_H$ exactly. For a faulty final
+coset measurement, the terminal top-right $H$ test after $R^r$ inserts
+$Q_{Hr}$. Commute the remaining one-edge diagonal operator to the end, use
+$D_rV_G=\frac13 V_{\rm mix}K_r$, and apply the one-edge scalar-compression
+identity. This proves the formula for each Kraus index and any external
+reference. A reported reject branch is discarded and makes no correctness
+claim about the remaining input.
+\end{proof}
+\begin{example}
+A failed first membership test could report acceptance without actually
+projecting. If its diagonal component has support outside $H$, the reliable
+terminal membership test removes that component. If it has an off-diagonal
+component, terminal flatness removes that component. Its remaining accepted
+component acts as a scalar on the protected retained qubit. This argument
+does not make a faulty terminal membership test reliable; those checks
+remain assumptions of the certificate.
+\end{example}
+
+\begin{theorem}[Shared classical control can invalidate the certificate]
+If one faulty common controller can apply $R^s$ to all three rightmost edges
+after a valid normalization, that single controller fault passes every
+terminal check and acts as logical $\ket h\mapsto\ket{hs}$.
+\end{theorem}
+\begin{proof}
+The weight-three operation constructed in the distance theorem is exactly
+this common-control operation. Its image remains in the mixed code, so $P$
+accepts it with certainty. It is non-scalar on the retained qubit.
+Equivalently, replacing canonical $r$ by $sr$ in all normalization gates sends
+$g=hr$ to $g(sr)^{-1}=hs$.
+\end{proof}
+\begin{example}
+On the ideal branch $r=e$, a command $s$ instead of $e$ takes the retained
+reference Bell state to its orthogonal bit-flipped Bell state, with unchanged
+reported coset and certain terminal acceptance. Protecting the output quantum
+code does not protect an arbitrary controller with unbounded data fanout.
+\end{example}
+
+\section{Reproduction, resources, and limits}
+
+The standard-library script
+\texttt{research/fault-testing/microscopic\_audit.py} independently checks
+279,936 input configurations and all 54 nonzero complete ideal branch columns,
+all 92 supports of size at most two for complement connectivity and equal
+logical diagonal marginals, 1,296 valid-trit readout-fault cases, and all
+10,368 mixed-code configurations under the common-controller counterexample.
+Its receipt is \texttt{microscopic-results.json}. All arithmetic is exact
+integer permutation arithmetic; no random samples are used. The arbitrary
+Kraus and all-location statements above are algebraic proofs, not claims that
+every noisy circuit was brute-force simulated. The row-only script
+\texttt{exact\_audit.py} and receipt \texttt{results.json} retain the failed
+unprotected routes and their counterexamples.
+
+The parallel fast path is separately checked on all 279,936 input
+configurations, of which 31,104 are accepted. Its six nonzero complete branch
+columns each cover all 5184 output configurations, proving the exact $1/3$
+amplitude and $1/9$ yield in the executable finite model as well.
+
+The ideal data part uses thirteen six-level data systems, three one-edge
+three-outcome measurements, six one-edge permutations for the two top gauge
+transformations, and three final one-edge permutations. Terminal verification
+uses six plaquette, six vertex, and three one-edge subgroup projections, all
+of support at most four edges. Ancilla preparation, noisy implementations of
+those checks, repeated syndrome extraction, acceptance readout, and protected
+classical command generation are not implemented or assigned zero cost.
+Conditional verification is useful evidence about the physical conversion
+and a possible heralded component; it does not settle a realistic
+distance-three single-circuit-fault endpoint with faulty terminal checks.
+The fast path reduces its preverification data operation to one simultaneous
+layer of two binary tests and one trit measurement, followed by three
+simultaneous one-edge corrections. It has the same thirteen data systems and
+fifteen trusted terminal checks. Its acceptance cost and the restrictions on
+repeating unknown inputs were stated above. Faulty final checks, correlated
+classical fanout errors, and a deterministic recovery of rejected unknown
+inputs remain open.
+
+\section{Source qualifications and error ledger}
+
+The source is Ding, Chen and Huang,
+\emph{Hybrid Lattice Surgery between Smooth Boundaries},
+\url{https://arxiv.org/html/2610.27556v1}, Appendices E and F.
+E.1.1 gives a subnormal-subgroup sufficient condition for parallel correction;
+E.2.1 gives sequential correction; F distinguishes logical coset projection
+from right-multiplication recovery and states an additional invariant-input
+condition for comparison with the identity outcome. Those statements alone
+are not a noisy check-circuit certificate for this ladder.
+
+\textbf{Confirmed literature errors: none.}
+The following were concerns about proposed local models or our own arguments,
+not source errors: a row encoding has a weight-one logical operator; full
+prefix measurement concentrates the unknown qubit on one edge; the
+one-round original-coset gauge correction can fail for nonnormal $H$;
+mixed-code two-edge marginals need not factor; and common-control faults can
+have high-weight data effects. The first three are proved with exact
+counterexamples in \texttt{REPORT.md}; the latter two are resolved or scoped
+above. No Xiao diagram result is needed for these fault proofs, and no
+physical fault is asserted to be an eligible single bimodule dot.
+\end{document}

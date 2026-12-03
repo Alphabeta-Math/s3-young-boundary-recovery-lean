@@ -1,0 +1,49 @@
+\section{Completing the physical instrument}
+\begin{definition}[Full records and terminal acceptance]
+Write $B_0=P_H$, $B_1=I-P_H$, so bit zero means pass, and define
+\[
+ F_{i,j,r}=B_{i,h_{0,2}}B_{j,h_{1,2}}Q_{r,h_{2,2}},
+ \qquad i,j\in\{0,1\},\quad r\in\mathcal R.
+\]
+The nine records with $(i,j)\ne(0,0)$ are preverification aborts.
+For the other three records apply $T(r)$, then measure all fifteen
+output checks $C_1,\ldots,C_{15}$ from Definition~\ref{def:two-encodings13}.
+For a terminal failure-bit record $\kappa\in\{0,1\}^{15}$ put
+\[
+ \Pi_\kappa=\prod_{j=1}^{15}C_j^{1-\kappa_j}(I-C_j)^{\kappa_j}.
+\]
+Accept precisely $\kappa=0$, whose projector is $P=V_MV_M^*$.
+\end{definition}
+\begin{example}
+The record $(1,0,b)$ aborts after the first layer and has Kraus operator
+$F_{1,0,b}$. The record $(0,0,b,0^{15})$ accepts with Kraus
+operator $PD_b$. A binary failure coherently retains both nonidentity
+cosets; measuring them separately and forgetting the result would instead
+dephase between them. Those are different abort instruments.
+\end{example}
+\begin{theorem}[A complete physical quantum instrument]
+The nine preverification abort operators and the operators
+$\Pi_\kappa D_r$, for all $r,\kappa$, satisfy Kraus completeness
+on the full thirteen-edge Hilbert space. The ideal accepted branches on
+the input code remain $V_MK_r/3$.
+\end{theorem}
+\begin{example}
+The formal terminal record tree has $9+3\cdot2^{15}$ leaves, some
+possibly zero. Only three leaves are accepted. It is not necessary to
+assume that arbitrary off-code states lie in any endpoint code to make
+this a trace-preserving physical instrument.
+\end{example}
+\begin{proof}
+The three measured edges are distinct. The two binary PVMs and the
+three-valued coset PVM therefore give $\sum_{i,j,r}F_{i,j,r}^*F_{i,j,r}=I$.
+Since the $C_j$ commute, their joint PVM satisfies
+$\sum_\kappa\Pi_\kappa=I$ and $\Pi_\kappa^2=\Pi_\kappa$.
+For each $r$,
+\[
+ \sum_\kappa(\Pi_\kappa D_r)^*(\Pi_\kappa D_r)
+ =D_r^*D_r=F_{0,0,r}^*F_{0,0,r},
+\]
+using unitarity of $T(r)$. Add the nine abort terms to obtain identity.
+The branch identity and the output common-range theorem give
+$PD_rV_G=D_rV_G=V_MK_r/3$.
+\end{proof}
