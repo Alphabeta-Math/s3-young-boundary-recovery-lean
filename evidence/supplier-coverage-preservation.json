@@ -1,0 +1,16 @@
+{
+  "time": "2026-12-03T16:25:17.604793+00:00",
+  "files": [
+    {
+      "source_workspace_file": "/tmp/lean-agent-xTxZoT/CoverageProbe.lean",
+      "retained_file": "evidence/supplier-coverage-CoverageProbe.lean",
+      "sha256": "3e55ff8fad1d8d1fbd4303f08552427091781fce16255fec10c2078538e11e9d"
+    },
+    {
+      "source_workspace_file": "/tmp/lean-agent-xTxZoT/coverage-probe.log",
+      "retained_file": "evidence/supplier-coverage-coverage-probe.log",
+      "sha256": "530c223af426677805a172abf14e394b887ab0a26165c06cd54957529b93fe8a"
+    }
+  ],
+  "note": "Preserved native coverage investigator probe artifacts before temporary-workspace cleanup. This does not grant new endpoint proof credit; native investigator result and compiler receipts govern verification."
+}

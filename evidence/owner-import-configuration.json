@@ -1,0 +1,15 @@
+{
+  "time": "2026-12-03T16:34:20.522234+00:00",
+  "before_state_sha256": "d5d6effbe8bb5e0368248eecef7373644cacc868b572e872c11731db94a7c889",
+  "after_state_sha256": "022c962f605e6310bd40e3a7ace8cb450795baf64c1c47f78fe7af483e7d0fca",
+  "changed_field": "input.itemImports",
+  "modules": [
+    "MackeyDiagrams.Dot",
+    "MackeyDiagrams.Trace",
+    "MackeyDiagrams.Mixed",
+    "MackeyDiagrams.MackeyDirectSum",
+    "MackeyDiagrams.LinearDots"
+  ],
+  "item_count": 67,
+  "reason": "Make the already compiled owner core available to native generated files without triggering upstream Lake builds. This changes configuration before translations/proofs and does not modify inventory, plan, reviews or proof credit."
+}

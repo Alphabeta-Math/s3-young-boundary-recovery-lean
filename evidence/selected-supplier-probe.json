@@ -1,0 +1,122 @@
+{
+  "time": "2026-12-03T16:35:00.053218+00:00",
+  "command": "lake env lean evidence/selected-supplier-probe.lean",
+  "exit_code": 0,
+  "source_sha256": "d1296b12fc3e0609e355a92c21c35b19d78a5137c2d0be5181c781792c563e8d",
+  "log_sha256": "e92aa6f84ffbea7a4de8864c1b607336f9699a4cfb919b96e2ef8a8e96cdf87b",
+  "checked": {
+    "Subgroup.IsSubnormal.exists_normal_and_le_and_lt_top_of_ne": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DoubleCoset.mem_doubleCoset": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Equiv.swap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Matrix.conjTranspose_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Matrix.trace_mul_comm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Matrix.PosSemidef.conjTranspose_mul_mul_same": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Matrix.mul_kronecker_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Matrix.conjTranspose_kronecker": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Matrix.stdBasis_eq_single": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LinearMap.rTensor_comp": [
+      "propext",
+      "Quot.sound"
+    ],
+    "LinearMap.rTensor_smul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "MackeyDiagrams.Dot.intertwines": [
+      "propext"
+    ],
+    "MackeyDiagrams.Dot.evalUp_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MackeyDiagrams.Generator.traceBasis_image": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MackeyDiagrams.Generator.traceBasis_outside": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MackeyDiagrams.Generator.mixedMultiplicationBasis": [
+      "propext",
+      "Quot.sound"
+    ],
+    "MackeyDiagrams.Generator.mixedProjection": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MackeyDiagrams.Generator.injective_mixedMultiplicationBasis": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MackeyDiagrams.Generator.mixedRange_eq_doubleCoset": [
+      "propext",
+      "Quot.sound"
+    ],
+    "MackeyDiagrams.Biset.Hom.inclusion_projection": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MackeyDiagrams.Biset.Hom.projection_between_disjoint": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MackeyDiagrams.Biset.Hom.sum_partition_projections": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MackeyDiagrams.orthogonalDirectSum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MackeyDiagrams.Diagram.eval_linearDownDot_single": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "limits": "Minimum actual compatible imports and selected declaration axiom closures only. Two general parabolic source suppliers are not imported by this probe; exact S3 specialization and physical-code connections remain native obligations. No article endpoint proof credit is granted."
+}

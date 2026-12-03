@@ -27,7 +27,7 @@ Independent exact-integer tests reproduce all 279936 input configurations and th
 Confirmed consulted-literature errors: **none**. Retained and dismissed concerns concern this project's candidate routes:
 
 - A row-only holonomy encoding has distance one: last-edge translation is a nontrivial logical operator. Replaced by the explicit lattice; not attributed to any source.
-- Full prefix basis measurement loses coherence/protection. The actual instrument uses only subgroup/coset coarse readout.
+- Full prefix basis measurement can concentrate coherent logical data onto one unprotected edge and lose the required redundancy. This does not by itself prove logical dephasing. The actual instrument uses subgroup/coset coarse readout within the protected lattice.
 - Original simultaneous coset records cannot always be repaired by fixed gauge corrections for nonnormal H. This excludes that proposed route, not arbitrary parallel protocols. The constructed fast path heralds instead.
 - Mixed-code two-edge marginals are not all products. The distance proof establishes logical independence by a potential-domain bijection and rules out off-diagonal transitions by complement connectivity.
 - Shared fanout command faults can implement an undetected weight-three logical operation. This is a proved limitation of the stated controller model, not covered by its single-data-edge certificate.

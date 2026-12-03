@@ -10,5 +10,476 @@
   "lean": "leanprover/lean4:v4.36.0-rc2",
   "mathlib": "048fffa1dbcd080d3058fab41d8c188168595c22",
   "deferCloseout": true,
-  "existing": true
+  "existing": true,
+  "itemImports": {
+    "YoungSubgroupHasNoSubnormalChain": [
+      "MackeyDiagrams.Dot",
+      "MackeyDiagrams.Trace",
+      "MackeyDiagrams.Mixed",
+      "MackeyDiagrams.MackeyDirectSum",
+      "MackeyDiagrams.LinearDots"
+    ],
+    "RightCosetPartitionAndPhasePreservingBranch": [
+      "MackeyDiagrams.Dot",
+      "MackeyDiagrams.Trace",
+      "MackeyDiagrams.Mixed",
+      "MackeyDiagrams.MackeyDirectSum",
+      "MackeyDiagrams.LinearDots"
+    ],
+    "ActualParabolicSpecialization": [
+      "MackeyDiagrams.Dot",
+      "MackeyDiagrams.Trace",
+      "MackeyDiagrams.Mixed",
+      "MackeyDiagrams.MackeyDirectSum",
+      "MackeyDiagrams.LinearDots"
+    ],
+    "ParabolicCellStabilizerEvaluation": [
+      "MackeyDiagrams.Dot",
+      "MackeyDiagrams.Trace",
+      "MackeyDiagrams.Mixed",
+      "MackeyDiagrams.MackeyDirectSum",
+      "MackeyDiagrams.LinearDots"
+    ],
+    "EvaluatedMackeyInclusionAndProjectionMaps": [
+      "MackeyDiagrams.Dot",
+      "MackeyDiagrams.Trace",
+      "MackeyDiagrams.Mixed",
+      "MackeyDiagrams.MackeyDirectSum",
+      "MackeyDiagrams.LinearDots"
+    ],
+    "FullSixVectorMackeyEvaluation": [
+      "MackeyDiagrams.Dot",
+      "MackeyDiagrams.Trace",
+      "MackeyDiagrams.Mixed",
+      "MackeyDiagrams.MackeyDirectSum",
+      "MackeyDiagrams.LinearDots"
+    ],
+    "IdentitySectorOrbitNormalization": [
+      "MackeyDiagrams.Dot",
+      "MackeyDiagrams.Trace",
+      "MackeyDiagrams.Mixed",
+      "MackeyDiagrams.MackeyDirectSum",
+      "MackeyDiagrams.LinearDots"
+    ],
+    "BalancedSummandHilbertIsometries": [
+      "MackeyDiagrams.Dot",
+      "MackeyDiagrams.Trace",
+      "MackeyDiagrams.Mixed",
+      "MackeyDiagrams.MackeyDirectSum",
+      "MackeyDiagrams.LinearDots"
+    ],
+    "RefinementToTheDesiredInstrument": [
+      "MackeyDiagrams.Dot",
+      "MackeyDiagrams.Trace",
+      "MackeyDiagrams.Mixed",
+      "MackeyDiagrams.MackeyDirectSum",
+      "MackeyDiagrams.LinearDots"
+    ],
+    "NecessaryCosetFrameCorrection": [
+      "MackeyDiagrams.Dot",
+      "MackeyDiagrams.Trace",
+      "MackeyDiagrams.Mixed",
+      "MackeyDiagrams.MackeyDirectSum",
+      "MackeyDiagrams.LinearDots"
+    ],
+    "UndecoratedKrausSumIsNotTheCosetUnitary": [
+      "MackeyDiagrams.Dot",
+      "MackeyDiagrams.Trace",
+      "MackeyDiagrams.Mixed",
+      "MackeyDiagrams.MackeyDirectSum",
+      "MackeyDiagrams.LinearDots"
+    ],
+    "EligibleTrivialSourceDotAndIneligibleSubgroupDot": [
+      "MackeyDiagrams.Dot",
+      "MackeyDiagrams.Trace",
+      "MackeyDiagrams.Mixed",
+      "MackeyDiagrams.MackeyDirectSum",
+      "MackeyDiagrams.LinearDots"
+    ],
+    "ExactEvaluatedDiagram": [
+      "MackeyDiagrams.Dot",
+      "MackeyDiagrams.Trace",
+      "MackeyDiagrams.Mixed",
+      "MackeyDiagrams.MackeyDirectSum",
+      "MackeyDiagrams.LinearDots"
+    ],
+    "EvaluatedTraceCompositeOnTheCosetC": [
+      "MackeyDiagrams.Dot",
+      "MackeyDiagrams.Trace",
+      "MackeyDiagrams.Mixed",
+      "MackeyDiagrams.MackeyDirectSum",
+      "MackeyDiagrams.LinearDots"
+    ],
+    "DiagramDualAndHilbertAdjointDifferForComplexDots": [
+      "MackeyDiagrams.Dot",
+      "MackeyDiagrams.Trace",
+      "MackeyDiagrams.Mixed",
+      "MackeyDiagrams.MackeyDirectSum",
+      "MackeyDiagrams.LinearDots"
+    ],
+    "ExplicitFlatBasisConfiguration": [
+      "MackeyDiagrams.Dot",
+      "MackeyDiagrams.Trace",
+      "MackeyDiagrams.Mixed",
+      "MackeyDiagrams.MackeyDirectSum",
+      "MackeyDiagrams.LinearDots"
+    ],
+    "EndpointOrbitSizesAndAmplitudes": [
+      "MackeyDiagrams.Dot",
+      "MackeyDiagrams.Trace",
+      "MackeyDiagrams.Mixed",
+      "MackeyDiagrams.MackeyDirectSum",
+      "MackeyDiagrams.LinearDots"
+    ],
+    "LocalChecksSpecifyExactlyTheEndpointCodes": [
+      "MackeyDiagrams.Dot",
+      "MackeyDiagrams.Trace",
+      "MackeyDiagrams.Mixed",
+      "MackeyDiagrams.MackeyDirectSum",
+      "MackeyDiagrams.LinearDots"
+    ],
+    "TopVertexPotentialUpdate": [
+      "MackeyDiagrams.Dot",
+      "MackeyDiagrams.Trace",
+      "MackeyDiagrams.Mixed",
+      "MackeyDiagrams.MackeyDirectSum",
+      "MackeyDiagrams.LinearDots"
+    ],
+    "UniqueFlatPotentialReconstruction": [
+      "MackeyDiagrams.Dot",
+      "MackeyDiagrams.Trace",
+      "MackeyDiagrams.Mixed",
+      "MackeyDiagrams.MackeyDirectSum",
+      "MackeyDiagrams.LinearDots"
+    ],
+    "VertexGaugePotentialActionAndEndpointOrbits": [
+      "MackeyDiagrams.Dot",
+      "MackeyDiagrams.Trace",
+      "MackeyDiagrams.Mixed",
+      "MackeyDiagrams.MackeyDirectSum",
+      "MackeyDiagrams.LinearDots"
+    ],
+    "TopEdgeProjectorScalarCompression": [
+      "MackeyDiagrams.Dot",
+      "MackeyDiagrams.Trace",
+      "MackeyDiagrams.Mixed",
+      "MackeyDiagrams.MackeyDirectSum",
+      "MackeyDiagrams.LinearDots"
+    ],
+    "BothEndpointCodesHaveQuantumDistanceThree": [
+      "MackeyDiagrams.Dot",
+      "MackeyDiagrams.Trace",
+      "MackeyDiagrams.Mixed",
+      "MackeyDiagrams.MackeyDirectSum",
+      "MackeyDiagrams.LinearDots"
+    ],
+    "CorrelatedTwoEdgeMarginalDoesNotRevealTheQubit": [
+      "MackeyDiagrams.Dot",
+      "MackeyDiagrams.Trace",
+      "MackeyDiagrams.Mixed",
+      "MackeyDiagrams.MackeyDirectSum",
+      "MackeyDiagrams.LinearDots"
+    ],
+    "TwoEdgeErasureGraphProperties": [
+      "MackeyDiagrams.Dot",
+      "MackeyDiagrams.Trace",
+      "MackeyDiagrams.Mixed",
+      "MackeyDiagrams.MackeyDirectSum",
+      "MackeyDiagrams.LinearDots"
+    ],
+    "WeightThreeLogicalSignOperator": [
+      "MackeyDiagrams.Dot",
+      "MackeyDiagrams.Trace",
+      "MackeyDiagrams.Mixed",
+      "MackeyDiagrams.MackeyDirectSum",
+      "MackeyDiagrams.LinearDots"
+    ],
+    "QutritCosetReadoutIsUnitary": [
+      "MackeyDiagrams.Dot",
+      "MackeyDiagrams.Trace",
+      "MackeyDiagrams.Mixed",
+      "MackeyDiagrams.MackeyDirectSum",
+      "MackeyDiagrams.LinearDots"
+    ],
+    "CoarseCosetReadoutPreservesPhase": [
+      "MackeyDiagrams.Dot",
+      "MackeyDiagrams.Trace",
+      "MackeyDiagrams.Mixed",
+      "MackeyDiagrams.MackeyDirectSum",
+      "MackeyDiagrams.LinearDots"
+    ],
+    "ExactFullLatticeBranchIdentity": [
+      "MackeyDiagrams.Dot",
+      "MackeyDiagrams.Trace",
+      "MackeyDiagrams.Mixed",
+      "MackeyDiagrams.MackeyDirectSum",
+      "MackeyDiagrams.LinearDots"
+    ],
+    "SequentialMicroscopicWorkedBranch": [
+      "MackeyDiagrams.Dot",
+      "MackeyDiagrams.Trace",
+      "MackeyDiagrams.Mixed",
+      "MackeyDiagrams.MackeyDirectSum",
+      "MackeyDiagrams.LinearDots"
+    ],
+    "RightBoundaryTranslationOfPotentials": [
+      "MackeyDiagrams.Dot",
+      "MackeyDiagrams.Trace",
+      "MackeyDiagrams.Mixed",
+      "MackeyDiagrams.MackeyDirectSum",
+      "MackeyDiagrams.LinearDots"
+    ],
+    "FixedRecordSelectedTupleBijection": [
+      "MackeyDiagrams.Dot",
+      "MackeyDiagrams.Trace",
+      "MackeyDiagrams.Mixed",
+      "MackeyDiagrams.MackeyDirectSum",
+      "MackeyDiagrams.LinearDots"
+    ],
+    "ParallelAcceptedComponentForAnUnknownQubit": [
+      "MackeyDiagrams.Dot",
+      "MackeyDiagrams.Trace",
+      "MackeyDiagrams.Mixed",
+      "MackeyDiagrams.MackeyDirectSum",
+      "MackeyDiagrams.LinearDots"
+    ],
+    "ParallelProtectedEndpointPrototypeWithHonestCost": [
+      "MackeyDiagrams.Dot",
+      "MackeyDiagrams.Trace",
+      "MackeyDiagrams.Mixed",
+      "MackeyDiagrams.MackeyDirectSum",
+      "MackeyDiagrams.LinearDots"
+    ],
+    "ReferenceEntangledParallelBranch": [
+      "MackeyDiagrams.Dot",
+      "MackeyDiagrams.Trace",
+      "MackeyDiagrams.Mixed",
+      "MackeyDiagrams.MackeyDirectSum",
+      "MackeyDiagrams.LinearDots"
+    ],
+    "ParallelAndSequentialPreverificationResourceCounts": [
+      "MackeyDiagrams.Dot",
+      "MackeyDiagrams.Trace",
+      "MackeyDiagrams.Mixed",
+      "MackeyDiagrams.MackeyDirectSum",
+      "MackeyDiagrams.LinearDots"
+    ],
+    "KnownInputRetryCostAndWidthDependentYield": [
+      "MackeyDiagrams.Dot",
+      "MackeyDiagrams.Trace",
+      "MackeyDiagrams.Mixed",
+      "MackeyDiagrams.MackeyDirectSum",
+      "MackeyDiagrams.LinearDots"
+    ],
+    "BinaryAbortRetainsNonidentityCosetCoherence": [
+      "MackeyDiagrams.Dot",
+      "MackeyDiagrams.Trace",
+      "MackeyDiagrams.Mixed",
+      "MackeyDiagrams.MackeyDirectSum",
+      "MackeyDiagrams.LinearDots"
+    ],
+    "CompletePhysicalQuantumInstrument": [
+      "MackeyDiagrams.Dot",
+      "MackeyDiagrams.Trace",
+      "MackeyDiagrams.Mixed",
+      "MackeyDiagrams.MackeyDirectSum",
+      "MackeyDiagrams.LinearDots"
+    ],
+    "CompleteInstrumentRecordTree": [
+      "MackeyDiagrams.Dot",
+      "MackeyDiagrams.Trace",
+      "MackeyDiagrams.Mixed",
+      "MackeyDiagrams.MackeyDirectSum",
+      "MackeyDiagrams.LinearDots"
+    ],
+    "DedicatedAncillaFaultAndExcludedCommonControl": [
+      "MackeyDiagrams.Dot",
+      "MackeyDiagrams.Trace",
+      "MackeyDiagrams.Mixed",
+      "MackeyDiagrams.MackeyDirectSum",
+      "MackeyDiagrams.LinearDots"
+    ],
+    "OffDiagonalFaultTermsAreRejected": [
+      "MackeyDiagrams.Dot",
+      "MackeyDiagrams.Trace",
+      "MackeyDiagrams.Mixed",
+      "MackeyDiagrams.MackeyDirectSum",
+      "MackeyDiagrams.LinearDots"
+    ],
+    "OneRightmostEdgeChangeIsRejected": [
+      "MackeyDiagrams.Dot",
+      "MackeyDiagrams.Trace",
+      "MackeyDiagrams.Mixed",
+      "MackeyDiagrams.MackeyDirectSum",
+      "MackeyDiagrams.LinearDots"
+    ],
+    "HeraldedCoherentCorrectnessUnderOneFault": [
+      "MackeyDiagrams.Dot",
+      "MackeyDiagrams.Trace",
+      "MackeyDiagrams.Mixed",
+      "MackeyDiagrams.MackeyDirectSum",
+      "MackeyDiagrams.LinearDots"
+    ],
+    "WrongReadoutRejectionAndScalarAcceptedPhase": [
+      "MackeyDiagrams.Dot",
+      "MackeyDiagrams.Trace",
+      "MackeyDiagrams.Mixed",
+      "MackeyDiagrams.MackeyDirectSum",
+      "MackeyDiagrams.LinearDots"
+    ],
+    "TerminalMembershipRestoresMissingSelections": [
+      "MackeyDiagrams.Dot",
+      "MackeyDiagrams.Trace",
+      "MackeyDiagrams.Mixed",
+      "MackeyDiagrams.MackeyDirectSum",
+      "MackeyDiagrams.LinearDots"
+    ],
+    "SingleFaultCertificateForTheParallelFastPath": [
+      "MackeyDiagrams.Dot",
+      "MackeyDiagrams.Trace",
+      "MackeyDiagrams.Mixed",
+      "MackeyDiagrams.MackeyDirectSum",
+      "MackeyDiagrams.LinearDots"
+    ],
+    "FaultyBinaryAcceptReportIsFilteredByTerminalChecks": [
+      "MackeyDiagrams.Dot",
+      "MackeyDiagrams.Trace",
+      "MackeyDiagrams.Mixed",
+      "MackeyDiagrams.MackeyDirectSum",
+      "MackeyDiagrams.LinearDots"
+    ],
+    "SharedClassicalControlCanInvalidateTheCertificate": [
+      "MackeyDiagrams.Dot",
+      "MackeyDiagrams.Trace",
+      "MackeyDiagrams.Mixed",
+      "MackeyDiagrams.MackeyDirectSum",
+      "MackeyDiagrams.LinearDots"
+    ],
+    "CommonControllerUndetectedBellStateFlip": [
+      "MackeyDiagrams.Dot",
+      "MackeyDiagrams.Trace",
+      "MackeyDiagrams.Mixed",
+      "MackeyDiagrams.MackeyDirectSum",
+      "MackeyDiagrams.LinearDots"
+    ],
+    "TriangularFluxAncillaExtraction": [
+      "MackeyDiagrams.Dot",
+      "MackeyDiagrams.Trace",
+      "MackeyDiagrams.Mixed",
+      "MackeyDiagrams.MackeyDirectSum",
+      "MackeyDiagrams.LinearDots"
+    ],
+    "LocalCheckExtractionAndResourceCount": [
+      "MackeyDiagrams.Dot",
+      "MackeyDiagrams.Trace",
+      "MackeyDiagrams.Mixed",
+      "MackeyDiagrams.MackeyDirectSum",
+      "MackeyDiagrams.LinearDots"
+    ],
+    "ExplicitVertexAndFluxAcceptedExtraction": [
+      "MackeyDiagrams.Dot",
+      "MackeyDiagrams.Trace",
+      "MackeyDiagrams.Mixed",
+      "MackeyDiagrams.MackeyDirectSum",
+      "MackeyDiagrams.LinearDots"
+    ],
+    "TerminalFineRecordStorageCount": [
+      "MackeyDiagrams.Dot",
+      "MackeyDiagrams.Trace",
+      "MackeyDiagrams.Mixed",
+      "MackeyDiagrams.MackeyDirectSum",
+      "MackeyDiagrams.LinearDots"
+    ],
+    "BinaryLudersVerifierAndCompletionDistinction": [
+      "MackeyDiagrams.Dot",
+      "MackeyDiagrams.Trace",
+      "MackeyDiagrams.Mixed",
+      "MackeyDiagrams.MackeyDirectSum",
+      "MackeyDiagrams.LinearDots"
+    ],
+    "CompletelyEvaluatedNonstabilizerOutput": [
+      "MackeyDiagrams.Dot",
+      "MackeyDiagrams.Trace",
+      "MackeyDiagrams.Mixed",
+      "MackeyDiagrams.MackeyDirectSum",
+      "MackeyDiagrams.LinearDots"
+    ],
+    "ExactFiniteConfigurationAudit": [
+      "MackeyDiagrams.Dot",
+      "MackeyDiagrams.Trace",
+      "MackeyDiagrams.Mixed",
+      "MackeyDiagrams.MackeyDirectSum",
+      "MackeyDiagrams.LinearDots"
+    ],
+    "RowOnlyHolonomyEncodingHasWeightOneLogicalTranslation": [
+      "MackeyDiagrams.Dot",
+      "MackeyDiagrams.Trace",
+      "MackeyDiagrams.Mixed",
+      "MackeyDiagrams.MackeyDirectSum",
+      "MackeyDiagrams.LinearDots"
+    ],
+    "FullPrefixMeasurementConcentratesUnknownState": [
+      "MackeyDiagrams.Dot",
+      "MackeyDiagrams.Trace",
+      "MackeyDiagrams.Mixed",
+      "MackeyDiagrams.MackeyDirectSum",
+      "MackeyDiagrams.LinearDots"
+    ],
+    "QuantumCodeEncoding": [
+      "MackeyDiagrams.Dot",
+      "MackeyDiagrams.Trace",
+      "MackeyDiagrams.Mixed",
+      "MackeyDiagrams.MackeyDirectSum",
+      "MackeyDiagrams.LinearDots"
+    ],
+    "LocalOperatorSupport": [
+      "MackeyDiagrams.Dot",
+      "MackeyDiagrams.Trace",
+      "MackeyDiagrams.Mixed",
+      "MackeyDiagrams.MackeyDirectSum",
+      "MackeyDiagrams.LinearDots"
+    ],
+    "QuantumCodeDistance": [
+      "MackeyDiagrams.Dot",
+      "MackeyDiagrams.Trace",
+      "MackeyDiagrams.Mixed",
+      "MackeyDiagrams.MackeyDirectSum",
+      "MackeyDiagrams.LinearDots"
+    ],
+    "FiniteKrausRepresentation": [
+      "MackeyDiagrams.Dot",
+      "MackeyDiagrams.Trace",
+      "MackeyDiagrams.Mixed",
+      "MackeyDiagrams.MackeyDirectSum",
+      "MackeyDiagrams.LinearDots"
+    ],
+    "KnillLaflammeSyndromeRecovery": [
+      "MackeyDiagrams.Dot",
+      "MackeyDiagrams.Trace",
+      "MackeyDiagrams.Mixed",
+      "MackeyDiagrams.MackeyDirectSum",
+      "MackeyDiagrams.LinearDots"
+    ],
+    "FiniteProjectiveMeasurement": [
+      "MackeyDiagrams.Dot",
+      "MackeyDiagrams.Trace",
+      "MackeyDiagrams.Mixed",
+      "MackeyDiagrams.MackeyDirectSum",
+      "MackeyDiagrams.LinearDots"
+    ],
+    "FiniteQuantumInstrument": [
+      "MackeyDiagrams.Dot",
+      "MackeyDiagrams.Trace",
+      "MackeyDiagrams.Mixed",
+      "MackeyDiagrams.MackeyDirectSum",
+      "MackeyDiagrams.LinearDots"
+    ],
+    "HeraldedVerificationContract": [
+      "MackeyDiagrams.Dot",
+      "MackeyDiagrams.Trace",
+      "MackeyDiagrams.Mixed",
+      "MackeyDiagrams.MackeyDirectSum",
+      "MackeyDiagrams.LinearDots"
+    ]
+  }
 }

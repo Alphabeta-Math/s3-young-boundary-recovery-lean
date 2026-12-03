@@ -1,0 +1,127 @@
+MackeyDiagrams.Dot.evalUp.{u_1, u_2} {U : Type u_1} [Group U] {H G : Subgroup U}
+  {a b : MackeyDiagrams.ConjEmbedding H G} (R : Type u_2) [CommSemiring R] (d : MackeyDiagrams.Dot a b) :
+  MonoidAlgebra R ↥G →ₗ[R] MonoidAlgebra R ↥G
+MackeyDiagrams.Generator.traceBasis.{u, v} {U : Type u} [Group U] {A B : Subgroup U} (R : Type v) [CommSemiring R]
+  (a : MackeyDiagrams.ConjEmbedding A B) (x : ↥B) : ↥A →₀ R
+MackeyDiagrams.Generator.mixedMultiplicationBasis.{u} {U : Type u} [Group U] {H K G L : Subgroup U}
+  (a : MackeyDiagrams.ConjEmbedding K G) (b : MackeyDiagrams.ConjEmbedding H G) (l : MackeyDiagrams.ConjEmbedding L K)
+  (r : MackeyDiagrams.ConjEmbedding L H) (d : MackeyDiagrams.Dot (a.comp l) (b.comp r)) :
+  ((MackeyDiagrams.Biset.induction l).tensor (MackeyDiagrams.Biset.restriction r)).carrier →
+    ((MackeyDiagrams.Biset.restriction a).tensor (MackeyDiagrams.Biset.induction b)).carrier
+MackeyDiagrams.orthogonalDirectSum.{u, v, w} {R : Type v} [CommSemiring R] {J : Type w} {V : Type u} [AddCommMonoid V]
+  [Module R V] {W : J → Type u} [(j : J) → AddCommMonoid (W j)] [(j : J) → Module R (W j)] (inc : (j : J) → W j →ₗ[R] V)
+  (proj : (j : J) → V →ₗ[R] W j) (finite : ∀ (x : V), (Function.support fun j => (inc j) ((proj j) x)).Finite)
+  (sum : ∀ (x : V), x = ∑ j ∈ ⋯.toFinset, (inc j) ((proj j) x))
+  (diagonal : ∀ (j : J) (y : W j), (proj j) ((inc j) y) = y)
+  (offDiagonal : ∀ (i j : J), i ≠ j → ∀ (y : W i), (proj j) ((inc i) y) = 0) : V ≃ₗ[R] Π₀ (j : J), W j
+'MackeyDiagrams.Dot.evalUp_then' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MackeyDiagrams.Biset.Hom.sum_partition_projections' depends on axioms: [propext, Classical.choice, Quot.sound]
+DoubleCoset.doubleCoset.{u_2} {α : Type u_2} [Mul α] (a : α) (s t : Set α) : Set α
+DoubleCoset.mem_doubleCoset.{u_2} {α : Type u_2} [Mul α] {s t : Set α} {a b : α} :
+  b ∈ DoubleCoset.doubleCoset a s t ↔ ∃ x ∈ s, ∃ y ∈ t, b = x * a * y
+DoubleCoset.disjoint_out.{u_1} {G : Type u_1} [Group G] {H K : Subgroup G} {a b : DoubleCoset.Quotient ↑H ↑K} :
+  a ≠ b → Disjoint (DoubleCoset.doubleCoset (Quotient.out a) ↑H ↑K) (DoubleCoset.doubleCoset (Quotient.out b) ↑H ↑K)
+Equiv.swap.{u_1} {α : Sort u_1} [DecidableEq α] (a b : α) : Equiv.Perm α
+Matrix.conjTranspose_mul.{v, u_1, u_2, u_3} {l : Type u_1} {m : Type u_2} {n : Type u_3} {α : Type v} [Fintype n]
+  [NonUnitalNonAssocSemiring α] [StarRing α] (M : Matrix m n α) (N : Matrix n l α) :
+  (M * N).conjTranspose = N.conjTranspose * M.conjTranspose
+Matrix.posSemidef_conjTranspose_mul_self.{u_1, u_2, u_3} {m : Type u_1} {n : Type u_2} {R : Type u_3} [Ring R]
+  [PartialOrder R] [StarRing R] [Fintype m] [StarOrderedRing R] (A : Matrix m n R) : (A.conjTranspose * A).PosSemidef
+Matrix.posSemidef_self_mul_conjTranspose.{u_1, u_2, u_3} {m : Type u_1} {n : Type u_2} {R : Type u_3} [Ring R]
+  [PartialOrder R] [StarRing R] [Fintype n] [StarOrderedRing R] (A : Matrix m n R) : (A * A.conjTranspose).PosSemidef
+Matrix.posSemidef_vecMulVec_self_star.{u_2, u_3} {n : Type u_2} {R : Type u_3} [Ring R] [PartialOrder R] [StarRing R]
+  [StarOrderedRing R] (a : n → R) : (Matrix.vecMulVec a (star a)).PosSemidef
+Matrix.trace_mul_comm.{u_2, u_3, u_6} {m : Type u_2} {n : Type u_3} {R : Type u_6} [Fintype m] [Fintype n]
+  [AddCommMonoid R] [CommMagma R] (A : Matrix m n R) (B : Matrix n m R) : (A * B).trace = (B * A).trace
+'Matrix.posSemidef_conjTranspose_mul_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Matrix.posSemidef_self_mul_conjTranspose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoubleCoset.disjoint_out' depends on axioms: [propext, Classical.choice, Quot.sound]
+MackeyDiagrams.Dot.{u_1} {U : Type u_1} [Group U] {H G : Subgroup U} (a b : MackeyDiagrams.ConjEmbedding H G) : Type u_1
+MackeyDiagrams.Dot.evalUp_apply.{u_1, u_2} {U : Type u_1} [Group U] {H G : Subgroup U}
+  {a b : MackeyDiagrams.ConjEmbedding H G} (R : Type u_2) [CommSemiring R] (d : MackeyDiagrams.Dot a b)
+  (x : MonoidAlgebra R ↥G) : (MackeyDiagrams.Dot.evalUp R d) x = x * MonoidAlgebra.single d.element 1
+MackeyDiagrams.Generator.traceBasis_image.{u, v} {U : Type u} [Group U] {A B : Subgroup U} (R : Type v) [CommSemiring R]
+  (a : MackeyDiagrams.ConjEmbedding A B) (x : ↥A) :
+  MackeyDiagrams.Generator.traceBasis R a (a.toHom x) = Finsupp.single x 1
+MackeyDiagrams.Generator.traceBasis_outside.{u, v} {U : Type u} [Group U] {A B : Subgroup U} (R : Type v)
+  [CommSemiring R] (a : MackeyDiagrams.ConjEmbedding A B) (x : ↥B) (h : ¬∃ y, a.toHom y = x) :
+  MackeyDiagrams.Generator.traceBasis R a x = 0
+MackeyDiagrams.Generator.mixedProjection.{u, v} {U : Type u} [Group U] {H K G L : Subgroup U}
+  (a : MackeyDiagrams.ConjEmbedding K G) (b : MackeyDiagrams.ConjEmbedding H G) (l : MackeyDiagrams.ConjEmbedding L K)
+  (r : MackeyDiagrams.ConjEmbedding L H) (d : MackeyDiagrams.Dot (a.comp l) (b.comp r)) (R : Type v) [CommSemiring R]
+  (finite :
+    ∀ (z : ((MackeyDiagrams.Biset.restriction a).tensor (MackeyDiagrams.Biset.induction b)).carrier),
+      {w | MackeyDiagrams.Generator.mixedMultiplicationBasis a b l r d w = z}.Finite) :
+  MackeyDiagrams.Biset.Hom R ((MackeyDiagrams.Biset.restriction a).tensor (MackeyDiagrams.Biset.induction b))
+    ((MackeyDiagrams.Biset.induction l).tensor (MackeyDiagrams.Biset.restriction r))
+MackeyDiagrams.Generator.injective_mixedMultiplicationBasis.{u} {U : Type u} [Group U] {K H G L : Subgroup U}
+  (a : MackeyDiagrams.ConjEmbedding K G) (b : MackeyDiagrams.ConjEmbedding H G) (l : MackeyDiagrams.ConjEmbedding L K)
+  (r : MackeyDiagrams.ConjEmbedding L H) (d : MackeyDiagrams.Dot (a.comp l) (b.comp r))
+  (intersection : ∀ (k : ↥K) (h : ↥H), a.toHom k = d.element * b.toHom h * d.element⁻¹ → k ∈ l.toHom.range) :
+  Function.Injective (MackeyDiagrams.Generator.mixedMultiplicationBasis a b l r d)
+MackeyDiagrams.Generator.mixedRange_eq_doubleCoset.{u} {U : Type u} [Group U] {K H G L : Subgroup U}
+  (a : MackeyDiagrams.ConjEmbedding K G) (b : MackeyDiagrams.ConjEmbedding H G) (l : MackeyDiagrams.ConjEmbedding L K)
+  (r : MackeyDiagrams.ConjEmbedding L H) (d : MackeyDiagrams.Dot (a.comp l) (b.comp r)) (g : ↥G) :
+  MackeyDiagrams.Generator.mixedPair a b g ∈ Set.range (MackeyDiagrams.Generator.mixedMultiplicationBasis a b l r d) ↔
+    ∃ k h, g = a.toHom k * d.element * b.toHom h
+MackeyDiagrams.Biset.Hom.inclusion_projection.{u, v} {K H : Type u} [Group K] [Group H] {R : Type v} [CommSemiring R]
+  {X Y : MackeyDiagrams.Biset K H} (f : X.carrier → Y.carrier)
+  (equivariant : ∀ (g : K × H) (x : X.carrier), f (X.act g x) = Y.act g (f x))
+  (finite : ∀ (y : Y.carrier), {x | f x = y}.Finite) (injective : Function.Injective f) :
+  (MackeyDiagrams.Biset.Hom.ofFunction f equivariant).vertical
+      (MackeyDiagrams.Biset.Hom.transfer R f equivariant finite) =
+    MackeyDiagrams.Biset.Hom.id X
+MackeyDiagrams.Biset.Hom.projection_between_disjoint.{u, v} {K H : Type u} [Group K] [Group H] {R : Type v}
+  [CommSemiring R] {X Y : MackeyDiagrams.Biset K H} (f : X.carrier → Y.carrier)
+  (equivariant : ∀ (g : K × H) (x : X.carrier), f (X.act g x) = Y.act g (f x))
+  (finite : ∀ (y : Y.carrier), {x | f x = y}.Finite) {Z : MackeyDiagrams.Biset K H} (g : Z.carrier → Y.carrier)
+  (equivariantG : ∀ (s : K × H) (z : Z.carrier), g (Z.act s z) = Y.act s (g z))
+  (disjoint : Disjoint (Set.range f) (Set.range g)) :
+  (MackeyDiagrams.Biset.Hom.ofFunction g equivariantG).vertical
+      (MackeyDiagrams.Biset.Hom.transfer R f equivariant finite) =
+    MackeyDiagrams.Biset.Hom.zero
+MackeyDiagrams.Biset.Hom.sum_partition_projections.{u, v, w} {K H : Type u} [Group K] [Group H] {R : Type v}
+  [CommSemiring R] {Y : MackeyDiagrams.Biset K H} {J : Type w} (X : J → MackeyDiagrams.Biset K H)
+  (f : (i : J) → (X i).carrier → Y.carrier)
+  (equivariant : ∀ (i : J) (g : K × H) (z : (X i).carrier), f i ((X i).act g z) = Y.act g (f i z))
+  (finite : ∀ (i : J) (y : Y.carrier), {z | f i z = y}.Finite) (injective : ∀ (i : J), Function.Injective (f i))
+  (partition : ∀ (y : Y.carrier), ∃! i, y ∈ Set.range (f i)) (x : Y.carrier →₀ R) :
+  have term := fun i =>
+    ((MackeyDiagrams.Biset.Hom.transfer R (f i) ⋯ ⋯).vertical (MackeyDiagrams.Biset.Hom.ofFunction (f i) ⋯)).toLinearMap
+      x;
+  ∃ (h : (Function.support term).Finite), x = ∑ i ∈ h.toFinset, term i
+MackeyDiagrams.orthogonalDirectSum.{u, v, w} {R : Type v} [CommSemiring R] {J : Type w} {V : Type u} [AddCommMonoid V]
+  [Module R V] {W : J → Type u} [(j : J) → AddCommMonoid (W j)] [(j : J) → Module R (W j)] (inc : (j : J) → W j →ₗ[R] V)
+  (proj : (j : J) → V →ₗ[R] W j) (finite : ∀ (x : V), (Function.support fun j => (inc j) ((proj j) x)).Finite)
+  (sum : ∀ (x : V), x = ∑ j ∈ ⋯.toFinset, (inc j) ((proj j) x))
+  (diagonal : ∀ (j : J) (y : W j), (proj j) ((inc j) y) = y)
+  (offDiagonal : ∀ (i j : J), i ≠ j → ∀ (y : W i), (proj j) ((inc i) y) = 0) : V ≃ₗ[R] Π₀ (j : J), W j
+Matrix.mul_kronecker_mul.{u_3, u_9, u_10, u_11, u_15, u_16, u_17} {α : Type u_3} {l : Type u_9} {m : Type u_10}
+  {n : Type u_11} {l' : Type u_15} {m' : Type u_16} {n' : Type u_17} [Fintype m] [Fintype m'] [CommSemiring α]
+  (A : Matrix l m α) (B : Matrix m n α) (A' : Matrix l' m' α) (B' : Matrix m' n' α) :
+  Matrix.kroneckerMap (fun x1 x2 => x1 * x2) (A * B) (A' * B') =
+    Matrix.kroneckerMap (fun x1 x2 => x1 * x2) A A' * Matrix.kroneckerMap (fun x1 x2 => x1 * x2) B B'
+Matrix.PosSemidef.conjTranspose_mul_mul_same.{u_1, u_2, u_3} {m : Type u_1} {n : Type u_2} {R : Type u_3} [Ring R]
+  [PartialOrder R] [StarRing R] [Fintype n] {A : Matrix n n R} (hA : A.PosSemidef) (B : Matrix n m R) :
+  (B.conjTranspose * A * B).PosSemidef
+Subgroup.IsSubnormal.exists_normal_and_le_and_lt_top_of_ne.{u_1} {G : Type u_1} [Group G] {H : Subgroup G}
+  (hN : H.IsSubnormal) (ne_top : H ≠ ⊤) : ∃ K, K.Normal ∧ H ≤ K ∧ K < ⊤
+Matrix.stdBasis.{u_1, u_2, u_3} (R : Type u_1) (m : Type u_2) (n : Type u_3) [Fintype m] [Finite n] [Semiring R] :
+  Module.Basis (m × n) R (Matrix m n R)
+Matrix.stdBasis_eq_single.{u_1, u_2, u_3} (R : Type u_1) {m : Type u_2} {n : Type u_3} [Fintype m] [Finite n]
+  [Semiring R] (i : m) (j : n) [DecidableEq m] [DecidableEq n] : (Matrix.stdBasis R m n) (i, j) = Matrix.single i j 1
+'MackeyDiagrams.Dot.evalUp_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MackeyDiagrams.Generator.traceBasis_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MackeyDiagrams.Generator.traceBasis_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MackeyDiagrams.Generator.injective_mixedMultiplicationBasis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MackeyDiagrams.Generator.mixedRange_eq_doubleCoset' depends on axioms: [propext, Quot.sound]
+'MackeyDiagrams.Biset.Hom.inclusion_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MackeyDiagrams.Biset.Hom.projection_between_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MackeyDiagrams.orthogonalDirectSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Matrix.conjTranspose_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Matrix.trace_mul_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Matrix.mul_kronecker_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Matrix.PosSemidef.conjTranspose_mul_mul_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subgroup.IsSubnormal.exists_normal_and_le_and_lt_top_of_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Matrix.stdBasis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Matrix.stdBasis_eq_single' depends on axioms: [propext, Classical.choice, Quot.sound]
