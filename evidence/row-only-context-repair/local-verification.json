@@ -1,0 +1,22 @@
+{
+  "time": "2026-12-03T21:28:29.712590+00:00",
+  "local_probe_exit_code": 0,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "reviewed_type_unchanged": true,
+  "files": {
+    "evidence/row-only-context-repair/RowOnlyCompletedMulProbe.lean": "55124877f36374477782acc6a26d1a09f7bab2dfb0f899e0d3722dca3e030575",
+    "evidence/row-only-context-repair/RowOnlyCompletedMulProbe.log": "d01d1eb623f7bf6dd896f61384a2d68a389cd2c41531a4f4c157980b38f3c2d9",
+    "evidence/row-only-context-repair/RowOnlyExplicitMulProbe.lean": "0a62a0e930d7d7cf2acb176d64ab8e88bfba21d36f748cf2a5d452a3ce815f73",
+    "evidence/row-only-context-repair/RowOnlyExplicitMulProbe.log": "293c5124502e636038d55b2bc4b1bf31c4bd43c3bbba784d13b4729e30b5f70c",
+    "evidence/row-only-context-repair/RowOnlyTransparencyProbe.lean": "28eb77a4bdb36ed469db8852f0dd7a585360db7aff287952708b3d24e7adf3ea",
+    "evidence/row-only-context-repair/RowOnlyTransparencyProbe.log": "977b13727d6de1f547a24e0bc3c91b48e0bd86e8062aae5022c4bc1fbdcc60db",
+    "evidence/row-only-context-repair/RowOnlyTypedMulProbe.lean": "428b432f32d61a1e5ae85c5dd025085c8a6a289266c0fe823da3e345c55f9b18",
+    "evidence/row-only-context-repair/RowOnlyTypedMulProbe.log": "140ee423aa416143dd2349cdf51c91f4870b858a2698197b621e949c3b6f37a1",
+    "evidence/row-only-context-repair/native-initial-failed-compile.json": "cd5974700f6485223d76737c063e21b2666f0a3242ec5798d9cafff8e5fd55b4"
+  },
+  "status": "Root-checked repair candidate submitted for native compilation; not proof credit."
+}

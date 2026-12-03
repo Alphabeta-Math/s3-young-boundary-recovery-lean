@@ -1,0 +1,47 @@
+PermutationCheck.lean:85:0: warning: automatically included section variable(s) unused in theorem `RowWitness.perm_shift_exact`:
+  [Fintype Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+PermutationCheck.lean:90:0: warning: automatically included section variable(s) unused in theorem `RowWitness.perm_right_exact`:
+  [Fintype Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+PermutationCheck.lean:98:0: warning: automatically included section variable(s) unused in theorem `RowWitness.shift_last_exact`:
+  [Fintype Q]
+  [DecidableEq Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Q] [DecidableEq Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+PermutationCheck.lean:101:0: warning: automatically included section variable(s) unused in theorem `RowWitness.shift_prefix_exact`:
+  [Fintype Q]
+  [DecidableEq Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Q] [DecidableEq Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+PermutationCheck.lean:108:30: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  Subsingleton (Fin (0 + 1))
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+'RowWitness.shift' depends on axioms: [propext, Quot.sound]
+'RowWitness.right' depends on axioms: [propext]
+'RowWitness.hol_shift' depends on axioms: [propext, Quot.sound]
+'RowWitness.perm_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RowWitness.perm_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RowWitness.mul_perm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RowWitness.perm_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RowWitness.intertwine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RowWitness.perm_shift_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RowWitness.perm_right_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RowWitness.enc_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RowWitness.shift_last_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RowWitness.shift_prefix_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RowWitness.shift_zero_exact' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'RowWitness.perm_shift_zero_exact' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'RowWitness.reviewed_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RowWitness.reviewed_intertwine' depends on axioms: [propext, Classical.choice, Quot.sound]

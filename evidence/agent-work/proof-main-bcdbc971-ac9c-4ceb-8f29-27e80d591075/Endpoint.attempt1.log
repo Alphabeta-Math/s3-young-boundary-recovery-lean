@@ -1,0 +1,732 @@
+Endpoint.lean:234:2: error: unsolved goals
+case refine_1
+G : Type := Equiv.Perm (Fin 3)
+a : G := Equiv.swap 0 1
+H : Finset G := {1, a}
+representatives : Finset G := {1, Equiv.swap 1 2, Equiv.swap 0 2}
+rightCoset : G → Finset G := fun r => Finset.image (fun h => h * r) H
+Edge : Type := Fin 3 × Fin 3 ⊕ Fin 2 × Fin 2
+Configuration : Type := Edge → G
+top : Fin 3 → Edge := fun x => Sum.inl (x, 2)
+Representative : Type := ↥representatives
+f : G → ZMod 3
+hf : ∀ (x y : G), f x = f y ↔ rightCoset x = rightCoset y
+binaryCoupling : G × ZMod 2 → G × ZMod 2 := fun p => (p.1, p.2 + if p.1 ∈ H then 0 else 1)
+cosetCoupling : G × ZMod 3 → G × ZMod 3 := fun p => (p.1, p.2 + f p.1)
+Readout : Type := Edge × ((G × ZMod 2 → G × ZMod 2) ⊕ (G × ZMod 3 → G × ZMod 3))
+ancillaDimension : Readout → ℕ :=
+  fun m =>
+    match m.2 with
+    | Sum.inl val => 2
+    | Sum.inr val => 3
+Gate : Type := Edge × (G → G)
+rightAction : G → G → G := fun s x => x * s⁻¹
+leftAction : G → G → G := fun s x => s * x
+vertexGates : Fin 2 → G → List Gate :=
+  fun j s => [(top j.castSucc, rightAction s), (top j.succ, leftAction s), (Sum.inr (j, 1), rightAction s)]
+boundaryGates : G → List Gate :=
+  fun r => [(Sum.inl (2, 0), rightAction r), (Sum.inl (2, 1), rightAction r), (Sum.inl (2, 2), rightAction r)]
+applyLayer : List Gate → Configuration → Configuration :=
+  fun gates w => List.foldl (fun q gate => Function.update q gate.1 (gate.2 (q gate.1))) w gates
+parallelReadouts : List Readout :=
+  [(top 0, Sum.inl binaryCoupling), (top 1, Sum.inl binaryCoupling), (top 2, Sum.inr cosetCoupling)]
+coarseReadout : Fin 3 → Readout := fun j => (top j, Sum.inr cosetCoupling)
+Stage : Type := List Readout ⊕ Unit ⊕ List Gate
+parallelSchedule : Representative → List Stage :=
+  fun r => [Sum.inl parallelReadouts, Sum.inr (Sum.inl ()), Sum.inr (Sum.inr (boundaryGates ↑r))]
+Record : Type := Fin 3 → Representative
+sequentialSchedule : Record → List Stage :=
+  fun r =>
+    [Sum.inl [coarseReadout 0], Sum.inr (Sum.inl ()), Sum.inr (Sum.inr (vertexGates 0 ↑(r 0))),
+      Sum.inl [coarseReadout 1], Sum.inr (Sum.inl ()), Sum.inr (Sum.inr (vertexGates 1 ↑(r 1))),
+      Sum.inl [coarseReadout 2], Sum.inr (Sum.inl ()), Sum.inr (Sum.inr (boundaryGates ↑(r 2)))]
+measurementLayers : List Stage → List (List Readout) :=
+  fun schedule =>
+    List.filterMap
+      (fun stage =>
+        match stage with
+        | Sum.inl readouts => some readouts
+        | Sum.inr val => none)
+      schedule
+correctionLayers : List Stage → List (List Gate) :=
+  fun schedule =>
+    List.filterMap
+      (fun stage =>
+        match stage with
+        | Sum.inr (Sum.inr gates) => some gates
+        | x => none)
+      schedule
+readoutFeedforwardStages : List Stage → ℕ :=
+  fun schedule =>
+    List.countP
+      (fun stage =>
+        match stage with
+        | Sum.inr (Sum.inl val) => true
+        | x => false)
+      schedule
+afterFirstVertex : Record → Configuration → Configuration := fun r w => applyLayer (vertexGates 0 ↑(r 0)) w
+afterSecondVertex : Record → Configuration → Configuration :=
+  fun r w => applyLayer (vertexGates 1 ↑(r 1)) (afterFirstVertex r w)
+selected : Record → Configuration → Prop :=
+  fun r w =>
+    f (w (top 0)) = f ↑(r 0) ∧
+      f (afterFirstVertex r w (top 1)) = f ↑(r 1) ∧ f (afterSecondVertex r w (top 2)) = f ↑(r 2)
+corrected : Record → Configuration → Configuration :=
+  fun r w => applyLayer (boundaryGates ↑(r 2)) (afterSecondVertex r w)
+B : Record → Matrix Configuration Configuration ℂ :=
+  fun r out inp => if selected r inp ∧ out = corrected r inp then 1 else 0
+⊢ Nat.factorial 3 = 6
+Endpoint.lean:238:4: error: unsolved goals
+case refine_3.refine_1
+G : Type := Equiv.Perm (Fin 3)
+a : G := Equiv.swap 0 1
+H : Finset G := {1, a}
+representatives : Finset G := {1, Equiv.swap 1 2, Equiv.swap 0 2}
+rightCoset : G → Finset G := fun r => Finset.image (fun h => h * r) H
+Edge : Type := Fin 3 × Fin 3 ⊕ Fin 2 × Fin 2
+Configuration : Type := Edge → G
+top : Fin 3 → Edge := fun x => Sum.inl (x, 2)
+Representative : Type := ↥representatives
+f : G → ZMod 3
+hf : ∀ (x y : G), f x = f y ↔ rightCoset x = rightCoset y
+binaryCoupling : G × ZMod 2 → G × ZMod 2 := fun p => (p.1, p.2 + if p.1 ∈ H then 0 else 1)
+cosetCoupling : G × ZMod 3 → G × ZMod 3 := fun p => (p.1, p.2 + f p.1)
+Readout : Type := Edge × ((G × ZMod 2 → G × ZMod 2) ⊕ (G × ZMod 3 → G × ZMod 3))
+ancillaDimension : Readout → ℕ :=
+  fun m =>
+    match m.2 with
+    | Sum.inl val => 2
+    | Sum.inr val => 3
+Gate : Type := Edge × (G → G)
+rightAction : G → G → G := fun s x => x * s⁻¹
+leftAction : G → G → G := fun s x => s * x
+vertexGates : Fin 2 → G → List Gate :=
+  fun j s => [(top j.castSucc, rightAction s), (top j.succ, leftAction s), (Sum.inr (j, 1), rightAction s)]
+boundaryGates : G → List Gate :=
+  fun r => [(Sum.inl (2, 0), rightAction r), (Sum.inl (2, 1), rightAction r), (Sum.inl (2, 2), rightAction r)]
+applyLayer : List Gate → Configuration → Configuration :=
+  fun gates w => List.foldl (fun q gate => Function.update q gate.1 (gate.2 (q gate.1))) w gates
+parallelReadouts : List Readout :=
+  [(top 0, Sum.inl binaryCoupling), (top 1, Sum.inl binaryCoupling), (top 2, Sum.inr cosetCoupling)]
+coarseReadout : Fin 3 → Readout := fun j => (top j, Sum.inr cosetCoupling)
+Stage : Type := List Readout ⊕ Unit ⊕ List Gate
+parallelSchedule : Representative → List Stage :=
+  fun r => [Sum.inl parallelReadouts, Sum.inr (Sum.inl ()), Sum.inr (Sum.inr (boundaryGates ↑r))]
+Record : Type := Fin 3 → Representative
+sequentialSchedule : Record → List Stage :=
+  fun r =>
+    [Sum.inl [coarseReadout 0], Sum.inr (Sum.inl ()), Sum.inr (Sum.inr (vertexGates 0 ↑(r 0))),
+      Sum.inl [coarseReadout 1], Sum.inr (Sum.inl ()), Sum.inr (Sum.inr (vertexGates 1 ↑(r 1))),
+      Sum.inl [coarseReadout 2], Sum.inr (Sum.inl ()), Sum.inr (Sum.inr (boundaryGates ↑(r 2)))]
+measurementLayers : List Stage → List (List Readout) :=
+  fun schedule =>
+    List.filterMap
+      (fun stage =>
+        match stage with
+        | Sum.inl readouts => some readouts
+        | Sum.inr val => none)
+      schedule
+correctionLayers : List Stage → List (List Gate) :=
+  fun schedule =>
+    List.filterMap
+      (fun stage =>
+        match stage with
+        | Sum.inr (Sum.inr gates) => some gates
+        | x => none)
+      schedule
+readoutFeedforwardStages : List Stage → ℕ :=
+  fun schedule =>
+    List.countP
+      (fun stage =>
+        match stage with
+        | Sum.inr (Sum.inl val) => true
+        | x => false)
+      schedule
+afterFirstVertex : Record → Configuration → Configuration := fun r w => applyLayer (vertexGates 0 ↑(r 0)) w
+afterSecondVertex : Record → Configuration → Configuration :=
+  fun r w => applyLayer (vertexGates 1 ↑(r 1)) (afterFirstVertex r w)
+selected : Record → Configuration → Prop :=
+  fun r w =>
+    f (w (top 0)) = f ↑(r 0) ∧
+      f (afterFirstVertex r w (top 1)) = f ↑(r 1) ∧ f (afterSecondVertex r w (top 2)) = f ↑(r 2)
+corrected : Record → Configuration → Configuration :=
+  fun r w => applyLayer (boundaryGates ↑(r 2)) (afterSecondVertex r w)
+B : Record → Matrix Configuration Configuration ℂ :=
+  fun r out inp => if selected r inp ∧ out = corrected r inp then 1 else 0
+r : Representative
+⊢ (¬Sum.inl (0, 2) = Sum.inl (1, 2) ∧ ¬Sum.inl (0, 2) = Sum.inl (2, 2)) ∧ ¬Sum.inl (1, 2) = Sum.inl (2, 2)
+Endpoint.lean:239:4: error: unsolved goals
+case refine_3.refine_2
+G : Type := Equiv.Perm (Fin 3)
+a : G := Equiv.swap 0 1
+H : Finset G := {1, a}
+representatives : Finset G := {1, Equiv.swap 1 2, Equiv.swap 0 2}
+rightCoset : G → Finset G := fun r => Finset.image (fun h => h * r) H
+Edge : Type := Fin 3 × Fin 3 ⊕ Fin 2 × Fin 2
+Configuration : Type := Edge → G
+top : Fin 3 → Edge := fun x => Sum.inl (x, 2)
+Representative : Type := ↥representatives
+f : G → ZMod 3
+hf : ∀ (x y : G), f x = f y ↔ rightCoset x = rightCoset y
+binaryCoupling : G × ZMod 2 → G × ZMod 2 := fun p => (p.1, p.2 + if p.1 ∈ H then 0 else 1)
+cosetCoupling : G × ZMod 3 → G × ZMod 3 := fun p => (p.1, p.2 + f p.1)
+Readout : Type := Edge × ((G × ZMod 2 → G × ZMod 2) ⊕ (G × ZMod 3 → G × ZMod 3))
+ancillaDimension : Readout → ℕ :=
+  fun m =>
+    match m.2 with
+    | Sum.inl val => 2
+    | Sum.inr val => 3
+Gate : Type := Edge × (G → G)
+rightAction : G → G → G := fun s x => x * s⁻¹
+leftAction : G → G → G := fun s x => s * x
+vertexGates : Fin 2 → G → List Gate :=
+  fun j s => [(top j.castSucc, rightAction s), (top j.succ, leftAction s), (Sum.inr (j, 1), rightAction s)]
+boundaryGates : G → List Gate :=
+  fun r => [(Sum.inl (2, 0), rightAction r), (Sum.inl (2, 1), rightAction r), (Sum.inl (2, 2), rightAction r)]
+applyLayer : List Gate → Configuration → Configuration :=
+  fun gates w => List.foldl (fun q gate => Function.update q gate.1 (gate.2 (q gate.1))) w gates
+parallelReadouts : List Readout :=
+  [(top 0, Sum.inl binaryCoupling), (top 1, Sum.inl binaryCoupling), (top 2, Sum.inr cosetCoupling)]
+coarseReadout : Fin 3 → Readout := fun j => (top j, Sum.inr cosetCoupling)
+Stage : Type := List Readout ⊕ Unit ⊕ List Gate
+parallelSchedule : Representative → List Stage :=
+  fun r => [Sum.inl parallelReadouts, Sum.inr (Sum.inl ()), Sum.inr (Sum.inr (boundaryGates ↑r))]
+Record : Type := Fin 3 → Representative
+sequentialSchedule : Record → List Stage :=
+  fun r =>
+    [Sum.inl [coarseReadout 0], Sum.inr (Sum.inl ()), Sum.inr (Sum.inr (vertexGates 0 ↑(r 0))),
+      Sum.inl [coarseReadout 1], Sum.inr (Sum.inl ()), Sum.inr (Sum.inr (vertexGates 1 ↑(r 1))),
+      Sum.inl [coarseReadout 2], Sum.inr (Sum.inl ()), Sum.inr (Sum.inr (boundaryGates ↑(r 2)))]
+measurementLayers : List Stage → List (List Readout) :=
+  fun schedule =>
+    List.filterMap
+      (fun stage =>
+        match stage with
+        | Sum.inl readouts => some readouts
+        | Sum.inr val => none)
+      schedule
+correctionLayers : List Stage → List (List Gate) :=
+  fun schedule =>
+    List.filterMap
+      (fun stage =>
+        match stage with
+        | Sum.inr (Sum.inr gates) => some gates
+        | x => none)
+      schedule
+readoutFeedforwardStages : List Stage → ℕ :=
+  fun schedule =>
+    List.countP
+      (fun stage =>
+        match stage with
+        | Sum.inr (Sum.inl val) => true
+        | x => false)
+      schedule
+afterFirstVertex : Record → Configuration → Configuration := fun r w => applyLayer (vertexGates 0 ↑(r 0)) w
+afterSecondVertex : Record → Configuration → Configuration :=
+  fun r w => applyLayer (vertexGates 1 ↑(r 1)) (afterFirstVertex r w)
+selected : Record → Configuration → Prop :=
+  fun r w =>
+    f (w (top 0)) = f ↑(r 0) ∧
+      f (afterFirstVertex r w (top 1)) = f ↑(r 1) ∧ f (afterSecondVertex r w (top 2)) = f ↑(r 2)
+corrected : Record → Configuration → Configuration :=
+  fun r w => applyLayer (boundaryGates ↑(r 2)) (afterSecondVertex r w)
+B : Record → Matrix Configuration Configuration ℂ :=
+  fun r out inp => if selected r inp ∧ out = corrected r inp then 1 else 0
+r : Representative
+⊢ (¬Sum.inl (2, 0) = Sum.inl (2, 1) ∧ ¬Sum.inl (2, 0) = Sum.inl (2, 2)) ∧ ¬Sum.inl (2, 1) = Sum.inl (2, 2)
+Endpoint.lean:240:2: error: unsolved goals
+case refine_4
+G : Type := Equiv.Perm (Fin 3)
+a : G := Equiv.swap 0 1
+H : Finset G := {1, a}
+representatives : Finset G := {1, Equiv.swap 1 2, Equiv.swap 0 2}
+rightCoset : G → Finset G := fun r => Finset.image (fun h => h * r) H
+Edge : Type := Fin 3 × Fin 3 ⊕ Fin 2 × Fin 2
+Configuration : Type := Edge → G
+top : Fin 3 → Edge := fun x => Sum.inl (x, 2)
+Representative : Type := ↥representatives
+f : G → ZMod 3
+hf : ∀ (x y : G), f x = f y ↔ rightCoset x = rightCoset y
+binaryCoupling : G × ZMod 2 → G × ZMod 2 := fun p => (p.1, p.2 + if p.1 ∈ H then 0 else 1)
+cosetCoupling : G × ZMod 3 → G × ZMod 3 := fun p => (p.1, p.2 + f p.1)
+Readout : Type := Edge × ((G × ZMod 2 → G × ZMod 2) ⊕ (G × ZMod 3 → G × ZMod 3))
+ancillaDimension : Readout → ℕ :=
+  fun m =>
+    match m.2 with
+    | Sum.inl val => 2
+    | Sum.inr val => 3
+Gate : Type := Edge × (G → G)
+rightAction : G → G → G := fun s x => x * s⁻¹
+leftAction : G → G → G := fun s x => s * x
+vertexGates : Fin 2 → G → List Gate :=
+  fun j s => [(top j.castSucc, rightAction s), (top j.succ, leftAction s), (Sum.inr (j, 1), rightAction s)]
+boundaryGates : G → List Gate :=
+  fun r => [(Sum.inl (2, 0), rightAction r), (Sum.inl (2, 1), rightAction r), (Sum.inl (2, 2), rightAction r)]
+applyLayer : List Gate → Configuration → Configuration :=
+  fun gates w => List.foldl (fun q gate => Function.update q gate.1 (gate.2 (q gate.1))) w gates
+parallelReadouts : List Readout :=
+  [(top 0, Sum.inl binaryCoupling), (top 1, Sum.inl binaryCoupling), (top 2, Sum.inr cosetCoupling)]
+coarseReadout : Fin 3 → Readout := fun j => (top j, Sum.inr cosetCoupling)
+Stage : Type := List Readout ⊕ Unit ⊕ List Gate
+parallelSchedule : Representative → List Stage :=
+  fun r => [Sum.inl parallelReadouts, Sum.inr (Sum.inl ()), Sum.inr (Sum.inr (boundaryGates ↑r))]
+Record : Type := Fin 3 → Representative
+sequentialSchedule : Record → List Stage :=
+  fun r =>
+    [Sum.inl [coarseReadout 0], Sum.inr (Sum.inl ()), Sum.inr (Sum.inr (vertexGates 0 ↑(r 0))),
+      Sum.inl [coarseReadout 1], Sum.inr (Sum.inl ()), Sum.inr (Sum.inr (vertexGates 1 ↑(r 1))),
+      Sum.inl [coarseReadout 2], Sum.inr (Sum.inl ()), Sum.inr (Sum.inr (boundaryGates ↑(r 2)))]
+measurementLayers : List Stage → List (List Readout) :=
+  fun schedule =>
+    List.filterMap
+      (fun stage =>
+        match stage with
+        | Sum.inl readouts => some readouts
+        | Sum.inr val => none)
+      schedule
+correctionLayers : List Stage → List (List Gate) :=
+  fun schedule =>
+    List.filterMap
+      (fun stage =>
+        match stage with
+        | Sum.inr (Sum.inr gates) => some gates
+        | x => none)
+      schedule
+readoutFeedforwardStages : List Stage → ℕ :=
+  fun schedule =>
+    List.countP
+      (fun stage =>
+        match stage with
+        | Sum.inr (Sum.inl val) => true
+        | x => false)
+      schedule
+afterFirstVertex : Record → Configuration → Configuration := fun r w => applyLayer (vertexGates 0 ↑(r 0)) w
+afterSecondVertex : Record → Configuration → Configuration :=
+  fun r w => applyLayer (vertexGates 1 ↑(r 1)) (afterFirstVertex r w)
+selected : Record → Configuration → Prop :=
+  fun r w =>
+    f (w (top 0)) = f ↑(r 0) ∧
+      f (afterFirstVertex r w (top 1)) = f ↑(r 1) ∧ f (afterSecondVertex r w (top 2)) = f ↑(r 2)
+corrected : Record → Configuration → Configuration :=
+  fun r w => applyLayer (boundaryGates ↑(r 2)) (afterSecondVertex r w)
+B : Record → Matrix Configuration Configuration ℂ :=
+  fun r out inp => if selected r inp ∧ out = corrected r inp then 1 else 0
+r : Record
+⊢ ¬Sum.inl (0, 2) = Sum.inl (1, 2) ∧
+    ¬Sum.inl (1, 2) = Sum.inl (2, 2) ∧
+      (¬Sum.inl (2, 0) = Sum.inl (2, 1) ∧ ¬Sum.inl (2, 0) = Sum.inl (2, 2)) ∧ ¬Sum.inl (2, 1) = Sum.inl (2, 2)
+Endpoint.lean:249:22: error: Tactic `decide` failed to reduce
+  @decide
+    (∃! r,
+      Finset.image
+          (fun h =>
+            h *
+              {
+                  toFun :=
+                    ⇑((Equiv.refl (Fin 3)).equivCongr
+                        ((List.Nodup.getEquivOfForallMemList (List.finRange 3) ⋯ ⋯).symm.trans
+                          (Eq.recOn ⋯ (List.Nodup.getEquivOfForallMemList (List.finRange 3) ⋯ ⋯).symm.symm))),
+                  inj' := ⋯ }
+                1)
+          {1, Equiv.swap 0 1} =
+        Finset.image (fun h => h * ↑r) {1, Equiv.swap 0 1})
+    (Classical.propDecidable
+      (∃! r,
+        Finset.image
+            (fun h =>
+              h *
+                {
+                    toFun :=
+                      ⇑((Equiv.refl (Fin 3)).equivCongr
+                          ((List.Nodup.getEquivOfForallMemList (List.finRange 3) ⋯ ⋯).symm.trans
+                            (Eq.recOn ⋯ (List.Nodup.getEquivOfForallMemList (List.finRange 3) ⋯ ⋯).symm.symm))),
+                    inj' := ⋯ }
+                  1)
+            {1, Equiv.swap 0 1} =
+          Finset.image (fun h => h * ↑r) {1, Equiv.swap 0 1}))
+to `true` or `false`.
+
+Reduction got stuck at
+  Classical.choice ⋯
+
+Hint: Reduction got stuck on `Classical.choice`, which indicates that a `Decidable` instance is defined using classical reasoning, proving an instance exists rather than giving a concrete construction. The `decide` tactic works by evaluating a decision procedure via reduction, and it cannot make progress with such instances. This can occur due to the `open scoped Classical` command, which enables the instance `Classical.propDecidable`.
+Endpoint.lean:249:22: error: Tactic `decide` failed to reduce
+  @decide
+    (∃! r,
+      Finset.image
+          (fun h =>
+            h *
+              {
+                  toFun :=
+                    ⇑((Equiv.refl (Fin 3)).equivCongr
+                        ((List.Nodup.getEquivOfForallMemList (List.finRange 3) ⋯ ⋯).symm.trans
+                          (Eq.recOn ⋯ (List.Nodup.getEquivOfForallMemList (List.finRange 3) ⋯ ⋯).symm.symm))),
+                  inj' := ⋯ }
+                ((fun f => Equiv.swap ((fun i => i) ⟨1, ⋯⟩) ((fun i => i) ⟨2, ⋯⟩) * f) 1))
+          {1, Equiv.swap 0 1} =
+        Finset.image (fun h => h * ↑r) {1, Equiv.swap 0 1})
+    (Classical.propDecidable
+      (∃! r,
+        Finset.image
+            (fun h =>
+              h *
+                {
+                    toFun :=
+                      ⇑((Equiv.refl (Fin 3)).equivCongr
+                          ((List.Nodup.getEquivOfForallMemList (List.finRange 3) ⋯ ⋯).symm.trans
+                            (Eq.recOn ⋯ (List.Nodup.getEquivOfForallMemList (List.finRange 3) ⋯ ⋯).symm.symm))),
+                    inj' := ⋯ }
+                  ((fun f => Equiv.swap ((fun i => i) ⟨1, ⋯⟩) ((fun i => i) ⟨2, ⋯⟩) * f) 1))
+            {1, Equiv.swap 0 1} =
+          Finset.image (fun h => h * ↑r) {1, Equiv.swap 0 1}))
+to `true` or `false`.
+
+Reduction got stuck at
+  Classical.choice ⋯
+
+Hint: Reduction got stuck on `Classical.choice`, which indicates that a `Decidable` instance is defined using classical reasoning, proving an instance exists rather than giving a concrete construction. The `decide` tactic works by evaluating a decision procedure via reduction, and it cannot make progress with such instances. This can occur due to the `open scoped Classical` command, which enables the instance `Classical.propDecidable`.
+Endpoint.lean:249:22: error: Tactic `decide` failed to reduce
+  @decide
+    (∃! r,
+      Finset.image
+          (fun h =>
+            h *
+              {
+                  toFun :=
+                    ⇑((Equiv.refl (Fin 3)).equivCongr
+                        ((List.Nodup.getEquivOfForallMemList (List.finRange 3) ⋯ ⋯).symm.trans
+                          (Eq.recOn ⋯ (List.Nodup.getEquivOfForallMemList (List.finRange 3) ⋯ ⋯).symm.symm))),
+                  inj' := ⋯ }
+                ((fun f => Equiv.swap ((fun i => i) ⟨0, ⋯⟩) ((fun i => i) ⟨1, ⋯⟩) * f) 1))
+          {1, Equiv.swap 0 1} =
+        Finset.image (fun h => h * ↑r) {1, Equiv.swap 0 1})
+    (Classical.propDecidable
+      (∃! r,
+        Finset.image
+            (fun h =>
+              h *
+                {
+                    toFun :=
+                      ⇑((Equiv.refl (Fin 3)).equivCongr
+                          ((List.Nodup.getEquivOfForallMemList (List.finRange 3) ⋯ ⋯).symm.trans
+                            (Eq.recOn ⋯ (List.Nodup.getEquivOfForallMemList (List.finRange 3) ⋯ ⋯).symm.symm))),
+                    inj' := ⋯ }
+                  ((fun f => Equiv.swap ((fun i => i) ⟨0, ⋯⟩) ((fun i => i) ⟨1, ⋯⟩) * f) 1))
+            {1, Equiv.swap 0 1} =
+          Finset.image (fun h => h * ↑r) {1, Equiv.swap 0 1}))
+to `true` or `false`.
+
+Reduction got stuck at
+  Classical.choice ⋯
+
+Hint: Reduction got stuck on `Classical.choice`, which indicates that a `Decidable` instance is defined using classical reasoning, proving an instance exists rather than giving a concrete construction. The `decide` tactic works by evaluating a decision procedure via reduction, and it cannot make progress with such instances. This can occur due to the `open scoped Classical` command, which enables the instance `Classical.propDecidable`.
+Endpoint.lean:249:22: error: Tactic `decide` failed to reduce
+  @decide
+    (∃! r,
+      Finset.image
+          (fun h =>
+            h *
+              {
+                  toFun :=
+                    ⇑((Equiv.refl (Fin 3)).equivCongr
+                        ((List.Nodup.getEquivOfForallMemList (List.finRange 3) ⋯ ⋯).symm.trans
+                          (Eq.recOn ⋯ (List.Nodup.getEquivOfForallMemList (List.finRange 3) ⋯ ⋯).symm.symm))),
+                  inj' := ⋯ }
+                ((fun f => Equiv.swap ((fun i => i) ⟨0, ⋯⟩) ((fun i => i) ⟨1, ⋯⟩) * f)
+                  ((fun f => Equiv.swap ((fun i => i) ⟨1, ⋯⟩) ((fun i => i) ⟨2, ⋯⟩) * f) 1)))
+          {1, Equiv.swap 0 1} =
+        Finset.image (fun h => h * ↑r) {1, Equiv.swap 0 1})
+    (Classical.propDecidable
+      (∃! r,
+        Finset.image
+            (fun h =>
+              h *
+                {
+                    toFun :=
+                      ⇑((Equiv.refl (Fin 3)).equivCongr
+                          ((List.Nodup.getEquivOfForallMemList (List.finRange 3) ⋯ ⋯).symm.trans
+                            (Eq.recOn ⋯ (List.Nodup.getEquivOfForallMemList (List.finRange 3) ⋯ ⋯).symm.symm))),
+                    inj' := ⋯ }
+                  ((fun f => Equiv.swap ((fun i => i) ⟨0, ⋯⟩) ((fun i => i) ⟨1, ⋯⟩) * f)
+                    ((fun f => Equiv.swap ((fun i => i) ⟨1, ⋯⟩) ((fun i => i) ⟨2, ⋯⟩) * f) 1)))
+            {1, Equiv.swap 0 1} =
+          Finset.image (fun h => h * ↑r) {1, Equiv.swap 0 1}))
+to `true` or `false`.
+
+Reduction got stuck at
+  Classical.choice ⋯
+
+Hint: Reduction got stuck on `Classical.choice`, which indicates that a `Decidable` instance is defined using classical reasoning, proving an instance exists rather than giving a concrete construction. The `decide` tactic works by evaluating a decision procedure via reduction, and it cannot make progress with such instances. This can occur due to the `open scoped Classical` command, which enables the instance `Classical.propDecidable`.
+Endpoint.lean:249:22: error: Tactic `decide` failed to reduce
+  @decide
+    (∃! r,
+      Finset.image
+          (fun h =>
+            h *
+              {
+                  toFun :=
+                    ⇑((Equiv.refl (Fin 3)).equivCongr
+                        ((List.Nodup.getEquivOfForallMemList (List.finRange 3) ⋯ ⋯).symm.trans
+                          (Eq.recOn ⋯ (List.Nodup.getEquivOfForallMemList (List.finRange 3) ⋯ ⋯).symm.symm))),
+                  inj' := ⋯ }
+                ((fun f => Equiv.swap ((fun i => i) ⟨0, ⋯⟩) ((fun i => i) ⟨2, ⋯⟩) * f) 1))
+          {1, Equiv.swap 0 1} =
+        Finset.image (fun h => h * ↑r) {1, Equiv.swap 0 1})
+    (Classical.propDecidable
+      (∃! r,
+        Finset.image
+            (fun h =>
+              h *
+                {
+                    toFun :=
+                      ⇑((Equiv.refl (Fin 3)).equivCongr
+                          ((List.Nodup.getEquivOfForallMemList (List.finRange 3) ⋯ ⋯).symm.trans
+                            (Eq.recOn ⋯ (List.Nodup.getEquivOfForallMemList (List.finRange 3) ⋯ ⋯).symm.symm))),
+                    inj' := ⋯ }
+                  ((fun f => Equiv.swap ((fun i => i) ⟨0, ⋯⟩) ((fun i => i) ⟨2, ⋯⟩) * f) 1))
+            {1, Equiv.swap 0 1} =
+          Finset.image (fun h => h * ↑r) {1, Equiv.swap 0 1}))
+to `true` or `false`.
+
+Reduction got stuck at
+  Classical.choice ⋯
+
+Hint: Reduction got stuck on `Classical.choice`, which indicates that a `Decidable` instance is defined using classical reasoning, proving an instance exists rather than giving a concrete construction. The `decide` tactic works by evaluating a decision procedure via reduction, and it cannot make progress with such instances. This can occur due to the `open scoped Classical` command, which enables the instance `Classical.propDecidable`.
+Endpoint.lean:249:22: error: Tactic `decide` failed to reduce
+  @decide
+    (∃! r,
+      Finset.image
+          (fun h =>
+            h *
+              {
+                  toFun :=
+                    ⇑((Equiv.refl (Fin 3)).equivCongr
+                        ((List.Nodup.getEquivOfForallMemList (List.finRange 3) ⋯ ⋯).symm.trans
+                          (Eq.recOn ⋯ (List.Nodup.getEquivOfForallMemList (List.finRange 3) ⋯ ⋯).symm.symm))),
+                  inj' := ⋯ }
+                ((fun f => Equiv.swap ((fun i => i) ⟨0, ⋯⟩) ((fun i => i) ⟨2, ⋯⟩) * f)
+                  ((fun f => Equiv.swap ((fun i => i) ⟨1, ⋯⟩) ((fun i => i) ⟨2, ⋯⟩) * f) 1)))
+          {1, Equiv.swap 0 1} =
+        Finset.image (fun h => h * ↑r) {1, Equiv.swap 0 1})
+    (Classical.propDecidable
+      (∃! r,
+        Finset.image
+            (fun h =>
+              h *
+                {
+                    toFun :=
+                      ⇑((Equiv.refl (Fin 3)).equivCongr
+                          ((List.Nodup.getEquivOfForallMemList (List.finRange 3) ⋯ ⋯).symm.trans
+                            (Eq.recOn ⋯ (List.Nodup.getEquivOfForallMemList (List.finRange 3) ⋯ ⋯).symm.symm))),
+                    inj' := ⋯ }
+                  ((fun f => Equiv.swap ((fun i => i) ⟨0, ⋯⟩) ((fun i => i) ⟨2, ⋯⟩) * f)
+                    ((fun f => Equiv.swap ((fun i => i) ⟨1, ⋯⟩) ((fun i => i) ⟨2, ⋯⟩) * f) 1)))
+            {1, Equiv.swap 0 1} =
+          Finset.image (fun h => h * ↑r) {1, Equiv.swap 0 1}))
+to `true` or `false`.
+
+Reduction got stuck at
+  Classical.choice ⋯
+
+Hint: Reduction got stuck on `Classical.choice`, which indicates that a `Decidable` instance is defined using classical reasoning, proving an instance exists rather than giving a concrete construction. The `decide` tactic works by evaluating a decision procedure via reduction, and it cannot make progress with such instances. This can occur due to the `open scoped Classical` command, which enables the instance `Classical.propDecidable`.
+Endpoint.lean:282:38: error: Tactic `subst` failed: invalid equality proof, it is not of the form (x = t) or (t = x)
+  gate = (Sum.inr (j, 1), rightAction s) ∨ gate ∈ []
+
+case inr.inr
+G : Type := Equiv.Perm (Fin 3)
+a : G := Equiv.swap 0 1
+H : Finset G := {1, a}
+representatives : Finset G := {1, Equiv.swap 1 2, Equiv.swap 0 2}
+rightCoset : G → Finset G := fun r => Finset.image (fun h => h * r) H
+Edge : Type := Fin 3 × Fin 3 ⊕ Fin 2 × Fin 2
+Configuration : Type := Edge → G
+top : Fin 3 → Edge := fun x => Sum.inl (x, 2)
+Representative : Type := ↥representatives
+f : G → ZMod 3
+hf : ∀ (x y : G), f x = f y ↔ rightCoset x = rightCoset y
+binaryCoupling : G × ZMod 2 → G × ZMod 2 := fun p => (p.1, p.2 + if p.1 ∈ H then 0 else 1)
+cosetCoupling : G × ZMod 3 → G × ZMod 3 := fun p => (p.1, p.2 + f p.1)
+Readout : Type := Edge × ((G × ZMod 2 → G × ZMod 2) ⊕ (G × ZMod 3 → G × ZMod 3))
+ancillaDimension : Readout → ℕ :=
+  fun m =>
+    match m.2 with
+    | Sum.inl val => 2
+    | Sum.inr val => 3
+Gate : Type := Edge × (G → G)
+rightAction : G → G → G := fun s x => x * s⁻¹
+leftAction : G → G → G := fun s x => s * x
+vertexGates : Fin 2 → G → List Gate :=
+  fun j s => [(top j.castSucc, rightAction s), (top j.succ, leftAction s), (Sum.inr (j, 1), rightAction s)]
+boundaryGates : G → List Gate :=
+  fun r => [(Sum.inl (2, 0), rightAction r), (Sum.inl (2, 1), rightAction r), (Sum.inl (2, 2), rightAction r)]
+applyLayer : List Gate → Configuration → Configuration :=
+  fun gates w => List.foldl (fun q gate => Function.update q gate.1 (gate.2 (q gate.1))) w gates
+parallelReadouts : List Readout :=
+  [(top 0, Sum.inl binaryCoupling), (top 1, Sum.inl binaryCoupling), (top 2, Sum.inr cosetCoupling)]
+coarseReadout : Fin 3 → Readout := fun j => (top j, Sum.inr cosetCoupling)
+Stage : Type := List Readout ⊕ Unit ⊕ List Gate
+parallelSchedule : Representative → List Stage :=
+  fun r => [Sum.inl parallelReadouts, Sum.inr (Sum.inl ()), Sum.inr (Sum.inr (boundaryGates ↑r))]
+Record : Type := Fin 3 → Representative
+sequentialSchedule : Record → List Stage :=
+  fun r =>
+    [Sum.inl [coarseReadout 0], Sum.inr (Sum.inl ()), Sum.inr (Sum.inr (vertexGates 0 ↑(r 0))),
+      Sum.inl [coarseReadout 1], Sum.inr (Sum.inl ()), Sum.inr (Sum.inr (vertexGates 1 ↑(r 1))),
+      Sum.inl [coarseReadout 2], Sum.inr (Sum.inl ()), Sum.inr (Sum.inr (boundaryGates ↑(r 2)))]
+measurementLayers : List Stage → List (List Readout) :=
+  fun schedule =>
+    List.filterMap
+      (fun stage =>
+        match stage with
+        | Sum.inl readouts => some readouts
+        | Sum.inr val => none)
+      schedule
+correctionLayers : List Stage → List (List Gate) :=
+  fun schedule =>
+    List.filterMap
+      (fun stage =>
+        match stage with
+        | Sum.inr (Sum.inr gates) => some gates
+        | x => none)
+      schedule
+readoutFeedforwardStages : List Stage → ℕ :=
+  fun schedule =>
+    List.countP
+      (fun stage =>
+        match stage with
+        | Sum.inr (Sum.inl val) => true
+        | x => false)
+      schedule
+afterFirstVertex : Record → Configuration → Configuration := fun r w => applyLayer (vertexGates 0 ↑(r 0)) w
+afterSecondVertex : Record → Configuration → Configuration :=
+  fun r w => applyLayer (vertexGates 1 ↑(r 1)) (afterFirstVertex r w)
+selected : Record → Configuration → Prop :=
+  fun r w =>
+    f (w (top 0)) = f ↑(r 0) ∧
+      f (afterFirstVertex r w (top 1)) = f ↑(r 1) ∧ f (afterSecondVertex r w (top 2)) = f ↑(r 2)
+corrected : Record → Configuration → Configuration :=
+  fun r w => applyLayer (boundaryGates ↑(r 2)) (afterSecondVertex r w)
+B : Record → Matrix Configuration Configuration ℂ :=
+  fun r out inp => if selected r inp ∧ out = corrected r inp then 1 else 0
+transversal : ∀ (x : G), ∃! r, rightCoset x = rightCoset ↑r
+labelUnique : ∀ (x : G), ∃! r, f x = f ↑r
+label : G → Representative := fun x => Classical.choose ⋯
+label_spec : ∀ (x : G), f x = f ↑(label x)
+label_iff : ∀ (x : G) (r : Representative), f x = f ↑r ↔ r = label x
+r : Record
+hi : ∀ (gates : List Gate), (∀ gate ∈ gates, Function.Injective gate.2) → Function.Injective (applyLayer gates)
+hr : ∀ (s : G), Function.Injective (rightAction s)
+hl : ∀ (s : G), Function.Injective (leftAction s)
+j : Fin 2
+s : G
+gate : Gate
+h✝ : gate = (Sum.inr (j, 1), rightAction s) ∨ gate ∈ []
+⊢ Function.Injective gate.2
+Endpoint.lean:290:38: error: Tactic `subst` failed: invalid equality proof, it is not of the form (x = t) or (t = x)
+  gate = (Sum.inl (2, 2), rightAction s) ∨ gate ∈ []
+
+case inr.inr
+G : Type := Equiv.Perm (Fin 3)
+a : G := Equiv.swap 0 1
+H : Finset G := {1, a}
+representatives : Finset G := {1, Equiv.swap 1 2, Equiv.swap 0 2}
+rightCoset : G → Finset G := fun r => Finset.image (fun h => h * r) H
+Edge : Type := Fin 3 × Fin 3 ⊕ Fin 2 × Fin 2
+Configuration : Type := Edge → G
+top : Fin 3 → Edge := fun x => Sum.inl (x, 2)
+Representative : Type := ↥representatives
+f : G → ZMod 3
+hf : ∀ (x y : G), f x = f y ↔ rightCoset x = rightCoset y
+binaryCoupling : G × ZMod 2 → G × ZMod 2 := fun p => (p.1, p.2 + if p.1 ∈ H then 0 else 1)
+cosetCoupling : G × ZMod 3 → G × ZMod 3 := fun p => (p.1, p.2 + f p.1)
+Readout : Type := Edge × ((G × ZMod 2 → G × ZMod 2) ⊕ (G × ZMod 3 → G × ZMod 3))
+ancillaDimension : Readout → ℕ :=
+  fun m =>
+    match m.2 with
+    | Sum.inl val => 2
+    | Sum.inr val => 3
+Gate : Type := Edge × (G → G)
+rightAction : G → G → G := fun s x => x * s⁻¹
+leftAction : G → G → G := fun s x => s * x
+vertexGates : Fin 2 → G → List Gate :=
+  fun j s => [(top j.castSucc, rightAction s), (top j.succ, leftAction s), (Sum.inr (j, 1), rightAction s)]
+boundaryGates : G → List Gate :=
+  fun r => [(Sum.inl (2, 0), rightAction r), (Sum.inl (2, 1), rightAction r), (Sum.inl (2, 2), rightAction r)]
+applyLayer : List Gate → Configuration → Configuration :=
+  fun gates w => List.foldl (fun q gate => Function.update q gate.1 (gate.2 (q gate.1))) w gates
+parallelReadouts : List Readout :=
+  [(top 0, Sum.inl binaryCoupling), (top 1, Sum.inl binaryCoupling), (top 2, Sum.inr cosetCoupling)]
+coarseReadout : Fin 3 → Readout := fun j => (top j, Sum.inr cosetCoupling)
+Stage : Type := List Readout ⊕ Unit ⊕ List Gate
+parallelSchedule : Representative → List Stage :=
+  fun r => [Sum.inl parallelReadouts, Sum.inr (Sum.inl ()), Sum.inr (Sum.inr (boundaryGates ↑r))]
+Record : Type := Fin 3 → Representative
+sequentialSchedule : Record → List Stage :=
+  fun r =>
+    [Sum.inl [coarseReadout 0], Sum.inr (Sum.inl ()), Sum.inr (Sum.inr (vertexGates 0 ↑(r 0))),
+      Sum.inl [coarseReadout 1], Sum.inr (Sum.inl ()), Sum.inr (Sum.inr (vertexGates 1 ↑(r 1))),
+      Sum.inl [coarseReadout 2], Sum.inr (Sum.inl ()), Sum.inr (Sum.inr (boundaryGates ↑(r 2)))]
+measurementLayers : List Stage → List (List Readout) :=
+  fun schedule =>
+    List.filterMap
+      (fun stage =>
+        match stage with
+        | Sum.inl readouts => some readouts
+        | Sum.inr val => none)
+      schedule
+correctionLayers : List Stage → List (List Gate) :=
+  fun schedule =>
+    List.filterMap
+      (fun stage =>
+        match stage with
+        | Sum.inr (Sum.inr gates) => some gates
+        | x => none)
+      schedule
+readoutFeedforwardStages : List Stage → ℕ :=
+  fun schedule =>
+    List.countP
+      (fun stage =>
+        match stage with
+        | Sum.inr (Sum.inl val) => true
+        | x => false)
+      schedule
+afterFirstVertex : Record → Configuration → Configuration := fun r w => applyLayer (vertexGates 0 ↑(r 0)) w
+afterSecondVertex : Record → Configuration → Configuration :=
+  fun r w => applyLayer (vertexGates 1 ↑(r 1)) (afterFirstVertex r w)
+selected : Record → Configuration → Prop :=
+  fun r w =>
+    f (w (top 0)) = f ↑(r 0) ∧
+      f (afterFirstVertex r w (top 1)) = f ↑(r 1) ∧ f (afterSecondVertex r w (top 2)) = f ↑(r 2)
+corrected : Record → Configuration → Configuration :=
+  fun r w => applyLayer (boundaryGates ↑(r 2)) (afterSecondVertex r w)
+B : Record → Matrix Configuration Configuration ℂ :=
+  fun r out inp => if selected r inp ∧ out = corrected r inp then 1 else 0
+transversal : ∀ (x : G), ∃! r, rightCoset x = rightCoset ↑r
+labelUnique : ∀ (x : G), ∃! r, f x = f ↑r
+label : G → Representative := fun x => Classical.choose ⋯
+label_spec : ∀ (x : G), f x = f ↑(label x)
+label_iff : ∀ (x : G) (r : Representative), f x = f ↑r ↔ r = label x
+r : Record
+hi : ∀ (gates : List Gate), (∀ gate ∈ gates, Function.Injective gate.2) → Function.Injective (applyLayer gates)
+hr : ∀ (s : G), Function.Injective (rightAction s)
+hl : ∀ (s : G), Function.Injective (leftAction s)
+hv : ∀ (j : Fin 2) (s : G), Function.Injective (applyLayer (vertexGates j s))
+s : G
+gate : Gate
+h✝ : gate = (Sum.inl (2, 2), rightAction s) ∨ gate ∈ []
+⊢ Function.Injective gate.2
+Endpoint.lean:281:47: warning: This simp argument is unused:
+  List.mem_singleton
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [vertexGates, List.mem_cons] at hgate
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Endpoint.lean:289:49: warning: This simp argument is unused:
+  List.mem_singleton
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [boundaryGates, List.mem_cons] at hgate
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ParallelAndSequentialPreverificationResourceCounts' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

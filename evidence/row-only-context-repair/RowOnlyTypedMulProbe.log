@@ -1,0 +1,39 @@
+.cache/RowOnlyTypedMulProbe.lean:147:2: error: `simp` made no progress
+
+Note: The target expression is not type-correct under the `implicit` transparency level, which may have triggered the failure. This is usually caused by unfolding of semireducible definitions in prior tactic steps. Use `set_option linter.tacticCheckInstances true` to investigate the source of the issue.
+Full error:
+  function expected
+    mm A (perm f) x
+.cache/RowOnlyTypedMulProbe.lean:167:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  (?m.36 * ?m.37) ?m.38 ?m.39
+in the target expression
+  mm (enc n).conjTranspose (enc n) g h = 1 g h
+
+Q : Type
+inst✝² : Group Q
+inst✝¹ : Fintype Q
+inst✝ : DecidableEq Q
+n : ℕ
+g h : Q
+⊢ mm (enc n).conjTranspose (enc n) g h = 1 g h
+
+Note: The target expression is not type-correct under the `implicit` transparency level, which may have triggered the failure. This is usually caused by unfolding of semireducible definitions in prior tactic steps. Use `set_option linter.tacticCheckInstances true` to investigate the source of the issue.
+Full error:
+  function expected
+    mm (enc n).conjTranspose (enc n) g
+.cache/RowOnlyTypedMulProbe.lean:281:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  ?L * ?M * ?N
+in the target expression
+  mm (mm (enc n).conjTranspose (perm (shift n a))) (enc n) = perm (right a)
+
+Q : Type
+inst✝² : Group Q
+inst✝¹ : Fintype Q
+inst✝ : DecidableEq Q
+n : ℕ
+a : Q
+⊢ mm (mm (enc n).conjTranspose (perm (shift n a))) (enc n) = perm (right a)
+'RowOnlyHolonomyEncodingHasWeightOneLogicalTranslation' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]

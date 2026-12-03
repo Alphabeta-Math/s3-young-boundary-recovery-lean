@@ -1,0 +1,8 @@
+'MemHBridgeCheck' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualParabolicSpecialization' depends on axioms: [propext, Classical.choice, Quot.sound]
+Subgroup.zpowers_le.{u_1} {G : Type u_1} [Group G] {g : G} {H : Subgroup G} : Subgroup.zpowers g ≤ H ↔ g ∈ H
+Subgroup.mem_zpowers.{u_1} {G : Type u_1} [Group G] (g : G) : g ∈ Subgroup.zpowers g
+Subgroup.mem_map.{u_1, u_4} {G : Type u_1} [Group G] {N : Type u_4} [Group N] {f : G →* N} {K : Subgroup G} {y : N} :
+  y ∈ Subgroup.map f K ↔ ∃ x ∈ K, f x = y
+Finset.mem_image.{u_1, u_2} {α : Type u_1} {β : Type u_2} [DecidableEq β] {f : α → β} {s : Finset α} {b : β} :
+  b ∈ Finset.image f s ↔ ∃ a ∈ s, f a = b

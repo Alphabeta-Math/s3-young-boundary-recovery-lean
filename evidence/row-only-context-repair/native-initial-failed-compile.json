@@ -1,0 +1,32 @@
+{
+  "source_sha256": "8271e01b3f7a11788cb703e6157f277bd59ea150f4355b281a474a3c32fd277a",
+  "commands": [
+    [
+      "bash",
+      "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh",
+      "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock",
+      "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lean",
+      "-j1",
+      "-o",
+      ".lake/build/lib/lean/Proofs/RowOnlyHolonomyEncodingHasWeightOneLogicalTranslation.olean",
+      "Proofs/RowOnlyHolonomyEncodingHasWeightOneLogicalTranslation.lean"
+    ],
+    [
+      "bash",
+      "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh",
+      "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock",
+      "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lean",
+      "-j1",
+      "evidence/RowOnlyHolonomyEncodingHasWeightOneLogicalTranslation-axioms.lean"
+    ]
+  ],
+  "build": {
+    "code": 1,
+    "output": "Proofs/RowOnlyHolonomyEncodingHasWeightOneLogicalTranslation.lean:182:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern\n  perm ?f * ?A\nin the target expression\n  perm (shift n a) * enc n = enc n * perm (right a)\n\nQ : Type\ninst✝² : Group Q\ninst✝¹ : Fintype Q\ninst✝ : DecidableEq Q\nn : ℕ\na : Q\n⊢ perm (shift n a) * enc n = enc n * perm (right a)\n\nNote: The target expression is not type-correct under the `implicit` transparency level, which may have triggered the failure. This is usually caused by unfolding of semireducible definitions in prior tactic steps. Use `set_option linter.tacticCheckInstances true` to investigate the source of the issue.\nFull error:\n  Application type mismatch: The argument\n    CStarMatrix.instHMulOfFintypeOfMulOfAddCommMonoid\n  has type\n    HMul (CStarMatrix (Fin (n + 1) → Q) (Fin (n + 1) → Q) ℂ) (CStarMatrix (Fin (n + 1) → Q) Q ℂ)\n      (CStarMatrix (Fin (n + 1) → Q) Q ℂ)\n  but is expected to have type\n    HMul (Matrix (Fin (n + 1) → Q) (Fin (n + 1) → Q) ℂ) (Matrix (Fin (n + 1) → Q) Q ℂ)\n      (CStarMatrix (Fin (n + 1) → Q) Q ℂ)\n  in the application\n    @HMul.hMul (Matrix (Fin (n + 1) → Q) (Fin (n + 1) → Q) ℂ) (Matrix (Fin (n + 1) → Q) Q ℂ)\n      (CStarMatrix (Fin (n + 1) → Q) Q ℂ) CStarMatrix.instHMulOfFintypeOfMulOfAddCommMonoid\nProofs/RowOnlyHolonomyEncodingHasWeightOneLogicalTranslation.lean:275:4: error(lean.synthInstanceFailed): failed to synthesize instance of type class\n  HMul (CStarMatrix Q (Fin (n + 1) → Q) ℂ) (Matrix (Fin (n + 1) → ?m.13) ?m.13 ℂ) (Matrix Q Q ℂ)\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.\nProofs/RowOnlyHolonomyEncodingHasWeightOneLogicalTranslation.lean:276:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern\n  ?L * ?M * ?N\nin the target expression\n  (enc n).conjTranspose * perm (shift n a) * enc n = perm (right a)\n\nQ : Type\ninst✝² : Group Q\ninst✝¹ : Fintype Q\ninst✝ : DecidableEq Q\nn : ℕ\na : Q\n⊢ (enc n).conjTranspose * perm (shift n a) * enc n = perm (right a)\n\nNote: The target expression is not type-correct under the `implicit` transparency level, which may have triggered the failure. This is usually caused by unfolding of semireducible definitions in prior tactic steps. Use `set_option linter.tacticCheckInstances true` to investigate the source of the issue.\nFull error:\n  Application type mismatch: The argument\n    CStarMatrix.instHMulOfFintypeOfMulOfAddCommMonoid\n  has type\n    HMul (CStarMatrix Q (Fin (n + 1) → Q) ℂ) (CStarMatrix (Fin (n + 1) → Q) (Fin (n + 1) → Q) ℂ)\n      (CStarMatrix Q (Fin (n + 1) → Q) ℂ)\n  but is expected to have type\n    HMul (Matrix Q (Fin (n + 1) → Q) ℂ) (Matrix (Fin (n + 1) → Q) (Fin (n + 1) → Q) ℂ)\n      (CStarMatrix Q (Fin (n + 1) → Q) ℂ)\n  in the application\n    @HMul.hMul (Matrix Q (Fin (n + 1) → Q) ℂ) (Matrix (Fin (n + 1) → Q) (Fin (n + 1) → Q) ℂ)\n      (CStarMatrix Q (Fin (n + 1) → Q) ℂ) CStarMatrix.instHMulOfFintypeOfMulOfAddCommMonoid\nProofs/RowOnlyHolonomyEncodingHasWeightOneLogicalTranslation.lean:287:2: error(lean.synthInstanceFailed): failed to synthesize instance of type class\n  HMul (CStarMatrix Q (Fin (n + 1) → Q) ℂ) (Matrix (Fin (n + 1) → ?m.114) ?m.114 ℂ) (Matrix Q Q ℂ)\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.\nProofs/RowOnlyHolonomyEncodingHasWeightOneLogicalTranslation.lean:288:13: error(lean.synthInstanceFailed): failed to synthesize instance of type class\n  HMul (CStarMatrix Q (Fin (n + 1) → Q) ℂ) (Matrix (Fin (n + 1) → ?m.164 c) (?m.164 c) ℂ) (Matrix Q Q ℂ)\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.\nProofs/RowOnlyHolonomyEncodingHasWeightOneLogicalTranslation.lean:289:9: error: Invalid `⟨...⟩` notation: The expected type of this term could not be determined\nProofs/RowOnlyHolonomyEncodingHasWeightOneLogicalTranslation.lean:374:10: error(lean.unknownIdentifier): Unknown identifier `RowWitness.row_failure`\nProofs/RowOnlyHolonomyEncodingHasWeightOneLogicalTranslation.lean:376:10: error(lean.unknownIdentifier): Unknown identifier `RowWitness.row_failure`\n"
+  },
+  "axioms": {
+    "code": 1,
+    "output": "Compilation failed; no axiom audit."
+  },
+  "ok": false
+}

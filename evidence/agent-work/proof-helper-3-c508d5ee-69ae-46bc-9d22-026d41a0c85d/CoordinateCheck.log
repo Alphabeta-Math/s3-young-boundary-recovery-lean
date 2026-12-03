@@ -1,0 +1,4 @@
+'QCRCoordinates.matrix_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QCRCoordinates.hp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QCRCoordinates.hr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QCRCoordinates.hq' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,75 @@
+[diag] Diagnostics
+  [reduction] unfolded declarations (max: 21, num: 1):
+    [reduction] insert ↦ 21
+  [reduction] unfolded reducible declarations (max: 466, num: 2):
+    [reduction] outParam ↦ 466
+    [reduction] Equiv.Perm ↦ 124
+  [type_class] used instances (max: 120, num: 4):
+    [type_class] Lean.Grind.CommRing.OfCommSemiring.instOfNatQ ↦ 120
+    [type_class] OrderDual.instPow_1 ↦ 81
+    [type_class] instHPow ↦ 75
+    [type_class] Std.Time.Duration.instHMulInt_1 ↦ 28
+  use `set_option diagnostics.threshold <num>` to control threshold for reporting counters
+Binders.lean:668:85: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+dec : Type := Equiv.Perm (Fin 3)
+G : dec := Equiv.swap 0 1
+a : Set dec := {1, G}
+H : Type := { h // h ∈ a }
+Logical : Type := Fin 2 → Fin 3 → dec
+Q : Type := (Fin 3 → Fin 3 → dec) × (Fin 2 → Fin 2 → dec)
+Configuration : Type := Fin 3 × Fin 3 ⊕ Fin 2 × Fin 2
+Edge : Q → Configuration → dec :=
+  fun w f =>
+    match f with
+    | Sum.inl p => w.1 p.1 p.2
+    | Sum.inr p => w.2 p.1 p.2
+label : dec → Logical → Q :=
+  fun g q =>
+    (fun x y => if x = 0 then g * (q 0 y)⁻¹ else if x = 1 then q 0 y * (q 1 y)⁻¹ else q 1 y, fun x y =>
+      q x y.castSucc * (q x y.succ)⁻¹)
+z : Finset Logical := Finset.univ
+inputTuples : Finset Logical := {q ∈ z | ∀ (x : Fin 2), q x 2 ∈ a}
+mixedTuples : dec → Q →₀ ℂ := fun g => (1 / 216) • ∑ q ∈ z, Finsupp.single (label g q) 1
+VG : H → Q →₀ ℂ := fun h => (1 / 72) • ∑ q ∈ inputTuples, Finsupp.single (label (↑h) q) 1
+VM : H := ⟨1, ⋯⟩
+⊢ (mixedTuples 1).support.card = 6 ^ 6 ∧
+    6 ^ 6 = 46656 ∧
+      (∀ w ∈ (mixedTuples 1).support, (mixedTuples 1) w = 1 / 216) ∧
+        (VG VM).support.card = 2 ^ 2 * 6 ^ 4 ∧
+          2 ^ 2 * 6 ^ 4 = 5184 ∧
+            (∀ w ∈ (VG VM).support, (VG VM) w = 1 / 72) ∧
+              (∀ w ∈ (VG VM).support, ∀ (x : Fin 3), w.1 x 2 ∈ a) ∧
+                (∀ (lower : Fin 2 → Fin 2 → dec) (top : Fin 2 → H),
+                    ∃ q ∈ inputTuples,
+                      (∀ (x y : Fin 2), q x y.castSucc = lower x y) ∧ ∀ (x : Fin 2), q x 2 = ↑(top x)) ∧
+                  (∃ w ∈ (VG VM).support, w.1 0 0 ∉ a) ∧
+                    Fintype.card H = 2 ∧
+                      (∀ (i j : H), ∑ w ∈ (VG i).support, star ((VG i) w) * (VG j) w = if i = j then 1 else 0) ∧
+                        ∀ (f : Configuration) (A : dec → dec → ℂ),
+                          ∃ c,
+                            ∀ (i j : H),
+                              ∑ w ∈ (VG i).support,
+                                  ∑ w' ∈ (VG j).support,
+                                    (star ((VG i) w) *
+                                        if ∀ (f' : Configuration), f' ≠ f → Edge w f' = Edge w' f' then
+                                          A (Edge w f) (Edge w' f)
+                                        else 0) *
+                                      (VG j) w' =
+                                if i = j then c else 0
+[diag] Diagnostics
+  [reduction] unfolded declarations (max: 27, num: 1):
+    [reduction] insert ↦ 27
+  [reduction] unfolded reducible declarations (max: 479, num: 3):
+    [reduction] outParam ↦ 479
+    [reduction] Equiv.Perm ↦ 125
+    [reduction] DecidableEq ↦ 25
+  [type_class] used instances (max: 120, num: 4):
+    [type_class] Lean.Grind.CommRing.OfCommSemiring.instOfNatQ ↦ 120
+    [type_class] OrderDual.instPow_1 ↦ 81
+    [type_class] instHPow ↦ 75
+    [type_class] Std.Time.Duration.instHMulInt_1 ↦ 28
+  [kernel] unfolded declarations (max: 36, num: 2):
+    [kernel] Add.add ↦ 36
+    [kernel] HAdd.hAdd ↦ 36
+  use `set_option diagnostics.threshold <num>` to control threshold for reporting counters

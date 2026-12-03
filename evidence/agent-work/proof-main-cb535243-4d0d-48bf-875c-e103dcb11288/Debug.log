@@ -1,0 +1,451 @@
+[diag] Diagnostics
+  [reduction] unfolded declarations (max: 21, num: 1):
+    [reduction] insert ↦ 21
+  [reduction] unfolded reducible declarations (max: 466, num: 2):
+    [reduction] outParam ↦ 466
+    [reduction] Equiv.Perm ↦ 124
+  [type_class] used instances (max: 120, num: 4):
+    [type_class] Lean.Grind.CommRing.OfCommSemiring.instOfNatQ ↦ 120
+    [type_class] OrderDual.instPow_1 ↦ 81
+    [type_class] instHPow ↦ 75
+    [type_class] Std.Time.Duration.instHMulInt_1 ↦ 28
+  use `set_option diagnostics.threshold <num>` to control threshold for reporting counters
+[simp] Diagnostics
+  [simp] tried theorems (max: 39, num: 2):
+    [simp] eq_self ↦ 39 ❌️
+    [simp] OfNat.ofNat_eq_ofNat ↦ 39 ❌️
+  use `set_option diagnostics.threshold <num>` to control threshold for reporting counters
+[simp] Diagnostics
+  [simp] tried theorems (max: 62, num: 1):
+    [simp] eq_self ↦ 62 ❌️
+  [simp] tried congruence theorems (max: 36, num: 2):
+    [simp] ite_congr ↦ 36
+    [simp] Finset.sum_congr ↦ 25
+  use `set_option diagnostics.threshold <num>` to control threshold for reporting counters
+[simp] Diagnostics
+  [simp] tried theorems (max: 53, num: 1):
+    [simp] eq_self ↦ 53 ❌️
+  [simp] tried congruence theorems (max: 35, num: 2):
+    [simp] ite_congr ↦ 35
+    [simp] Finset.sum_congr ↦ 22
+  use `set_option diagnostics.threshold <num>` to control threshold for reporting counters
+Debug.lean:703:10: error: maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+Debug.lean:707:10: error: maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+Debug.lean:709:49: error: maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+Debug.lean:712:14: error: maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+[simp] Diagnostics
+  [simp] tried theorems (max: 22, num: 1):
+    [simp] eq_self ↦ 22, succeeded: 2
+  use `set_option diagnostics.threshold <num>` to control threshold for reporting counters
+[diag] Diagnostics
+  [reduction] unfolded declarations (max: 59847, num: 43):
+    [reduction] Bool.rec ↦ 59847
+    [reduction] List.rec ↦ 50335
+    [reduction] DFunLike.coe ↦ 29537
+    [reduction] Eq.rec ↦ 27443
+    [reduction] Decidable.rec ↦ 24270
+    [reduction] Multiset.ofList ↦ 23627
+    [reduction] Nat.rec ↦ 13670
+    [reduction] HAdd.hAdd ↦ 13128
+    [reduction] Add.add ↦ 13120
+    [reduction] Quot.lift ↦ 12744
+    [reduction] Multiset.attach ↦ 11343
+    [reduction] Multiset.pmap ↦ 11343
+    [reduction] Multiset.decidableForallMultiset ↦ 11342
+    [reduction] Multiset.Pi.cons ↦ 8434
+    [reduction] Set.decidableSingleton._aux_1 ↦ 5095
+    [reduction] OfNat.ofNat ↦ 4742
+    [reduction] One.one ↦ 4683
+    [reduction] List.filter ↦ 4530
+    [reduction] List.foldr ↦ 3911
+    [reduction] Finsupp.onFinset ↦ 3480
+    [reduction] Finsupp.single ↦ 3456
+    [reduction] Finsupp.zipWith ↦ 3456
+    [reduction] Multiset.map ↦ 469
+    [reduction] Multiset.add ↦ 450
+    [reduction] Append.append ↦ 258
+    [reduction] HAppend.hAppend ↦ 258
+    [reduction] insert ↦ 161
+    [reduction] EquivLike.coe ↦ 78
+    [reduction] Set.insert ↦ 59
+    [reduction] singleton ↦ 58
+    [reduction] Fin.foldr.loop ↦ 55
+    [reduction] HSMul.hSMul ↦ 52
+    [reduction] SMul.smul ↦ 52
+    [reduction] HMul.hMul ↦ 47
+    [reduction] Mul.mul ↦ 47
+    [reduction] HMod.hMod ↦ 33
+    [reduction] Mod.mod ↦ 31
+    [reduction] Set.singleton ↦ 29
+    [reduction] BEq.beq ↦ 27
+    [reduction] Fin.rec ↦ 27
+    [reduction] List.findIdx.go ↦ 27
+    [reduction] Finsupp.mapRange ↦ 24
+    [reduction] OrbitSizes13.VM ↦ 24
+  [reduction] unfolded reducible declarations (max: 53613, num: 49):
+    [reduction] Bool.casesOn ↦ 53613
+    [reduction] List.casesOn ↦ 50336
+    [reduction] decidable_of_decidable_of_iff ↦ 49896
+    [reduction] decidable_of_iff ↦ 49896
+    [reduction] PSigma.fst ↦ 45381
+    [reduction] Finset.val ↦ 34080
+    [reduction] Eq.ndrec ↦ 27443
+    [reduction] Decidable.casesOn ↦ 24273
+    [reduction] Eq.ndrecOn ↦ 22693
+    [reduction] PSigma.snd ↦ 22693
+    [reduction] Quot.rec ↦ 22693
+    [reduction] Finsupp.toFun ↦ 18460
+    [reduction] Nat.decEq ↦ 18062
+    [reduction] isFalse ↦ 17894
+    [reduction] isTrue ↦ 15993
+    [reduction] Nat.casesOn ↦ 13670
+    [reduction] Equiv.toFun ↦ 13015
+    [reduction] Fin.val ↦ 13010
+    [reduction] Quot.indep ↦ 11349
+    [reduction] Quot.recOn ↦ 11346
+    [reduction] Quot.recOnSubsingleton ↦ 11345
+    [reduction] Quotient.recOnSubsingleton ↦ 11342
+    [reduction] Complex.re ↦ 9235
+    [reduction] Function.Embedding.toFun ↦ 6469
+    [reduction] Subtype.val ↦ 3486
+    [reduction] Quotient.lift ↦ 903
+    [reduction] outParam ↦ 875
+    [reduction] Equiv.Perm ↦ 781
+    [reduction] OrbitSizes13.G ↦ 650
+    [reduction] Quot.liftOn ↦ 504
+    [reduction] Ne ↦ 501
+    [reduction] Quotient.liftOn₂ ↦ 453
+    [reduction] Quotient.lift₂ ↦ 453
+    [reduction] Finsupp.support ↦ 348
+    [reduction] DecidableEq ↦ 215
+    [reduction] Set.Mem ↦ 176
+    [reduction] OrbitSizes13.a ↦ 120
+    [reduction] Prod.fst ↦ 118
+    [reduction] OrbitSizes13.Q ↦ 110
+    [reduction] DecidablePred ↦ 87
+    [reduction] OrbitSizes13.Configuration ↦ 80
+    [reduction] OrbitSizes13.Logical ↦ 71
+    [reduction] OrbitSizes13.Edge ↦ 45
+    [reduction] Complex.im ↦ 31
+    [reduction] Equiv.invFun ↦ 27
+    [reduction] Fin.casesOn ↦ 27
+    [reduction] OrbitSizes13.H ↦ 27
+    [reduction] Nat.cast ↦ 26
+    [reduction] FunLike ↦ 22
+  [type_class] used instances (max: 120, num: 4):
+    [type_class] Lean.Grind.CommRing.OfCommSemiring.instOfNatQ ↦ 120
+    [type_class] OrderDual.instPow_1 ↦ 81
+    [type_class] instHPow ↦ 75
+    [type_class] Std.Time.Duration.instHMulInt_1 ↦ 28
+  [def_eq] heuristic for solving `f a =?= f b` (max: 2305, num: 5):
+    [def_eq] instHAdd ↦ 2305
+    [def_eq] OrbitSizes13.z ↦ 2305
+    [def_eq] Pi.single ↦ 2301
+    [def_eq] Real.add✝ ↦ 2301
+    [def_eq] Not ↦ 113
+  [kernel] unfolded declarations (max: 93, num: 16):
+    [kernel] OfNat.ofNat ↦ 93
+    [kernel] Membership.mem ↦ 65
+    [kernel] Add.add ↦ 52
+    [kernel] HAdd.hAdd ↦ 52
+    [kernel] HMul.hMul ↦ 49
+    [kernel] Mul.mul ↦ 49
+    [kernel] Set.Mem ↦ 43
+    [kernel] Complex.im ↦ 34
+    [kernel] Complex.re ↦ 34
+    [kernel] DFunLike.coe ↦ 34
+    [kernel] DecidablePred ↦ 32
+    [kernel] HSMul.hSMul ↦ 26
+    [kernel] SMul.smul ↦ 26
+    [kernel] Finsupp.toFun ↦ 24
+    [kernel] Ne ↦ 22
+    [kernel] Neg.neg ↦ 22
+  use `set_option diagnostics.threshold <num>` to control threshold for reporting counters
+case refine_3
+G : Type := Equiv.Perm.{1} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+a : G :=
+  @Equiv.swap.{1} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+    (fun (a b : Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) =>
+      Classical.propDecidable (@Eq.{1} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) a b))
+    (@OfNat.ofNat.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) (nat_lit 0)
+      (@Fin.instOfNat (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))
+        (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) (nat_lit 0)))
+    (@OfNat.ofNat.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) (nat_lit 1)
+      (@Fin.instOfNat (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))
+        (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) (nat_lit 1)))
+ha : @Eq.{1} G a OrbitSizes13.a
+H : Set.{0} G :=
+  @Insert.insert.{0, 0} G (Set.{0} G) (@Set.instInsert.{0} G)
+    (@OfNat.ofNat.{0} G (nat_lit 1)
+      (@One.toOfNat1.{0} G
+        (@Equiv.Perm.instOne.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))))
+    (@Singleton.singleton.{0, 0} G (Set.{0} G) (@Set.instSingletonSet.{0} G) OrbitSizes13.a)
+Logical : Type := @Subtype.{1} G fun (h : G) => @Membership.mem.{0, 0} G (Set.{0} G) (@Set.instMembership.{0} G) H h
+Q : Type :=
+  Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))) →
+    Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → G
+Configuration : Type :=
+  Prod.{0, 0}
+    (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) →
+      Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → G)
+    (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))) →
+      Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))) → G)
+Edge : Type :=
+  Sum.{0, 0}
+    (Prod.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+      (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+    (Prod.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+      (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))
+label : Configuration → Edge → G :=
+  fun (w : Configuration) (f : Edge) =>
+    EndpointOrbitSizesAndAmplitudes.match_1.{1} (fun (f : Edge) => G) f
+      (fun
+          (p :
+            Prod.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+              (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))) =>
+        @Prod.fst.{0, 0}
+          (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) →
+            Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → G)
+          (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))) →
+            Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))) → G)
+          w
+          (@Prod.fst.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+            (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) p)
+          (@Prod.snd.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+            (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) p))
+      fun
+        (p :
+          Prod.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+            (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))) =>
+      @Prod.snd.{0, 0}
+        (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) →
+          Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → G)
+        (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))) →
+          Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))) → G)
+        w
+        (@Prod.fst.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+          (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) p)
+        (@Prod.snd.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+          (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) p)
+z : G → Q → Configuration :=
+  fun (g : G) (q : Q) =>
+    @Prod.mk.{0, 0}
+      (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) →
+        Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → G)
+      (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))) →
+        Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))) → G)
+      (fun (x y : Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) =>
+        @ite.{1} G
+          (@Eq.{1} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) x
+            (@OfNat.ofNat.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) (nat_lit 0)
+              (@Fin.instOfNat (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))
+                (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) (nat_lit 0))))
+          (Classical.propDecidable
+            (@Eq.{1} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) x
+              (@OfNat.ofNat.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) (nat_lit 0)
+                (@Fin.instOfNat (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))
+                  (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) (nat_lit 0)))))
+          (@HMul.hMul.{0, 0, 0} G G G
+            (@instHMul.{0} G
+              (@Equiv.Perm.instMul.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))))
+            g
+            (@Inv.inv.{0} G
+              (@Equiv.Perm.instInv.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+              (q
+                (@OfNat.ofNat.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) (nat_lit 0)
+                  (@Fin.instOfNat (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))
+                    (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))) (nat_lit 0)))
+                y)))
+          (@ite.{1} G
+            (@Eq.{1} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) x
+              (@OfNat.ofNat.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) (nat_lit 1)
+                (@Fin.instOfNat (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))
+                  (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) (nat_lit 1))))
+            (Classical.propDecidable
+              (@Eq.{1} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) x
+                (@OfNat.ofNat.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) (nat_lit 1)
+                  (@Fin.instOfNat (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))
+                    (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) (nat_lit 1)))))
+            (@HMul.hMul.{0, 0, 0} G G G
+              (@instHMul.{0} G
+                (@Equiv.Perm.instMul.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))))
+              (q
+                (@OfNat.ofNat.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) (nat_lit 0)
+                  (@Fin.instOfNat (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))
+                    (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))) (nat_lit 0)))
+                y)
+              (@Inv.inv.{0} G
+                (@Equiv.Perm.instInv.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+                (q
+                  (@OfNat.ofNat.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) (nat_lit 1)
+                    (@Fin.instOfNat (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))
+                      (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))) (nat_lit 1)))
+                  y)))
+            (q
+              (@OfNat.ofNat.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) (nat_lit 1)
+                (@Fin.instOfNat (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))
+                  (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))) (nat_lit 1)))
+              y)))
+      fun (x y : Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) =>
+      @HMul.hMul.{0, 0, 0} G G G
+        (@instHMul.{0} G (@Equiv.Perm.instMul.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))))
+        (q x (@Fin.castSucc (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))) y))
+        (@Inv.inv.{0} G (@Equiv.Perm.instInv.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+          (q x (@Fin.succ (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))) y)))
+hz : @Eq.{1} (G → Q → Configuration) z OrbitSizes13.z
+inputTuples : Finset.{0} Q :=
+  @Finset.univ.{0} Q
+    (@Pi.instFintype.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+      (fun (a : Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) =>
+        Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → G)
+      (fun (a b : Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) =>
+        Classical.propDecidable (@Eq.{1} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) a b))
+      (Fin.fintype (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+      fun (a : Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) =>
+      @Pi.instFintype.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+        (fun (a : Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) => G)
+        (fun (a b : Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) =>
+          Classical.propDecidable (@Eq.{1} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) a b))
+        (Fin.fintype (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+        fun (a : Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) =>
+        @Equiv.instFintype.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+          (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+          (fun (a b : Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) =>
+            Classical.propDecidable (@Eq.{1} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) a b))
+          (fun (a b : Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) =>
+            Classical.propDecidable (@Eq.{1} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) a b))
+          (Fin.fintype (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+          (Fin.fintype (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+hi : @Eq.{1} (Finset.{0} Q) inputTuples OrbitSizes13.inputTuples
+mixedTuples : Finset.{0} Q :=
+  @Finset.filter.{0} Q
+    (fun (q : Q) =>
+      ∀ (x : Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))),
+        @Membership.mem.{0, 0} G (Set.{0} G) (@Set.instMembership.{0} G) H
+          (q x
+            (@OfNat.ofNat.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) (nat_lit 2)
+              (@Fin.instOfNat (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))
+                (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) (nat_lit 2)))))
+    (fun (a : Q) =>
+      Classical.propDecidable
+        (∀ (x : Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))),
+          @Membership.mem.{0, 0} G (Set.{0} G) (@Set.instMembership.{0} G) H
+            (a x
+              (@OfNat.ofNat.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) (nat_lit 2)
+                (@Fin.instOfNat (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))
+                  (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) (nat_lit 2))))))
+    OrbitSizes13.inputTuples
+hm : @Eq.{1} (Finset.{0} Q) mixedTuples OrbitSizes13.mixedTuples
+VG : G → @Finsupp.{0, 0} Configuration Complex Complex.instZero :=
+  fun (g : G) =>
+    @HSMul.hSMul.{0, 0, 0} Complex (@Finsupp.{0, 0} Configuration Complex Complex.instZero)
+      (@Finsupp.{0, 0} Configuration Complex Complex.instZero)
+      (@instHSMul.{0, 0} Complex (@Finsupp.{0, 0} Configuration Complex Complex.instZero)
+        (@SMulZeroClass.toSMul.{0, 0} Complex (@Finsupp.{0, 0} Configuration Complex Complex.instZero)
+          (@Finsupp.instZero.{0, 0} Configuration Complex Complex.instZero)
+          (@Finsupp.smulZeroClass.{0, 0, 0} Configuration Complex Complex Complex.instZero
+            (@DistribSMul.toSMulZeroClass.{0, 0} Complex Complex
+              (@AddMonoid.toAddZeroClass.{0} Complex
+                (@AddMonoidWithOne.toAddMonoid.{0} Complex
+                  (@AddGroupWithOne.toAddMonoidWithOne.{0} Complex Complex.addGroupWithOne)))
+              (@NonUnitalNonAssocSemiring.toDistribSMul.{0} Complex
+                (@NonUnitalNonAssocRing.toNonUnitalNonAssocSemiring.{0} Complex
+                  (@NonUnitalNonAssocCommRing.toNonUnitalNonAssocRing.{0} Complex
+                    (@NonUnitalCommRing.toNonUnitalNonAssocCommRing.{0} Complex Complex.instNonUnitalCommRing))))))))
+      (@HDiv.hDiv.{0, 0, 0} Complex Complex Complex
+        (@instHDiv.{0} Complex (@DivInvMonoid.toDiv.{0} Complex Complex.instDivInvMonoid))
+        (@OfNat.ofNat.{0} Complex (nat_lit 1) (@One.toOfNat1.{0} Complex Complex.instOne))
+        (@OfNat.ofNat.{0} Complex (nat_lit 216)
+          (@instOfNatAtLeastTwo.{0} Complex (nat_lit 216) Complex.instNatCast
+            (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 215) (instOfNatNat (nat_lit 215)))
+              (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 214) (instOfNatNat (nat_lit 214))))))))
+      (@Finset.sum.{0, 0} Q (@Finsupp.{0, 0} Configuration Complex Complex.instZero)
+        (@Finsupp.instAddCommMonoid.{0, 0} Configuration Complex Complex.instAddCommMonoid) OrbitSizes13.inputTuples
+        fun (q : Q) =>
+        @Finsupp.single.{0, 0} Configuration Complex Complex.instZero (OrbitSizes13.z g q)
+          (@OfNat.ofNat.{0} Complex (nat_lit 1) (@One.toOfNat1.{0} Complex Complex.instOne)))
+VM : Logical → @Finsupp.{0, 0} Configuration Complex Complex.instZero :=
+  fun (h : Logical) =>
+    @HSMul.hSMul.{0, 0, 0} Complex (@Finsupp.{0, 0} Configuration Complex Complex.instZero)
+      (@Finsupp.{0, 0} Configuration Complex Complex.instZero)
+      (@instHSMul.{0, 0} Complex (@Finsupp.{0, 0} Configuration Complex Complex.instZero)
+        (@SMulZeroClass.toSMul.{0, 0} Complex (@Finsupp.{0, 0} Configuration Complex Complex.instZero)
+          (@Finsupp.instZero.{0, 0} Configuration Complex Complex.instZero)
+          (@Finsupp.smulZeroClass.{0, 0, 0} Configuration Complex Complex Complex.instZero
+            (@DistribSMul.toSMulZeroClass.{0, 0} Complex Complex
+              (@AddMonoid.toAddZeroClass.{0} Complex
+                (@AddMonoidWithOne.toAddMonoid.{0} Complex
+                  (@AddGroupWithOne.toAddMonoidWithOne.{0} Complex Complex.addGroupWithOne)))
+              (@NonUnitalNonAssocSemiring.toDistribSMul.{0} Complex
+                (@NonUnitalNonAssocRing.toNonUnitalNonAssocSemiring.{0} Complex
+                  (@NonUnitalNonAssocCommRing.toNonUnitalNonAssocRing.{0} Complex
+                    (@NonUnitalCommRing.toNonUnitalNonAssocCommRing.{0} Complex Complex.instNonUnitalCommRing))))))))
+      (@HDiv.hDiv.{0, 0, 0} Complex Complex Complex
+        (@instHDiv.{0} Complex (@DivInvMonoid.toDiv.{0} Complex Complex.instDivInvMonoid))
+        (@OfNat.ofNat.{0} Complex (nat_lit 1) (@One.toOfNat1.{0} Complex Complex.instOne))
+        (@OfNat.ofNat.{0} Complex (nat_lit 72)
+          (@instOfNatAtLeastTwo.{0} Complex (nat_lit 72) Complex.instNatCast
+            (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 71) (instOfNatNat (nat_lit 71)))
+              (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 70) (instOfNatNat (nat_lit 70))))))))
+      (@Finset.sum.{0, 0} Q (@Finsupp.{0, 0} Configuration Complex Complex.instZero)
+        (@Finsupp.instAddCommMonoid.{0, 0} Configuration Complex Complex.instAddCommMonoid) OrbitSizes13.mixedTuples
+        fun (q : Q) =>
+        @Finsupp.single.{0, 0} Configuration Complex Complex.instZero
+          (OrbitSizes13.z
+            (@Subtype.val.{1} G (fun (h : G) => @Membership.mem.{0, 0} G (Set.{0} G) (@Set.instMembership.{0} G) H h) h)
+            q)
+          (@OfNat.ofNat.{0} Complex (nat_lit 1) (@One.toOfNat1.{0} Complex Complex.instOne)))
+hVG : @Eq.{1} (G → @Finsupp.{0, 0} Configuration Complex Complex.instZero) VG OrbitSizes13.VG
+hVM : @Eq.{1} (Logical → @Finsupp.{0, 0} Configuration Complex Complex.instZero) VM OrbitSizes13.VM
+hl : @Eq.{1} (Configuration → Edge → G) label OrbitSizes13.label
+w : Configuration
+hw :
+  @Membership.mem.{0, 0} Configuration (Finset.{0} Configuration)
+    (@SetLike.instMembership.{0, 0} (Finset.{0} Configuration) Configuration (@Finset.instSetLike.{0} Configuration))
+    (@Finsupp.support.{0, 0} Configuration Complex Complex.instZero
+      (OrbitSizes13.VG
+        (@OfNat.ofNat.{0} G (nat_lit 1)
+          (@One.toOfNat1.{0} G
+            (@Equiv.Perm.instOne.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))))))
+    w
+⊢ @Eq.{1} Complex
+    (@DFunLike.coe.{1, 1, 1} (@Finsupp.{0, 0} Configuration Complex Complex.instZero) Configuration
+      (fun (x : Configuration) => Complex) (@Finsupp.instFunLike.{0, 0} Configuration Complex Complex.instZero)
+      (OrbitSizes13.VG
+        (@OfNat.ofNat.{0} G (nat_lit 1)
+          (@One.toOfNat1.{0} G
+            (@Equiv.Perm.instOne.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))))))
+      w)
+    (@HDiv.hDiv.{0, 0, 0} Complex Complex Complex
+      (@instHDiv.{0} Complex (@DivInvMonoid.toDiv.{0} Complex Complex.instDivInvMonoid))
+      (@OfNat.ofNat.{0} Complex (nat_lit 1) (@One.toOfNat1.{0} Complex Complex.instOne))
+      (@OfNat.ofNat.{0} Complex (nat_lit 216)
+        (@instOfNatAtLeastTwo.{0} Complex (nat_lit 216) Complex.instNatCast
+          (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 215) (instOfNatNat (nat_lit 215)))
+            (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 214) (instOfNatNat (nat_lit 214))))))))
+'EndpointOrbitSizesAndAmplitudes' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+OrbitSizes13.VG_amplitude (g : OrbitSizes13.G) (w : OrbitSizes13.Configuration)
+  (hw :
+    @Membership.mem.{0, 0} OrbitSizes13.Configuration (Finset.{0} OrbitSizes13.Configuration)
+      (@SetLike.instMembership.{0, 0} (Finset.{0} OrbitSizes13.Configuration) OrbitSizes13.Configuration
+        (@Finset.instSetLike.{0} OrbitSizes13.Configuration))
+      (@Finsupp.support.{0, 0} OrbitSizes13.Configuration Complex Complex.instZero (OrbitSizes13.VG g)) w) :
+  @Eq.{1} Complex
+    (@DFunLike.coe.{1, 1, 1} (@Finsupp.{0, 0} OrbitSizes13.Configuration Complex Complex.instZero)
+      OrbitSizes13.Configuration (fun (x : OrbitSizes13.Configuration) => Complex)
+      (@Finsupp.instFunLike.{0, 0} OrbitSizes13.Configuration Complex Complex.instZero) (OrbitSizes13.VG g) w)
+    (@HDiv.hDiv.{0, 0, 0} Complex Complex Complex
+      (@instHDiv.{0} Complex (@DivInvMonoid.toDiv.{0} Complex Complex.instDivInvMonoid))
+      (@OfNat.ofNat.{0} Complex (nat_lit 1) (@One.toOfNat1.{0} Complex Complex.instOne))
+      (@OfNat.ofNat.{0} Complex (nat_lit 216)
+        (@instOfNatAtLeastTwo.{0} Complex (nat_lit 216) Complex.instNatCast
+          (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 215) (instOfNatNat (nat_lit 215)))
+            (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 214) (instOfNatNat (nat_lit 214))))))))

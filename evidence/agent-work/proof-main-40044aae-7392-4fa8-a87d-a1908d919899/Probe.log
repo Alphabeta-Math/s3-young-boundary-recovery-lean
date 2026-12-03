@@ -1,0 +1,13 @@
+Equiv.Perm.mem_range_ofSubtype_iff.{u} {α : Type u} [DecidableEq α] [Fintype α] {p : α → Prop} [DecidablePred p]
+  {g : Equiv.Perm α} : g ∈ Equiv.Perm.ofSubtype.range ↔ ↑g.support ⊆ Set.ofPred p
+Equiv.Perm.ofSubtype.{u_4} {α : Type u_4} {p : α → Prop} [DecidablePred p] : Equiv.Perm (Subtype p) →* Equiv.Perm α
+Subgroup.mem_map.{u_1, u_4} {G : Type u_1} [Group G] {N : Type u_4} [Group N] {f : G →* N} {K : Subgroup G} {y : N} :
+  y ∈ Subgroup.map f K ↔ ∃ x ∈ K, f x = y
+Subgroup.mem_bot.{u_1} {G : Type u_1} [Group G] {x : G} : x ∈ ⊥ ↔ x = 1
+Probe.lean:8:7: error(lean.unknownIdentifier): Unknown constant `Subgroup.map_one`
+MulAut.conj_apply.{u_3} {G : Type u_3} [Group G] (g h : G) : (MulAut.conj g) h = g * h * g⁻¹
+Equiv.Perm.ofSubtype_apply_of_not_mem.{u_4} {α : Type u_4} {p : α → Prop} [DecidablePred p] {a : α}
+  (f : Equiv.Perm (Subtype p)) (ha : ¬p a) : (Equiv.Perm.ofSubtype f) a = a
+Equiv.Perm.support_eq_empty_iff.{u_1} {α : Type u_1} [DecidableEq α] [Fintype α] {σ : Equiv.Perm α} :
+  σ.support = ∅ ↔ σ = 1
+'ActualParabolicSpecialization' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,16 @@
+ConnectionCheck.lean:108:0: error: Unexpected name `VertexOrbits13` after `end`: The current section is unnamed
+
+Hint: Delete the name `VertexOrbits13` to end the current unnamed scope; outer named scopes can then be closed using additional `end` command(s):
+  end ̵V̵e̵r̵t̵e̵x̵O̵r̵b̵i̵t̵s̵1̵3̵
+'VertexOrbits13.mem_H_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VertexOrbits13.one_mem_H' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VertexOrbits13.mul_mem_H' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VertexOrbits13.inv_mem_H' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VertexOrbits13.action_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VertexOrbits13.action_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VertexOrbits13.action_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VertexOrbits13.action_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VertexOrbits13.average_translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VertexOrbits13.average_fixed_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VertexOrbits13.input_average_fixed_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VertexOrbits13.output_average_fixed_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

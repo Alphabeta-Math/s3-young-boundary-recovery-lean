@@ -1,0 +1,71 @@
+Row.lean:18:0: warning: automatically included section variable(s) unused in theorem `RowWitness.hol_last`:
+  [Fintype Q]
+  [DecidableEq Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Q] [DecidableEq Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Row.lean:34:22: warning: This simp argument is unused:
+  mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hol_last]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Row.lean:38:20: warning: This simp argument is unused:
+  mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hol_snoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Row.lean:61:0: warning: automatically included section variable(s) unused in theorem `RowWitness.perm_star`:
+  [Fintype X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Row.lean:69:0: warning: automatically included section variable(s) unused in theorem `RowWitness.perm_mul`:
+  [Fintype Y]
+  [DecidableEq Y]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Y] [DecidableEq Y] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Row.lean:79:0: warning: automatically included section variable(s) unused in theorem `RowWitness.mul_perm`:
+  [Fintype Y]
+  [DecidableEq Y]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Y] [DecidableEq Y] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Row.lean:88:0: warning: automatically included section variable(s) unused in theorem `RowWitness.amp_norm`:
+  [DecidableEq Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Row.lean:144:0: warning: automatically included section variable(s) unused in theorem `RowWitness.shift_supported`:
+  [Fintype Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Row.lean:171:0: warning: automatically included section variable(s) unused in theorem `RowWitness.shift_not_empty`:
+  [Fintype Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Row.lean:207:2: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [perm, right, Matrix.one_apply, hne] at hh
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+Row.lean:202:0: warning: automatically included section variable(s) unused in theorem `RowWitness.right_nonscalar`:
+  [Fintype Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`

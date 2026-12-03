@@ -1,0 +1,2 @@
+import Proofs.EndpointOrbitSizesAndAmplitudes
+#print axioms EndpointOrbitSizesAndAmplitudes

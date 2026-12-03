@@ -1,0 +1,24 @@
+import Proofs.QutritCosetReadoutIsUnitary
+import Proofs.TopVertexPotentialUpdate
+import Mathlib.LinearAlgebra.Matrix.ConjTranspose
+import Mathlib.Tactic.FinCases
+
+#check Function.update_injective
+#check Function.update_same
+#check Function.update_noteq
+#check Function.Injective.comp
+#check List.foldl_cons
+#check Finset.sum_ite_eq
+#check Finset.sum_ite_eq'
+#check Finset.sum_eq_single
+#check Matrix.conjTranspose_apply
+#check Matrix.mul_apply
+#check Matrix.one_apply
+#check Fintype.card_perm
+#check Fin.sum_univ_three
+#check Finset.sum_eq_one_iff
+#check Finset.sum_eq_single_of_mem
+#check ExistsUnique.exists
+#check Equiv.Perm.injective
+#check Matrix.sum_apply
+#check Matrix.sum_apply₂

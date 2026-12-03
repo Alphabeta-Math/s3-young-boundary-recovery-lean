@@ -1,0 +1,45 @@
+.cache/RowOnlyTransparencyProbe.lean:276:4: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  HMul (CStarMatrix Q (Fin (n + 1) → Q) ℂ) (Matrix (Fin (n + 1) → ?m.13) ?m.13 ℂ) (Matrix Q Q ℂ)
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+.cache/RowOnlyTransparencyProbe.lean:277:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  ?L * ?M * ?N
+in the target expression
+  (enc n).conjTranspose * perm (shift n a) * enc n = perm (right a)
+
+Q : Type
+inst✝² : Group Q
+inst✝¹ : Fintype Q
+inst✝ : DecidableEq Q
+n : ℕ
+a : Q
+⊢ (enc n).conjTranspose * perm (shift n a) * enc n = perm (right a)
+
+Note: The target expression is not type-correct under the `implicit` transparency level, which may have triggered the failure. This is usually caused by unfolding of semireducible definitions in prior tactic steps. Use `set_option linter.tacticCheckInstances true` to investigate the source of the issue.
+Full error:
+  Application type mismatch: The argument
+    CStarMatrix.instHMulOfFintypeOfMulOfAddCommMonoid
+  has type
+    HMul (CStarMatrix Q (Fin (n + 1) → Q) ℂ) (CStarMatrix (Fin (n + 1) → Q) (Fin (n + 1) → Q) ℂ)
+      (CStarMatrix Q (Fin (n + 1) → Q) ℂ)
+  but is expected to have type
+    HMul (Matrix Q (Fin (n + 1) → Q) ℂ) (Matrix (Fin (n + 1) → Q) (Fin (n + 1) → Q) ℂ)
+      (CStarMatrix Q (Fin (n + 1) → Q) ℂ)
+  in the application
+    @HMul.hMul (Matrix Q (Fin (n + 1) → Q) ℂ) (Matrix (Fin (n + 1) → Q) (Fin (n + 1) → Q) ℂ)
+      (CStarMatrix Q (Fin (n + 1) → Q) ℂ) CStarMatrix.instHMulOfFintypeOfMulOfAddCommMonoid
+.cache/RowOnlyTransparencyProbe.lean:288:2: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  HMul (CStarMatrix Q (Fin (n + 1) → Q) ℂ) (Matrix (Fin (n + 1) → ?m.114) ?m.114 ℂ) (Matrix Q Q ℂ)
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+.cache/RowOnlyTransparencyProbe.lean:289:13: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  HMul (CStarMatrix Q (Fin (n + 1) → Q) ℂ) (Matrix (Fin (n + 1) → ?m.164 c) (?m.164 c) ℂ) (Matrix Q Q ℂ)
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+.cache/RowOnlyTransparencyProbe.lean:290:9: error: Invalid `⟨...⟩` notation: The expected type of this term could not be determined
+.cache/RowOnlyTransparencyProbe.lean:375:10: error(lean.unknownIdentifier): Unknown identifier `RowWitness.row_failure`
+.cache/RowOnlyTransparencyProbe.lean:377:10: error(lean.unknownIdentifier): Unknown identifier `RowWitness.row_failure`
+'RowOnlyHolonomyEncodingHasWeightOneLogicalTranslation' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]

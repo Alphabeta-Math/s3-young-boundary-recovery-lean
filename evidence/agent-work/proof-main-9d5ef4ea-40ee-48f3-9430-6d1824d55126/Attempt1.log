@@ -1,0 +1,32 @@
+FinalCheck.lean:109:50: error: Tactic `subst` failed: invalid equality proof, it is not of the form (x = t) or (t = x)
+  trivial = L₁
+
+G : Type := Equiv.Perm (Fin 3)
+a : G := Equiv.swap 0 1
+b : G := Equiv.swap 1 2
+H : Subgroup G := Subgroup.zpowers a
+whole : Subgroup G := ⊤
+trivial : Subgroup G := ⊥
+ordinary : (S : Subgroup G) → MackeyDiagrams.ConjEmbedding S whole :=
+  fun S => MackeyDiagrams.ConjEmbedding.ofConjugator 1 ⋯
+L₁ : Subgroup G := H ⊓ Subgroup.map (MulEquiv.toMonoidHom (MulAut.conj b)) H
+crossingRight : MackeyDiagrams.ConjEmbedding L₁ whole := MackeyDiagrams.ConjEmbedding.ofConjugator b⁻¹ ⋯
+ha : a ∈ H
+haa : a * a = 1
+hai : a⁻¹ = a
+hnoncomm : a * b ≠ b * a
+memH : ∀ (x : G), x ∈ H ↔ x = 1 ∨ x = a
+intersection_fin : {1, a} ∩ Finset.image (fun h => b * h * b⁻¹) {1, a} = {1}
+hL : L₁ = trivial
+ineligible : ¬∃ d, ↑d.element = b
+centralizer_trivial : Subgroup.centralizer ↑trivial = whole
+eligible : ∃ d, ↑d.element = b
+h : ↥L₁
+h✝¹ : trivial = L₁
+h✝ : ↑h ∈ L₁
+⊢ ↑h ∈ ⊥
+'EligibleTrivialSourceDotAndIneligibleSubgroupDot' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+MackeyDiagrams.Dot.intertwines.{u_1} {U : Type u_1} [Group U] {H G : Subgroup U}
+  {a b : MackeyDiagrams.ConjEmbedding H G} (self : MackeyDiagrams.Dot a b) (h : ↥H) :
+  a.toHom h * self.element = self.element * b.toHom h
+'ActualParabolicSpecialization' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+import Proofs.VertexGaugePotentialActionAndEndpointOrbits
+#print axioms VertexGaugePotentialActionAndEndpointOrbits

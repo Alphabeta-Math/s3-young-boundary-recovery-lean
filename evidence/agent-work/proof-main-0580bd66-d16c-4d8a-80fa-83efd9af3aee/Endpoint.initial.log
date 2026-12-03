@@ -1,0 +1,10 @@
+Endpoint.lean:360:21: error: unexpected token ':='; expected ':'
+'RowWitness.enc_isometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RowWitness.perm_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RowWitness.intertwine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RowWitness.shift_supported' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RowWitness.shift_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RowWitness.compressed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RowWitness.row_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RowOnlyHolonomyEncodingHasWeightOneLogicalTranslation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'endpoint_zero' does not depend on any axioms

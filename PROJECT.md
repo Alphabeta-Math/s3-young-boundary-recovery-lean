@@ -199,7 +199,7 @@ Files: [reviewed translation](translations/ActualParabolicSpecialization.json), 
 
 ## ParabolicCellStabilizerEvaluation: Example 2.4: Parabolic cell stabilizers for the two representatives
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -265,7 +265,7 @@ Immediate internal dependencies: ActualParabolicSpecialization.
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: OwnerParabolicIntersections (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: OwnerParabolicIntersections, MathlibPermSubtypeSupport (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
 Files: [reviewed translation](translations/ParabolicCellStabilizerEvaluation.json), [proof](Proofs/ParabolicCellStabilizerEvaluation.lean), [compilation evidence](evidence/ParabolicCellStabilizerEvaluation-compile.json).
 
@@ -1347,7 +1347,7 @@ Files: [reviewed translation](translations/UndecoratedKrausSumIsNotTheCosetUnita
 
 ## EligibleTrivialSourceDotAndIneligibleSubgroupDot: Example 2.12: Eligibility of b depends on the source boundary
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -1904,7 +1904,7 @@ Files: [reviewed translation](translations/ExplicitFlatBasisConfiguration.json),
 
 ## EndpointOrbitSizesAndAmplitudes: Example 3.4: Endpoint orbit sizes, amplitudes, and mixed-code interpretation
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -2628,7 +2628,7 @@ Files: [reviewed translation](translations/UniqueFlatPotentialReconstruction.jso
 
 ## VertexGaugePotentialActionAndEndpointOrbits: Vertex gauge actions update one potential and give the stated free transitive endpoint orbits
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -3775,7 +3775,7 @@ Files: [reviewed translation](translations/WeightThreeLogicalSignOperator.json),
 
 ## QutritCosetReadoutIsUnitary: A qutrit implements the native coarse coset readout unitarily
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -5803,7 +5803,7 @@ Files: [reviewed translation](translations/ReferenceEntangledParallelBranch.json
 
 ## ParallelAndSequentialPreverificationResourceCounts: Preverification resources and measurement dependencies
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -12279,7 +12279,7 @@ Files: [reviewed translation](translations/ExactFiniteConfigurationAudit.json), 
 
 ## RowOnlyHolonomyEncodingHasWeightOneLogicalTranslation: Row-only product-holonomy encoding admits a weight-one logical translation
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 

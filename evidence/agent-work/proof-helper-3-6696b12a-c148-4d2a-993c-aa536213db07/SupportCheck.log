@@ -1,0 +1,24 @@
+SupportCheck.lean:121:36: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+SupportCheck.lean:126:36: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'RowWitness.shift_supported' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RowWitness.shift_not_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RowWitness.shift_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RowWitness.supported_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RowWitness.weight_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RowWitness.supported_empty_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RowWitness.shift_support_sizes_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RowWitness.shift_weight_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RowWitness.shift_weight_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RowWitness.zero_prefix_checks' depends on axioms: [propext, Classical.choice, Quot.sound]

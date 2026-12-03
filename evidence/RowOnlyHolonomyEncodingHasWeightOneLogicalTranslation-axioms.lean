@@ -1,0 +1,2 @@
+import Proofs.RowOnlyHolonomyEncodingHasWeightOneLogicalTranslation
+#print axioms RowOnlyHolonomyEncodingHasWeightOneLogicalTranslation

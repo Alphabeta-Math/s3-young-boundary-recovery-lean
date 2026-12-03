@@ -1,0 +1,8 @@
+'ParallelAndSequentialPreverificationResourceCounts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QutritCosetReadoutIsUnitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TopVertexPotentialUpdate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PRC.branch_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PRC.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PRC.update_injective' depends on axioms: [Quot.sound]
+'PRC.layer_injective' depends on axioms: [Quot.sound]
+'PRC.unique_record' depends on axioms: [propext, Classical.choice, Quot.sound]

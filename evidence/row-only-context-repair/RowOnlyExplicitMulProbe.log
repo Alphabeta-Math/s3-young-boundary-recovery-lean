@@ -1,0 +1,49 @@
+.cache/RowOnlyExplicitMulProbe.lean:130:4: error(lean.unknownIdentifier): Unknown constant `Matrix.mul`
+.cache/RowOnlyExplicitMulProbe.lean:141:4: error(lean.unknownIdentifier): Unknown constant `Matrix.mul`
+.cache/RowOnlyExplicitMulProbe.lean:141:52: error: unsolved goals
+X Y : Type
+inst✝¹ : Fintype X
+inst✝ : DecidableEq X
+A : Matrix Y X ℂ
+f : Equiv.Perm X
+x : Y
+y : X
+⊢ sorry () x y = A x (f y)
+.cache/RowOnlyExplicitMulProbe.lean:143:8: warning: This simp argument is unused:
+  Matrix.mul_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [perm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+.cache/RowOnlyExplicitMulProbe.lean:143:26: warning: This simp argument is unused:
+  perm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.mul_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+.cache/RowOnlyExplicitMulProbe.lean:145:4: error(lean.unknownIdentifier): Unknown constant `Matrix.mul`
+.cache/RowOnlyExplicitMulProbe.lean:145:53: error(lean.unknownIdentifier): Unknown constant `Matrix.mul`
+.cache/RowOnlyExplicitMulProbe.lean:161:29: error(lean.unknownIdentifier): Unknown constant `Matrix.mul`
+.cache/RowOnlyExplicitMulProbe.lean:162:2: error: No applicable extensionality theorem found for type
+  ℕ
+
+Note: Extensionality theorems can be registered by marking them with the `[ext]` attribute
+.cache/RowOnlyExplicitMulProbe.lean:182:4: error(lean.unknownIdentifier): Unknown constant `Matrix.mul`
+.cache/RowOnlyExplicitMulProbe.lean:182:44: error(lean.unknownIdentifier): Unknown constant `Matrix.mul`
+.cache/RowOnlyExplicitMulProbe.lean:276:4: error(lean.unknownIdentifier): Unknown constant `Matrix.mul`
+.cache/RowOnlyExplicitMulProbe.lean:282:2: error(lean.unknownIdentifier): Unknown constant `Matrix.mul`
+.cache/RowOnlyExplicitMulProbe.lean:283:2: error(lean.unknownIdentifier): Unknown constant `Matrix.mul`
+.cache/RowOnlyExplicitMulProbe.lean:284:2: error(lean.unknownIdentifier): Unknown constant `Matrix.mul`
+.cache/RowOnlyExplicitMulProbe.lean:287:2: error(lean.unknownIdentifier): Unknown constant `Matrix.mul`
+.cache/RowOnlyExplicitMulProbe.lean:287:42: error(lean.unknownIdentifier): Unknown constant `Matrix.mul`
+.cache/RowOnlyExplicitMulProbe.lean:288:2: error(lean.unknownIdentifier): Unknown constant `Matrix.mul`
+.cache/RowOnlyExplicitMulProbe.lean:289:13: error(lean.unknownIdentifier): Unknown constant `Matrix.mul`
+.cache/RowOnlyExplicitMulProbe.lean:290:9: error: Invalid `⟨...⟩` notation: The expected type of this term could not be determined
+.cache/RowOnlyExplicitMulProbe.lean:375:10: error(lean.unknownIdentifier): Unknown identifier `RowWitness.row_failure`
+.cache/RowOnlyExplicitMulProbe.lean:377:10: error(lean.unknownIdentifier): Unknown identifier `RowWitness.row_failure`
+'RowOnlyHolonomyEncodingHasWeightOneLogicalTranslation' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]

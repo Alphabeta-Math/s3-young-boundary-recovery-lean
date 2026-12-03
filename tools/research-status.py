@@ -41,6 +41,10 @@ result = {
     'current_english_revision_matches': matched,
     'holds': state.get('proofExternalHolds', {}),
     'blockers': state.get('proofBlockers', {}),
+    'raw_stall_reports': {name: {'reports': report.get('reports'),
+                                  'reason': report.get('reason')}
+                          for name, report in (state.get('proofStalls') or {}).items()
+                          if name not in state['proved']},
     'statement_decision_pending': bool(state.get('statementAmendment') and
                                       not state['statementAmendment'].get('decision')),
     'graph_verified_flag': state.get('proofGraph', {}).get('verified', False),

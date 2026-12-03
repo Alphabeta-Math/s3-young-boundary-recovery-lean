@@ -1,0 +1,43 @@
+HilbertConnection.lean:364:4: warning: Variable name `act` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _act
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+HilbertConnection.lean:365:4: warning: Variable name `allowed` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _allowed
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+HilbertConnection.lean:387:4: warning: Variable name `inputFixed` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _inputFixed
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+HilbertConnection.lean:389:4: warning: Variable name `outputFixed` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _outputFixed
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'VertexOrbits13.mem_H_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VertexOrbits13.mul_mem_H' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VertexOrbits13.inv_mem_H' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VertexOrbits13.permitted_curry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VertexOrbits13.restrictedCurry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VertexOrbits13.card_Q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VertexOrbits13.card_QH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VertexOrbits13.bG_z' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VertexOrbits13.bM_z' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VertexOrbits13.basis_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VertexOrbits13.row_holonomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VertexOrbits13.sum_delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VertexOrbits13.inner_bG' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VertexOrbits13.inner_bM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VertexOrbits13.orthonormal_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VertexOrbits13.VG_isometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VertexOrbits13.VM_isometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VertexOrbits13.filter_decider' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckedHilbertConnection' depends on axioms: [propext, Classical.choice, Quot.sound]

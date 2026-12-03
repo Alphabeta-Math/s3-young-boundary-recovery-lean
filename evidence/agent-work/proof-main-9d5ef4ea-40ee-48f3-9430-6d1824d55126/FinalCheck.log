@@ -1,0 +1,11 @@
+FinalCheck.lean:18:6: warning: Variable name `S` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _S
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'EligibleTrivialSourceDotAndIneligibleSubgroupDot' depends on axioms: [propext, Classical.choice, Quot.sound]
+MackeyDiagrams.Dot.intertwines.{u_1} {U : Type u_1} [Group U] {H G : Subgroup U}
+  {a b : MackeyDiagrams.ConjEmbedding H G} (self : MackeyDiagrams.Dot a b) (h : ↥H) :
+  a.toHom h * self.element = self.element * b.toHom h
+'ActualParabolicSpecialization' depends on axioms: [propext, Classical.choice, Quot.sound]

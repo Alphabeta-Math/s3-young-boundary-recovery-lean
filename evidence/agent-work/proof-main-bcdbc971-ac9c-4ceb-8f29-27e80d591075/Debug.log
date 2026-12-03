@@ -1,0 +1,91 @@
+Debug.lean:71:11: error: `simp` made no progress
+
+Note: The target expression is not type-correct under the `implicit` transparency level, which may have triggered the failure. This is usually caused by unfolding of semireducible definitions in prior tactic steps. Use `set_option linter.tacticCheckInstances true` to investigate the source of the issue.
+Full error:
+  function expected
+    ((B c).conjTranspose * B c) x
+C R : Type
+inst✝⁴ : Fintype.{0} C
+inst✝³ : DecidableEq.{1} C
+inst✝² : Fintype.{0} R
+inst✝¹ : DecidableEq.{1} R
+selected : R → C → Prop
+inst✝ : (r : R) → @DecidablePred.{1} C (selected r)
+corrected : R → C → C
+hi : ∀ (r : R), @Function.Injective.{1, 1} C C (corrected r)
+hu : ∀ (w : C), @ExistsUnique.{1} R fun (r : R) => selected r w
+B : R → Matrix.{0, 0, 0} C C Complex :=
+  fun (r : R) (o i : C) =>
+    @ite.{1} Complex (And (selected r i) (@Eq.{1} C o (corrected r i)))
+      (@instDecidableAnd (selected r i) (@Eq.{1} C o (corrected r i)) (inst✝ r i) (inst✝³ o (corrected r i)))
+      (@OfNat.ofNat.{0} Complex (nat_lit 1) (@One.toOfNat1.{0} Complex Complex.instOne))
+      (@OfNat.ofNat.{0} Complex (nat_lit 0) (@Zero.toOfNat0.{0} Complex Complex.instZero))
+x y : C
+⊢ @Eq.{1} Complex
+    (@Finset.sum.{0, 0} R (Matrix.{0, 0, 0} C C Complex)
+      (@Matrix.addCommMonoid.{0, 0, 0} C C Complex Complex.instAddCommMonoid) (@Finset.univ.{0} R inst✝²)
+      (fun (r : R) =>
+        @HMul.hMul.{0, 0, 0} (Matrix.{0, 0, 0} C C Complex) (Matrix.{0, 0, 0} C C Complex)
+          (Matrix.{0, 0, 0} C C Complex)
+          (@Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.{0, 0, 0, 0} C C C Complex inst✝⁴ Complex.instMul
+            Complex.instAddCommMonoid)
+          (@Matrix.conjTranspose.{0, 0, 0} C C Complex
+            (@InvolutiveStar.toStar.{0} Complex
+              (@StarAddMonoid.toInvolutiveStar.{0} Complex
+                (@AddCommMonoid.toAddMonoid.{0} Complex
+                  (@NonUnitalNonAssocSemiring.toAddCommMonoid.{0} Complex
+                    (@NonUnitalNonAssocRing.toNonUnitalNonAssocSemiring.{0} Complex
+                      (@NonUnitalNonAssocCommRing.toNonUnitalNonAssocRing.{0} Complex
+                        (@NonUnitalCommRing.toNonUnitalNonAssocCommRing.{0} Complex Complex.instNonUnitalCommRing)))))
+                (@StarRing.toStarAddMonoid.{0} Complex
+                  (@NonUnitalNonAssocRing.toNonUnitalNonAssocSemiring.{0} Complex
+                    (@NonUnitalNonAssocCommRing.toNonUnitalNonAssocRing.{0} Complex
+                      (@NonUnitalCommRing.toNonUnitalNonAssocCommRing.{0} Complex Complex.instNonUnitalCommRing)))
+                  Complex.instStarRing)))
+            (B r))
+          (B r))
+      x y)
+    (@OfNat.ofNat.{0} (Matrix.{0, 0, 0} C C Complex) (nat_lit 1)
+      (@One.toOfNat1.{0} (Matrix.{0, 0, 0} C C Complex)
+        (@Matrix.one.{0, 0} C Complex inst✝³ Complex.instZero Complex.instOne))
+      x y)
+C R : Type
+inst✝⁴ : Fintype.{0} C
+inst✝³ : DecidableEq.{1} C
+inst✝² : Fintype.{0} R
+inst✝¹ : DecidableEq.{1} R
+selected : R → C → Prop
+inst✝ : (r : R) → @DecidablePred.{1} C (selected r)
+corrected : R → C → C
+hi : ∀ (r : R), @Function.Injective.{1, 1} C C (corrected r)
+hu : ∀ (w : C), @ExistsUnique.{1} R fun (r : R) => selected r w
+B : R → Matrix.{0, 0, 0} C C Complex :=
+  fun (r : R) (o i : C) =>
+    @ite.{1} Complex (And (selected r i) (@Eq.{1} C o (corrected r i)))
+      (@instDecidableAnd (selected r i) (@Eq.{1} C o (corrected r i)) (inst✝ r i) (inst✝³ o (corrected r i)))
+      (@OfNat.ofNat.{0} Complex (nat_lit 1) (@One.toOfNat1.{0} Complex Complex.instOne))
+      (@OfNat.ofNat.{0} Complex (nat_lit 0) (@Zero.toOfNat0.{0} Complex Complex.instZero))
+x y : C
+⊢ @Eq.{1} Complex
+    (@Finset.sum.{0, 0} R Complex Complex.instAddCommMonoid (@Finset.univ.{0} R inst✝²) fun (c : R) =>
+      @HMul.hMul.{0, 0, 0} (Matrix.{0, 0, 0} C C Complex) (Matrix.{0, 0, 0} C C Complex) (Matrix.{0, 0, 0} C C Complex)
+        (@Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.{0, 0, 0, 0} C C C Complex inst✝⁴ Complex.instMul
+          Complex.instAddCommMonoid)
+        (@Matrix.conjTranspose.{0, 0, 0} C C Complex
+          (@InvolutiveStar.toStar.{0} Complex
+            (@StarAddMonoid.toInvolutiveStar.{0} Complex
+              (@AddCommMonoid.toAddMonoid.{0} Complex
+                (@NonUnitalNonAssocSemiring.toAddCommMonoid.{0} Complex
+                  (@NonUnitalNonAssocRing.toNonUnitalNonAssocSemiring.{0} Complex
+                    (@NonUnitalNonAssocCommRing.toNonUnitalNonAssocRing.{0} Complex
+                      (@NonUnitalCommRing.toNonUnitalNonAssocCommRing.{0} Complex Complex.instNonUnitalCommRing)))))
+              (@StarRing.toStarAddMonoid.{0} Complex
+                (@NonUnitalNonAssocRing.toNonUnitalNonAssocSemiring.{0} Complex
+                  (@NonUnitalNonAssocCommRing.toNonUnitalNonAssocRing.{0} Complex
+                    (@NonUnitalCommRing.toNonUnitalNonAssocCommRing.{0} Complex Complex.instNonUnitalCommRing)))
+                Complex.instStarRing)))
+          (B c))
+        (B c) x y)
+    (@ite.{1} Complex (@Eq.{1} C x y) (inst✝³ x y)
+      (@OfNat.ofNat.{0} Complex (nat_lit 1) (@One.toOfNat1.{0} Complex Complex.instOne))
+      (@OfNat.ofNat.{0} Complex (nat_lit 0) (@Zero.toOfNat0.{0} Complex Complex.instZero)))

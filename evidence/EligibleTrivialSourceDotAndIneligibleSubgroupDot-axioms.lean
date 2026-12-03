@@ -1,0 +1,2 @@
+import Proofs.EligibleTrivialSourceDotAndIneligibleSubgroupDot
+#print axioms EligibleTrivialSourceDotAndIneligibleSubgroupDot

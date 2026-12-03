@@ -1,0 +1,4 @@
+'PRCFiniteBridge.transversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PRCFiniteBridge.labelUnique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PRCFiniteBridge.label_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PRCFiniteBridge.label_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

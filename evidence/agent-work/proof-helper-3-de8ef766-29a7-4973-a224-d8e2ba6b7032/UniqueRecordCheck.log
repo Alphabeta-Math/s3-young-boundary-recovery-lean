@@ -1,0 +1,21 @@
+'PRC.unique_record' depends on axioms: [propext, Classical.choice, Quot.sound]
+PRC.unique_record {C X R : Type} (label : X → R) (read : Fin 3 → C → X) (step : Fin 2 → R → C → C) (w : C) :
+  ∃! r,
+    r 0 = label (read 0 w) ∧
+      r 1 = label (read 1 (step 0 (r 0) w)) ∧ r 2 = label (read 2 (step 1 (r 1) (step 0 (r 0) w)))
+PRCFiniteBridge.record_unique (f : PRCFiniteBridge.G → ZMod 3)
+  (hf : ∀ (x y : PRCFiniteBridge.G), f x = f y ↔ PRCFiniteBridge.rightCoset x = PRCFiniteBridge.rightCoset y)
+  (w : PRCFiniteBridge.Configuration) : ∃! r, PRCFiniteBridge.selected f r w
+PRCFiniteBridge.supplier_connection (f : PRCFiniteBridge.G → ZMod 3)
+  (hf : ∀ (x y : PRCFiniteBridge.G), f x = f y ↔ PRCFiniteBridge.rightCoset x = PRCFiniteBridge.rightCoset y) :
+  ∃ U,
+    (∀ (x : PRCFiniteBridge.G) (z : ZMod 3),
+        U (EuclideanSpace.single (x, z) 1) = EuclideanSpace.single (x, z + f x) 1) ∧
+      ∀ s ∈ PRCFiniteBridge.representatives,
+        PRCFiniteBridge.read (f s) ∘ₗ ↑U.toLinearEquiv ∘ₗ PRCFiniteBridge.prepare = PRCFiniteBridge.Q s
+'PRCFiniteBridge.transversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PRCFiniteBridge.label_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PRCFiniteBridge.record_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PRCFiniteBridge.supplier_connection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QutritCosetReadoutIsUnitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TopVertexPotentialUpdate' depends on axioms: [propext, Classical.choice, Quot.sound]

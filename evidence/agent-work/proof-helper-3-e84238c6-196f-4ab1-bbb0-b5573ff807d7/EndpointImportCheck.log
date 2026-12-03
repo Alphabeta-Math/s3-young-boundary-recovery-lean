@@ -1,0 +1,2 @@
+Equiv.Perm.mem_range_ofSubtype_iff.{u} {α : Type u} [DecidableEq α] [Fintype α] {p : α → Prop} [DecidablePred p]
+  {g : Equiv.Perm α} : g ∈ Equiv.Perm.ofSubtype.range ↔ ↑g.support ⊆ Set.ofPred p
