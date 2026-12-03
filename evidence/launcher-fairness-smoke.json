@@ -1,0 +1,17 @@
+{
+  "test": "isolated fake-process launcher smoke; no LLM calls",
+  "jobs": 8,
+  "peak_concurrent_children": 3,
+  "launch_order": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "model_override": "gpt-6.1-sol",
+  "result": "passed"
+}

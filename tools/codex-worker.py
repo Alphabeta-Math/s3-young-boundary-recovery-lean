@@ -13,8 +13,40 @@ import time
 root = Path(__file__).resolve().parent.parent
 slots = root / '.lake' / 'codex-worker-slots'
 slots.mkdir(parents=True, exist_ok=True)
+
+def older_waiter_exists():
+    """Keep new calls from overtaking an older call waiting for a slot.
+
+    Active launchers already have a child and do not enter this queue.
+    Inspecting the exact script argument also supports launchers that started
+    before this fairness rule was installed; their calls need not restart.
+    """
+    script = os.fsencode(str(Path(__file__).resolve()))
+    own_pid = os.getpid()
+    try:
+        own_start = int(Path(f'/proc/{own_pid}/stat').read_text().rsplit(')', 1)[1].split()[19])
+    except (OSError, ValueError, IndexError):
+        return False
+    for proc in Path('/proc').iterdir():
+        if not proc.name.isdecimal() or int(proc.name) == own_pid:
+            continue
+        try:
+            if script not in (proc / 'cmdline').read_bytes().split(b'\0'):
+                continue
+            start = int((proc / 'stat').read_text().rsplit(')', 1)[1].split()[19])
+            if (start, int(proc.name)) >= (own_start, own_pid):
+                continue
+            if not (proc / 'task' / proc.name / 'children').read_text().strip():
+                return True
+        except (OSError, ValueError, IndexError):
+            continue
+    return False
+
 handle = None
 while handle is None:
+    if older_waiter_exists():
+        time.sleep(0.25)
+        continue
     for index in range(3):
         candidate = (slots / f'{index}.lock').open('a+')
         try:
