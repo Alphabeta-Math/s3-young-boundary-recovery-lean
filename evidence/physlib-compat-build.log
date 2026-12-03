@@ -1,0 +1,20 @@
+vendor/physlib-compat/S3PhysicslibCompat/Kraus.lean:63:0: warning: automatically included section variable(s) unused in theorem `S3PhysicslibCompat.amplify_kronecker`:
+  [Fintype A]
+  [Fintype B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype A] [Fintype B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+vendor/physlib-compat/S3PhysicslibCompat/Kraus.lean:90:0: warning: automatically included section variable(s) unused in theorem `S3PhysicslibCompat.amplify_ofKraus`:
+  [Fintype B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'S3PhysicslibCompat.ofKraus_isTracePreserving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S3PhysicslibCompat.amplify_ofKraus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S3PhysicslibCompat.amplify_kronecker' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S3PhysicslibCompat.ofKraus_isCompletelyPositive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S3PhysicslibCompat.kraus_channel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S3PhysicslibCompat.ofKraus_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S3PhysicslibCompat.kraus_outcome_law' depends on axioms: [propext, Classical.choice, Quot.sound]

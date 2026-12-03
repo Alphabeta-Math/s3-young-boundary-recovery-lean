@@ -1,0 +1,8 @@
+import S3PhysicslibCompat.Kraus
+#print axioms S3PhysicslibCompat.ofKraus_isTracePreserving
+#print axioms S3PhysicslibCompat.amplify_ofKraus
+#print axioms S3PhysicslibCompat.amplify_kronecker
+#print axioms S3PhysicslibCompat.ofKraus_isCompletelyPositive
+#print axioms S3PhysicslibCompat.kraus_channel
+#print axioms S3PhysicslibCompat.ofKraus_density
+#print axioms S3PhysicslibCompat.kraus_outcome_law

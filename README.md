@@ -1,29 +1,69 @@
-# Heralded boundary restriction on a thirteen-edge S3 quantum code
+# Coherent boundary restriction for Young-subgroup quantum-double interfaces
 
-[English paper (PDF)](english/s3-young-boundary-recovery.pdf) · [LaTeX source](english/s3-young-boundary-recovery.tex)
+Formal verification in progress.
 
-We construct a coherent boundary-restriction instrument for the nonnormal Young subgroup H=⟨(12)⟩ of S3. Both endpoint codes use thirteen six-level edge systems and have quantum distance exactly three. A parallel heralded fast path implements the intended coset Kraus maps with input-independent ideal success probability 1/9. Accepted branches containing one arbitrary preverification one-edge fault preserve the retained qubit, assuming trusted terminal checks and reliable classical control.
+[Article](https://github.com/Alphabeta-Math/s3-young-boundary-recovery-lean/raw/main/english/s3-young-boundary-recovery.pdf) · [Alphabeta Math](https://github.com/Alphabeta-Math/s3-young-boundary-recovery-lean/blob/main/english/s3-young-boundary-recovery.tex)
 
-The construction uses Ian Xiao's [Bimodule String Diagrams and the Generalized Mackey Decomposition](https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean): eligible dots and trace caps evaluate the logical maps; ordered-block parabolic intersections give two Mackey sectors, which are explicitly refined into three coset outcomes. The paper proves the connection to the physical lattice, including normalization, and supplies worked examples.
+## Dependency overview
 
-This is a finite heralded prototype. It does not establish noisy terminal-check protection, a threshold, or deterministic recovery of rejected unknown inputs. General ideal sequential surgery is prior work. [Source status and corrections](source/status-and-corrections.md) distinguish established literature, this construction, and outstanding questions.
+20 landmark definitions and results. Arrows follow dependency paths, with intermediate items omitted. [Full dependency graph](DEPENDENCIES.md) · [Exact proof graph and suppliers](proof-graph.json).
 
-## Reproduce
-
-With Python 3, run:
-
-```sh
-python3 research/diagram-bridge/check_formulas.py
-python3 research/construction/explore_ladder.py
-python3 research/fault-testing/microscopic_audit.py
+```mermaid
+graph TD
+  RightCosetPartitionAndPhasePreservingBranch["Example 2.2: Right cosets and<br/>retained relative phase"]
+  ActualParabolicSpecialization["Proposition 2.3: Actual parabolic<br/>specialization"]
+  EvaluatedMackeyInclusionAndProjectionMaps["Theorem 2.5: Evaluated Mackey<br/>inclusion and projection maps"]
+  FullSixVectorMackeyEvaluation["Example 2.6: The full six-vector<br/>evaluation"]
+  IdentitySectorOrbitNormalization["Example 2.8: Identity-sector<br/>normalized orbit and physical<br/>inclusion"]
+  BalancedSummandHilbertIsometries["Balanced-summand inclusion<br/>isometries and unitary Mackey<br/>decomposition"]
+  RefinementToTheDesiredInstrument["Theorem 2.9: Refinement to the<br/>desired instrument"]
+  EndpointOrbitSizesAndAmplitudes["Example 3.4: Endpoint orbit<br/>sizes, amplitudes, and mixed-code<br/>interpretation"]
+  LocalChecksSpecifyExactlyTheEndpointCodes["Theorem 3.5: The local checks<br/>specify exactly the endpoint<br/>codes"]
+  TopVertexPotentialUpdate["Example 3.6: Top-vertex physical<br/>actions and their potential<br/>update"]
+  UniqueFlatPotentialReconstruction["Every flat configuration has<br/>unique logical and gauge<br/>potentials"]
+  VertexGaugePotentialActionAndEndpointOrbits["Vertex gauge actions update one<br/>potential and give the stated<br/>free transitive endpoint orbits"]
+  ExactFullLatticeBranchIdentity["Theorem 3.13: Exact full-lattice<br/>branch identity"]
+  QuantumCodeEncoding["Quantum code as an isometric<br/>encoding and its code projector"]
+  LocalOperatorSupport["Support and weight of an operator<br/>on a finite register"]
+  QuantumCodeDistance["Detectable operators and distance<br/>of a finite-register quantum code"]
+  FiniteKrausRepresentation["Finite Kraus representation"]
+  FiniteProjectiveMeasurement["Finite projective measurements"]
+  FiniteQuantumInstrument["Finite instruments and<br/>conditional states"]
+  HeraldedVerificationContract["Heralded success and conditional<br/>verification contract"]
+  RightCosetPartitionAndPhasePreservingBranch --> ActualParabolicSpecialization
+  ActualParabolicSpecialization --> EvaluatedMackeyInclusionAndProjectionMaps
+  EvaluatedMackeyInclusionAndProjectionMaps --> FullSixVectorMackeyEvaluation
+  EvaluatedMackeyInclusionAndProjectionMaps --> BalancedSummandHilbertIsometries
+  IdentitySectorOrbitNormalization --> BalancedSummandHilbertIsometries
+  FullSixVectorMackeyEvaluation --> RefinementToTheDesiredInstrument
+  BalancedSummandHilbertIsometries --> RefinementToTheDesiredInstrument
+  FiniteKrausRepresentation --> RefinementToTheDesiredInstrument
+  FiniteProjectiveMeasurement --> RefinementToTheDesiredInstrument
+  UniqueFlatPotentialReconstruction --> EndpointOrbitSizesAndAmplitudes
+  EndpointOrbitSizesAndAmplitudes --> LocalChecksSpecifyExactlyTheEndpointCodes
+  VertexGaugePotentialActionAndEndpointOrbits --> LocalChecksSpecifyExactlyTheEndpointCodes
+  QuantumCodeEncoding --> LocalChecksSpecifyExactlyTheEndpointCodes
+  FiniteProjectiveMeasurement --> LocalChecksSpecifyExactlyTheEndpointCodes
+  TopVertexPotentialUpdate --> VertexGaugePotentialActionAndEndpointOrbits
+  UniqueFlatPotentialReconstruction --> VertexGaugePotentialActionAndEndpointOrbits
+  RefinementToTheDesiredInstrument --> ExactFullLatticeBranchIdentity
+  LocalChecksSpecifyExactlyTheEndpointCodes --> ExactFullLatticeBranchIdentity
+  QuantumCodeEncoding --> LocalOperatorSupport
+  LocalOperatorSupport --> QuantumCodeDistance
+  FiniteKrausRepresentation --> FiniteQuantumInstrument
+  FiniteQuantumInstrument --> HeraldedVerificationContract
 ```
 
-The last script checks 279936 input configurations, all 92 supports of size at most two, 54 nonzero sequential branch columns, the parallel acceptance count, and specified fault counterexamples using exact integer arithmetic. General Kraus-fault statements have algebraic proofs in the paper.
+## External proofs
 
-Build the PDF using `bash tools/build-paper.sh` with TeX Live, AMS packages, Latin Modern and TikZ installed.
+The proofs use [mathlib](https://github.com/leanprover-community/mathlib4); see the [full list of external proofs](EXTERNAL_PROOFS.md).
 
-Lean formalization follows the completed English paper. Formal proof completion has not yet been claimed. The pinned toolchain is Lean 4.36.0-rc2 with mathlib048fffa. Exact supplier provenance, compatible owner-library import checks, and subsequent native verification evidence are retained in this repository.
+## Navigation and verification
 
-## AI usage disclaimer
+- [PROJECT.md](PROJECT.md): statements, sources, translations and dependencies.
+- [EXTERNAL_PROOFS.md](EXTERNAL_PROOFS.md): external proof ledger.
+- Proofs/: Lean declarations and proofs.
+- translations/: independently reviewed types and definition values.
+- evidence/: reviews, compiler diagnostics and axiom audits.
 
-All proof ideas are generated with the assistance of Codex and GPT-6.1 Sol, using theories developed in [Bimodule String Diagrams and the Generalized Mackey Decomposition](https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean).
+Run `lake update`, `lake exe cache get`, then `lake build`. The workflow additionally checks each declaration's axioms, permitting only propext, Classical.choice and Quot.sound.

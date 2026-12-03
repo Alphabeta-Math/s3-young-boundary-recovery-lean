@@ -1,0 +1,109 @@
+% Foundational clarification requested by the owner during formalization.
+% Incorporate in the final manuscript without changing its existing endpoints.
+\subsection*{Quantum-mechanical model and physical assumptions}
+We adopt the standard finite-dimensional model of quantum mechanics.
+The string-diagram and subgroup calculations are mathematical statements
+inside this model; they do not derive its physical postulates.
+
+\paragraph{States and composition.}
+An edge is a six-level system with Hilbert space $\mathbb C[S_3]$ and
+orthonormal group basis. The physical register is the tensor product of
+these thirteen edge spaces. A state is a positive semidefinite operator
+$\rho$ of trace one; a normalized vector $|\psi\rangle$ represents
+$|\psi\rangle\langle\psi|$. A reference system is retained by tensoring
+our operations with its identity.
+\emph{Example.} The input and mixed output encodings in
+Definition~\ref{def:two-encodings13} carry different logical spaces into
+this same physical register. The reference-entangled example following
+Theorem~\ref{thm:parallel13} explicitly retains the unknown output qubit's
+entanglement.
+
+\paragraph{Reversible evolution and ancillas.}
+Closed reversible operations act by unitary maps; on density operators,
+$\rho\mapsto U\rho U^*$. A prepared ancilla is adjoined by a tensor
+product, and ignoring a subsystem uses the partial trace.
+\emph{Example.} The reversible coset-label addition in
+Definition~\ref{def:branches13} is a permutation of a data--ancilla
+orthonormal basis. Its use as a measurement does not require the coset
+representatives to form a group.
+
+\paragraph{Measurements and the Born rule.}
+A finite measurement instrument has Kraus operators $M_{r,\alpha}$ with
+$\sum_{r,\alpha}M_{r,\alpha}^*M_{r,\alpha}=I$. Its recorded branch is
+\[
+ \mathcal I_r(\rho)=\sum_\alpha M_{r,\alpha}\rho M_{r,\alpha}^*,\qquad
+ p(r)=\operatorname{Re}\operatorname{tr}\mathcal I_r(\rho).
+\]
+For $p(r)>0$ the conditional output is $\mathcal I_r(\rho)/p(r)$;
+when $p(r)=0$ no conditional state is assigned. The Born rule is the
+physical probability postulate. For one Kraus operator and a pure input
+it gives $p(r)=\|M_r\psi\|^2$.
+\emph{Example.} Applied to the exact branch identity
+$D_rV_G=V_MK_r/3$, this rule gives the probabilities stated in
+Theorem~\ref{thm:parallel13}. The instrument-completeness theorem proves
+that accepted and aborted branches together obey the required
+normalization, rather than treating postselection as deterministic.
+
+\paragraph{Locality and the declared noise model.}
+An operation on one edge acts as identity on the other twelve factors.
+The preverification fault model allows arbitrary local Kraus operators,
+including those arising from interaction with an inaccessible environment.
+Trusted terminal checks and reliable classical processing are additional
+assumptions of this particular protocol, rather than consequences of
+quantum mechanics.
+\emph{Example.} A dedicated readout ancilla touches one data edge and
+therefore gives a covered local instrument. The three-edge common-controller
+counterexample is outside that local-fault assumption.
+
+Complete positivity and trace preservation of finite Kraus constructions
+are mathematical consequences of these definitions. Our compatibility
+port reuses the relevant proof methods from Physlib~\cite{Physlib}:
+positivity under congruence, extension by the identity on a reference,
+and cyclicity of the trace. The repository records the exact source,
+version changes and compiler evidence. Formal verification establishes
+consequences within the stated model; it does not establish an empirical
+postulate from pure algebra.
+
+\begin{theorem}[Finite Kraus quantum operations]
+Let $A,B,I$ be finite index sets. In the Hilbert spaces
+$\mathbb C^A,\mathbb C^B$ with their orthonormal coordinate bases,
+let $(M_i)_{i\in I}$ be a family of matrices representing linear maps
+$\mathbb C^A\to\mathbb C^B$. If $\sum_iM_i^*M_i=I$, then
+\[
+ \Phi(X)=\sum_iM_iXM_i^*
+\]
+is completely positive and trace preserving. It sends density operators
+to density operators. For every input density operator $\rho$, the Born
+weights $p_i=\operatorname{Re}\operatorname{tr}(M_i\rho M_i^*)$
+are nonnegative and sum to one.
+\end{theorem}
+\begin{example}[The constructed physical instrument is a quantum operation]
+Take the complete family of preverification abort and terminal operators
+from Section 4. Their Kraus-completeness theorem supplies precisely the
+hypothesis above, so this family gives a valid quantum instrument on the
+entire thirteen-edge register. In particular, on encoded input
+$V_G\rho V_G^*$ the accepted record $r$ has Born weight
+$\operatorname{tr}(K_r\rho K_r^*)/9$ and unnormalized output
+$V_MK_r\rho K_r^*V_M^*/9$. Summing those accepted weights gives $1/9$.
+The other physical records account for the remaining probability.
+\end{example}
+\begin{proof}
+For any reference dimension $n$, each amplified summand is
+\[
+ (M_i\otimes I_n)X(M_i\otimes I_n)^*.
+\]
+Congruence preserves positive semidefiniteness, as does a finite sum.
+This proves complete positivity. Cyclicity and linearity of the trace give
+\[
+ \operatorname{tr}\Phi(X)
+ =\operatorname{tr}\bigl((\sum_iM_i^*M_i)X\bigr)
+ =\operatorname{tr}X.
+\]
+Positive trace-one inputs therefore remain positive and trace one.
+Each positive summand has real nonnegative trace, and the traces sum to
+one, proving the outcome-law assertion. These are the finite-channel
+proof methods reused from Physlib, with an explicit identity-reference
+connection in the compatibility port. For the example, substitute the
+proved identity $D_rV_G=V_MK_r/3$, use that $V_M$ is an isometry, and
+sum using $\sum_rK_r^*K_r=I$.
+\end{proof}

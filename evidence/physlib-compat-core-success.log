@@ -1,0 +1,18 @@
+vendor/physlib-compat/S3PhysicslibCompat/Kraus.lean:38:0: warning: automatically included section variable(s) unused in theorem `S3PhysicslibCompat.ofKraus_apply`:
+  [Fintype B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+vendor/physlib-compat/S3PhysicslibCompat/Kraus.lean:89:33: warning: This simp argument is unused:
+  mul_ite
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.sum_apply, Matrix.mul_apply, Matrix.conjTranspose_apply, Matrix.kroneckerMap_apply,
+    Fintype.sum_prod_type, Matrix.one_apply, apply_ite, ite_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'S3PhysicslibCompat.ofKraus_isTracePreserving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S3PhysicslibCompat.amplify_ofKraus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S3PhysicslibCompat.ofKraus_isCompletelyPositive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S3PhysicslibCompat.kraus_channel' depends on axioms: [propext, Classical.choice, Quot.sound]

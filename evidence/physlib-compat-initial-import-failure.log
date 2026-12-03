@@ -1,0 +1,182 @@
+vendor/physlib-compat/S3PhysicslibCompat/Kraus.lean:18:29: error: unknown namespace `ComplexOrder`
+vendor/physlib-compat/S3PhysicslibCompat/Kraus.lean:24:56: error(lean.unknownIdentifier): Unknown identifier `Complex`
+vendor/physlib-compat/S3PhysicslibCompat/Kraus.lean:24:45: error(lean.unknownIdentifier): Unknown identifier `Complex`
+vendor/physlib-compat/S3PhysicslibCompat/Kraus.lean:24:76: error(lean.unknownIdentifier): Unknown identifier `Complex`
+vendor/physlib-compat/S3PhysicslibCompat/Kraus.lean:28:2: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  AddCommMonoid (MatrixMap A B)
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+vendor/physlib-compat/S3PhysicslibCompat/Kraus.lean:36:8: error: Function expected at
+  Φ
+but this term has type
+  MatrixMap A B
+
+Note: Expected a function because this term is being applied to the argument
+  X
+vendor/physlib-compat/S3PhysicslibCompat/Kraus.lean:36:21: error(lean.invalidField): Invalid field notation: Type of
+  X
+is not known; cannot resolve field `trace`
+
+Hint: Consider replacing the field projection with a call to one of the following:
+  • `Lean.trace`
+  • `Matrix.trace`
+  • `Aesop.BaseRuleSet.trace`
+  • `Aesop.ForwardIndex.trace`
+  • `Aesop.GlobalRuleSet.trace`
+  • `Aesop.Index.trace`
+  • `Aesop.LocalRuleSet.trace`
+  • `Aesop.Stats.trace`
+  • `Lean.Macro.trace`
+  • `Lean.MessageData.trace`
+  • `Lean.Grind.Config.trace`
+  • `Lean.Lsp.InitializeParams.trace`
+  • `Lean.Parser.Tactic.trace`
+  • `Lean.Widget.MsgEmbed.trace`
+  • `Lean.Compiler.LCNF.Pass.trace`
+  • `Mathlib.Tactic.Translate.Config.trace`
+  • `Lean.Elab.Tactic.tactic.simp.trace`
+  • `Lean.Meta.Grind.Split.State.trace`
+vendor/physlib-compat/S3PhysicslibCompat/Kraus.lean:42:13: error: Function expected at
+  Φ
+but this term has type
+  MatrixMap A B
+
+Note: Expected a function because this term is being applied to the argument
+  (fun a a' => X (a, p.2) (a', q.2))
+vendor/physlib-compat/S3PhysicslibCompat/Kraus.lean:46:42: error(lean.unknownIdentifier): Unknown identifier `Complex`
+vendor/physlib-compat/S3PhysicslibCompat/Kraus.lean:52:17: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  Star Complex
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+vendor/physlib-compat/S3PhysicslibCompat/Kraus.lean:54:8: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+A : Type u_1
+B : Type u_2
+I : Type u_3
+inst✝³ : Fintype A
+inst✝² : Fintype B
+inst✝¹ : Fintype I
+Complex : Type u_4
+inst✝ : DecidableEq A
+M N : I → Matrix B A Complex
+hTP : ∑ k, sorry * M k = 1
+⊢ IsTracePreserving (ofKraus M N)
+vendor/physlib-compat/S3PhysicslibCompat/Kraus.lean:67:22: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  OfNat (Matrix (Fin n) (Fin n) Complex) 1
+numerals are polymorphic in Lean, but the numeral `1` cannot be used in a context where the expected type is
+  Matrix (Fin n) (Fin n) Complex
+due to the absence of the instance above
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+vendor/physlib-compat/S3PhysicslibCompat/Kraus.lean:67:12: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  HMul Complex Complex ?m.17
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+vendor/physlib-compat/S3PhysicslibCompat/Kraus.lean:68:19: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  OfNat (Matrix (Fin n) (Fin n) Complex) 1
+numerals are polymorphic in Lean, but the numeral `1` cannot be used in a context where the expected type is
+  Matrix (Fin n) (Fin n) Complex
+due to the absence of the instance above
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+vendor/physlib-compat/S3PhysicslibCompat/Kraus.lean:68:9: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  HMul Complex Complex ?m.53
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+vendor/physlib-compat/S3PhysicslibCompat/Kraus.lean:67:6: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  AddCommMonoid (Matrix (B × Fin n) (B × Fin n) Complex)
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+vendor/physlib-compat/S3PhysicslibCompat/Kraus.lean:68:73: error: unsolved goals
+A : Type u_1
+B : Type u_2
+I : Type u_3
+inst✝³ : Fintype A
+inst✝² : Fintype B
+inst✝¹ : Fintype I
+Complex : Type u_4
+inst✝ : DecidableEq A
+M : I → Matrix B A Complex
+n : ℕ
+X : Matrix (A × Fin n) (A × Fin n) Complex
+b : B
+i : Fin n
+b' : B
+j : Fin n
+⊢ sorry () =
+    (∑ x,
+        Matrix.kroneckerMap (fun x1 x2 => x1 * x2) (M x) (sorry ()) * X *
+          (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) (M x) (sorry ()))ᴴ)
+      (b, i) (b', j)
+vendor/physlib-compat/S3PhysicslibCompat/Kraus.lean:73:8: warning: declaration uses `sorry`
+vendor/physlib-compat/S3PhysicslibCompat/Kraus.lean:73:17: warning: declaration uses `sorry`
+vendor/physlib-compat/S3PhysicslibCompat/Kraus.lean:73:17: warning: This simp argument is unused:
+  ofKraus
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [amplify, Matrix.mul_apply, Matrix.conjTranspose_apply, Matrix.kroneckerMap_apply, Fintype.sum_prod_type,
+    Matrix.one_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+vendor/physlib-compat/S3PhysicslibCompat/Kraus.lean:73:26: warning: This simp argument is unused:
+  Matrix.mul_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [amplify, ofKraus, Matrix.conjTranspose_apply, Matrix.kroneckerMap_apply, Fintype.sum_prod_type,
+    Matrix.one_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+vendor/physlib-compat/S3PhysicslibCompat/Kraus.lean:73:44: warning: This simp argument is unused:
+  Matrix.conjTranspose_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [amplify, ofKraus, Matrix.mul_apply, Matrix.kroneckerMap_apply, Fintype.sum_prod_type, Matrix.one_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+vendor/physlib-compat/S3PhysicslibCompat/Kraus.lean:74:4: warning: This simp argument is unused:
+  Matrix.kroneckerMap_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [amplify, ofKraus, Matrix.mul_apply, Matrix.conjTranspose_apply, Fintype.sum_prod_type, Matrix.one_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+vendor/physlib-compat/S3PhysicslibCompat/Kraus.lean:74:31: warning: This simp argument is unused:
+  Fintype.sum_prod_type
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [amplify, ofKraus, Matrix.mul_apply, Matrix.conjTranspose_apply, Matrix.kroneckerMap_apply,
+    Matrix.one_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+vendor/physlib-compat/S3PhysicslibCompat/Kraus.lean:74:54: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [amplify, ofKraus, Matrix.mul_apply, Matrix.conjTranspose_apply, Matrix.kroneckerMap_apply,
+    Fintype.sum_prod_type]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+vendor/physlib-compat/S3PhysicslibCompat/Kraus.lean:81:6: error(lean.unknownIdentifier): Unknown identifier `amplify_ofKraus`
+vendor/physlib-compat/S3PhysicslibCompat/Kraus.lean:78:73: error: unsolved goals
+A : Type u_1
+B : Type u_2
+I : Type u_3
+inst✝³ : Fintype A
+inst✝² : Fintype B
+inst✝¹ : Fintype I
+Complex : Type u_4
+inst✝ : DecidableEq A
+M : I → Matrix B A Complex
+n : ℕ
+X : Matrix (A × Fin n) (A × Fin n) sorry
+hX : sorry
+⊢ sorry
+vendor/physlib-compat/S3PhysicslibCompat/Kraus.lean:88:17: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  Star Complex
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+vendor/physlib-compat/S3PhysicslibCompat/Kraus.lean:90:35: error(lean.unknownIdentifier): Unknown identifier `ofKraus_isTracePreserving`
+vendor/physlib-compat/S3PhysicslibCompat/Kraus.lean:92:14: error(lean.unknownIdentifier): Unknown constant `ofKraus_isTracePreserving`
+vendor/physlib-compat/S3PhysicslibCompat/Kraus.lean:93:14: error(lean.unknownIdentifier): Unknown constant `amplify_ofKraus`
+'S3PhysicslibCompat.ofKraus_isCompletelyPositive' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+vendor/physlib-compat/S3PhysicslibCompat/Kraus.lean:95:14: error(lean.unknownIdentifier): Unknown constant `kraus_channel`

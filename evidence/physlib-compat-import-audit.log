@@ -1,0 +1,7 @@
+'S3PhysicslibCompat.ofKraus_isTracePreserving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S3PhysicslibCompat.amplify_ofKraus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S3PhysicslibCompat.amplify_kronecker' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S3PhysicslibCompat.ofKraus_isCompletelyPositive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S3PhysicslibCompat.kraus_channel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S3PhysicslibCompat.ofKraus_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S3PhysicslibCompat.kraus_outcome_law' depends on axioms: [propext, Classical.choice, Quot.sound]

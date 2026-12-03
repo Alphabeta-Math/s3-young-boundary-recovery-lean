@@ -1,0 +1,25 @@
+vendor/physlib-compat/S3PhysicslibCompat/Kraus.lean:69:73: error: unsolved goals
+A : Type u_1
+B : Type u_2
+I : Type u_3
+inst✝³ : Fintype A
+inst✝² : Fintype B
+inst✝¹ : Fintype I
+inst✝ : DecidableEq A
+M : I → Matrix B A ℂ
+n : ℕ
+X : Matrix (A × Fin n) (A × Fin n) ℂ
+b : B
+i : Fin n
+b' : B
+j : Fin n
+⊢ (∑ x, fun X => M x * X * (M x)ᴴ) (fun a a' => X (a, i) (a', j)) b b' =
+    ∑ c, ∑ x, ∑ x_1, (∑ x_2, M c b x_2 * X (x_2, i) (x, x_1)) * (starRingEnd ℂ) (if j = x_1 then M c b' x else 0)
+vendor/physlib-compat/S3PhysicslibCompat/Kraus.lean:83:8: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  AddLeftMono ℂ
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+'S3PhysicslibCompat.ofKraus_isTracePreserving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S3PhysicslibCompat.amplify_ofKraus' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'S3PhysicslibCompat.ofKraus_isCompletelyPositive' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'S3PhysicslibCompat.kraus_channel' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

@@ -14,3 +14,7 @@ These are supervisor notes for the native continuing coordinator, not proof cred
 - `research/width-yield-proof.md` makes the width analogue precise and proves the geometric retry assertion. It extends proof detail for the existing remark, without a new noisy-verifier or scalable-yield claim.
 
 Use local declarations for ordinary proof decomposition. Only genuinely substantial missing standalone results require new planned prerequisites. Native endpoint review, compiled suppliers, standard-axiom auditing and final continuing-coordinator verification remain mandatory.
+
+## Owner's quantum-foundation clarification
+
+Read `source/quantum-foundations-direction.md`. The owner explicitly requested the physical postulates and relevant Physlib use. A compatible, separately imported and axiom-audited finite-Kraus port is at `vendor/physlib-compat/S3PhysicslibCompat/Kraus.lean`; provenance is in the adjacent README and `evidence/physlib-compat-verification.json`. The core typed statements remain unchanged. The final paper's foundation addition must go through native article extension and the same coordinator. Do not treat an unused supplier import as the physical-instrument proof. Reuse the established CP/TP/density/outcome proof code as appropriate, with source attribution and actual compiled links; keep empirical Born-rule interpretation separate from mathematical consequences within the model.
