@@ -271,7 +271,7 @@ Files: [reviewed translation](translations/ParabolicCellStabilizerEvaluation.jso
 
 ## EvaluatedMackeyInclusionAndProjectionMaps: Theorem 2.5: Evaluated Mackey inclusion and projection maps
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -419,7 +419,7 @@ Immediate internal dependencies: ActualParabolicSpecialization, ParabolicCellSta
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: OwnerMixedMultiplication, OwnerMixedProjection, OwnerMixedInjectivity, OwnerMixedSupport, OwnerMackeyDiagonal, OwnerMackeyOffDiagonal, OwnerMackeyPartition, OwnerMackeyDirectSum (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: OwnerMixedMultiplication, OwnerMixedProjection, OwnerMixedInjectivity, OwnerMixedSupport, OwnerMackeyDiagonal, OwnerMackeyOffDiagonal, OwnerMackeyPartition, OwnerMackeyDirectSum, OwnerBalancedPairBalance, OwnerAmbientMixedEquiv (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
 Files: [reviewed translation](translations/EvaluatedMackeyInclusionAndProjectionMaps.json), [proof](Proofs/EvaluatedMackeyInclusionAndProjectionMaps.lean), [compilation evidence](evidence/EvaluatedMackeyInclusionAndProjectionMaps-compile.json).
 
@@ -1434,7 +1434,7 @@ Files: [reviewed translation](translations/EligibleTrivialSourceDotAndIneligible
 
 ## ExactEvaluatedDiagram: Theorem 2.13: Exact evaluated diagram
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -1572,13 +1572,13 @@ Immediate internal dependencies: EligibleTrivialSourceDotAndIneligibleSubgroupDo
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: OwnerDotUpEvaluation, OwnerTraceOnImage, OwnerTraceOutsideImage (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: OwnerDotUpEvaluation, OwnerTraceOnImage, OwnerTraceOutsideImage, MathlibEuclideanMatrixAdjoint, OwnerDiagramTraceTailImage, OwnerDiagramTraceTailOutside, OwnerDiagramHorizontalBasis, OwnerDiagramUpDotBasis, OwnerTraceBasisEquivariance (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
 Files: [reviewed translation](translations/ExactEvaluatedDiagram.json), [proof](Proofs/ExactEvaluatedDiagram.lean), [compilation evidence](evidence/ExactEvaluatedDiagram-compile.json).
 
 ## EvaluatedTraceCompositeOnTheCosetC: Example 2.14: Evaluation of the c trace composite on three basis elements
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -1691,7 +1691,7 @@ Immediate internal dependencies: ExactEvaluatedDiagram.
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: OwnerTraceOnImage, OwnerTraceOutsideImage, OwnerDotExtensionality, MathlibPermutationFixedPointPowers (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
 Files: [reviewed translation](translations/EvaluatedTraceCompositeOnTheCosetC.json), [proof](Proofs/EvaluatedTraceCompositeOnTheCosetC.lean), [compilation evidence](evidence/EvaluatedTraceCompositeOnTheCosetC-compile.json).
 
@@ -2095,7 +2095,7 @@ Files: [reviewed translation](translations/EndpointOrbitSizesAndAmplitudes.json)
 
 ## LocalChecksSpecifyExactlyTheEndpointCodes: Theorem 3.5: The local checks specify exactly the endpoint codes
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 

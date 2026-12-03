@@ -1,0 +1,26 @@
+{
+  "checked_at": "2026-12-03T23:15:22.421196+00:00",
+  "command": [
+    "systemd-run",
+    "--user",
+    "--scope",
+    "--quiet",
+    "--slice=leanworkflow-fbf3fbaca44fd3f4.slice",
+    "bash",
+    "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh",
+    "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock",
+    "timeout",
+    "--kill-after=8s",
+    "180s",
+    "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lake",
+    "env",
+    "lean",
+    "-j1",
+    "research/physical-density-bridge/ReferenceCheck.lean"
+  ],
+  "exit_code": 0,
+  "exit_evidence": "Actual exec session 9566 completed with exit_code 0, observed by root; no native proof credit granted.",
+  "source_sha256": "a78c61cf0cbc91624d195cad8c46557e039f6c933da9a0184cc1ff09f90d55db",
+  "log_sha256": "3a3d1959a7fe1eb54a657f801f360ef7207379abc5de8e8ee8d77eb20d8f124b",
+  "status": "passed three generic identity-reference lemmas plus six bridge lemmas; actual physical endpoint still pending"
+}

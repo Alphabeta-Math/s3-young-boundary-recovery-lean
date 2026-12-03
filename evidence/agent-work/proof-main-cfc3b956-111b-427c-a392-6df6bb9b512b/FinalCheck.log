@@ -1,0 +1,18 @@
+MackeyDiagrams.Diagram.eval_traceCapOnLeft_image.{u, v} {U : Type u} [Group U] {K H G : Subgroup U} {R : Type v}
+  [CommSemiring R] (a : MackeyDiagrams.ConjEmbedding K G) (l : MackeyDiagrams.ConjEmbedding H K) (x y : ↥G) (k : ↥K)
+  (h : x * y = a.toHom k) :
+  (MackeyDiagrams.Diagram.traceCapOnLeft a l).eval.toLinearMap
+      (Finsupp.single ((MackeyDiagrams.Biset.restriction a).pair (MackeyDiagrams.Biset.induction (a.comp l)) x y) 1) =
+    Finsupp.single k 1
+MackeyDiagrams.Diagram.eval_traceCapOnLeft_outside.{u, v} {U : Type u} [Group U] {K H G : Subgroup U} {R : Type v}
+  [CommSemiring R] (a : MackeyDiagrams.ConjEmbedding K G) (l : MackeyDiagrams.ConjEmbedding H K) (x y : ↥G)
+  (h : ¬∃ k, a.toHom k = x * y) :
+  (MackeyDiagrams.Diagram.traceCapOnLeft a l).eval.toLinearMap
+      (Finsupp.single ((MackeyDiagrams.Biset.restriction a).pair (MackeyDiagrams.Biset.induction (a.comp l)) x y) 1) =
+    0
+MackeyDiagrams.Generator.traceBasis_equivariant.{u, v} {U : Type u} [Group U] {A B : Subgroup U} (R : Type v)
+  [CommSemiring R] (a : MackeyDiagrams.ConjEmbedding A B) (x : ↥B) (g h : ↥A) :
+  MackeyDiagrams.Generator.traceBasis R a (a.toHom g * x * (a.toHom h)⁻¹) =
+    (MackeyDiagrams.Biset.actLinear R (MackeyDiagrams.Biset.regular ↥A) (g, h))
+      (MackeyDiagrams.Generator.traceBasis R a x)
+'endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]

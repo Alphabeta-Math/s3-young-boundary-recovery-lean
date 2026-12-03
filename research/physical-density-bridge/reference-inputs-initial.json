@@ -1,0 +1,6 @@
+{
+  "bridge_sha256": "30931f1e7af4feee87f537730eb3f8e97afd29e0e2f33bc225584b5faf5f1f08",
+  "fragment_sha256": "8508b630af1a667e6417109edb4af8ffd9e62c628bc003ba0fea304685c3b79f",
+  "combined_sha256": "239ec3e94e7405d0d25f8dc6873619cfddba6198c1f1ed386689684c45010c17",
+  "status": "generated only; requires compilation"
+}

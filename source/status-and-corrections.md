@@ -14,7 +14,7 @@ The project is developing an explicit thirteen-edge microscopic model, a protect
 
 ## Findings ledger
 
-No confirmed literature error has yet been established. Source reading and independently checked findings will be recorded here before the paper is frozen. Internal counterexamples to our own candidate protocols are research findings, not defects attributed to the literature.
+No confirmed literature error was found in the original research sources before the paper was frozen. A later quantum-foundation reference check found one unrelated repeatability side claim with a concrete counterexample; see the dated reference check below. Internal counterexamples to our own candidate protocols are research findings, not defects attributed to the literature.
 
 ## Completed English construction
 
@@ -24,7 +24,7 @@ Independent exact-integer tests reproduce all 279936 input configurations and th
 
 ## Findings and dispositions
 
-Confirmed consulted-literature errors: **none**. Retained and dismissed concerns concern this project's candidate routes:
+Confirmed consulted-literature errors: one later foundation-reference side claim, recorded in [quantum-foundation-reference-check.md](quantum-foundation-reference-check.md), with its exact locator, complete counterexample and correction. It is not used by a project proof. The original research-source assessment found none. Retained and dismissed concerns about this project's candidate routes follow:
 
 - A row-only holonomy encoding has distance one: last-edge translation is a nontrivial logical operator. Replaced by the explicit lattice; not attributed to any source.
 - Full prefix basis measurement can concentrate coherent logical data onto one unprotected edge and lose the required redundancy. This does not by itself prove logical dephasing. The actual instrument uses subgroup/coset coarse readout within the protected lattice.
@@ -39,3 +39,8 @@ Full third-party article snapshots remain in ignored local cache, not redistribu
 ## Owner clarification on the quantum-mechanical foundation
 
 The owner requested explicit quantum-mechanics postulates and relevant physicslib use during formalization. See [quantum-foundations-direction.md](quantum-foundations-direction.md). A minimal compatibility port of established Physlib Kraus-channel proofs has now passed actual compilation and a separate seven-declaration standard-axiom import audit. It does not by itself grant proof credit for the article’s instrument, and the Born rule remains an adopted physical postulate. The planned paper clarification and its checked physical connection must be included in the final native inventory. No existing mathematical endpoint has been weakened or changed.
+
+The later [foundation-reference check](quantum-foundation-reference-check.md)
+records the standard source for these postulates, precise reading limits,
+the unrelated repeatability counterexample, and two unconfirmed extraction
+concerns. None changes an article statement or supplies an unproved premise.

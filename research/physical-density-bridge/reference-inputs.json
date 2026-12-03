@@ -1,0 +1,6 @@
+{
+  "bridge_sha256": "30931f1e7af4feee87f537730eb3f8e97afd29e0e2f33bc225584b5faf5f1f08",
+  "fragment_sha256": "3aede5beacecd5e7354ee8166e62dc6435b930ee5071d155dab0a8994776c64e",
+  "combined_sha256": "a78c61cf0cbc91624d195cad8c46557e039f6c933da9a0184cc1ff09f90d55db",
+  "status": "actual combined compilation passed; see reference-verification.json"
+}

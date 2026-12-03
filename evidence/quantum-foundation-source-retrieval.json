@@ -1,0 +1,15 @@
+{
+  "initial_direct_client": "www.preskill.caltech.edu returned HTTP 403; main reading was through connected web-search PDF extraction",
+  "sources": [
+    {
+      "url": "https://theory.caltech.edu/~preskill/ph219/chap2_15.pdf",
+      "status": "unavailable from local HTTP client",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>"
+    },
+    {
+      "url": "https://theory.caltech.edu/~preskill/ph219/chap3_15.pdf",
+      "status": "unavailable from local HTTP client",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>"
+    }
+  ]
+}

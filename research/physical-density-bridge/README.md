@@ -37,3 +37,25 @@ These are local helpers, not native proof credit for
 the actual physical Kraus family, all branch connections, and the rejected
 weight 8/9, followed by its native compiler and axiom checks. The physical
 Born-rule interpretation remains a stated postulate of the model.
+
+## Untouched reference systems
+
+`Reference.lean.in` adds three local lemmas, checked together with the exact
+bridge source in `ReferenceCheck.lean`:
+
+- `branch_tensor_identity` lifts the coherent branch identity by tensoring
+  every operator with identity on an arbitrary finite reference.
+- `encoded_branch_with_reference` gives the density identity for arbitrary
+  joint matrices, including entangled states.
+- `physlib_amplified_branch` connects this identity to the ported Physlib
+  `amplify_ofKraus` theorem for every reference dimension.
+
+The reference is untouched; the formula describes the conditional joint
+state and its correlations after the recorded measurement. No product-state
+hypothesis is imposed. The actual physical branch identity remains a needed
+supplier. `reference-verification.json`, `reference-inputs.json` and
+`reference-compile.log` bind the successful source and its standard-axiom
+audit. An initial statement elaboration failed because untyped identity
+matrices allowed competing `CStarMatrix` inference under the full Mathlib
+imports. Explicit reference-index types repair that inference. Its exact
+unsuccessful source, log and receipt are retained separately.

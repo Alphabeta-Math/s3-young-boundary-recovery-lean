@@ -1,0 +1,2 @@
+import Proofs.EvaluatedMackeyInclusionAndProjectionMaps
+#print axioms EvaluatedMackeyInclusionAndProjectionMaps

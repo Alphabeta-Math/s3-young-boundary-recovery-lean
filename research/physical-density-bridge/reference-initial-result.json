@@ -1,0 +1,26 @@
+{
+  "started": "2026-12-03T23:13:41.333216+00:00",
+  "finished": "2026-12-03T23:13:57.024353+00:00",
+  "command": [
+    "systemd-run",
+    "--user",
+    "--scope",
+    "--quiet",
+    "--slice=leanworkflow-fbf3fbaca44fd3f4.slice",
+    "bash",
+    "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh",
+    "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock",
+    "timeout",
+    "--kill-after=8s",
+    "180s",
+    "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lake",
+    "env",
+    "lean",
+    "-j1",
+    "research/physical-density-bridge/ReferenceCheck.lean"
+  ],
+  "exit_code": 1,
+  "source_sha256": "239ec3e94e7405d0d25f8dc6873619cfddba6198c1f1ed386689684c45010c17",
+  "log_sha256": "45e4ec4b99293deab970c0126262237bde62fe238f23f236a7d8f5dab0db441d",
+  "status": "failed; no proof credit"
+}

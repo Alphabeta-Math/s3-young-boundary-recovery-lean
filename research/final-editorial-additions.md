@@ -24,3 +24,21 @@ Physical Review A \textbf{55}, 900 (1997),
 ```
 
 This is a citation and provenance improvement. It is not a newly claimed research result, an imported Lean proof, or a defect attributed to the mathematical literature. The actual finite syndrome-recovery Lean theorem remains a native proof obligation until registered.
+
+## Verified physical-model citation
+
+At the opening of `english/quantum-foundations.tex`, cite Preskill's standard
+model, retaining the existing postulates verbatim. Precise reading limits and
+an unrelated, unused repeatability side-claim correction are in
+`source/quantum-foundation-reference-check.md`. This is an additional citation
+only. Append the entry after the existing entries so the owner and Physlib
+reference numbers remain stable.
+
+```tex
+\bibitem{PreskillFoundations} John Preskill,
+\emph{Lecture Notes for Ph219/CS219: Quantum Information},
+Chapter 2, Sections 2.1 and 2.3.1 (July 2015),
+\url{https://www.preskill.caltech.edu/ph219/chap2_15.pdf};
+Chapter 3, Sections 3.1.2, 3.2.4 and 3.2.6 (October 2018),
+\url{https://www.preskill.caltech.edu/ph219/chap3_15.pdf}.
+```

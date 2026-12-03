@@ -1,0 +1,11 @@
+CheckedEndpoint.lean:835:6: warning: Unused tactic linter: `exact Subsingleton.elim _ _` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+CheckedEndpoint.lean:838:6: warning: Unused tactic linter: `split` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+CheckedEndpoint.lean:840:6: warning: Unused tactic linter: `assumption` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'LocalChecksSpecifyExactlyTheEndpointCodes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalChecks13.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]

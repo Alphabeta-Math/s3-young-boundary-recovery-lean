@@ -1,0 +1,8 @@
+{
+  "kraus_complete": true,
+  "repeatability_gram_identities_for_all_four_pairs": true,
+  "M0_squared_00": 1,
+  "M0_00": 0,
+  "consequence": "M0 squared cannot equal c M0 for any complex scalar c",
+  "scope": "An unrelated repeatability side claim; no project endpoint changes"
+}

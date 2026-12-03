@@ -1,0 +1,2 @@
+import Proofs.ExactEvaluatedDiagram
+#print axioms ExactEvaluatedDiagram

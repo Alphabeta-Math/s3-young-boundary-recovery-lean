@@ -1,0 +1,109 @@
+research/physical-density-bridge/ReferenceCheck.lean:20:0: warning: automatically included section variable(s) unused in theorem `PhysicalDensityBridge.encoded_branch`:
+  [DecidableEq C]
+  [DecidableEq G]
+  [DecidableEq M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq C] [DecidableEq G] [DecidableEq M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+research/physical-density-bridge/ReferenceCheck.lean:36:0: warning: automatically included section variable(s) unused in theorem `PhysicalDensityBridge.isometry_trace`:
+  [DecidableEq C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'PhysicalDensityBridge.encoded_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicalDensityBridge.isometry_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicalDensityBridge.isometry_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicalDensityBridge.encoded_branch_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicalDensityBridge.total_accepted_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicalDensityBridge.rejected_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+research/physical-density-bridge/ReferenceCheck.lean:120:49: error: typeclass instance problem is stuck
+  OfNat (Matrix Ref ?m.46 ℂ) 1
+
+Note: Lean will not try to resolve this typeclass instance problem because the first type argument to `OfNat` contains metavariables. This argument must be fully determined before Lean will try to resolve the typeclass.
+
+Hint: Adding type annotations and supplying implicit arguments to functions can give Lean more information for typeclass resolution. For example, if you have a variable `x` that you intend to be a `Nat`, but Lean reports it as having an unresolved type like `?m`, replacing `x` with `(x : Nat)` can get typeclass resolution un-stuck.
+numerals are polymorphic in Lean, but the numeral `1` cannot be used in a context where the expected type is
+  Matrix Ref ?m.46 ℂ
+due to the absence of the instance above
+research/physical-density-bridge/ReferenceCheck.lean:131:9: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  HMul (CStarMatrix (C × ?m.45) (G × Ref) ℂ) (Matrix (G × ?m.64) (C × ?m.63) ℂ) (Matrix (C × Ref) (C × Ref) ℂ)
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+research/physical-density-bridge/ReferenceCheck.lean:133:22: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  HMul (CStarMatrix (M × ?m.133) (G × Ref) ℂ) (Matrix (G × ?m.152) (M × ?m.151) ℂ) ?m.215
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+research/physical-density-bridge/ReferenceCheck.lean:136:5: error(lean.unknownIdentifier): Unknown identifier `branch_tensor_identity`
+research/physical-density-bridge/ReferenceCheck.lean:135:8: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (200000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+research/physical-density-bridge/ReferenceCheck.lean:125:8: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (200000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+research/physical-density-bridge/ReferenceCheck.lean:145:9: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  HMul (CStarMatrix (C × ?m.34) (G × Fin n) ℂ) (Matrix (G × ?m.53) (C × ?m.52) ℂ) (Matrix (C × Fin n) (C × Fin n) ℂ)
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+research/physical-density-bridge/ReferenceCheck.lean:148:11: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  HMul (CStarMatrix (M × ?m.108) (G × Fin n) ℂ) (Matrix (G × ?m.127) (M × ?m.126) ℂ) ?m.174
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+research/physical-density-bridge/ReferenceCheck.lean:147:9: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  HMul (CStarMatrix (C × Fin n) ?n ℂ) (Matrix (M × ?m.149) (C × ?m.148) ℂ) (Matrix (C × Fin n) (C × Fin n) ℂ)
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+research/physical-density-bridge/ReferenceCheck.lean:150:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  S3PhysicslibCompat.amplify (S3PhysicslibCompat.ofKraus ?M ?M) ?n ?X
+in the target expression
+  S3PhysicslibCompat.amplify (S3PhysicslibCompat.ofKraus (fun x => D) fun x => D) n
+      (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) VG 1 * σ * (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) VG 1)ᴴ) =
+    (1 / 9) •
+      (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) VM 1 *
+          (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) K 1 * σ * (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) K 1)ᴴ) *
+        (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) VM 1)ᴴ)
+
+C : Type u_1
+G : Type u_2
+M : Type u_3
+inst✝⁵ : Fintype C
+inst✝⁴ : Fintype G
+inst✝³ : Fintype M
+inst✝² : DecidableEq C
+inst✝¹ : DecidableEq G
+inst✝ : DecidableEq M
+D : Matrix C C ℂ
+VG : Matrix C G ℂ
+VM : Matrix C M ℂ
+K : Matrix M G ℂ
+hbranch : D * VG = (1 / 3) • (VM * K)
+n : ℕ
+σ : Matrix (G × Fin n) (G × Fin n) ℂ
+⊢ S3PhysicslibCompat.amplify (S3PhysicslibCompat.ofKraus (fun x => D) fun x => D) n
+      (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) VG 1 * σ * (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) VG 1)ᴴ) =
+    (1 / 9) •
+      (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) VM 1 *
+          (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) K 1 * σ * (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) K 1)ᴴ) *
+        (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) VM 1)ᴴ)
+
+Note: The target expression is not type-correct under the `implicit` transparency level, which may have triggered the failure. This is usually caused by unfolding of semireducible definitions in prior tactic steps. Use `set_option linter.tacticCheckInstances true` to investigate the source of the issue.
+Full error:
+  Application type mismatch: The argument
+    CStarMatrix.instHMulOfFintypeOfMulOfAddCommMonoid
+  has type
+    HMul (CStarMatrix (C × ?m.230 D VG VM K hbranch n σ) (G × Fin n) ℂ) (CStarMatrix (G × Fin n) (G × Fin n) ℂ)
+      (CStarMatrix (C × ?m.230 D VG VM K hbranch n σ) (G × Fin n) ℂ)
+  but is expected to have type
+    HMul (Matrix (C × ?m.230 D VG VM K hbranch n σ) (G × Fin n) ℂ) (Matrix (G × Fin n) (G × Fin n) ℂ)
+      (CStarMatrix (C × ?m.230 D VG VM K hbranch n σ) (G × Fin n) ℂ)
+  in the application
+    @HMul.hMul (Matrix (C × ?m.230 D VG VM K hbranch n σ) (G × Fin n) ℂ) (Matrix (G × Fin n) (G × Fin n) ℂ)
+      (CStarMatrix (C × ?m.230 D VG VM K hbranch n σ) (G × Fin n) ℂ) CStarMatrix.instHMulOfFintypeOfMulOfAddCommMonoid
+research/physical-density-bridge/ReferenceCheck.lean:154:14: error(lean.unknownIdentifier): Unknown constant `branch_tensor_identity`
+research/physical-density-bridge/ReferenceCheck.lean:155:14: error(lean.unknownIdentifier): Unknown constant `encoded_branch_with_reference`
+research/physical-density-bridge/ReferenceCheck.lean:156:14: error(lean.unknownIdentifier): Unknown constant `physlib_amplified_branch`

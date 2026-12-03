@@ -1,0 +1,2 @@
+import Proofs.LocalChecksSpecifyExactlyTheEndpointCodes
+#print axioms LocalChecksSpecifyExactlyTheEndpointCodes

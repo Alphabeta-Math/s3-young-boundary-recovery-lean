@@ -1,0 +1,11 @@
+{
+  "time": "2026-12-03T22:54:19.922209+00:00",
+  "endpoint": "LocalChecksSpecifyExactlyTheEndpointCodes",
+  "inspection": "Original main call ran 74 minutes and returned complete support/proof. Its final development check of endpointConnection succeeded with standard axioms, superseding root probes of older development sources. Native feedback now handles the substantial-chain helper gate before endpoint compilation. No native failed build is recorded for this endpoint.",
+  "source": "evidence/agent-work/proof-main-f17bc54f-7fbd-4c98-bff7-140cb5b8033b/FinalProofCheck.lean",
+  "source_sha256": "22321e21ec41d16ba2d6891187fedc2e3a6a56be28dd240e98e4c0d10c0c327d",
+  "log": "evidence/agent-work/proof-main-f17bc54f-7fbd-4c98-bff7-140cb5b8033b/FinalProofCheck.log",
+  "log_sha256": "acd7ac2c592b6a4d0edd68cf2ed9d084ee4dcf381c45307630eb54c00443075b",
+  "native_proof_credit": false,
+  "action": "Continue native decomposition and compiler/axiom checks; no mathematical amendment or weakened target."
+}

@@ -45,3 +45,32 @@ See its README, successful compiler log and source-bound receipt. These
 helpers do not supply the physical branch identity or Kraus completeness;
 those hypotheses must be connected to the actual registered construction.
 No new planned result, hypothesis or endpoint replacement is proposed.
+
+
+## Exact concrete-data adapter pattern (local-check author development)
+
+The retained successful `FinalProofCheck.lean` and log in
+`evidence/agent-work/proof-main-f17bc54f-7fbd-4c98-bff7-140cb5b8033b/`
+supersede the unsuccessful root probes of earlier local-check development.
+The unchanged reviewed concrete endpoint was connected by normalizing the
+Fintype/Decidable parameters with proved `LocalChecks13.*_fintype` and
+`*_decider` lemmas, then using congruence with `transparency := .default`
+and `typeEqs := true`, followed by symbolic Sum cases and match-motive
+function extensionality. This avoids expanding the G^13 universe. The final
+log prints only standard axioms for both the endpoint connection and its
+supplier. Native four-helper integration, compilation and axiom checking
+still own final proof credit. Reuse the eventually registered declarations
+where applicable rather than recreating this elaboration repair or replacing
+the physical codes by arbitrary assumed isometries.
+
+
+## Checked identity-reference extension of the density bridge
+
+`research/physical-density-bridge/Reference.lean.in` adds the tensor-identity
+branch law, the density identity for arbitrary reference-entangled joint
+states, and an actual connection to the ported Physlib `amplify_ofKraus`.
+The exact combined check is `ReferenceCheck.lean`; current receipts and log
+show exit0 and standard axioms for all nine included declarations. The
+reference identities have explicit index types to avoid CStarMatrix inference
+competition under full consumer imports. These generic local helpers still
+require the actual branch identity and grant no credit for a physical endpoint.

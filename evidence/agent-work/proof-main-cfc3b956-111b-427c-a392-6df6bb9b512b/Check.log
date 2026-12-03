@@ -1,0 +1,4 @@
+Check.lean:97:2: warning: Try this: intro i j e P Q S X R toHilbertG toHilbertH input E J K r hr
+
+Note: This linter can be disabled with `set_option linter.tacticAnalysis.introMerge false`
+'endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
