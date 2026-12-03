@@ -1,0 +1,9 @@
+.lake/
+.lean-workflow.lock
+.cache/
+__pycache__/
+*.pyc
+english/*.aux
+english/*.log
+english/*.out
+english/*.toc
