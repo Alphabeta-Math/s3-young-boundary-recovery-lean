@@ -1,0 +1,2 @@
+import Proofs.FiniteProjectiveMeasurement
+#print axioms FiniteProjectiveMeasurement

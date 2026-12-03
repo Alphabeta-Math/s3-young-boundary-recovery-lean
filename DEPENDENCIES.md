@@ -12,6 +12,7 @@ graph TD
   ActualParabolicSpecialization --> ParabolicCellStabilizerEvaluation
   EvaluatedMackeyInclusionAndProjectionMaps["EvaluatedMackeyInclusionAndProjectionMaps"]
   ActualParabolicSpecialization --> EvaluatedMackeyInclusionAndProjectionMaps
+  ParabolicCellStabilizerEvaluation --> EvaluatedMackeyInclusionAndProjectionMaps
   FullSixVectorMackeyEvaluation["FullSixVectorMackeyEvaluation"]
   EvaluatedMackeyInclusionAndProjectionMaps --> FullSixVectorMackeyEvaluation
   RightCosetPartitionAndPhasePreservingBranch --> FullSixVectorMackeyEvaluation
@@ -40,6 +41,7 @@ graph TD
   ExplicitFlatBasisConfiguration["ExplicitFlatBasisConfiguration"]
   EndpointOrbitSizesAndAmplitudes["EndpointOrbitSizesAndAmplitudes"]
   UniqueFlatPotentialReconstruction --> EndpointOrbitSizesAndAmplitudes
+  TwoEdgeErasureGraphProperties --> EndpointOrbitSizesAndAmplitudes
   LocalChecksSpecifyExactlyTheEndpointCodes["LocalChecksSpecifyExactlyTheEndpointCodes"]
   UniqueFlatPotentialReconstruction --> LocalChecksSpecifyExactlyTheEndpointCodes
   VertexGaugePotentialActionAndEndpointOrbits --> LocalChecksSpecifyExactlyTheEndpointCodes
@@ -51,16 +53,24 @@ graph TD
   VertexGaugePotentialActionAndEndpointOrbits["VertexGaugePotentialActionAndEndpointOrbits"]
   UniqueFlatPotentialReconstruction --> VertexGaugePotentialActionAndEndpointOrbits
   TopVertexPotentialUpdate --> VertexGaugePotentialActionAndEndpointOrbits
+  EndpointOrbitSizesAndAmplitudes --> VertexGaugePotentialActionAndEndpointOrbits
   TopEdgeProjectorScalarCompression["TopEdgeProjectorScalarCompression"]
   LocalChecksSpecifyExactlyTheEndpointCodes --> TopEdgeProjectorScalarCompression
+  EndpointOrbitSizesAndAmplitudes --> TopEdgeProjectorScalarCompression
   BothEndpointCodesHaveQuantumDistanceThree["BothEndpointCodesHaveQuantumDistanceThree"]
   LocalChecksSpecifyExactlyTheEndpointCodes --> BothEndpointCodesHaveQuantumDistanceThree
   TwoEdgeErasureGraphProperties --> BothEndpointCodesHaveQuantumDistanceThree
   WeightThreeLogicalSignOperator --> BothEndpointCodesHaveQuantumDistanceThree
   QuantumCodeDistance --> BothEndpointCodesHaveQuantumDistanceThree
   KnillLaflammeSyndromeRecovery --> BothEndpointCodesHaveQuantumDistanceThree
+  EndpointOrbitSizesAndAmplitudes --> BothEndpointCodesHaveQuantumDistanceThree
+  UniqueFlatPotentialReconstruction --> BothEndpointCodesHaveQuantumDistanceThree
+  LocalOperatorSupport --> BothEndpointCodesHaveQuantumDistanceThree
   CorrelatedTwoEdgeMarginalDoesNotRevealTheQubit["CorrelatedTwoEdgeMarginalDoesNotRevealTheQubit"]
   LocalChecksSpecifyExactlyTheEndpointCodes --> CorrelatedTwoEdgeMarginalDoesNotRevealTheQubit
+  EndpointOrbitSizesAndAmplitudes --> CorrelatedTwoEdgeMarginalDoesNotRevealTheQubit
+  UniqueFlatPotentialReconstruction --> CorrelatedTwoEdgeMarginalDoesNotRevealTheQubit
+  TwoEdgeErasureGraphProperties --> CorrelatedTwoEdgeMarginalDoesNotRevealTheQubit
   TwoEdgeErasureGraphProperties["TwoEdgeErasureGraphProperties"]
   WeightThreeLogicalSignOperator["WeightThreeLogicalSignOperator"]
   LocalChecksSpecifyExactlyTheEndpointCodes --> WeightThreeLogicalSignOperator
@@ -77,11 +87,13 @@ graph TD
   SequentialMicroscopicWorkedBranch["SequentialMicroscopicWorkedBranch"]
   ExactFullLatticeBranchIdentity --> SequentialMicroscopicWorkedBranch
   TopVertexPotentialUpdate --> SequentialMicroscopicWorkedBranch
+  LocalChecksSpecifyExactlyTheEndpointCodes --> SequentialMicroscopicWorkedBranch
   RightBoundaryTranslationOfPotentials["RightBoundaryTranslationOfPotentials"]
   FixedRecordSelectedTupleBijection["FixedRecordSelectedTupleBijection"]
   UniqueFlatPotentialReconstruction --> FixedRecordSelectedTupleBijection
   TopVertexPotentialUpdate --> FixedRecordSelectedTupleBijection
   RightBoundaryTranslationOfPotentials --> FixedRecordSelectedTupleBijection
+  EndpointOrbitSizesAndAmplitudes --> FixedRecordSelectedTupleBijection
   ParallelAcceptedComponentForAnUnknownQubit["ParallelAcceptedComponentForAnUnknownQubit"]
   ExactFullLatticeBranchIdentity --> ParallelAcceptedComponentForAnUnknownQubit
   ParallelProtectedEndpointPrototypeWithHonestCost["ParallelProtectedEndpointPrototypeWithHonestCost"]
@@ -89,8 +101,10 @@ graph TD
   BothEndpointCodesHaveQuantumDistanceThree --> ParallelProtectedEndpointPrototypeWithHonestCost
   RefinementToTheDesiredInstrument --> ParallelProtectedEndpointPrototypeWithHonestCost
   HeraldedVerificationContract --> ParallelProtectedEndpointPrototypeWithHonestCost
+  LocalChecksSpecifyExactlyTheEndpointCodes --> ParallelProtectedEndpointPrototypeWithHonestCost
   ReferenceEntangledParallelBranch["ReferenceEntangledParallelBranch"]
   ParallelProtectedEndpointPrototypeWithHonestCost --> ReferenceEntangledParallelBranch
+  LocalChecksSpecifyExactlyTheEndpointCodes --> ReferenceEntangledParallelBranch
   ParallelAndSequentialPreverificationResourceCounts["ParallelAndSequentialPreverificationResourceCounts"]
   QutritCosetReadoutIsUnitary --> ParallelAndSequentialPreverificationResourceCounts
   TopVertexPotentialUpdate --> ParallelAndSequentialPreverificationResourceCounts
@@ -100,6 +114,7 @@ graph TD
   BinaryAbortRetainsNonidentityCosetCoherence["BinaryAbortRetainsNonidentityCosetCoherence"]
   RightCosetPartitionAndPhasePreservingBranch --> BinaryAbortRetainsNonidentityCosetCoherence
   FiniteProjectiveMeasurement --> BinaryAbortRetainsNonidentityCosetCoherence
+  LocalChecksSpecifyExactlyTheEndpointCodes --> BinaryAbortRetainsNonidentityCosetCoherence
   CompletePhysicalQuantumInstrument["CompletePhysicalQuantumInstrument"]
   LocalChecksSpecifyExactlyTheEndpointCodes --> CompletePhysicalQuantumInstrument
   ParallelProtectedEndpointPrototypeWithHonestCost --> CompletePhysicalQuantumInstrument
@@ -109,12 +124,19 @@ graph TD
   CompletePhysicalQuantumInstrument --> CompleteInstrumentRecordTree
   DedicatedAncillaFaultAndExcludedCommonControl["DedicatedAncillaFaultAndExcludedCommonControl"]
   FiniteKrausRepresentation --> DedicatedAncillaFaultAndExcludedCommonControl
+  LocalChecksSpecifyExactlyTheEndpointCodes --> DedicatedAncillaFaultAndExcludedCommonControl
+  RightBoundaryTranslationOfPotentials --> DedicatedAncillaFaultAndExcludedCommonControl
   OffDiagonalFaultTermsAreRejected["OffDiagonalFaultTermsAreRejected"]
   TwoEdgeErasureGraphProperties --> OffDiagonalFaultTermsAreRejected
   LocalChecksSpecifyExactlyTheEndpointCodes --> OffDiagonalFaultTermsAreRejected
   RightBoundaryTranslationOfPotentials --> OffDiagonalFaultTermsAreRejected
+  UniqueFlatPotentialReconstruction --> OffDiagonalFaultTermsAreRejected
   OneRightmostEdgeChangeIsRejected["OneRightmostEdgeChangeIsRejected"]
   OffDiagonalFaultTermsAreRejected --> OneRightmostEdgeChangeIsRejected
+  LocalChecksSpecifyExactlyTheEndpointCodes --> OneRightmostEdgeChangeIsRejected
+  UniqueFlatPotentialReconstruction --> OneRightmostEdgeChangeIsRejected
+  TwoEdgeErasureGraphProperties --> OneRightmostEdgeChangeIsRejected
+  RightBoundaryTranslationOfPotentials --> OneRightmostEdgeChangeIsRejected
   HeraldedCoherentCorrectnessUnderOneFault["HeraldedCoherentCorrectnessUnderOneFault"]
   OffDiagonalFaultTermsAreRejected --> HeraldedCoherentCorrectnessUnderOneFault
   TerminalMembershipRestoresMissingSelections --> HeraldedCoherentCorrectnessUnderOneFault
@@ -125,9 +147,12 @@ graph TD
   WrongReadoutRejectionAndScalarAcceptedPhase["WrongReadoutRejectionAndScalarAcceptedPhase"]
   HeraldedCoherentCorrectnessUnderOneFault --> WrongReadoutRejectionAndScalarAcceptedPhase
   TerminalMembershipRestoresMissingSelections --> WrongReadoutRejectionAndScalarAcceptedPhase
+  TopEdgeProjectorScalarCompression --> WrongReadoutRejectionAndScalarAcceptedPhase
   TerminalMembershipRestoresMissingSelections["TerminalMembershipRestoresMissingSelections"]
   RefinementToTheDesiredInstrument --> TerminalMembershipRestoresMissingSelections
   TopVertexPotentialUpdate --> TerminalMembershipRestoresMissingSelections
+  LocalChecksSpecifyExactlyTheEndpointCodes --> TerminalMembershipRestoresMissingSelections
+  RightBoundaryTranslationOfPotentials --> TerminalMembershipRestoresMissingSelections
   SingleFaultCertificateForTheParallelFastPath["SingleFaultCertificateForTheParallelFastPath"]
   OffDiagonalFaultTermsAreRejected --> SingleFaultCertificateForTheParallelFastPath
   TerminalMembershipRestoresMissingSelections --> SingleFaultCertificateForTheParallelFastPath
@@ -136,25 +161,31 @@ graph TD
   DedicatedAncillaFaultAndExcludedCommonControl --> SingleFaultCertificateForTheParallelFastPath
   FaultyBinaryAcceptReportIsFilteredByTerminalChecks["FaultyBinaryAcceptReportIsFilteredByTerminalChecks"]
   SingleFaultCertificateForTheParallelFastPath --> FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+  OffDiagonalFaultTermsAreRejected --> FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+  TerminalMembershipRestoresMissingSelections --> FaultyBinaryAcceptReportIsFilteredByTerminalChecks
   SharedClassicalControlCanInvalidateTheCertificate["SharedClassicalControlCanInvalidateTheCertificate"]
   RightBoundaryTranslationOfPotentials --> SharedClassicalControlCanInvalidateTheCertificate
   LocalChecksSpecifyExactlyTheEndpointCodes --> SharedClassicalControlCanInvalidateTheCertificate
   CommonControllerUndetectedBellStateFlip["CommonControllerUndetectedBellStateFlip"]
   SharedClassicalControlCanInvalidateTheCertificate --> CommonControllerUndetectedBellStateFlip
+  LocalChecksSpecifyExactlyTheEndpointCodes --> CommonControllerUndetectedBellStateFlip
   TriangularFluxAncillaExtraction["TriangularFluxAncillaExtraction"]
   FiniteProjectiveMeasurement --> TriangularFluxAncillaExtraction
   LocalCheckExtractionAndResourceCount["LocalCheckExtractionAndResourceCount"]
   LocalChecksSpecifyExactlyTheEndpointCodes --> LocalCheckExtractionAndResourceCount
   TriangularFluxAncillaExtraction --> LocalCheckExtractionAndResourceCount
   ParallelAndSequentialPreverificationResourceCounts --> LocalCheckExtractionAndResourceCount
+  QutritCosetReadoutIsUnitary --> LocalCheckExtractionAndResourceCount
   ExplicitVertexAndFluxAcceptedExtraction["ExplicitVertexAndFluxAcceptedExtraction"]
   LocalCheckExtractionAndResourceCount --> ExplicitVertexAndFluxAcceptedExtraction
+  TriangularFluxAncillaExtraction --> ExplicitVertexAndFluxAcceptedExtraction
   TerminalFineRecordStorageCount["TerminalFineRecordStorageCount"]
   LocalCheckExtractionAndResourceCount --> TerminalFineRecordStorageCount
   BinaryLudersVerifierAndCompletionDistinction["BinaryLudersVerifierAndCompletionDistinction"]
   LocalCheckExtractionAndResourceCount --> BinaryLudersVerifierAndCompletionDistinction
   CompletePhysicalQuantumInstrument --> BinaryLudersVerifierAndCompletionDistinction
   FiniteProjectiveMeasurement --> BinaryLudersVerifierAndCompletionDistinction
+  LocalChecksSpecifyExactlyTheEndpointCodes --> BinaryLudersVerifierAndCompletionDistinction
   CompletelyEvaluatedNonstabilizerOutput["CompletelyEvaluatedNonstabilizerOutput"]
   RefinementToTheDesiredInstrument --> CompletelyEvaluatedNonstabilizerOutput
   ParallelProtectedEndpointPrototypeWithHonestCost --> CompletelyEvaluatedNonstabilizerOutput

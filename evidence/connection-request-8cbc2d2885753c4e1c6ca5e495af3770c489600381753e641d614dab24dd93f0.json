@@ -1,0 +1,15 @@
+{
+  "accepted": true,
+  "request": {
+    "endpoint": "70bd966a463ebabb3206ec9cb2c7e9f862548f48c17c13d5b51c6aaec6291d67",
+    "decision": {
+      "id": "FiniteKrausQuantumOperations",
+      "reason": "Connect the exact two-review-approved Theorem A.1 directly to the actual kernel-checked, source-attributed Physlib compatibility module imported for this item. The proof uses ofKraus_isCompletelyPositive, ofKraus_isTracePreserving, ofKraus_density, and kraus_outcome_law from Proofs.PhyslibCompat.Kraus. Their source, version adaptation, Apache-2.0 attribution and seven standard-axiom audits are recorded in vendor/physlib-compat/README.md and evidence/physlib-compat-verification.json. The identical proof body after unfolding the named endpoint was already compiled in the translator EndpointCheck.lean and separately checked by both endpoint reviewers. This submission grants no proof credit; the native controller must compile and audit it and the continuing coordinator must verify actual proof links. It proves model consequences, not empirical quantum postulates. No endpoint, dependency, source claim or import is changed.",
+      "proof": "by\n  classical\n  intro A B I _ _ _ M hM\n  exact ⟨S3PhysicslibCompat.ofKraus_isCompletelyPositive M,\n    S3PhysicslibCompat.ofKraus_isTracePreserving M M hM,\n    fun ρ hρ htrace => ⟨S3PhysicslibCompat.ofKraus_density M hM ρ hρ htrace,\n      S3PhysicslibCompat.kraus_outcome_law M hM ρ hρ htrace⟩⟩",
+      "statement": {
+        "type": "letI : PartialOrder Complex := Complex.partialOrder\n∀ (A B I : Type) [Fintype A] [Fintype B] [Fintype I],\n  letI : DecidableEq A := Classical.typeDecidableEq A\n  ∀ (M : I → Matrix B A Complex),\n    Finset.sum Finset.univ (fun i => Matrix.conjTranspose (M i) * M i) =\n      (1 : Matrix A A Complex) →\n    let Φ := S3PhysicslibCompat.ofKraus M M\n    S3PhysicslibCompat.IsCompletelyPositive Φ ∧\n    S3PhysicslibCompat.IsTracePreserving Φ ∧\n    (∀ ρ : Matrix A A Complex,\n      Matrix.PosSemidef ρ → Matrix.trace ρ = 1 →\n      (Matrix.PosSemidef (Φ ρ) ∧ Matrix.trace (Φ ρ) = 1) ∧\n      (∀ i : I, 0 ≤ Complex.re\n        (Matrix.trace (M i * ρ * Matrix.conjTranspose (M i)))) ∧\n      Finset.sum Finset.univ (fun i => Complex.re\n        (Matrix.trace (M i * ρ * Matrix.conjTranspose (M i)))) = 1)",
+        "value": null
+      }
+    }
+  }
+}

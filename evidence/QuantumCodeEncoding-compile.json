@@ -1,0 +1,34 @@
+{
+  "source_sha256": "c2912a8d31571caf1252cdc562c104084b47d2509d24719c6212945d62551f29",
+  "commands": [
+    [
+      "bash",
+      "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh",
+      "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock",
+      "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lean",
+      "-j1",
+      "-o",
+      ".lake/build/lib/lean/Proofs/QuantumCodeEncoding.olean",
+      "Proofs/QuantumCodeEncoding.lean"
+    ],
+    [
+      "bash",
+      "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh",
+      "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock",
+      "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lean",
+      "-j1",
+      "evidence/QuantumCodeEncoding-axioms.lean"
+    ]
+  ],
+  "build": {
+    "code": 0,
+    "output": "Proofs/QuantumCodeEncoding.lean:11:13: warning: Variable name `hn` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _hn\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\nProofs/QuantumCodeEncoding.lean:13:3: warning: Variable name `factorNorm` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _factorNorm\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\nProofs/QuantumCodeEncoding.lean:14:3: warning: Variable name `factorInner` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _factorInner\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\nProofs/QuantumCodeEncoding.lean:15:3: warning: Variable name `factorFinite` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _factorFinite\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\nProofs/QuantumCodeEncoding.lean:16:15: warning: Variable name `physicalNorm` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _physicalNorm\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\nProofs/QuantumCodeEncoding.lean:17:3: warning: Variable name `physicalInner` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _physicalInner\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\nProofs/QuantumCodeEncoding.lean:20:5: warning: Variable name `registerInner` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _registerInner\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\nProofs/QuantumCodeEncoding.lean:24:17: warning: Variable name `logicalNorm` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _logicalNorm\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\nProofs/QuantumCodeEncoding.lean:25:5: warning: Variable name `logicalInner` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _logicalInner\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\nProofs/QuantumCodeEncoding.lean:26:5: warning: Variable name `logicalFinite` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _logicalFinite\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\nProofs/QuantumCodeEncoding.lean:27:5: warning: Variable name `hK` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _hK\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\nProofs/QuantumCodeEncoding.lean:32:7: warning: Variable name `qubitRegister` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _qubitRegister\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\nProofs/QuantumCodeEncoding.lean:47:9: warning: Variable name `logicalQubits` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _logicalQubits\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\n"
+  },
+  "axioms": {
+    "code": 0,
+    "output": "'QuantumCodeEncoding' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "ok": true,
+  "workspace_sha256": "006357c750d5a338f14c5dfe5c74e34912d6181a8e0f2b4d8f1dbb2740dcf22a",
+  "olean_sha256": "427dd458852d5385f6090f0a6b357136c8f1e4d3c37a2165fbd66b4d4bd56a87"
+}

@@ -1,0 +1,19 @@
+{
+  "count": 2,
+  "assistant": "/root/s3_diagram_bridge",
+  "reason": "Two approved Sol/high assistants prove the existing LocalOperatorSupport_properties and QuantumCodeDistance_properties helpers. One native coordinator/worker plus two assistants keeps total at three.",
+  "time": "2026-12-03T19:45:37.940895+00:00",
+  "existing_native_worker": {
+    "time": "2026-12-03T19:30:06.874566+00:00",
+    "pid": 733833,
+    "slot": 0,
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "automatic_compaction_tokens": 500000
+  },
+  "assistants": [
+    "/root/s3_diagram_bridge",
+    "/root/s3_fault_testing"
+  ],
+  "updated_at": "2026-12-03T19:48:33.544331+00:00"
+}

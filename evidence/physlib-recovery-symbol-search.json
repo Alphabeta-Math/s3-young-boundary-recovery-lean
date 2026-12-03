@@ -1,0 +1,17 @@
+{
+  "time": "2026-12-03T20:09:51.409430+00:00",
+  "purpose": "Bounded Lean-supplier symbol search, not a mathematical novelty/open-problem search.",
+  "repository": "leanprover-community/physlib",
+  "scope": "GitHub connector code search of the default branch",
+  "queries": [
+    "Knill",
+    "Laflamme",
+    "Petz"
+  ],
+  "results": {
+    "Knill": [],
+    "Laflamme": [],
+    "Petz": []
+  },
+  "limitation": "No results returned by these three keyword searches does not prove absence of a recovery theorem. The material Physlib use in this project is the separately sourced and checked finite-Kraus compatibility port."
+}

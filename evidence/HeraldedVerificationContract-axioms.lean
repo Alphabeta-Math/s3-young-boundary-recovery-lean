@@ -1,0 +1,2 @@
+import Proofs.HeraldedVerificationContract
+#print axioms HeraldedVerificationContract

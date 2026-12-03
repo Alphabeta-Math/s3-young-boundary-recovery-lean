@@ -1,0 +1,34 @@
+{
+  "source_sha256": "05c92b385ce08cf10a22d8a42f84d87fabaa1923e2119fcf74046f52cee75b42",
+  "commands": [
+    [
+      "bash",
+      "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh",
+      "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock",
+      "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lean",
+      "-j1",
+      "-o",
+      ".lake/build/lib/lean/Proofs/LocalOperatorSupport.olean",
+      "Proofs/LocalOperatorSupport.lean"
+    ],
+    [
+      "bash",
+      "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh",
+      "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock",
+      "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lean",
+      "-j1",
+      "evidence/LocalOperatorSupport-axioms.lean"
+    ]
+  ],
+  "build": {
+    "code": 0,
+    "output": "Proofs/LocalOperatorSupport.lean:24:8: warning: automatically included section variable(s) unused in theorem `LocalSupportHelper.split_tprod`:\n  [Fintype ι]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [Fintype ι] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`\nProofs/LocalOperatorSupport.lean:39:22: warning: `simp` already closes the goal\n\nHint: Use `simp` instead of `simpa`:\n  [apply] simp\n\nNote: This linter can be disabled with `set_option linter.unnecessarySimpa false`\nProofs/LocalOperatorSupport.lean:85:20: warning: `TensorProduct.induction_on` has been deprecated: Use `TensorProduct.inductionOn` instead\n\nNote: The updated constant has a different type:\n  ∀ {R : Type u_1} [inst : CommSemiring R] {M : Type u_5} {N : Type u_6} [inst_1 : AddCommMonoid M]\n    [inst_2 : AddCommMonoid N] [inst_3 : Module R M] [inst_4 : Module R N] {motive : M ⊗[R] N → Prop} (z : M ⊗[R] N),\n    (∀ (x : M) (y : N), motive (x ⊗ₜ[R] y)) → (∀ (x y : M ⊗[R] N), motive x → motive y → motive (x + y)) → motive z\ninstead of\n  ∀ {R : Type u_1} [inst : CommSemiring R] {M : Type u_5} {N : Type u_6} [inst_1 : AddCommMonoid M]\n    [inst_2 : AddCommMonoid N] [inst_3 : Module R M] [inst_4 : Module R N] {motive : M ⊗[R] N → Prop} (z : M ⊗[R] N),\n    motive 0 →\n      (∀ (x : M) (y : N), motive (x ⊗ₜ[R] y)) → (∀ (x y : M ⊗[R] N), motive x → motive y → motive (x + y)) → motive z\nProofs/LocalOperatorSupport.lean:101:2: warning: Try this: \n  letI̵\n\nThe goal is a proposition, so `let` is preferred over `letI`.\nThe difference between `let` and `letI` is that `letI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`\nProofs/LocalOperatorSupport.lean:107:0: warning: automatically included section variable(s) unused in theorem `LocalSupportHelper.supported_scalar`:\n  [Fintype ι]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [Fintype ι] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`\nProofs/LocalOperatorSupport.lean:150:0: warning: automatically included section variable(s) unused in theorem `LocalSupportHelper.weight_le`:\n  [Fintype ι]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [Fintype ι] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`\nProofs/LocalOperatorSupport.lean:254:4: warning: Try this: \n  letI̵\n\nThe goal is a proposition, so `let` is preferred over `letI`.\nThe difference between `let` and `letI` is that `letI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`\nProofs/LocalOperatorSupport.lean:182:5: warning: Variable name `factorFinite` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _factorFinite\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\n'LocalOperatorSupport_properties' depends on axioms: [propext, Classical.choice, Quot.sound]\nProofs/LocalOperatorSupport.lean:280:3: warning: Variable name `factorNorm` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _factorNorm\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\nProofs/LocalOperatorSupport.lean:281:3: warning: Variable name `factorInner` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _factorInner\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\nProofs/LocalOperatorSupport.lean:282:3: warning: Variable name `factorFinite` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _factorFinite\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\n"
+  },
+  "axioms": {
+    "code": 0,
+    "output": "'LocalOperatorSupport' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "ok": true,
+  "workspace_sha256": "006357c750d5a338f14c5dfe5c74e34912d6181a8e0f2b4d8f1dbb2740dcf22a",
+  "olean_sha256": "5c815f58729fd9014186aae52cae74132dc64533334811e4895f4c5b889a8081"
+}

@@ -1,0 +1,20 @@
+VerticalCheck.lean:31:2: error: failed to synthesize
+  Fintype (Fin 2)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+VerticalCheck.lean:32:4: error: 'change' tactic failed, pattern
+  cfg.2 0 y = cfg.1 1 y.castSucc * cfg.1 2 y.castSucc * (cfg.1 1 y.succ * cfg.1 2 y.succ)⁻¹
+is not definitionally equal to target
+  cfg.2 x y = potentials cfg x y.castSucc * (potentials cfg x y.succ)⁻¹
+VerticalCheck.lean:39:2: error: No goals to be solved
+theorem FlatPotentialReconstruction.vertical_reconstruction.{u_1} : ∀ {G : Type u_1} [inst : Group G]
+  (cfg : FlatPotentialReconstruction.Configuration G),
+  FlatPotentialReconstruction.flat cfg →
+    ∀ (x y : Fin 2),
+      cfg.2 x y =
+        FlatPotentialReconstruction.potentials cfg x y.castSucc *
+          (FlatPotentialReconstruction.potentials cfg x y.succ)⁻¹ :=
+fun {G} [Group G] cfg h x y =>
+  have right := Eq.symm (mul_inv_eq_one.mp (h y).right.right);
+  sorry
+'FlatPotentialReconstruction.vertical_reconstruction' depends on axioms: [propext, sorryAx]

@@ -1,0 +1,33 @@
+{
+  "command": [
+    "bash",
+    "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh",
+    "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock",
+    "timeout",
+    "--kill-after=8s",
+    "180s",
+    "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lake",
+    "env",
+    "lean",
+    "-j1",
+    "-o",
+    "research/local-support-helper/ReviewedConnection.olean",
+    "research/local-support-helper/ReviewedConnection.lean"
+  ],
+  "cwd": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean",
+  "exitCode": 0,
+  "elapsedSeconds": 5.333707571029663,
+  "sourceSha256": "5123dbe7f63b10f8894e36aff4c9f61dc37c9bc90fb057d8a9c1fdfca36a5c51",
+  "artifactSha256": "0c274b76242dca02459c2e3e0195ba22266a5d63b40c2cc4d660ddfffd424912",
+  "exactReviewedType": true,
+  "exactReviewedValue": true,
+  "declarations": [
+    "LocalOperatorSupport_properties",
+    "LocalOperatorSupport"
+  ],
+  "standardAxiomsOnly": true,
+  "exactReviewedDeclarationTextPresent": true,
+  "reviewedTypeSha256": "b490bb3e9cd73e1b491a1c908f1daf160b8163652a2748f27ecfe651e8498be0",
+  "reviewedValueSha256": "00b7e3699d46182da2a26ee56be44b5c192761e1118bc7a38601c6e3e96f8918",
+  "supportOnlySourceSha256": "83a7cfe3c6785639e473d6effa41bd4f2d83d6ec6e25cfcbc5af57bca05e8817"
+}

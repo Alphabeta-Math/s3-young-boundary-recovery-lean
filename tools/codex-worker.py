@@ -47,7 +47,14 @@ while handle is None:
     if older_waiter_exists():
         time.sleep(0.25)
         continue
-    for index in range(3):
+    reservation_file = root / '.lake' / 'codex-worker-reservations.json'
+    try:
+        reserved = json.loads(reservation_file.read_text())['count']
+    except FileNotFoundError:
+        reserved = 0
+    if type(reserved) is not int or not 0 <= reserved <= 2:
+        raise ValueError('Assistant reservations must leave at least one native worker slot')
+    for index in range(3 - reserved):
         candidate = (slots / f'{index}.lock').open('a+')
         try:
             fcntl.flock(candidate, fcntl.LOCK_EX | fcntl.LOCK_NB)

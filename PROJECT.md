@@ -51,7 +51,7 @@ Files: [reviewed translation](translations/YoungSubgroupHasNoSubnormalChain.json
 
 ## RightCosetPartitionAndPhasePreservingBranch: Example 2.2: Right cosets and retained relative phase
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -119,7 +119,7 @@ Immediate internal dependencies: none.
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: MathlibSwap (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: MathlibSwap, MathlibEuclideanMatrixAdjoint (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
 Files: [reviewed translation](translations/RightCosetPartitionAndPhasePreservingBranch.json), [proof](Proofs/RightCosetPartitionAndPhasePreservingBranch.lean), [compilation evidence](evidence/RightCosetPartitionAndPhasePreservingBranch-compile.json).
 
@@ -415,7 +415,7 @@ i0.comp p0 + i1.comp p1 = LinearMap.id ∧
        B1.actLinear Complex (s, t⁻¹) (E v).2)))
 ```
 
-Immediate internal dependencies: ActualParabolicSpecialization.
+Immediate internal dependencies: ActualParabolicSpecialization, ParabolicCellStabilizerEvaluation.
 
 Existing repository dependencies: none.
 
@@ -2085,7 +2085,7 @@ Fintype.card Logical = 2 ∧
       if i = j then c else 0)
 ```
 
-Immediate internal dependencies: UniqueFlatPotentialReconstruction.
+Immediate internal dependencies: UniqueFlatPotentialReconstruction, TwoEdgeErasureGraphProperties.
 
 Existing repository dependencies: none.
 
@@ -2321,7 +2321,7 @@ Files: [reviewed translation](translations/LocalChecksSpecifyExactlyTheEndpointC
 
 ## TopVertexPotentialUpdate: Example 3.6: Top-vertex physical actions and their potential update
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -2471,7 +2471,7 @@ Immediate internal dependencies: none.
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: MathlibSwap-7e054e998594 (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
 Files: [reviewed translation](translations/TopVertexPotentialUpdate.json), [proof](Proofs/TopVertexPotentialUpdate.lean), [compilation evidence](evidence/TopVertexPotentialUpdate-compile.json).
 
@@ -2849,7 +2849,7 @@ let outputFixed : (C → Complex) → Prop := fun ψ =>
 (∀ ψ : C → Complex, outputFixed ψ ↔ ∃ f : M → Complex, VM f = ψ)
 ```
 
-Immediate internal dependencies: UniqueFlatPotentialReconstruction, TopVertexPotentialUpdate.
+Immediate internal dependencies: UniqueFlatPotentialReconstruction, TopVertexPotentialUpdate, EndpointOrbitSizesAndAmplitudes.
 
 Existing repository dependencies: none.
 
@@ -3031,7 +3031,7 @@ let P : Fin 3 → Matrix C C Complex := fun x c d =>
     (1 / 2 : Complex) • (1 : Matrix M M Complex)
 ```
 
-Immediate internal dependencies: LocalChecksSpecifyExactlyTheEndpointCodes.
+Immediate internal dependencies: LocalChecksSpecifyExactlyTheEndpointCodes, EndpointOrbitSizesAndAmplitudes.
 
 Existing repository dependencies: none.
 
@@ -3251,7 +3251,7 @@ correctsOneEdge G VG ∧ correctsOneEdge M VM ∧
 distance G VG = 3 ∧ distance M VM = 3
 ```
 
-Immediate internal dependencies: LocalChecksSpecifyExactlyTheEndpointCodes, TwoEdgeErasureGraphProperties, WeightThreeLogicalSignOperator, QuantumCodeDistance, KnillLaflammeSyndromeRecovery.
+Immediate internal dependencies: LocalChecksSpecifyExactlyTheEndpointCodes, TwoEdgeErasureGraphProperties, WeightThreeLogicalSignOperator, QuantumCodeDistance, KnillLaflammeSyndromeRecovery, EndpointOrbitSizesAndAmplitudes, UniqueFlatPotentialReconstruction, LocalOperatorSupport.
 
 Existing repository dependencies: none.
 
@@ -3444,7 +3444,7 @@ Finset.card allowed = 12 ∧
 marginal ≠ productMixed
 ```
 
-Immediate internal dependencies: LocalChecksSpecifyExactlyTheEndpointCodes.
+Immediate internal dependencies: LocalChecksSpecifyExactlyTheEndpointCodes, EndpointOrbitSizesAndAmplitudes, UniqueFlatPotentialReconstruction, TwoEdgeErasureGraphProperties.
 
 Existing repository dependencies: none.
 
@@ -3454,7 +3454,7 @@ Files: [reviewed translation](translations/CorrelatedTwoEdgeMarginalDoesNotRevea
 
 ## TwoEdgeErasureGraphProperties: Deleting at most two edges leaves the patch connected and removes no two-edge logical path
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -4568,7 +4568,7 @@ Matrix.mulVec (B b b b) (ketC initial) = ketC final ∧
     (↑(Real.sqrt (probability branch)) : Complex)⁻¹ • branch = output)
 ```
 
-Immediate internal dependencies: ExactFullLatticeBranchIdentity, TopVertexPotentialUpdate.
+Immediate internal dependencies: ExactFullLatticeBranchIdentity, TopVertexPotentialUpdate, LocalChecksSpecifyExactlyTheEndpointCodes.
 
 Existing repository dependencies: none.
 
@@ -4994,7 +4994,7 @@ let outputVector : G → EuclideanSpace Complex C := fun h =>
   (∀ g : G, g ∉ coset r → selected g = ∅ ∧ branchVector g = 0)
 ```
 
-Immediate internal dependencies: UniqueFlatPotentialReconstruction, TopVertexPotentialUpdate, RightBoundaryTranslationOfPotentials.
+Immediate internal dependencies: UniqueFlatPotentialReconstruction, TopVertexPotentialUpdate, RightBoundaryTranslationOfPotentials, EndpointOrbitSizesAndAmplitudes.
 
 Existing repository dependencies: none.
 
@@ -5540,7 +5540,7 @@ mixedDistance = 3
 
 ```
 
-Immediate internal dependencies: ExactFullLatticeBranchIdentity, BothEndpointCodesHaveQuantumDistanceThree, RefinementToTheDesiredInstrument, HeraldedVerificationContract.
+Immediate internal dependencies: ExactFullLatticeBranchIdentity, BothEndpointCodesHaveQuantumDistanceThree, RefinementToTheDesiredInstrument, HeraldedVerificationContract, LocalChecksSpecifyExactlyTheEndpointCodes.
 
 Existing repository dependencies: none.
 
@@ -5793,7 +5793,7 @@ Finset.sum Finset.univ (fun r : R => normSq (branch r)) = (1 / 9 : Real)
 
 ```
 
-Immediate internal dependencies: ParallelProtectedEndpointPrototypeWithHonestCost.
+Immediate internal dependencies: ParallelProtectedEndpointPrototypeWithHonestCost, LocalChecksSpecifyExactlyTheEndpointCodes.
 
 Existing repository dependencies: none.
 
@@ -6668,7 +6668,7 @@ fineAbort ρ configurationB configurationC = 0 ∧
 binaryAbort ρ ≠ fineAbort ρ ∧ binaryAbort ≠ fineAbort
 ```
 
-Immediate internal dependencies: RightCosetPartitionAndPhasePreservingBranch, FiniteProjectiveMeasurement.
+Immediate internal dependencies: RightCosetPartitionAndPhasePreservingBranch, FiniteProjectiveMeasurement, LocalChecksSpecifyExactlyTheEndpointCodes.
 
 Existing repository dependencies: none.
 
@@ -7539,7 +7539,7 @@ let oneEdge : Edge → (G → G → Complex) →
     T a (VM φ) = fun d => scalar * VM φ d))
 ```
 
-Immediate internal dependencies: FiniteKrausRepresentation.
+Immediate internal dependencies: FiniteKrausRepresentation, LocalChecksSpecifyExactlyTheEndpointCodes, RightBoundaryTranslationOfPotentials.
 
 Existing repository dependencies: none.
 
@@ -7837,7 +7837,7 @@ let run : List Operation → Vector → Vector := fun ops ψ =>
     P (run after (onEdge e (matrixUnit u v) (run before (VG φ)))) = 0)
 ```
 
-Immediate internal dependencies: TwoEdgeErasureGraphProperties, LocalChecksSpecifyExactlyTheEndpointCodes, RightBoundaryTranslationOfPotentials.
+Immediate internal dependencies: TwoEdgeErasureGraphProperties, LocalChecksSpecifyExactlyTheEndpointCodes, RightBoundaryTranslationOfPotentials, UniqueFlatPotentialReconstruction.
 
 Existing repository dependencies: none.
 
@@ -8099,7 +8099,7 @@ let change : LocalMatrix := fun out inp =>
   onEdge edge m (ket cfg) ≠ ket (boundary cfg))
 ```
 
-Immediate internal dependencies: OffDiagonalFaultTermsAreRejected.
+Immediate internal dependencies: OffDiagonalFaultTermsAreRejected, LocalChecksSpecifyExactlyTheEndpointCodes, UniqueFlatPotentialReconstruction, TwoEdgeErasureGraphProperties, RightBoundaryTranslationOfPotentials.
 
 Existing repository dependencies: none.
 
@@ -8698,7 +8698,7 @@ let wrongBranch : List Operation → List Operation → Fin 3 → Operator :=
 
 ```
 
-Immediate internal dependencies: HeraldedCoherentCorrectnessUnderOneFault, TerminalMembershipRestoresMissingSelections.
+Immediate internal dependencies: HeraldedCoherentCorrectnessUnderOneFault, TerminalMembershipRestoresMissingSelections, TopEdgeProjectorScalarCompression.
 
 Existing repository dependencies: none.
 
@@ -8978,7 +8978,7 @@ let parallel : G → Fin 3 → (V → V) → V → V := fun r j X ψ =>
       P (parallel r j (fun v => diagonal j d (selector j (fastLabels r j) v)) ψ))
 ```
 
-Immediate internal dependencies: RefinementToTheDesiredInstrument, TopVertexPotentialUpdate.
+Immediate internal dependencies: RefinementToTheDesiredInstrument, TopVertexPotentialUpdate, LocalChecksSpecifyExactlyTheEndpointCodes, RightBoundaryTranslationOfPotentials.
 
 Existing repository dependencies: none.
 
@@ -9577,7 +9577,7 @@ let offDiagonal : LocalMatrix → LocalMatrix := fun fault x y =>
 
 ```
 
-Immediate internal dependencies: SingleFaultCertificateForTheParallelFastPath.
+Immediate internal dependencies: SingleFaultCertificateForTheParallelFastPath, OffDiagonalFaultTermsAreRejected, TerminalMembershipRestoresMissingSelections.
 
 Existing repository dependencies: none.
 
@@ -10133,7 +10133,7 @@ terminal faulty = faulty ∧
       if symbol r = 1 then 1 else 0
 ```
 
-Immediate internal dependencies: SharedClassicalControlCanInvalidateTheCertificate.
+Immediate internal dependencies: SharedClassicalControlCanInvalidateTheCertificate, LocalChecksSpecifyExactlyTheEndpointCodes.
 
 Existing repository dependencies: none.
 
@@ -10710,7 +10710,7 @@ Function.Bijective binaryCoupling ∧ Function.Bijective cosetCoupling ∧
   ∀ t ∈ preCorrections r, Function.Bijective t.2)
 ```
 
-Immediate internal dependencies: LocalChecksSpecifyExactlyTheEndpointCodes, TriangularFluxAncillaExtraction, ParallelAndSequentialPreverificationResourceCounts.
+Immediate internal dependencies: LocalChecksSpecifyExactlyTheEndpointCodes, TriangularFluxAncillaExtraction, ParallelAndSequentialPreverificationResourceCounts, QutritCosetReadoutIsUnitary.
 
 Existing repository dependencies: none.
 
@@ -10931,7 +10931,7 @@ vertexAccepted = avg ∧
   ∀ r : G, Matrix.mulVec (fluxOutcome t r) ψ = if r = a then ψ else 0)
 ```
 
-Immediate internal dependencies: LocalCheckExtractionAndResourceCount.
+Immediate internal dependencies: LocalCheckExtractionAndResourceCount, TriangularFluxAncillaExtraction.
 
 Existing repository dependencies: none.
 
@@ -11565,7 +11565,7 @@ let binaryOutcome : (L : Subgroup G) → Matrix L L Complex → V → Fin 2 →
 
 ```
 
-Immediate internal dependencies: LocalCheckExtractionAndResourceCount, CompletePhysicalQuantumInstrument, FiniteProjectiveMeasurement.
+Immediate internal dependencies: LocalCheckExtractionAndResourceCount, CompletePhysicalQuantumInstrument, FiniteProjectiveMeasurement, LocalChecksSpecifyExactlyTheEndpointCodes.
 
 Existing repository dependencies: none.
 
@@ -12465,7 +12465,7 @@ Files: [reviewed translation](translations/FullPrefixMeasurementConcentratesUnkn
 
 ## QuantumCodeEncoding: Quantum code as an isometric encoding and its code projector
 
-Prerequisite; pending.
+Prerequisite; compiled and axiom-checked.
 
 ### Article
 
@@ -12583,7 +12583,7 @@ Files: [reviewed translation](translations/QuantumCodeEncoding.json), [proof](Pr
 
 ## LocalOperatorSupport: Support and weight of an operator on a finite register
 
-Prerequisite; pending.
+Prerequisite; compiled and axiom-checked.
 
 ### Article
 
@@ -12756,7 +12756,7 @@ Files: [reviewed translation](translations/LocalOperatorSupport.json), [proof](P
 
 ## QuantumCodeDistance: Detectable operators and distance of a finite-register quantum code
 
-Prerequisite; pending.
+Prerequisite; compiled and axiom-checked.
 
 ### Article
 
@@ -12911,7 +12911,7 @@ Files: [reviewed translation](translations/QuantumCodeDistance.json), [proof](Pr
 
 ## FiniteKrausRepresentation: Finite Kraus representation
 
-Prerequisite; pending.
+Prerequisite; compiled and axiom-checked.
 
 ### Article
 
@@ -13104,7 +13104,7 @@ Files: [reviewed translation](translations/KnillLaflammeSyndromeRecovery.json), 
 
 ## FiniteProjectiveMeasurement: Finite projective measurements
 
-Prerequisite; pending.
+Prerequisite; compiled and axiom-checked.
 
 ### Article
 
@@ -13166,7 +13166,7 @@ Files: [reviewed translation](translations/FiniteProjectiveMeasurement.json), [p
 
 ## FiniteQuantumInstrument: Finite instruments and conditional states
 
-Prerequisite; pending.
+Prerequisite; compiled and axiom-checked.
 
 ### Article
 
@@ -13327,7 +13327,7 @@ Files: [reviewed translation](translations/FiniteQuantumInstrument.json), [proof
 
 ## HeraldedVerificationContract: Heralded success and conditional verification contract
 
-Prerequisite; pending.
+Prerequisite; compiled and axiom-checked.
 
 ### Article
 
@@ -13750,7 +13750,7 @@ Files: [reviewed translation](translations/HeraldedVerificationContract.json), [
 
 ## FiniteKrausQuantumOperations: Finite Kraus quantum operations and the normalized Born outcome law
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -13778,8 +13778,35 @@ No Alphabeta Math source recorded.
 
 ### Lean statement
 
+Translation source: article. Article endpoint: FiniteKrausQuantumOperations, Theorem A.1 (Finite Kraus quantum operations), Appendix A, page 19 of english/s3-young-boundary-recovery.pdf, https://github.com/Alphabeta-Math/s3-young-boundary-recovery-lean/raw/main/english/s3-young-boundary-recovery.pdf#page=19. Read page 19 directly with PyMuPDF and the complete matching english/quantum-foundations.tex. The local PDF SHA256 is 4d54bd712558e2e97f8333baf36cae5c9d1f00522d5ccd60341d1c445f05b4ee; the matching TeX SHA256 is da55c25d97720946b827d1004f806c51dafae7feca0b14bf25bb7202c6d9bfbe. Both match evidence/english-current.json. This is the owner-requested revised article, rather than the earlier 17-page frozen core. item.portal is null; no Alphabeta portal endpoint is substituted. Necessary sources were accessible locally; live remote URLs were not independently fetched.
+
+Defect check: read the complete local counterpart of input.defectReport, source/status-and-corrections.md, SHA256 bbd53c47ad4aaa4f4c88713fdcc03ddfac2388286f097b2d6ac677d8faaf9567. It identifies no defective statement or required correction for this exact theorem. It explicitly records the quantum-foundations clarification and distinguishes supplier verification from verification of the physical instrument. No proof concern changes the theorem statement; no necessary correction is missing. Observed repository HEAD: 39ac3f457d0dcc68bb4f1310ccc4aa471a49fb89.
+
+Owner convention: read source/quantum-foundations-direction.md and evidence/owner-quantum-foundations-extension.json, which identifies this owner-requested addition by item ID FiniteKrausQuantumOperations. No separately assigned owner-amendment request ID was supplied, and none is invented. The material clarification explicitly adopts finite-dimensional quantum mechanics, positive trace-one density operators, orthonormal coordinate bases, tensor composition, unitary evolution with ancillas, and Born/Kraus measurement interpretation as physical model conventions. It is not an article defect. The returned mathematical endpoint proves the consistency consequences of the stipulated Kraus formula; it does not derive the empirical Born postulate or assert noise resilience, decoder correctness, encoded distance or circuit-level fault tolerance. Only Theorem A.1 is translated; Example A.2 and the printed proof are excluded.
+
+Translation: A, B and I are arbitrary finite index types, including empty ones; no nonemptiness or normalization beyond the printed Kraus-completeness hypothesis is added. M i has output rows B and input columns A. Matrix.conjTranspose is the Hilbert adjoint in the stipulated orthonormal bases. The local decidable-equality instance is obtained by classical choice, not assumed as an extra mathematical hypothesis. Complex.partialOrder fixes the standard real-nonnegative complex order needed by Matrix.PosSemidef. S3PhysicslibCompat.ofKraus M M is the complex-linear map X ↦ sum_i M_i X M_i*. Its IsCompletelyPositive definition quantifies over every n : Nat and every positive semidefinite matrix on A × Fin n; amplify acts on the data indices while leaving the reference indices untouched. The already compiled amplify_kronecker and amplify_ofKraus declarations identify this block formula with tensoring the channel by the reference identity. IsTracePreserving quantifies over every input matrix, without a positivity assumption. The remaining conjunct explicitly preserves positive trace-one density operators and states nonnegativity and normalization of every real Born weight. No individual article proof step is added as an endpoint.
+
+Actual Lean connection: imported only the configured, already compiled Proofs.PhyslibCompat.Kraus module; source SHA256 58e2a27dcc5cd997c65afd4a16c9b7825483c4a3bb1cd09185a78bbb08883a66. The compatible port attributes Alex Meiburg and leanprover-community/physlib revision 1b49d81f276190985bdbfa272af364e2db43965d, QuantumInfo/Channels/MatrixMap.lean and QuantumInfo/Channels/Unbundled.lean, Apache-2.0, as recorded in vendor/physlib-compat/README.md and LICENSE. This is actual use of its ported definitions and theorems, not a claimed import of the incompatible complete upstream package. The endpoint connection check uses exactly S3PhysicslibCompat.ofKraus_isCompletelyPositive, ofKraus_isTracePreserving, ofKraus_density and kraus_outcome_law. Mathlib is the supplied compiled pin 048fffa1dbcd080d3058fab41d8c188168595c22, Apache-2.0. No Xiao result is needed or claimed as a supplier for this endpoint.
+
+Validation: EndpointCheck.lean defines the exact returned Prop under internal ID FiniteKrausQuantumOperations and checks its connection to those existing results. The final shared-slot compilation exited 0, with no warnings or errors. Both the endpoint expression and the connection theorem have only propext, Classical.choice and Quot.sound in their axiom audits. The first elaboration exposed missing scoped complex-order and local decidability instances; the final expression makes the complex order explicit and the connection proof obtains decidability classically. All Lean checks used the required compile-with-slot.sh, shared lock /run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock, timeout --kill-after=8s 180s after acquiring the slot, Lean v4.36.0-rc2 and -j1. No memory failure, compiler timeout or separate slot-wait expiry occurred. No upstream rebuild, new prerequisite, new axiom, sorry or native_decide was introduced. context.feedback is empty. value is null because the selected endpoint is a theorem. All writes are in the temporary workspace; no agents or remote modifications were used. [Defect report](https://github.com/Alphabeta-Math/s3-young-boundary-recovery-lean/blob/main/source/status-and-corrections.md).
+
 ```lean
--- pending
+theorem FiniteKrausQuantumOperations : letI : PartialOrder Complex := Complex.partialOrder
+∀ (A B I : Type) [Fintype A] [Fintype B] [Fintype I],
+  letI : DecidableEq A := Classical.typeDecidableEq A
+  ∀ (M : I → Matrix B A Complex),
+    Finset.sum Finset.univ (fun i => Matrix.conjTranspose (M i) * M i) =
+      (1 : Matrix A A Complex) →
+    let Φ := S3PhysicslibCompat.ofKraus M M
+    S3PhysicslibCompat.IsCompletelyPositive Φ ∧
+    S3PhysicslibCompat.IsTracePreserving Φ ∧
+    (∀ ρ : Matrix A A Complex,
+      Matrix.PosSemidef ρ → Matrix.trace ρ = 1 →
+      (Matrix.PosSemidef (Φ ρ) ∧ Matrix.trace (Φ ρ) = 1) ∧
+      (∀ i : I, 0 ≤ Complex.re
+        (Matrix.trace (M i * ρ * Matrix.conjTranspose (M i)))) ∧
+      Finset.sum Finset.univ (fun i => Complex.re
+        (Matrix.trace (M i * ρ * Matrix.conjTranspose (M i)))) = 1)
 ```
 
 Immediate internal dependencies: none.
@@ -13788,7 +13815,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: MathlibMatrixTraceCyclicity, MathlibMatrixPositiveCongruence, MathlibMatrixKroneckerComposition, MathlibMatrixKroneckerAdjoint (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [proof](Proofs/FiniteKrausQuantumOperations.lean), [compilation evidence](evidence/FiniteKrausQuantumOperations-compile.json).
+Files: [reviewed translation](translations/FiniteKrausQuantumOperations.json), [proof](Proofs/FiniteKrausQuantumOperations.lean), [compilation evidence](evidence/FiniteKrausQuantumOperations-compile.json).
 
 ## PhysicalInstrumentQuantumMechanicsConnection: The actual thirteen-edge instrument satisfies the quantum-mechanical channel and Born contracts
 
@@ -13815,8 +13842,164 @@ No Alphabeta Math source recorded.
 
 ### Lean statement
 
+Translation source: article. Article endpoint: PhysicalInstrumentQuantumMechanicsConnection, Appendix A, Example A.2 (The constructed physical instrument is a quantum operation), page 19 of english/s3-young-boundary-recovery.pdf, https://github.com/Alphabeta-Math/s3-young-boundary-recovery-lean/raw/main/english/s3-young-boundary-recovery.pdf#page=19 . Read page 19 directly with PyMuPDF and the complete matching english/quantum-foundations.tex. PDF SHA256 4d54bd712558e2e97f8333baf36cae5c9d1f00522d5ccd60341d1c445f05b4ee; foundations TeX SHA256 da55c25d97720946b827d1004f806c51dafae7feca0b14bf25bb7202c6d9bfbe. These match evidence/english-current.json. Also read english/complete-instrument.tex and the necessary physical graph, encoding, check, branch and logical-coset definitions in english/physical-construction.tex and english/diagram-maps.tex. Only Example A.2 is translated: neither Theorem A.1 nor individual steps of the printed proof are appended as endpoints. item.portal is null; no Alphabeta portal endpoint is substituted. The necessary sources were accessible locally; the live remote URLs were not independently fetched. Observed project HEAD was 39ac3f457d0dcc68bb4f1310ccc4aa471a49fb89.
+
+Defect check: read the complete local counterpart of input.defectReport, source/status-and-corrections.md, SHA256 bbd53c47ad4aaa4f4c88713fdcc03ddfac2388286f097b2d6ac677d8faaf9567, and the relevant construction review research/construction/ENGLISH_REVIEW.md. There is no reported defective statement or missing necessary correction for this exact example. The distinction between the abstract joint-projector completion and the counted verifier completion is preserved. No proof concern changes the endpoint.
+
+Owner convention: read source/quantum-foundations-direction.md (SHA256 a912c7a828f987efefaff4c9a45cd4cb65c1974e07c00d3da4389e65d26b4df0), evidence/owner-quantum-foundations-extension.json and the admission checkpoint. The material clarification explicitly adopts finite-dimensional quantum mechanics: orthonormal coordinate bases, tensor composition, positive trace-one density operators, unitary evolution with initialized ancillas, and the Born/Kraus interpretation. These are physical model conventions, not consequences of subgroup algebra or new Lean axioms. The owner extension identifies this result by ID PhysicalInstrumentQuantumMechanicsConnection; no separately assigned amendment request ID is supplied, and none is invented. This example is present in the revised canonical article itself; its statement is not amended here, and the owner clarification is not classified as an article defect.
+
+Translation conventions: G is the actual permutation group Equiv.Perm (Fin 3), composed right to left; article labels 1,2,3 become 0,1,2. H is exactly {1,(0 1)}, with representatives {1,(1 2),(0 2)}. K r is the Hilbert adjoint of the inclusion h ↦ h*r, hence records the right coset H*r. E contains nine horizontal and four vertical edges; Sum.inr (x,y) denotes article v_(x+1,y). C=E→G is the entire thirteen-edge orthonormal configuration basis, without an off-code restriction. VG and VM are exactly the potential-sum encodings with amplitudes 1/216 and 1/72, and VM restricts the two top potentials to H. The actual incident-edge gauge actions, six oriented flux words, six subgroup averages, and three top membership projectors define the fifteen output checks. Matrix rows are outputs, columns are inputs, and Matrix.conjTranspose is the complex Hilbert adjoint. The local classical decidability instance adds no mathematical hypothesis. Complex.partialOrder fixes the real-nonnegative complex order used by Matrix.PosSemidef.
+
+The physical family is precisely Section 4's abstract completion: AbortPair is the three failure-bit pairs other than (0,0); its product with R gives the nine preverification abort records. The other summand of Record contains every pair (r,κ), including zero-probability terminal leaves. Its operator is terminal κ * D r. The terminal product uses every output check exactly once and bit zero means pass. Only κ=0 is accepted. All finite configuration domains, record families, sums and filters stay symbolic. No arbitrary replacement family or assumed completeness hypothesis is used. In particular this is not a substitution of the possibly different rejected maps of the counted microscopic verifier.
+
+Φ is the sum of these physical Kraus congruences. Its CP, TP, density-preservation and normalized nonnegative Born-weight conclusions express that this exact family is a valid full-register instrument; each individual branch is also explicitly CP. On every logical density matrix ρ, encoded=VG*ρ*VG-adjoint. Each actual accepted physical branch has exactly (1/9) times the encoded logical output VM*(K r*ρ*K r-adjoint)*VM-adjoint. Its real trace is the printed logical Born weight divided by 9. Their sum is 1/9; the complementary set of physical records has weight 8/9, spelling out the article's remaining probability. No normalization or conditional output is assigned to a zero-weight record. No encoded-distance, decoder-correctness, noisy-verifier, noise-resilience or circuit-level fault-tolerance claim is added. These operations and terminal checks are ideal, within the declared physical model.
+
+Lean validation: EndpointCheck.lean defines exactly the returned Prop expression under the internal declaration name PhysicalInstrumentQuantumMechanicsConnection. The mandated shared-slot compilation exited 0 without warnings or errors, and its axiom audit reports only propext, Classical.choice and Quot.sound. A small symbolic example also checks the channel connection to the already compiled S3PhysicslibCompat.kraus_channel; no concrete physical-instrument proof is claimed by this statement check, and value=null because this endpoint is a theorem. Every Lean invocation used compile-with-slot.sh with /run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock, timeout --kill-after=8s 180s after slot acquisition, Lean v4.36.0-rc2 and -j1. No failed elaboration, memory failure, compiler timeout or separate slot-wait expiry occurred. context.feedback is empty. No new prerequisite ID, plan change, sorry, new axiom, native_decide or upstream rebuild was introduced.
+
+Imports are Mathlib.GroupTheory.Perm.Fin and the already compiled Proofs.PhyslibCompat.Kraus. The latter supplies the actual ofKraus, IsCompletelyPositive and IsTracePreserving definitions and the checked symbolic channel theorem; source SHA256 58e2a27dcc5cd997c65afd4a16c9b7825483c4a3bb1cd09185a78bbb08883a66. Its provenance is the Alex Meiburg Physlib compatibility port from leanprover-community/physlib revision 1b49d81f276190985bdbfa272af364e2db43965d, QuantumInfo/Channels/MatrixMap.lean and QuantumInfo/Channels/Unbundled.lean, Apache-2.0, as recorded in vendor/physlib-compat/README.md and LICENSE. The incompatible full upstream package is not claimed as imported. Mathlib's manifest pin is 048fffa1dbcd080d3058fab41d8c188168595c22, Apache-2.0. The physical setup follows the supplied CompletePhysicalQuantumInstrument translation, with the logical and encoding definitions shared by the other registered dependencies. No Xiao theorem is needed or claimed as a supplier for this statement elaboration. All written artifacts, including EndpointCheck.lean and EndpointCheck.log, are confined to this temporary workspace; no agents were spawned and no remote repository was modified. [Defect report](https://github.com/Alphabeta-Math/s3-young-boundary-recovery-lean/blob/main/source/status-and-corrections.md).
+
 ```lean
--- pending
+theorem PhysicalInstrumentQuantumMechanicsConnection : letI : ∀ p : Prop, Decidable p := Classical.propDecidable
+letI : PartialOrder Complex := Complex.partialOrder
+let G := Equiv.Perm (Fin 3)
+let a : G := Equiv.swap 0 1
+let H : Finset G := {1, a}
+let M := {h : G // h ∈ H}
+let V := Fin 2 × Fin 3
+let Q := V → G
+let E := Sum (Fin 3 × Fin 3) (Fin 2 × Fin 2)
+let C := E → G
+let F := Fin 3 × Fin 2
+let I := Sum F V
+let O := Sum I (Fin 3)
+let z : G → Q → C := fun g q e =>
+  match e with
+  | Sum.inl (x, y) =>
+    if x = 0 then g * (q (0, y))⁻¹
+    else if x = 1 then q (0, y) * (q (1, y))⁻¹
+    else q (1, y)
+  | Sum.inr (x, y) => q (x, Fin.castSucc y) * (q (x, Fin.succ y))⁻¹
+let src : E → Option V := fun e =>
+  match e with
+  | Sum.inl (x, y) =>
+    if x = 0 then Option.none
+    else if x = 1 then Option.some (0, y) else Option.some (1, y)
+  | Sum.inr (x, y) => Option.some (x, Fin.castSucc y)
+let tgt : E → Option V := fun e =>
+  match e with
+  | Sum.inl (x, y) =>
+    if x = 0 then Option.some (0, y)
+    else if x = 1 then Option.some (1, y) else Option.none
+  | Sum.inr (x, y) => Option.some (x, Fin.succ y)
+let action : V → G → C → C := fun v s c e =>
+  (if src e = Option.some v then s else 1) * c e *
+    (if tgt e = Option.some v then s⁻¹ else 1)
+let word : F → C → G := fun p c =>
+  let y := p.2
+  if p.1 = 0 then
+    c (Sum.inl (0, Fin.castSucc y)) * c (Sum.inr (0, y)) *
+      (c (Sum.inl (0, Fin.succ y)))⁻¹
+  else if p.1 = 1 then
+    c (Sum.inl (1, Fin.castSucc y)) * c (Sum.inr (1, y)) *
+      (c (Sum.inl (1, Fin.succ y)))⁻¹ * (c (Sum.inr (0, y)))⁻¹
+  else
+    c (Sum.inl (2, Fin.castSucc y)) *
+      (c (Sum.inl (2, Fin.succ y)))⁻¹ * (c (Sum.inr (1, y)))⁻¹
+let B : F → Matrix C C Complex := fun p c d =>
+  if c = d ∧ word p c = 1 then 1 else 0
+let avg : V → Finset G → Matrix C C Complex := fun v J c d =>
+  (Finset.card J : Complex)⁻¹ *
+    Finset.sum J (fun s => if c = action v s d then 1 else 0)
+let membership : Fin 3 → Matrix C C Complex := fun x c d =>
+  if c = d ∧ c (Sum.inl (x, 2)) ∈ H then 1 else 0
+let outputChecks : O → Matrix C C Complex := fun i =>
+  match i with
+  | Sum.inl (Sum.inl p) => B p
+  | Sum.inl (Sum.inr v) => avg v (if v.2 = 2 then H else Finset.univ)
+  | Sum.inr x => membership x
+let mixedTuples : Finset Q :=
+  Finset.filter (fun q => ∀ x : Fin 2, q (x, 2) ∈ H) Finset.univ
+let VG : Matrix C G Complex := fun c g =>
+  (1 / 216 : Complex) *
+    Finset.sum Finset.univ (fun q : Q => if c = z g q then 1 else 0)
+let VM : Matrix C M Complex := fun c h =>
+  (1 / 72 : Complex) *
+    Finset.sum mixedTuples (fun q => if c = z (Subtype.val h) q then 1 else 0)
+let b : G := Equiv.swap 1 2
+let c : G := Equiv.swap 0 2
+let representatives : Finset G := {1, b, c}
+let R := {r : G // r ∈ representatives}
+let Operator := Matrix C C Complex
+let J : R → Matrix G M Complex := fun r g h =>
+  if g = Subtype.val h * Subtype.val r then 1 else 0
+let K : R → Matrix M G Complex := fun r => Matrix.conjTranspose (J r)
+let rightCoset : G → Finset G := fun r => Finset.image (fun h => h * r) H
+let cosetProjector : R → Operator := fun r out inp =>
+  if out = inp ∧ inp (Sum.inl (2, 2)) ∈ rightCoset (Subtype.val r)
+  then 1 else 0
+let binary : Fin 2 → Fin 3 → Operator := fun i x =>
+  if i = 0 then membership x else 1 - membership x
+let preverification : (Fin 2 × Fin 2) → R → Operator := fun ij r =>
+  binary ij.1 0 * binary ij.2 1 * cosetProjector r
+let boundaryAction : G → C → C := fun r cfg edge =>
+  match edge with
+  | Sum.inl (x, _) => if x = 2 then cfg edge * r⁻¹ else cfg edge
+  | Sum.inr _ => cfg edge
+let T : G → Operator := fun r out inp =>
+  if out = boundaryAction r inp then 1 else 0
+let D : R → Operator := fun r =>
+  T (Subtype.val r) * cosetProjector r * membership 1 * membership 0
+let checkOrder : List O :=
+  List.flatten (List.ofFn (fun x : Fin 3 =>
+    List.ofFn (fun y : Fin 2 => (Sum.inl (Sum.inl (x, y)) : O)))) ++
+  List.flatten (List.ofFn (fun x : Fin 2 =>
+    List.ofFn (fun y : Fin 3 => (Sum.inl (Sum.inr (x, y)) : O)))) ++
+  List.ofFn (fun x : Fin 3 => (Sum.inr x : O))
+let TerminalRecord := O → Fin 2
+let terminal : TerminalRecord → Operator := fun κ =>
+  List.prod (List.map (fun i =>
+    if κ i = 0 then outputChecks i else 1 - outputChecks i) checkOrder)
+let abortPairs : Finset (Fin 2 × Fin 2) :=
+  Finset.filter (fun ij => ij ≠ (0, 0)) Finset.univ
+let AbortPair := {ij : Fin 2 × Fin 2 // ij ∈ abortPairs}
+let Record := Sum (AbortPair × R) (R × TerminalRecord)
+let physical : Record → Operator := fun rec =>
+  match rec with
+  | Sum.inl p => preverification (Subtype.val p.1) p.2
+  | Sum.inr p => terminal p.2 * D p.1
+let acceptedRecord : R → Record := fun r => Sum.inr (r, fun _ => 0)
+let isAccepted : Record → Prop := fun rec =>
+  match rec with
+  | Sum.inl _ => False
+  | Sum.inr p => p.2 = (fun _ => 0)
+let branch : Record → Operator → Operator := fun rec σ =>
+  physical rec * σ * Matrix.conjTranspose (physical rec)
+let weight : Record → Operator → Real := fun rec σ =>
+  Complex.re (Matrix.trace (branch rec σ))
+let Φ := S3PhysicslibCompat.ofKraus physical physical
+S3PhysicslibCompat.IsCompletelyPositive Φ ∧
+S3PhysicslibCompat.IsTracePreserving Φ ∧
+(∀ rec : Record,
+  S3PhysicslibCompat.IsCompletelyPositive
+    (S3PhysicslibCompat.ofKraus (fun _ : Unit => physical rec)
+      (fun _ : Unit => physical rec))) ∧
+(∀ σ : Operator, Matrix.PosSemidef σ → Matrix.trace σ = 1 →
+  (Matrix.PosSemidef (Φ σ) ∧ Matrix.trace (Φ σ) = 1) ∧
+  (∀ rec : Record, Matrix.PosSemidef (branch rec σ) ∧ 0 ≤ weight rec σ) ∧
+  Finset.sum Finset.univ (fun rec : Record => weight rec σ) = 1) ∧
+(∀ ρ : Matrix G G Complex, Matrix.PosSemidef ρ → Matrix.trace ρ = 1 →
+  let encoded := VG * ρ * Matrix.conjTranspose VG
+  (∀ r : R,
+    branch (acceptedRecord r) encoded =
+      (1 / 9 : Complex) •
+        (VM * (K r * ρ * Matrix.conjTranspose (K r)) * Matrix.conjTranspose VM) ∧
+    weight (acceptedRecord r) encoded =
+      Complex.re (Matrix.trace (K r * ρ * Matrix.conjTranspose (K r))) / 9) ∧
+  Finset.sum Finset.univ (fun r : R => weight (acceptedRecord r) encoded) =
+    (1 / 9 : Real) ∧
+  Finset.sum (Finset.filter (fun rec : Record => ¬ isAccepted rec) Finset.univ)
+    (fun rec => weight rec encoded) = (8 / 9 : Real))
+
 ```
 
 Immediate internal dependencies: FiniteKrausQuantumOperations, CompletePhysicalQuantumInstrument, ParallelProtectedEndpointPrototypeWithHonestCost, LocalChecksSpecifyExactlyTheEndpointCodes, RefinementToTheDesiredInstrument.
@@ -13825,4 +14008,4 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: MathlibMatrixTraceCyclicity, MathlibMatrixAdjointProduct (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [proof](Proofs/PhysicalInstrumentQuantumMechanicsConnection.lean), [compilation evidence](evidence/PhysicalInstrumentQuantumMechanicsConnection-compile.json).
+Files: [reviewed translation](translations/PhysicalInstrumentQuantumMechanicsConnection.json), [proof](Proofs/PhysicalInstrumentQuantumMechanicsConnection.lean), [compilation evidence](evidence/PhysicalInstrumentQuantumMechanicsConnection-compile.json).

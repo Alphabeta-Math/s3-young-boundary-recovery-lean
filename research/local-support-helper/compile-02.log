@@ -1,0 +1,65 @@
+research/local-support-helper/Support.lean:20:69: error: unsolved goals
+ι : Type
+inst✝³ : Fintype ι
+inst✝² : DecidableEq ι
+M : ι → Type
+inst✝¹ : (i : ι) → AddCommGroup (M i)
+inst✝ : (i : ι) → Module ℂ (M i)
+S : Finset ι
+x : (i : ι) → M i
+⊢ ((PiTensorProduct.reindex ℂ M (Equiv.sumCompl fun j => j ∈ S).symm).trans
+        (PiTensorProduct.tmulEquivDep ℂ fun j => M ((Equiv.sumCompl fun j => j ∈ S) j)).symm)
+      ((PiTensorProduct.tprod ℂ) x) =
+    ((PiTensorProduct.tprod ℂ) fun j => x ↑j) ⊗ₜ[ℂ] (PiTensorProduct.tprod ℂ) fun j => x ↑j
+research/local-support-helper/Support.lean:21:15: warning: This simp argument is unused:
+  LinearEquiv.trans_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [split, PiTensorProduct.reindex_tprod, PiTensorProduct.tmulEquivDep_symm_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/local-support-helper/Support.lean:21:40: warning: This simp argument is unused:
+  PiTensorProduct.reindex_tprod
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [split, LinearEquiv.trans_apply, PiTensorProduct.tmulEquivDep_symm_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/local-support-helper/Support.lean:21:71: warning: This simp argument is unused:
+  PiTensorProduct.tmulEquivDep_symm_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [split, LinearEquiv.trans_apply, PiTensorProduct.reindex_tprod]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/local-support-helper/Support.lean:27:22: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+research/local-support-helper/Support.lean:73:20: warning: `TensorProduct.induction_on` has been deprecated: Use `TensorProduct.inductionOn` instead
+
+Note: The updated constant has a different type:
+  ∀ {R : Type u_1} [inst : CommSemiring R] {M : Type u_5} {N : Type u_6} [inst_1 : AddCommMonoid M]
+    [inst_2 : AddCommMonoid N] [inst_3 : Module R M] [inst_4 : Module R N] {motive : M ⊗[R] N → Prop} (z : M ⊗[R] N),
+    (∀ (x : M) (y : N), motive (x ⊗ₜ[R] y)) → (∀ (x y : M ⊗[R] N), motive x → motive y → motive (x + y)) → motive z
+instead of
+  ∀ {R : Type u_1} [inst : CommSemiring R] {M : Type u_5} {N : Type u_6} [inst_1 : AddCommMonoid M]
+    [inst_2 : AddCommMonoid N] [inst_3 : Module R M] [inst_4 : Module R N] {motive : M ⊗[R] N → Prop} (z : M ⊗[R] N),
+    motive 0 →
+      (∀ (x : M) (y : N), motive (x ⊗ₜ[R] y)) → (∀ (x y : M ⊗[R] N), motive x → motive y → motive (x + y)) → motive z
+research/local-support-helper/Support.lean:89:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+research/local-support-helper/Support.lean:95:0: warning: automatically included section variable(s) unused in theorem `LocalSupportHelper.supported_scalar`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`

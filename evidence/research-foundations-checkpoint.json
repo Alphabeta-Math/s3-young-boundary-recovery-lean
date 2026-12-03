@@ -1,0 +1,30 @@
+{
+  "time": "2026-12-03T20:09:51.409430+00:00",
+  "registered_items": [
+    "FiniteKrausQuantumOperations",
+    "QuantumCodeEncoding",
+    "FiniteProjectiveMeasurement",
+    "FiniteKrausRepresentation",
+    "FiniteQuantumInstrument",
+    "HeraldedVerificationContract",
+    "LocalOperatorSupport",
+    "RightCosetPartitionAndPhasePreservingBranch",
+    "TopVertexPotentialUpdate",
+    "TwoEdgeErasureGraphProperties",
+    "QuantumCodeDistance"
+  ],
+  "registered_count": 11,
+  "planned_count": 69,
+  "reviewed_count": 69,
+  "proof_graph_verified": false,
+  "english_binding": "evidence/english-current.json",
+  "english_pdf_sha256": "4d54bd712558e2e97f8333baf36cae5c9d1f00522d5ccd60341d1c445f05b4ee",
+  "state_sha256": "cd8a253eb1fa08fa4d0e25b5ab9bdee3da969e2c80a58e5cd35bb60bc9c58d9e",
+  "controller_session": 50077,
+  "continuing_coordinator": "01a23d59-36df-7813-b34f-31685a8b1864",
+  "active_collaboration_assistants": 0,
+  "runtime_reservation_marker_present": false,
+  "configured_authoring_teams": 3,
+  "actual_codex_child_limit": 3,
+  "scope": "A root-observed progress checkpoint, not a completion or proof-credit receipt. Native compiler/axiom/graph evidence remains authoritative."
+}

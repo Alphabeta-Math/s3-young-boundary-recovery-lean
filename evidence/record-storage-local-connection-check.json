@@ -1,0 +1,17 @@
+{
+  "time": "2026-12-03T19:34:43.344069+00:00",
+  "item": "TerminalFineRecordStorageCount",
+  "local_connection_check_exit_code": 0,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "files": {
+    "evidence/record-storage-connection.lean": "6c974a82c9efe350eb18408c785c6efaca389ae44817c1bb005b698a3d4cfd8a",
+    "evidence/record-storage-connection.log": "ec63e1ad4d2338f39bc2e548ea0a6f31679fd16340c4a667801f448619884e63",
+    "evidence/record-storage-native-connection-proposal.json": "23c582fde40512a6e4e1b3bdcf5e5a90bde514f37eb8afdaf07a63c925f262cb"
+  },
+  "status": "Locally checked candidate; native compilation and registration still required.",
+  "compiler": "Lean v4.36.0-rc2, -j1, exact existing mathlib pin, shared compiler slot, 180s post-slot timeout."
+}

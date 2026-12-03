@@ -1,0 +1,35 @@
+{
+  "date_utc": "2026-12-03T19:56:08.533361+00:00",
+  "compiler": "Lean v4.36.0-rc2",
+  "mathlib_revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+  "mathlib_license": "Apache-2.0",
+  "generic": {
+    "source": "Generic.lean",
+    "log": "Generic-success.log",
+    "compiler_exit_code": 0,
+    "extra_support_or_correctness_assumptions": false
+  },
+  "development": {
+    "source": "Development.lean",
+    "log": "Development-success.log",
+    "compiler_exit_code": 0,
+    "conditional_parameter": "LocalOperatorSupport with the exact reviewed registered type",
+    "helper_assumed": false,
+    "original_QuantumCodeDistance_type_and_value_checked": true,
+    "actual_compiled_LocalOperatorSupport_connection": false
+  },
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "source_hashes": {
+    "research/code-distance-helper/Generic.lean": "618daf95219d0e91e2b37aa002a92a201348f29b63332268c2c312a3bf390879",
+    "research/code-distance-helper/Development.lean": "055d92b04cf5d1c4235e40e5e641ec7760ccaa35c20cb0532a39096f1af7b0d4",
+    "research/code-distance-helper/ExactWrapper.lean.in": "29f84ec65a209b80006ca20a84d2c83fd46e6569a4df973c15dc22e0f6724982",
+    "research/code-distance-helper/CompleteSupportSource.lean.in": "25a3d38e659a50c4c8c09c613a5544a716f4058bec8b627eeb3d52d0a9e00fba",
+    "translations/QuantumCodeDistance.json": "93909f8440f2041cdf95acf747dcd705b5434dac76bc1178c028ff5bf7e9568e",
+    "translations/LocalOperatorSupport.json": "7f14a3d594b432ab002692d5baad5691407fdb373fc4b0a7fb641ba5308c138e"
+  },
+  "native_credit": "Not granted or edited; native controller must compile the actual supplier connection."
+}

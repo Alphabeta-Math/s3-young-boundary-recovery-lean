@@ -1,0 +1,9 @@
+{
+  "id": "FiniteKrausRepresentation",
+  "reason": "Submit the exact already independently twice-reviewed definition type and body to ordinary native compilation and axiom auditing. The translator and both reviewers checked the definition value; no new theorem, mathematical assumption, support declaration, import, or endpoint is introduced. This configuration-free connection uses the existing registered dependencies and grants no manual proof credit. The native compiler and continuing coordinator retain all verification authority.",
+  "support": "",
+  "statement": {
+    "type": "\u2200 (H K : Type)\n      [NormedAddCommGroup H] [InnerProductSpace Complex H]\n      [FiniteDimensional Complex H]\n      [NormedAddCommGroup K] [InnerProductSpace Complex K]\n      [FiniteDimensional Complex K]\n      (A : Type) [Fintype A]\n      (_\u03a6 : (H \u2192\u2097[Complex] H) \u2192\u2097[Complex] (K \u2192\u2097[Complex] K)), Type",
+    "value": "fun H K _ _ _ _ _ _ A _ \u03a6 =>\n    { kraus : A \u2192 (H \u2192\u2097[Complex] K) //\n      \u2200 X : H \u2192\u2097[Complex] H,\n        \u03a6 X = Finset.sum Finset.univ (fun a : A =>\n          LinearMap.comp (LinearMap.comp (kraus a) X)\n            (LinearMap.adjoint (kraus a))) }"
+  }
+}

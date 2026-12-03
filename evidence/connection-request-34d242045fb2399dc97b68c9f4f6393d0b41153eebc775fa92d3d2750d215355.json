@@ -1,0 +1,15 @@
+{
+  "accepted": true,
+  "request": {
+    "endpoint": "5c9f2e32ac35fb16dad3e16dd1f185e442da762c0c7c44f038fbc51f098a5b03",
+    "decision": {
+      "id": "FiniteProjectiveMeasurement",
+      "reason": "Submit the exact already independently twice-reviewed definition type and body to ordinary native compilation and axiom auditing. The translator and both reviewers checked the definition value; no new theorem, mathematical assumption, support declaration, import, or endpoint is introduced. This configuration-free connection uses the existing registered dependencies and grants no manual proof credit. The native compiler and continuing coordinator retain all verification authority.",
+      "support": "",
+      "statement": {
+        "type": "∀ (H : Type)\n    [NormedAddCommGroup H] [InnerProductSpace Complex H]\n    [FiniteDimensional Complex H] [Nontrivial H]\n    (Ω : Type) [Fintype Ω] [Nonempty Ω],\n  (Measurement : Type) ×\n    (Measurement →\n      { ρ : H →ₗ[Complex] H //\n        LinearMap.IsPositive ρ ∧ LinearMap.trace Complex H ρ = 1 } →\n      Ω → Complex)",
+        "value": "fun H _ _ _ _ Ω _ _ =>\n  let Measurement : Type :=\n    { P : Ω → (H →ₗ[Complex] H) //\n      (∀ a : Ω, LinearMap.adjoint (P a) = P a) ∧\n      (∀ a : Ω, LinearMap.comp (P a) (P a) = P a) ∧\n      (∀ a b : Ω, a ≠ b → LinearMap.comp (P a) (P b) = 0) ∧\n      Finset.sum Finset.univ P = LinearMap.id };\n  ⟨Measurement,\n    fun (M : Measurement)\n        (ρ : { ρ : H →ₗ[Complex] H //\n          LinearMap.IsPositive ρ ∧ LinearMap.trace Complex H ρ = 1 })\n        (a : Ω) =>\n      LinearMap.trace Complex H (LinearMap.comp (Subtype.val ρ) (Subtype.val M a))⟩"
+      }
+    }
+  }
+}

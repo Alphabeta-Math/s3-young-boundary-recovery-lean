@@ -1,0 +1,7 @@
+'QuantumCodeDistanceHelper.properties' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumCodeDistanceHelper.minimum_properties' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumCodeDistanceHelper.compression_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumCodeDistanceHelper.end_scalar_of_dim_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumCodeDistanceHelper.exists_nonscalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumCodeDistanceHelper.exists_nondetectable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumCodeDistanceHelper.projector_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]

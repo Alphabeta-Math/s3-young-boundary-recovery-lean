@@ -11,3 +11,4 @@ research/**/*.aux
 research/**/*.log
 research/**/compile.stdout.txt
 research/**/preview*.png
+.lean-workflow-teams

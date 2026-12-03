@@ -1,0 +1,2 @@
+import Proofs.TwoEdgeErasureGraphProperties
+#print axioms TwoEdgeErasureGraphProperties

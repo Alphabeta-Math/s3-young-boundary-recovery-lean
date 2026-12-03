@@ -1806,3 +1806,233 @@ Error: Agent proof-coordinator failed: agrams.Biset.restriction inc).tensor\n  (
 
 lean-workflow: 2026-12-03T19:21:16.940Z start translator FiniteKrausQuantumOperations
 lean-workflow: 2026-12-03T19:21:46.946Z running translator FiniteKrausQuantumOperations
+lean-workflow: 2026-12-03T19:22:16.962Z running translator FiniteKrausQuantumOperations
+lean-workflow: 2026-12-03T19:22:46.965Z running translator FiniteKrausQuantumOperations
+lean-workflow: 2026-12-03T19:23:16.967Z running translator FiniteKrausQuantumOperations
+lean-workflow: 2026-12-03T19:23:46.978Z running translator FiniteKrausQuantumOperations
+lean-workflow: 2026-12-03T19:24:16.981Z running translator FiniteKrausQuantumOperations
+lean-workflow: 2026-12-03T19:24:18.900Z finish translator FiniteKrausQuantumOperations
+lean-workflow: 2026-12-03T19:24:18.913Z start reviewer-1 FiniteKrausQuantumOperations
+lean-workflow: 2026-12-03T19:24:18.920Z start reviewer-2 FiniteKrausQuantumOperations
+lean-workflow: 2026-12-03T19:24:48.914Z running reviewer-1 FiniteKrausQuantumOperations
+lean-workflow: 2026-12-03T19:24:48.921Z running reviewer-2 FiniteKrausQuantumOperations
+lean-workflow: 2026-12-03T19:25:18.918Z running reviewer-1 FiniteKrausQuantumOperations
+lean-workflow: 2026-12-03T19:25:18.921Z running reviewer-2 FiniteKrausQuantumOperations
+lean-workflow: 2026-12-03T19:25:27.054Z finish reviewer-2 FiniteKrausQuantumOperations
+lean-workflow: 2026-12-03T19:25:40.580Z finish reviewer-1 FiniteKrausQuantumOperations
+lean-workflow: 2026-12-03T19:25:40.616Z start translator PhysicalInstrumentQuantumMechanicsConnection
+lean-workflow: 2026-12-03T19:26:10.620Z running translator PhysicalInstrumentQuantumMechanicsConnection
+lean-workflow: 2026-12-03T19:26:40.630Z running translator PhysicalInstrumentQuantumMechanicsConnection
+lean-workflow: 2026-12-03T19:27:10.642Z running translator PhysicalInstrumentQuantumMechanicsConnection
+lean-workflow: 2026-12-03T19:27:40.646Z running translator PhysicalInstrumentQuantumMechanicsConnection
+lean-workflow: 2026-12-03T19:28:10.662Z running translator PhysicalInstrumentQuantumMechanicsConnection
+lean-workflow: 2026-12-03T19:28:40.662Z running translator PhysicalInstrumentQuantumMechanicsConnection
+lean-workflow: 2026-12-03T19:28:46.033Z finish translator PhysicalInstrumentQuantumMechanicsConnection
+lean-workflow: 2026-12-03T19:28:46.046Z start reviewer-1 PhysicalInstrumentQuantumMechanicsConnection
+lean-workflow: 2026-12-03T19:28:46.055Z start reviewer-2 PhysicalInstrumentQuantumMechanicsConnection
+lean-workflow: 2026-12-03T19:29:16.050Z running reviewer-1 PhysicalInstrumentQuantumMechanicsConnection
+lean-workflow: 2026-12-03T19:29:16.055Z running reviewer-2 PhysicalInstrumentQuantumMechanicsConnection
+lean-workflow: 2026-12-03T19:29:46.060Z running reviewer-1 PhysicalInstrumentQuantumMechanicsConnection
+lean-workflow: 2026-12-03T19:29:46.069Z running reviewer-2 PhysicalInstrumentQuantumMechanicsConnection
+lean-workflow: 2026-12-03T19:30:02.256Z finish reviewer-1 PhysicalInstrumentQuantumMechanicsConnection
+lean-workflow: 2026-12-03T19:30:06.741Z finish reviewer-2 PhysicalInstrumentQuantumMechanicsConnection
+lean-workflow: queued connection for FiniteKrausQuantumOperations
+lean-workflow: 2026-12-03T19:30:06.834Z start proof-coordinator
+lean-workflow: 2026-12-03T19:30:36.835Z running proof-coordinator
+lean-workflow: 2026-12-03T19:31:06.835Z running proof-coordinator
+lean-workflow: 2026-12-03T19:31:36.836Z running proof-coordinator
+lean-workflow: 2026-12-03T19:32:06.836Z running proof-coordinator
+lean-workflow: 2026-12-03T19:32:36.837Z running proof-coordinator
+lean-workflow: 2026-12-03T19:33:06.842Z running proof-coordinator
+lean-workflow: 2026-12-03T19:33:36.842Z running proof-coordinator
+lean-workflow: 2026-12-03T19:34:06.844Z running proof-coordinator
+lean-workflow: 2026-12-03T19:34:36.845Z running proof-coordinator
+lean-workflow: queued connection for TerminalFineRecordStorageCount
+lean-workflow: 2026-12-03T19:35:06.846Z running proof-coordinator
+lean-workflow: 2026-12-03T19:35:36.846Z running proof-coordinator
+lean-workflow: 2026-12-03T19:36:06.847Z running proof-coordinator
+lean-workflow: 2026-12-03T19:36:36.847Z running proof-coordinator
+lean-workflow: queued connection for QuantumCodeEncoding
+lean-workflow: queued connection for FiniteProjectiveMeasurement
+lean-workflow: queued connection for FiniteKrausRepresentation
+lean-workflow: queued connection for LocalOperatorSupport
+lean-workflow: queued connection for QuantumCodeDistance
+lean-workflow: queued connection for HeraldedVerificationContract
+lean-workflow: queued connection for FiniteQuantumInstrument
+lean-workflow: 2026-12-03T19:37:06.849Z running proof-coordinator
+lean-workflow: 2026-12-03T19:37:36.850Z running proof-coordinator
+lean-workflow: 2026-12-03T19:38:06.852Z running proof-coordinator
+lean-workflow: 2026-12-03T19:38:36.851Z running proof-coordinator
+lean-workflow: 2026-12-03T19:39:06.851Z running proof-coordinator
+lean-workflow: 2026-12-03T19:39:36.853Z running proof-coordinator
+lean-workflow: 2026-12-03T19:40:06.853Z running proof-coordinator
+lean-workflow: 2026-12-03T19:40:36.854Z running proof-coordinator
+lean-workflow: 2026-12-03T19:41:06.854Z running proof-coordinator
+lean-workflow: 2026-12-03T19:41:36.855Z running proof-coordinator
+lean-workflow: 2026-12-03T19:42:06.856Z running proof-coordinator
+lean-workflow: 2026-12-03T19:42:36.856Z running proof-coordinator
+lean-workflow: queued translation review for LocalOperatorSupport
+lean-workflow: 2026-12-03T19:43:06.857Z running proof-coordinator
+lean-workflow: 2026-12-03T19:43:36.858Z running proof-coordinator
+lean-workflow: 2026-12-03T19:44:06.858Z running proof-coordinator
+lean-workflow: 2026-12-03T19:44:36.859Z running proof-coordinator
+lean-workflow: 2026-12-03T19:45:06.859Z running proof-coordinator
+lean-workflow: 2026-12-03T19:45:36.859Z running proof-coordinator
+lean-workflow: 2026-12-03T19:46:06.859Z running proof-coordinator
+lean-workflow: 2026-12-03T19:46:36.860Z running proof-coordinator
+lean-workflow: 2026-12-03T19:47:06.860Z running proof-coordinator
+lean-workflow: 2026-12-03T19:47:36.860Z running proof-coordinator
+lean-workflow: 2026-12-03T19:48:06.860Z running proof-coordinator
+lean-workflow: 2026-12-03T19:48:36.861Z running proof-coordinator
+lean-workflow: 2026-12-03T19:49:06.863Z running proof-coordinator
+lean-workflow: 2026-12-03T19:49:33.757Z finish proof-coordinator
+lean-workflow: 2026-12-03T19:49:33.852Z start reviewer-1 LocalOperatorSupport
+lean-workflow: 2026-12-03T19:49:33.869Z start reviewer-2 LocalOperatorSupport
+lean-workflow: 2026-12-03T19:50:03.854Z running reviewer-1 LocalOperatorSupport
+lean-workflow: 2026-12-03T19:50:03.870Z running reviewer-2 LocalOperatorSupport
+lean-workflow: 2026-12-03T19:50:33.855Z running reviewer-1 LocalOperatorSupport
+lean-workflow: 2026-12-03T19:50:33.869Z running reviewer-2 LocalOperatorSupport
+lean-workflow: 2026-12-03T19:51:03.633Z finish reviewer-1 LocalOperatorSupport
+lean-workflow: 2026-12-03T19:51:03.869Z running reviewer-2 LocalOperatorSupport
+lean-workflow: 2026-12-03T19:51:33.870Z running reviewer-2 LocalOperatorSupport
+lean-workflow: 2026-12-03T19:52:03.871Z running reviewer-2 LocalOperatorSupport
+lean-workflow: 2026-12-03T19:52:33.871Z running reviewer-2 LocalOperatorSupport
+lean-workflow: 2026-12-03T19:52:41.377Z finish reviewer-2 LocalOperatorSupport
+lean-workflow: 2026-12-03T19:52:41.471Z start proof-coordinator
+lean-workflow: 2026-12-03T19:53:11.472Z running proof-coordinator
+lean-workflow: 2026-12-03T19:53:41.472Z running proof-coordinator
+lean-workflow: 2026-12-03T19:54:11.472Z running proof-coordinator
+lean-workflow: 2026-12-03T19:54:41.472Z running proof-coordinator
+lean-workflow: 2026-12-03T19:55:11.472Z running proof-coordinator
+lean-workflow: 2026-12-03T19:55:41.473Z running proof-coordinator
+lean-workflow: 2026-12-03T19:56:11.473Z running proof-coordinator
+lean-workflow: 2026-12-03T19:56:41.474Z running proof-coordinator
+lean-workflow: 2026-12-03T19:57:11.474Z running proof-coordinator
+lean-workflow: 2026-12-03T19:57:41.474Z running proof-coordinator
+lean-workflow: 2026-12-03T19:58:10.094Z finish proof-coordinator
+lean-workflow: 2026-12-03T19:58:10.150Z start proof-main UniqueFlatPotentialReconstruction
+lean-workflow: 2026-12-03T19:58:10.159Z start proof-main RightCosetPartitionAndPhasePreservingBranch
+lean-workflow: 2026-12-03T19:58:10.168Z start proof-main TwoEdgeErasureGraphProperties
+lean-workflow: 2026-12-03T19:58:40.152Z running proof-main UniqueFlatPotentialReconstruction
+lean-workflow: 2026-12-03T19:58:40.159Z running proof-main RightCosetPartitionAndPhasePreservingBranch
+lean-workflow: 2026-12-03T19:58:40.168Z running proof-main TwoEdgeErasureGraphProperties
+lean-workflow: 2026-12-03T19:59:10.152Z running proof-main UniqueFlatPotentialReconstruction
+lean-workflow: 2026-12-03T19:59:10.159Z running proof-main RightCosetPartitionAndPhasePreservingBranch
+lean-workflow: 2026-12-03T19:59:10.169Z running proof-main TwoEdgeErasureGraphProperties
+lean-workflow: 2026-12-03T19:59:40.153Z running proof-main UniqueFlatPotentialReconstruction
+lean-workflow: 2026-12-03T19:59:40.158Z running proof-main RightCosetPartitionAndPhasePreservingBranch
+lean-workflow: 2026-12-03T19:59:40.169Z running proof-main TwoEdgeErasureGraphProperties
+lean-workflow: 2026-12-03T20:00:10.153Z running proof-main UniqueFlatPotentialReconstruction
+lean-workflow: 2026-12-03T20:00:10.159Z running proof-main RightCosetPartitionAndPhasePreservingBranch
+lean-workflow: 2026-12-03T20:00:10.169Z running proof-main TwoEdgeErasureGraphProperties
+lean-workflow: queued connection for LocalOperatorSupport
+lean-workflow: 2026-12-03T20:00:40.154Z running proof-main UniqueFlatPotentialReconstruction
+lean-workflow: 2026-12-03T20:00:40.159Z running proof-main RightCosetPartitionAndPhasePreservingBranch
+lean-workflow: 2026-12-03T20:00:40.169Z running proof-main TwoEdgeErasureGraphProperties
+lean-workflow: 2026-12-03T20:01:06.846Z finish proof-main UniqueFlatPotentialReconstruction
+lean-workflow: 2026-12-03T20:01:06.896Z start proof-main UniqueFlatPotentialReconstruction
+lean-workflow: 2026-12-03T20:01:10.159Z running proof-main RightCosetPartitionAndPhasePreservingBranch
+lean-workflow: 2026-12-03T20:01:10.169Z running proof-main TwoEdgeErasureGraphProperties
+lean-workflow: 2026-12-03T20:01:36.896Z running proof-main UniqueFlatPotentialReconstruction
+lean-workflow: 2026-12-03T20:01:40.160Z running proof-main RightCosetPartitionAndPhasePreservingBranch
+lean-workflow: 2026-12-03T20:01:40.168Z running proof-main TwoEdgeErasureGraphProperties
+lean-workflow: 2026-12-03T20:02:06.896Z running proof-main UniqueFlatPotentialReconstruction
+lean-workflow: 2026-12-03T20:02:10.161Z running proof-main RightCosetPartitionAndPhasePreservingBranch
+lean-workflow: 2026-12-03T20:02:10.169Z running proof-main TwoEdgeErasureGraphProperties
+lean-workflow: 2026-12-03T20:02:14.742Z start proof-main TopVertexPotentialUpdate
+lean-workflow: 2026-12-03T20:02:36.896Z running proof-main UniqueFlatPotentialReconstruction
+lean-workflow: 2026-12-03T20:02:40.161Z running proof-main RightCosetPartitionAndPhasePreservingBranch
+lean-workflow: 2026-12-03T20:02:40.168Z running proof-main TwoEdgeErasureGraphProperties
+lean-workflow: 2026-12-03T20:02:42.493Z finish proof-main UniqueFlatPotentialReconstruction
+lean-workflow: 2026-12-03T20:02:42.562Z start proof-helper-1 UniqueFlatPotentialReconstruction
+lean-workflow: 2026-12-03T20:02:42.572Z start proof-helper-2 UniqueFlatPotentialReconstruction
+lean-workflow: 2026-12-03T20:02:42.580Z start proof-helper-3 UniqueFlatPotentialReconstruction
+lean-workflow: 2026-12-03T20:02:42.588Z start proof-helper-4 UniqueFlatPotentialReconstruction
+lean-workflow: 2026-12-03T20:02:44.743Z running proof-main TopVertexPotentialUpdate
+lean-workflow: 2026-12-03T20:02:49.224Z finish proof-main RightCosetPartitionAndPhasePreservingBranch
+lean-workflow: 2026-12-03T20:02:49.321Z start proof-main RightBoundaryTranslationOfPotentials
+lean-workflow: queued connection for QuantumCodeDistance
+lean-workflow: 2026-12-03T20:02:57.107Z start proof-coordinator
+lean-workflow: 2026-12-03T20:03:10.169Z running proof-main TwoEdgeErasureGraphProperties
+lean-workflow: 2026-12-03T20:03:12.562Z running proof-helper-1 UniqueFlatPotentialReconstruction
+lean-workflow: 2026-12-03T20:03:12.572Z running proof-helper-2 UniqueFlatPotentialReconstruction
+lean-workflow: 2026-12-03T20:03:12.580Z running proof-helper-3 UniqueFlatPotentialReconstruction
+lean-workflow: 2026-12-03T20:03:12.588Z running proof-helper-4 UniqueFlatPotentialReconstruction
+lean-workflow: 2026-12-03T20:03:14.744Z running proof-main TopVertexPotentialUpdate
+lean-workflow: 2026-12-03T20:03:19.322Z running proof-main RightBoundaryTranslationOfPotentials
+lean-workflow: 2026-12-03T20:03:27.107Z running proof-coordinator
+lean-workflow: 2026-12-03T20:03:40.169Z running proof-main TwoEdgeErasureGraphProperties
+lean-workflow: 2026-12-03T20:03:42.564Z running proof-helper-1 UniqueFlatPotentialReconstruction
+lean-workflow: 2026-12-03T20:03:42.573Z running proof-helper-2 UniqueFlatPotentialReconstruction
+lean-workflow: 2026-12-03T20:03:42.580Z running proof-helper-3 UniqueFlatPotentialReconstruction
+lean-workflow: 2026-12-03T20:03:42.588Z running proof-helper-4 UniqueFlatPotentialReconstruction
+lean-workflow: 2026-12-03T20:03:44.744Z running proof-main TopVertexPotentialUpdate
+lean-workflow: 2026-12-03T20:03:49.324Z running proof-main RightBoundaryTranslationOfPotentials
+lean-workflow: 2026-12-03T20:03:57.107Z running proof-coordinator
+lean-workflow: 2026-12-03T20:04:05.985Z finish proof-helper-1 UniqueFlatPotentialReconstruction
+lean-workflow: 2026-12-03T20:04:10.169Z running proof-main TwoEdgeErasureGraphProperties
+lean-workflow: 2026-12-03T20:04:12.573Z running proof-helper-2 UniqueFlatPotentialReconstruction
+lean-workflow: 2026-12-03T20:04:12.579Z running proof-helper-3 UniqueFlatPotentialReconstruction
+lean-workflow: 2026-12-03T20:04:12.589Z running proof-helper-4 UniqueFlatPotentialReconstruction
+lean-workflow: 2026-12-03T20:04:14.744Z running proof-main TopVertexPotentialUpdate
+lean-workflow: 2026-12-03T20:04:19.324Z running proof-main RightBoundaryTranslationOfPotentials
+lean-workflow: 2026-12-03T20:04:27.108Z running proof-coordinator
+lean-workflow: 2026-12-03T20:04:40.169Z running proof-main TwoEdgeErasureGraphProperties
+lean-workflow: 2026-12-03T20:04:42.574Z running proof-helper-2 UniqueFlatPotentialReconstruction
+lean-workflow: 2026-12-03T20:04:42.580Z running proof-helper-3 UniqueFlatPotentialReconstruction
+lean-workflow: 2026-12-03T20:04:42.588Z running proof-helper-4 UniqueFlatPotentialReconstruction
+lean-workflow: 2026-12-03T20:04:44.745Z running proof-main TopVertexPotentialUpdate
+lean-workflow: 2026-12-03T20:04:49.326Z running proof-main RightBoundaryTranslationOfPotentials
+lean-workflow: 2026-12-03T20:04:57.109Z running proof-coordinator
+lean-workflow: 2026-12-03T20:04:57.596Z finish proof-main TopVertexPotentialUpdate
+lean-workflow: 2026-12-03T20:05:10.170Z running proof-main TwoEdgeErasureGraphProperties
+lean-workflow: 2026-12-03T20:05:12.574Z running proof-helper-2 UniqueFlatPotentialReconstruction
+lean-workflow: 2026-12-03T20:05:12.580Z running proof-helper-3 UniqueFlatPotentialReconstruction
+lean-workflow: 2026-12-03T20:05:12.589Z running proof-helper-4 UniqueFlatPotentialReconstruction
+lean-workflow: 2026-12-03T20:05:19.326Z running proof-main RightBoundaryTranslationOfPotentials
+lean-workflow: 2026-12-03T20:05:25.456Z finish proof-main TwoEdgeErasureGraphProperties
+lean-workflow: 2026-12-03T20:05:25.589Z start proof-main KnillLaflammeSyndromeRecovery
+lean-workflow: 2026-12-03T20:05:27.109Z running proof-coordinator
+lean-workflow: 2026-12-03T20:05:42.575Z running proof-helper-2 UniqueFlatPotentialReconstruction
+lean-workflow: 2026-12-03T20:05:42.583Z running proof-helper-3 UniqueFlatPotentialReconstruction
+lean-workflow: 2026-12-03T20:05:42.589Z running proof-helper-4 UniqueFlatPotentialReconstruction
+lean-workflow: 2026-12-03T20:05:49.326Z running proof-main RightBoundaryTranslationOfPotentials
+lean-workflow: 2026-12-03T20:05:55.590Z running proof-main KnillLaflammeSyndromeRecovery
+lean-workflow: 2026-12-03T20:05:57.109Z running proof-coordinator
+lean-workflow: 2026-12-03T20:06:01.313Z finish proof-helper-2 UniqueFlatPotentialReconstruction
+lean-workflow: 2026-12-03T20:06:12.583Z running proof-helper-3 UniqueFlatPotentialReconstruction
+lean-workflow: 2026-12-03T20:06:12.589Z running proof-helper-4 UniqueFlatPotentialReconstruction
+lean-workflow: 2026-12-03T20:06:19.327Z running proof-main RightBoundaryTranslationOfPotentials
+lean-workflow: 2026-12-03T20:06:25.591Z running proof-main KnillLaflammeSyndromeRecovery
+lean-workflow: 2026-12-03T20:06:27.109Z running proof-coordinator
+lean-workflow: 2026-12-03T20:06:42.583Z running proof-helper-3 UniqueFlatPotentialReconstruction
+lean-workflow: 2026-12-03T20:06:42.595Z running proof-helper-4 UniqueFlatPotentialReconstruction
+lean-workflow: 2026-12-03T20:06:49.327Z running proof-main RightBoundaryTranslationOfPotentials
+lean-workflow: 2026-12-03T20:06:51.290Z finish proof-helper-3 UniqueFlatPotentialReconstruction
+lean-workflow: 2026-12-03T20:06:55.592Z running proof-main KnillLaflammeSyndromeRecovery
+lean-workflow: 2026-12-03T20:06:57.109Z running proof-coordinator
+lean-workflow: 2026-12-03T20:07:08.801Z finish proof-helper-4 UniqueFlatPotentialReconstruction
+lean-workflow: 2026-12-03T20:07:08.854Z start proof-main UniqueFlatPotentialReconstruction
+lean-workflow: 2026-12-03T20:07:19.327Z running proof-main RightBoundaryTranslationOfPotentials
+lean-workflow: 2026-12-03T20:07:25.593Z running proof-main KnillLaflammeSyndromeRecovery
+lean-workflow: 2026-12-03T20:07:27.110Z running proof-coordinator
+lean-workflow: 2026-12-03T20:07:38.854Z running proof-main UniqueFlatPotentialReconstruction
+lean-workflow: 2026-12-03T20:07:49.327Z running proof-main RightBoundaryTranslationOfPotentials
+lean-workflow: 2026-12-03T20:07:55.594Z running proof-main KnillLaflammeSyndromeRecovery
+lean-workflow: 2026-12-03T20:07:57.110Z running proof-coordinator
+lean-workflow: 2026-12-03T20:08:08.855Z running proof-main UniqueFlatPotentialReconstruction
+lean-workflow: 2026-12-03T20:08:19.328Z running proof-main RightBoundaryTranslationOfPotentials
+lean-workflow: 2026-12-03T20:08:25.594Z running proof-main KnillLaflammeSyndromeRecovery
+lean-workflow: 2026-12-03T20:08:27.110Z running proof-coordinator
+lean-workflow: 2026-12-03T20:08:38.857Z running proof-main UniqueFlatPotentialReconstruction
+lean-workflow: 2026-12-03T20:08:49.328Z running proof-main RightBoundaryTranslationOfPotentials
+lean-workflow: 2026-12-03T20:08:55.594Z running proof-main KnillLaflammeSyndromeRecovery
+lean-workflow: 2026-12-03T20:08:57.111Z running proof-coordinator
+lean-workflow: 2026-12-03T20:09:08.858Z running proof-main UniqueFlatPotentialReconstruction
+lean-workflow: 2026-12-03T20:09:19.328Z running proof-main RightBoundaryTranslationOfPotentials
+lean-workflow: 2026-12-03T20:09:25.595Z running proof-main KnillLaflammeSyndromeRecovery
+lean-workflow: 2026-12-03T20:09:27.112Z running proof-coordinator
+lean-workflow: 2026-12-03T20:09:38.858Z running proof-main UniqueFlatPotentialReconstruction
+lean-workflow: 2026-12-03T20:09:45.508Z finish proof-main RightBoundaryTranslationOfPotentials
+lean-workflow: 2026-12-03T20:09:45.573Z start proof-main RightBoundaryTranslationOfPotentials
+lean-workflow: 2026-12-03T20:09:46.339Z finish proof-coordinator

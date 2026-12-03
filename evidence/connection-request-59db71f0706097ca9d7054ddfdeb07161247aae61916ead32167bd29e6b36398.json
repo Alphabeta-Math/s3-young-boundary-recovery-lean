@@ -1,0 +1,15 @@
+{
+  "accepted": true,
+  "request": {
+    "endpoint": "80b30830fb6940c99db0a56d8e1434c6d960a3e3db31509edb5510746a08af22",
+    "decision": {
+      "id": "TerminalFineRecordStorageCount",
+      "reason": "Exact independently reviewed article endpoint. Root proved the finite alphabet cards (the two-element transposition subgroup, S3, Bool and Fin3) and reduced the explicit fixed-width bit formulas to checked natural-number equalities. The exact reviewed type and proof compiled in evidence/record-storage-connection.lean with a separate axiom print showing only propext, Classical.choice and Quot.sound; log retained. All finite decisions here concern only six group elements and the short alphabet lists; the13billion-state register is not enumerated. An initial local elaboration probe used an unavailable Nat.card_bool lemma and a nonmatching Nat.card_perm rewrite; replacing them with Nat.card_eq_fintype_card and kernel decide/rfl fixed the proof without changing any mathematical statement. This is a proposal for ordinary native compilation/axiom/graph verification and grants no manual proof credit.",
+      "proof": "by\n  dsimp only\n  have hc : Nat.card (Equiv.Perm (Fin 3)) = 6 := by\n    rw [Nat.card_eq_fintype_card]\n    decide\n  have hh : Nat.card {g : Equiv.Perm (Fin 3) //\n      g = 1 ∨ g = Equiv.swap (0 : Fin 3) 1} = 2 := by\n    rw [Nat.card_eq_fintype_card]\n    decide\n  have hb : Nat.card Bool = 2 := by\n    rw [Nat.card_eq_fintype_card]\n    rfl\n  simp only [List.map_cons, List.map_nil, List.map_append, List.map_replicate,\n    hh, hc, hb, Nat.card_fin, List.sum_cons, List.sum_nil]\n  decide",
+      "statement": {
+        "type": "let G := Equiv.Perm (Fin 3)\nlet a : G := Equiv.swap (0 : Fin 3) (1 : Fin 3)\nlet H := {g : G // g = 1 ∨ g = a}\nlet vertexAlphabets : List Type := [H, H, G, G, G, G]\nlet fluxAlphabets : List Type := List.replicate 6 G\nlet membershipAlphabets : List Type := List.replicate 3 Bool\nlet fastPathAlphabets : List Type := [Bool, Bool, Fin 3]\nlet terminalAlphabets : List Type :=\n  vertexAlphabets ++ fluxAlphabets ++ membershipAlphabets\nlet fixedWidthBits : List Type → Nat := fun alphabets =>\n  List.sum (List.map (fun A => Nat.clog 2 (Nat.card A)) alphabets)\nList.map Nat.card vertexAlphabets = [2, 2, 6, 6, 6, 6] ∧\nList.map Nat.card fluxAlphabets = List.replicate 6 6 ∧\nList.map Nat.card membershipAlphabets = List.replicate 3 2 ∧\nList.map Nat.card fastPathAlphabets = [2, 2, 3] ∧\nfixedWidthBits terminalAlphabets = 35 ∧\nfixedWidthBits fastPathAlphabets = 4 ∧\nfixedWidthBits (terminalAlphabets ++ fastPathAlphabets) = 39",
+        "value": null
+      }
+    }
+  }
+}

@@ -1,0 +1,241 @@
+'QuantumCodeDistanceHelper.properties' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumCodeDistanceHelper.minimum_properties' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumCodeDistanceHelper.compression_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumCodeDistanceHelper.end_scalar_of_dim_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumCodeDistanceHelper.exists_nonscalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumCodeDistanceHelper.exists_nondetectable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumCodeDistanceHelper.projector_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+research/code-distance-helper/Development.lean:177:3: warning: Variable name `factorNorm` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _factorNorm
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/code-distance-helper/Development.lean:178:3: warning: Variable name `factorInner` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _factorInner
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/code-distance-helper/Development.lean:179:3: warning: Variable name `factorFinite` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _factorFinite
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/code-distance-helper/Development.lean:233:13: warning: Variable name `hn` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hn
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/code-distance-helper/Development.lean:234:3: warning: Variable name `factorNorm` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _factorNorm
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/code-distance-helper/Development.lean:235:3: warning: Variable name `factorInner` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _factorInner
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/code-distance-helper/Development.lean:236:3: warning: Variable name `factorFinite` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _factorFinite
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/code-distance-helper/Development.lean:237:15: warning: Variable name `physicalNorm` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _physicalNorm
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/code-distance-helper/Development.lean:238:3: warning: Variable name `physicalInner` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _physicalInner
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/code-distance-helper/Development.lean:241:3: warning: Variable name `registerInner` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _registerInner
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/code-distance-helper/Development.lean:245:15: warning: Variable name `logicalNorm` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _logicalNorm
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/code-distance-helper/Development.lean:246:3: warning: Variable name `logicalInner` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _logicalInner
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/code-distance-helper/Development.lean:247:3: warning: Variable name `logicalFinite` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _logicalFinite
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/code-distance-helper/Development.lean:248:3: warning: Variable name `hK` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hK
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/code-distance-helper/Development.lean:299:13: warning: Variable name `hn` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hn
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/code-distance-helper/Development.lean:300:3: warning: Variable name `factorNorm` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _factorNorm
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/code-distance-helper/Development.lean:301:3: warning: Variable name `factorInner` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _factorInner
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/code-distance-helper/Development.lean:302:3: warning: Variable name `factorFinite` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _factorFinite
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/code-distance-helper/Development.lean:303:15: warning: Variable name `physicalNorm` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _physicalNorm
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/code-distance-helper/Development.lean:304:3: warning: Variable name `physicalInner` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _physicalInner
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/code-distance-helper/Development.lean:307:3: warning: Variable name `registerInner` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _registerInner
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/code-distance-helper/Development.lean:311:15: warning: Variable name `logicalNorm` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _logicalNorm
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/code-distance-helper/Development.lean:312:3: warning: Variable name `logicalInner` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _logicalInner
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/code-distance-helper/Development.lean:313:3: warning: Variable name `logicalFinite` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _logicalFinite
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/code-distance-helper/Development.lean:314:3: warning: Variable name `hK` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hK
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+theorem QuantumCodeDistance_properties : ∀
+  {LocalOperatorSupport :
+    (n : ℕ) →
+      (H : Fin n → Type) →
+        [factorNorm : (j : Fin n) → NormedAddCommGroup (H j)] →
+          [factorInner : (j : Fin n) → InnerProductSpace ℂ (H j)] →
+            [factorFinite : ∀ (j : Fin n), FiniteDimensional ℂ (H j)] →
+              let factors := fun σ j => H ((Equiv.symm σ) j);
+              let physical := fun σ => PiTensorProduct ℂ (factors σ);
+              let selected := fun σ S => PiTensorProduct ℂ fun j => factors σ ↑j;
+              let complement := fun σ S => PiTensorProduct ℂ fun j => factors σ ↑j;
+              have wire := fun σ => PiTensorProduct.reindex ℂ H σ;
+              (split :
+                (σ : Equiv.Perm (Fin n)) →
+                  (S : Finset (Fin n)) → physical σ ≃ₗ[ℂ] TensorProduct ℂ (selected σ S) (complement σ S)) ×'
+                (emptyRegister : (σ : Equiv.Perm (Fin n)) → selected σ ∅ ≃ₗ[ℂ] ℂ) ×'
+                  (supported : (σ : Equiv.Perm (Fin n)) → Finset (Fin n) → Module.End ℂ (physical σ) → Prop) ×'
+                    (weight : (σ : Equiv.Perm (Fin n)) → Module.End ℂ (physical σ) → ℕ) ×'
+                      (∀ (σ : Equiv.Perm (Fin n)) (S : Finset (Fin n)) (x : (j : Fin n) → factors σ j),
+                          (split σ S) ((PiTensorProduct.tprod ℂ) x) =
+                            ((PiTensorProduct.tprod ℂ) fun j => x ↑j) ⊗ₜ[ℂ] (PiTensorProduct.tprod ℂ) fun j => x ↑j) ∧
+                        (∀ (σ : Equiv.Perm (Fin n)) (x : (j : ↥∅) → factors σ ↑j),
+                            (emptyRegister σ) ((PiTensorProduct.tprod ℂ) x) = 1) ∧
+                          (∀ (σ : Equiv.Perm (Fin n)) (S : Finset (Fin n)) (E : Module.End ℂ (physical σ)),
+                              supported σ S E ↔ ∃ E_S, (split σ S).conj E = TensorProduct.map E_S LinearMap.id) ∧
+                            (∀ (σ : Equiv.Perm (Fin n)) (E : Module.End ℂ (physical σ)),
+                                weight σ E = sInf {k | ∃ S, supported σ S E ∧ S.card = k}) ∧
+                              (∀ (σ : Equiv.Perm (Fin n)) (E : Module.End ℂ (physical σ)), supported σ Finset.univ E) ∧
+                                (∀ (σ : Equiv.Perm (Fin n)) (E : Module.End ℂ (physical σ)),
+                                    ∃ S, supported σ S E ∧ weight σ E = S.card) ∧
+                                  (∀ (σ : Equiv.Perm (Fin n)) (S : Finset (Fin n)) (E : Module.End ℂ (physical σ)),
+                                      supported σ S E → weight σ E ≤ S.card) ∧
+                                    (∀ (σ : Equiv.Perm (Fin n)) (c : ℂ),
+                                        supported σ ∅ (c • LinearMap.id) ∧ weight σ (c • LinearMap.id) = 0) ∧
+                                      (∀ (σ : Equiv.Perm (Fin n)) (S : Finset (Fin n))
+                                          (E : Module.End ℂ (physical (Equiv.refl (Fin n)))),
+                                          supported (Equiv.refl (Fin n)) S E ↔
+                                            supported σ (Finset.map (Equiv.toEmbedding σ) S) ((wire σ).conj E)) ∧
+                                        ∀ (σ : Equiv.Perm (Fin n)) (E : Module.End ℂ (physical (Equiv.refl (Fin n)))),
+                                          weight σ ((wire σ).conj E) = weight (Equiv.refl (Fin n)) E}
+  (n : ℕ),
+  1 ≤ n →
+    ∀ (H : Fin n → Type) [factorNorm : (j : Fin n) → NormedAddCommGroup (H j)]
+      [factorInner : (j : Fin n) → InnerProductSpace ℂ (H j)] [factorFinite : ∀ (j : Fin n), FiniteDimensional ℂ (H j)]
+      (HP : Type) [physicalNorm : NormedAddCommGroup HP] [physicalInner : InnerProductSpace ℂ HP]
+      (register : PiTensorProduct ℂ H ≃ₗ[ℂ] HP),
+      (∀ (x y : (j : Fin n) → H j),
+          inner ℂ (register ((PiTensorProduct.tprod ℂ) y)) (register ((PiTensorProduct.tprod ℂ) x)) =
+            ∏ j, inner ℂ (y j) (x j)) →
+        ∀ (HL : Type) [logicalNorm : NormedAddCommGroup HL] [logicalInner : InnerProductSpace ℂ HL]
+          [logicalFinite : FiniteDimensional ℂ HL],
+          1 ≤ Module.finrank ℂ HL →
+            ∀ (V : HL →ₗᵢ[ℂ] HP),
+              have supportData := LocalOperatorSupport n H;
+              have weight := fun E => supportData.snd.snd.snd.fst (Equiv.refl (Fin n)) (register.symm.conj E);
+              have projectorFor := fun W => W.toLinearMap ∘ₗ LinearMap.adjoint W.toLinearMap;
+              have detectableFor := fun W E => ∃ c, projectorFor W ∘ₗ E ∘ₗ projectorFor W = c • projectorFor W;
+              have distanceFor := fun W =>
+                if Module.finrank ℂ HL = 1 then n + 1 else sInf {k | ∃ E, weight E = k ∧ ¬detectableFor W E};
+              have P := projectorFor V;
+              have detectable := detectableFor V;
+              have distance := distanceFor V;
+              P = projectorFor V ∧
+                (∀ (E : Module.End ℂ HP), detectable E ↔ ∃ c, P ∘ₗ E ∘ₗ P = c • P) ∧
+                  distance = distanceFor V ∧
+                    (Module.finrank ℂ HL = 1 → (∀ (E : Module.End ℂ HP), detectable E) ∧ distance = n + 1) ∧
+                      (2 ≤ Module.finrank ℂ HL →
+                          (∃ E, ¬detectable E ∧ distance = weight E) ∧
+                            ∀ (E : Module.End ℂ HP), ¬detectable E → distance ≤ weight E) ∧
+                        detectable 0 ∧
+                          (∀ (E F : Module.End ℂ HP), detectable E → detectable F → detectable (E + F)) ∧
+                            (∀ (c : ℂ) (E : Module.End ℂ HP), detectable E → detectable (c • E)) ∧
+                              (∀ (E : Module.End ℂ HP), weight E < distance → detectable E) ∧
+                                ∀ (U : HL ≃ₗᵢ[ℂ] HL),
+                                  (∀ (E : Module.End ℂ HP),
+                                      detectable E ↔ detectableFor (V.comp U.toLinearIsometry) E) ∧
+                                    distanceFor (V.comp U.toLinearIsometry) = distance :=
+fun {LocalOperatorSupport} n hn H factorNorm factorInner factorFinite HP physicalNorm physicalInner register
+    registerInner HL logicalNorm logicalInner logicalFinite hK V =>
+  let supportData := LocalOperatorSupport n H;
+  let weight := fun E => supportData.snd.snd.snd.fst (Equiv.refl (Fin n)) (register.symm.conj E);
+  QuantumCodeDistanceHelper.properties n weight hK V
+'QuantumCodeDistance_properties' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumCodeDistance' depends on axioms: [propext, Classical.choice, Quot.sound]

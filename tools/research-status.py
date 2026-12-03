@@ -25,6 +25,8 @@ launcher = str(root / 'tools/codex-worker.py')
 wrappers = {int(pid) for pid, parent, command in rows
             if command.startswith('python3 ' + launcher + ' ')}
 active = sum(int(parent) in wrappers for pid, parent, command in rows)
+reservation_file = root / '.lake/codex-worker-reservations.json'
+reserved = json.loads(reservation_file.read_text())['count'] if reservation_file.exists() else 0
 planned = state.get('plan', {}).get('items', [])
 ids = {item['id'] for item in planned}
 pending_foundations = sum(name not in ids for name in
@@ -35,6 +37,7 @@ result = {
     'kernel_checked_items': len(state['proved']),
     'pending_foundation_admissions': pending_foundations,
     'active_codex_calls': active, 'waiting_or_active_launchers': len(wrappers),
+    'reserved_assistant_slots': reserved,
     'current_english_revision_matches': matched,
     'holds': state.get('proofExternalHolds', {}),
     'blockers': state.get('proofBlockers', {}),
@@ -47,5 +50,5 @@ if args.record:
     with (root / 'evidence/supervision.jsonl').open('a') as stream:
         stream.write(json.dumps(result) + '\n')
 print(json.dumps(result, indent=2))
-if not matched or active > 3:
+if not matched or active + reserved > 3:
     raise SystemExit('Current source binding or worker cap failed; inspect before proceeding.')

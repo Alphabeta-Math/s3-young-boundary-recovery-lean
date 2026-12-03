@@ -1,0 +1,13 @@
+BasisProbe.lean:18:2: error: 'change' tactic failed, pattern
+  star (if f i = f j then 1 else 0) = if j = i then 1 else 0
+is not definitionally equal to target
+  A.conjTranspose.mulVec (PiLp.single 2 (f i) 1).ofLp j = if j = i then 1 else 0
+BasisProbe.lean:17:4: warning: This simp argument is unused:
+  Matrix.mulVec_single_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.toEuclideanLin, Matrix.toLpLin_apply, EuclideanSpace.single, PiLp.single_apply,
+    WithLp.ofLp_toLp]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'indicator_adjoint_single' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

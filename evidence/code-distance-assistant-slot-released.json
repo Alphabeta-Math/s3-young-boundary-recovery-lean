@@ -1,0 +1,18 @@
+{
+  "count": 1,
+  "assistant": "/root/s3_diagram_bridge",
+  "reason": "Code-distance assistant completed its checked generic helper and honest dependency-pending exact wrapper. Only local-support assistant remains active; native workers may now use two slots.",
+  "time": "2026-12-03T19:45:37.940895+00:00",
+  "existing_native_worker": {
+    "time": "2026-12-03T19:30:06.874566+00:00",
+    "pid": 733833,
+    "slot": 0,
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "automatic_compaction_tokens": 500000
+  },
+  "assistants": [
+    "/root/s3_diagram_bridge"
+  ],
+  "updated_at": "2026-12-03T19:56:41.532699+00:00"
+}

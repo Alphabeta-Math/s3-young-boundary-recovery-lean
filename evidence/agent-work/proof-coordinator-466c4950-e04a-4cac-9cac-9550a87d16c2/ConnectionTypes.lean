@@ -1,0 +1,29 @@
+import Proofs.PhyslibCompat.Kraus
+import Mathlib.Analysis.InnerProductSpace.Adjoint
+import Mathlib.Analysis.InnerProductSpace.Positive
+import Mathlib.LinearAlgebra.PiTensorProduct.Basic
+import Mathlib.Analysis.Matrix.PosDef
+import Mathlib.Probability.Independence.Basic
+import Mathlib.MeasureTheory.Integral.Lebesgue.Add
+import Mathlib.Analysis.SpecificLimits.Basic
+import MackeyDiagrams.LinearDots
+#check S3PhysicslibCompat.kraus_channel
+#check S3PhysicslibCompat.ofKraus_density
+#check S3PhysicslibCompat.kraus_outcome_law
+#check S3PhysicslibCompat.ofKraus_isCompletelyPositive
+#check S3PhysicslibCompat.amplify_kronecker
+#check LinearIsometry.adjoint_comp_self'
+#check LinearMap.range_self_comp_adjoint
+#check LinearMap.posSemidef_toMatrix_iff
+#check LinearMap.IsPositive.trace_nonneg
+#check PiTensorProduct.reindex
+#check PiTensorProduct.tmulEquivDep
+#check PiTensorProduct.isEmptyEquiv
+#check Matrix.IsHermitian.conjStarAlgAut_star_eigenvectorUnitary
+#check Matrix.PosSemidef.eigenvalues_nonneg
+#check ProbabilityTheory.iIndepFun_iff_measure_inter_preimage_eq_mul
+#check MeasureTheory.lintegral_tsum
+#check ENNReal.tsum_geometric
+#check MackeyDiagrams.Diagram.eval_linearUpDot_single
+#print axioms S3PhysicslibCompat.kraus_channel
+#print axioms Matrix.IsHermitian.conjStarAlgAut_star_eigenvectorUnitary

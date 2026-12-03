@@ -1,0 +1,62 @@
+S3PhysicslibCompat.kraus_channel.{u_1, u_2, u_3} {A : Type u_1} {B : Type u_2} {I : Type u_3} [Fintype A] [Fintype B]
+  [Fintype I] [DecidableEq A] (M : I → Matrix B A ℂ) (hTP : ∑ k, (M k).conjTranspose * M k = 1) :
+  S3PhysicslibCompat.IsCompletelyPositive (S3PhysicslibCompat.ofKraus M M) ∧
+    S3PhysicslibCompat.IsTracePreserving (S3PhysicslibCompat.ofKraus M M)
+S3PhysicslibCompat.ofKraus_density.{u_1, u_2, u_3} {A : Type u_1} {B : Type u_2} {I : Type u_3} [Fintype A] [Fintype B]
+  [Fintype I] [DecidableEq A] (M : I → Matrix B A ℂ) (hTP : ∑ k, (M k).conjTranspose * M k = 1) (ρ : Matrix A A ℂ)
+  (hρ : ρ.PosSemidef) (htrace : ρ.trace = 1) :
+  ((S3PhysicslibCompat.ofKraus M M) ρ).PosSemidef ∧ ((S3PhysicslibCompat.ofKraus M M) ρ).trace = 1
+S3PhysicslibCompat.kraus_outcome_law.{u_1, u_2, u_3} {A : Type u_1} {B : Type u_2} {I : Type u_3} [Fintype A]
+  [Fintype B] [Fintype I] [DecidableEq A] (M : I → Matrix B A ℂ) (hTP : ∑ k, (M k).conjTranspose * M k = 1)
+  (ρ : Matrix A A ℂ) (hρ : ρ.PosSemidef) (htrace : ρ.trace = 1) :
+  (∀ (k : I), 0 ≤ (M k * ρ * (M k).conjTranspose).trace.re) ∧ ∑ k, (M k * ρ * (M k).conjTranspose).trace.re = 1
+S3PhysicslibCompat.ofKraus_isCompletelyPositive.{u_1, u_2, u_3} {A : Type u_1} {B : Type u_2} {I : Type u_3} [Fintype A]
+  [Fintype B] [Fintype I] [DecidableEq A] (M : I → Matrix B A ℂ) :
+  S3PhysicslibCompat.IsCompletelyPositive (S3PhysicslibCompat.ofKraus M M)
+S3PhysicslibCompat.amplify_kronecker.{u_1, u_2} {A : Type u_1} {B : Type u_2} [Fintype A] [Fintype B]
+  (Φ : S3PhysicslibCompat.MatrixMap A B) (n : ℕ) (X : Matrix A A ℂ) (Y : Matrix (Fin n) (Fin n) ℂ) :
+  S3PhysicslibCompat.amplify Φ n (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) X Y) =
+    Matrix.kroneckerMap (fun x1 x2 => x1 * x2) (Φ X) Y
+LinearIsometry.adjoint_comp_self'.{u_1, u_5, u_6} {𝕜 : Type u_1} [RCLike 𝕜] {E : Type u_5} {E' : Type u_6}
+  [NormedAddCommGroup E] [InnerProductSpace 𝕜 E] [FiniteDimensional 𝕜 E] [NormedAddCommGroup E']
+  [InnerProductSpace 𝕜 E'] [FiniteDimensional 𝕜 E'] (f : E →ₗᵢ[𝕜] E') :
+  LinearMap.adjoint f.toLinearMap ∘ₗ f.toLinearMap = LinearMap.id
+LinearMap.range_self_comp_adjoint.{u_1, u_2, u_3} {𝕜 : Type u_1} {E : Type u_2} {F : Type u_3} [RCLike 𝕜]
+  [NormedAddCommGroup E] [NormedAddCommGroup F] [InnerProductSpace 𝕜 E] [InnerProductSpace 𝕜 F] [FiniteDimensional 𝕜 E]
+  [FiniteDimensional 𝕜 F] (A : E →ₗ[𝕜] F) : (A ∘ₗ LinearMap.adjoint A).range = A.range
+LinearMap.posSemidef_toMatrix_iff.{u_1, u_2, u_4} {𝕜 : Type u_1} {E : Type u_2} [RCLike 𝕜] [NormedAddCommGroup E]
+  [InnerProductSpace 𝕜 E] {ι : Type u_4} [Fintype ι] [DecidableEq ι] {A : E →ₗ[𝕜] E} (b : OrthonormalBasis ι 𝕜 E) :
+  ((LinearMap.toMatrix b.toBasis b.toBasis) A).PosSemidef ↔ A.IsPositive
+LinearMap.IsPositive.trace_nonneg.{u_1, u_2} {𝕜 : Type u_1} {E : Type u_2} [RCLike 𝕜] [NormedAddCommGroup E]
+  [InnerProductSpace 𝕜 E] {f : E →ₗ[𝕜] E} (hf : f.IsPositive) : 0 ≤ (LinearMap.trace 𝕜 E) f
+PiTensorProduct.reindex.{u_1, u_2, u_4, u_7} {ι : Type u_1} {ι₂ : Type u_2} (R : Type u_4) [CommSemiring R]
+  (s : ι → Type u_7) [(i : ι) → AddCommMonoid (s i)] [(i : ι) → Module R (s i)] (e : ι ≃ ι₂) :
+  (PiTensorProduct R fun i => s i) ≃ₗ[R] PiTensorProduct R fun i => s (e.symm i)
+PiTensorProduct.tmulEquivDep.{u_1, u_2, u_4, u_12} {ι : Type u_1} {ι₂ : Type u_2} (R : Type u_4) [CommSemiring R]
+  (N : ι ⊕ ι₂ → Type u_12) [(i : ι ⊕ ι₂) → AddCommMonoid (N i)] [(i : ι ⊕ ι₂) → Module R (N i)] :
+  TensorProduct R (PiTensorProduct R fun i₁ => N (Sum.inl i₁)) (PiTensorProduct R fun i₂ => N (Sum.inr i₂)) ≃ₗ[R]
+    PiTensorProduct R fun i => N i
+PiTensorProduct.isEmptyEquiv.{u_1, u_4, u_7} (ι : Type u_1) {R : Type u_4} [CommSemiring R] {s : ι → Type u_7}
+  [(i : ι) → AddCommMonoid (s i)] [(i : ι) → Module R (s i)] [IsEmpty ι] : (PiTensorProduct R fun i => s i) ≃ₗ[R] R
+Matrix.IsHermitian.conjStarAlgAut_star_eigenvectorUnitary.{u_1, u_2} {𝕜 : Type u_1} [RCLike 𝕜] {n : Type u_2}
+  [Fintype n] {A : Matrix n n 𝕜} [DecidableEq n] (hA : A.IsHermitian) :
+  ((Unitary.conjStarAlgAut 𝕜 (Matrix n n 𝕜)) (star hA.eigenvectorUnitary)) A =
+    Matrix.diagonal (RCLike.ofReal ∘ hA.eigenvalues)
+Matrix.PosSemidef.eigenvalues_nonneg.{u_2, u_3} {n : Type u_2} {𝕜 : Type u_3} [Fintype n] [RCLike 𝕜] {A : Matrix n n 𝕜}
+  [DecidableEq n] (hA : A.PosSemidef) (i : n) : 0 ≤ ⋯.eigenvalues i
+ProbabilityTheory.iIndepFun_iff_measure_inter_preimage_eq_mul.{u_1, u_10, u_11} {Ω : Type u_1} {_mΩ : MeasurableSpace Ω}
+  {μ : MeasureTheory.Measure Ω} {ι : Type u_10} {β : ι → Type u_11} {m : (x : ι) → MeasurableSpace (β x)}
+  {f : (i : ι) → Ω → β i} :
+  ProbabilityTheory.iIndepFun f μ ↔
+    ∀ (S : Finset ι) {sets : (i : ι) → Set (β i)},
+      (∀ i ∈ S, MeasurableSet (sets i)) → μ (⋂ i ∈ S, f i ⁻¹' sets i) = ∏ i ∈ S, μ (f i ⁻¹' sets i)
+MeasureTheory.lintegral_tsum.{u_1, u_2} {α : Type u_1} {β : Type u_2} {m : MeasurableSpace α}
+  {μ : MeasureTheory.Measure α} [Countable β] {f : β → α → ENNReal} (hf : ∀ (i : β), AEMeasurable (f i) μ) :
+  ∫⁻ (a : α), ∑' (i : β), f i a ∂μ = ∑' (i : β), ∫⁻ (a : α), f i a ∂μ
+ENNReal.tsum_geometric (r : ENNReal) : ∑' (n : ℕ), r ^ n = (1 - r)⁻¹
+MackeyDiagrams.Diagram.eval_linearUpDot_single.{u, v} {U : Type u} [Group U] {K H : Subgroup U} {R : Type v}
+  [CommSemiring R] {a b : MackeyDiagrams.ConjEmbedding H K} (c : MackeyDiagrams.Dot a b →₀ R) (x : ↥K) :
+  (MackeyDiagrams.Diagram.linearUpDot c).eval.toLinearMap (Finsupp.single x 1) =
+    (List.map (fun d => c d • Finsupp.single (x * d.element) 1) c.support.toList).sum
+'S3PhysicslibCompat.kraus_channel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Matrix.IsHermitian.conjStarAlgAut_star_eigenvectorUnitary' depends on axioms: [propext, Classical.choice, Quot.sound]

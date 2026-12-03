@@ -1,0 +1,64 @@
+research/local-support-helper/Support.lean:20:69: error: unsolved goals
+ι : Type
+inst✝³ : Fintype ι
+inst✝² : DecidableEq ι
+M : ι → Type
+inst✝¹ : (i : ι) → AddCommGroup (M i)
+inst✝ : (i : ι) → Module ℂ (M i)
+S : Finset ι
+x : (i : ι) → M i
+⊢ ((PiTensorProduct.reindex ℂ M (Equiv.sumCompl fun j => j ∈ S).symm).trans
+        (PiTensorProduct.tmulEquivDep ℂ fun j => M ((Equiv.sumCompl fun j => j ∈ S) j)).symm)
+      ((PiTensorProduct.tprod ℂ) x) =
+    ((PiTensorProduct.tprod ℂ) fun j => x ↑j) ⊗ₜ[ℂ] (PiTensorProduct.tprod ℂ) fun j => x ↑j
+research/local-support-helper/Support.lean:21:15: warning: This simp argument is unused:
+  PiTensorProduct.reindex_tprod
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [split, PiTensorProduct.tmulEquivDep_symm_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/local-support-helper/Support.lean:21:46: warning: This simp argument is unused:
+  PiTensorProduct.tmulEquivDep_symm_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [split, PiTensorProduct.reindex_tprod]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/local-support-helper/Support.lean:27:22: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+research/local-support-helper/Support.lean:52:8: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+ι : Type
+inst✝³ : Fintype ι
+inst✝² : DecidableEq ι
+M : ι → Type
+inst✝¹ : (i : ι) → AddCommGroup (M i)
+inst✝ : (i : ι) → Module ℂ (M i)
+σ : Equiv.Perm ι
+S : Finset ι
+⊢ (↑(split (fun j => M ((Equiv.symm σ) j)) (Finset.map (Equiv.toEmbedding σ) S)) ∘ₗ
+          ↑(PiTensorProduct.reindex ℂ M σ)).compMultilinearMap
+      (PiTensorProduct.tprod ℂ) =
+    (↑(TensorProduct.congr (selWire M σ S) (restWire M σ S)) ∘ₗ ↑(split M S)).compMultilinearMap
+      (PiTensorProduct.tprod ℂ)
+LinearEquiv.conj.{u_12, u_13, u_20, u_21} {R₁' : Type u_12} {R₂' : Type u_13} {M₁' : Type u_20} {M₂' : Type u_21}
+  [CommSemiring R₁'] [CommSemiring R₂'] [AddCommMonoid M₁'] [AddCommMonoid M₂'] [Module R₁' M₁'] [Module R₂' M₂']
+  {σ₁'₂' : R₁' →+* R₂'} {σ₂'₁' : R₂' →+* R₁'} [RingHomInvPair σ₁'₂' σ₂'₁'] [RingHomInvPair σ₂'₁' σ₁'₂']
+  (e : M₁' ≃ₛₗ[σ₁'₂'] M₂') : Module.End R₁' M₁' ≃ₛₗ[σ₁'₂'] Module.End R₂' M₂'
+Nat.sInf_mem {s : Set ℕ} (h : s.Nonempty) : sInf s ∈ s
+csInf_mem.{u_1} {α : Type u_1} [ConditionallyCompleteLinearOrder α] {s : Set α} [WellFoundedLT α] (hs : s.Nonempty) :
+  sInf s ∈ s
+TensorProduct.map_smul_left.{u_1, u_2, u_4, u_5, u_9, u_11} {R : Type u_1} {R₂ : Type u_2} [CommSemiring R]
+  [CommSemiring R₂] {σ₁₂ : R →+* R₂} {M : Type u_4} {N : Type u_5} {M₂ : Type u_9} {N₂ : Type u_11} [AddCommMonoid M]
+  [AddCommMonoid N] [AddCommMonoid M₂] [AddCommMonoid N₂] [Module R M] [Module R N] [Module R₂ M₂] [Module R₂ N₂]
+  (r : R₂) (f : M →ₛₗ[σ₁₂] M₂) (g : N →ₛₗ[σ₁₂] N₂) : TensorProduct.map (r • f) g = r • TensorProduct.map f g
+TensorProduct.map_id.{u_1, u_4, u_5} {R : Type u_1} [CommSemiring R] {M : Type u_4} {N : Type u_5} [AddCommMonoid M]
+  [AddCommMonoid N] [Module R M] [Module R N] : TensorProduct.map LinearMap.id LinearMap.id = LinearMap.id
+research/local-support-helper/Support.lean:60:7: error(lean.unknownIdentifier): Unknown constant `LinearEquiv.conj_smul`
+LinearEquiv.ofEq.{u_1, u_4} {R : Type u_1} {M : Type u_4} [Semiring R] [AddCommMonoid M] {module_M : Module R M}
+  (p q : Submodule R M) (h : p = q) : ↥p ≃ₗ[R] ↥q

@@ -1,0 +1,6 @@
+'FiniteKrausQuantumOperations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumCodeEncoding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteProjectiveMeasurement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteKrausRepresentation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteQuantumInstrument' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeraldedVerificationContract' depends on axioms: [propext, Classical.choice, Quot.sound]

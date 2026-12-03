@@ -1,0 +1,146 @@
+theorem FlatPotentialReconstruction.vertical_reconstruction.{u_1} : ∀ {G : Type u_1} [inst : Group G]
+  (cfg : FlatPotentialReconstruction.Configuration G),
+  FlatPotentialReconstruction.flat cfg →
+    ∀ (x y : Fin 2),
+      cfg.2 x y =
+        FlatPotentialReconstruction.potentials cfg x y.castSucc *
+          (FlatPotentialReconstruction.potentials cfg x y.succ)⁻¹ :=
+fun {G} [Group G] cfg h x y =>
+  have right := Eq.symm (mul_inv_eq_one.mp (h y).right.right);
+  List.Mem.casesOn (motive := fun a x_1 =>
+    List.finRange 2 = a →
+      Fintype.complete x ≍ x_1 →
+        cfg.2 x y =
+          FlatPotentialReconstruction.potentials cfg x y.castSucc *
+            (FlatPotentialReconstruction.potentials cfg x y.succ)⁻¹)
+    (Fintype.complete x)
+    (fun as h_1 =>
+      List.cons.noConfusion h_1 fun head_eq =>
+        Eq.ndrec (motive := fun x =>
+          ∀ (this : x ∈ Fintype.elems),
+            (fun x1 x2 => (fun i => i) x1 :: x2) ⟨1, Nat.le_refl 2⟩ [] ≍ as →
+              this ≍ List.Mem.head as →
+                cfg.2 x y =
+                  FlatPotentialReconstruction.potentials cfg x y.castSucc *
+                    (FlatPotentialReconstruction.potentials cfg x y.succ)⁻¹)
+          (fun this tail_eq =>
+            Eq.ndrec (motive := fun as =>
+              this ≍ List.Mem.head as →
+                cfg.2 ((fun i => i) ⟨0, Nat.le_of_lt (Nat.le_refl 2)⟩) y =
+                  FlatPotentialReconstruction.potentials cfg ((fun i => i) ⟨0, Nat.le_of_lt (Nat.le_refl 2)⟩)
+                      y.castSucc *
+                    (FlatPotentialReconstruction.potentials cfg ((fun i => i) ⟨0, Nat.le_of_lt (Nat.le_refl 2)⟩)
+                        y.succ)⁻¹)
+              (fun h_2 =>
+                id
+                  (Trans.trans (Eq.symm (mul_inv_eq_one.mp (h y).right.left))
+                    (Eq.mpr
+                      (id
+                        (congrArg
+                          (fun _a =>
+                            cfg.1 1 y.castSucc * _a * (cfg.1 1 y.succ)⁻¹ =
+                              cfg.1 1 y.castSucc * cfg.1 2 y.castSucc * (cfg.1 1 y.succ * cfg.1 2 y.succ)⁻¹)
+                          right))
+                      (of_eq_true
+                        (Eq.trans
+                          (congr
+                            (congrArg Eq
+                              (congr
+                                (congrArg HMul.hMul
+                                  (Eq.trans
+                                    (congrArg (HMul.hMul (cfg.1 1 y.castSucc))
+                                      (congrArg (HMul.hMul (cfg.1 2 y.castSucc))
+                                        (FlatPotentialReconstruction.vertical_reconstruction._simp_1_1
+                                          (cfg.1 2 y.succ))))
+                                    (FlatPotentialReconstruction.vertical_reconstruction._simp_1_4 (cfg.1 1 y.castSucc)
+                                      (cfg.1 2 y.castSucc) (cfg.1 2 y.succ ^ (-1)))))
+                                (FlatPotentialReconstruction.vertical_reconstruction._simp_1_1 (cfg.1 1 y.succ))))
+                            (Eq.trans
+                              (congrArg (HMul.hMul (cfg.1 1 y.castSucc * cfg.1 2 y.castSucc))
+                                (Eq.trans
+                                  (FlatPotentialReconstruction.vertical_reconstruction._simp_1_1
+                                    (cfg.1 1 y.succ * cfg.1 2 y.succ))
+                                  (mul_zpow_neg_one (cfg.1 1 y.succ) (cfg.1 2 y.succ))))
+                              (FlatPotentialReconstruction.vertical_reconstruction._simp_1_4
+                                (cfg.1 1 y.castSucc * cfg.1 2 y.castSucc) (cfg.1 2 y.succ ^ (-1))
+                                (cfg.1 1 y.succ ^ (-1)))))
+                          (eq_self
+                            (cfg.1 1 y.castSucc * cfg.1 2 y.castSucc * cfg.1 2 y.succ ^ (-1) *
+                              cfg.1 1 y.succ ^ (-1))))))))
+              (eq_of_heq tail_eq))
+          (eq_of_heq head_eq) (Fintype.complete x))
+    (fun b {as} a h =>
+      List.cons.noConfusion h fun head_eq =>
+        Eq.ndrec (motive := fun b =>
+          (fun x1 x2 => (fun i => i) x1 :: x2) ⟨1, Nat.le_refl 2⟩ [] ≍ as →
+            Fintype.complete x ≍ List.Mem.tail b a →
+              cfg.2 x y =
+                FlatPotentialReconstruction.potentials cfg x y.castSucc *
+                  (FlatPotentialReconstruction.potentials cfg x y.succ)⁻¹)
+          (fun tail_eq =>
+            Eq.ndrec (motive := fun {as} =>
+              ∀ (a : List.Mem x as),
+                Fintype.complete x ≍ List.Mem.tail ((fun i => i) ⟨0, Nat.le_of_lt (Nat.le_refl 2)⟩) a →
+                  cfg.2 x y =
+                    FlatPotentialReconstruction.potentials cfg x y.castSucc *
+                      (FlatPotentialReconstruction.potentials cfg x y.succ)⁻¹)
+              (fun a h =>
+                List.Mem.casesOn (motive := fun a_1 x_1 =>
+                  (fun x1 x2 => (fun i => i) x1 :: x2) ⟨1, Nat.le_refl 2⟩ [] = a_1 →
+                    a ≍ x_1 →
+                      cfg.2 x y =
+                        FlatPotentialReconstruction.potentials cfg x y.castSucc *
+                          (FlatPotentialReconstruction.potentials cfg x y.succ)⁻¹)
+                  a
+                  (fun as h =>
+                    List.cons.noConfusion h fun head_eq =>
+                      Eq.ndrec (motive := fun x =>
+                        ∀ (a : List.Mem x ((fun x1 x2 => (fun i => i) x1 :: x2) ⟨1, Nat.le_refl 2⟩ [])),
+                          [] ≍ as →
+                            a ≍ List.Mem.head as →
+                              cfg.2 x y =
+                                FlatPotentialReconstruction.potentials cfg x y.castSucc *
+                                  (FlatPotentialReconstruction.potentials cfg x y.succ)⁻¹)
+                        (fun a tail_eq =>
+                          Eq.ndrec (motive := fun as =>
+                            a ≍ List.Mem.head as →
+                              cfg.2 ((fun i => i) ⟨1, Nat.le_refl 2⟩) y =
+                                FlatPotentialReconstruction.potentials cfg ((fun i => i) ⟨1, Nat.le_refl 2⟩)
+                                    y.castSucc *
+                                  (FlatPotentialReconstruction.potentials cfg ((fun i => i) ⟨1, Nat.le_refl 2⟩)
+                                      y.succ)⁻¹)
+                            (fun h => right) (eq_of_heq tail_eq))
+                        (eq_of_heq head_eq) a)
+                  (fun b {as} a_1 h =>
+                    List.cons.noConfusion h fun head_eq =>
+                      Eq.ndrec (motive := fun b =>
+                        [] ≍ as →
+                          a ≍ List.Mem.tail b a_1 →
+                            cfg.2 x y =
+                              FlatPotentialReconstruction.potentials cfg x y.castSucc *
+                                (FlatPotentialReconstruction.potentials cfg x y.succ)⁻¹)
+                        (fun tail_eq =>
+                          Eq.ndrec (motive := fun {as} =>
+                            ∀ (a_2 : List.Mem x as),
+                              a ≍ List.Mem.tail ((fun i => i) ⟨1, Nat.le_refl 2⟩) a_2 →
+                                cfg.2 x y =
+                                  FlatPotentialReconstruction.potentials cfg x y.castSucc *
+                                    (FlatPotentialReconstruction.potentials cfg x y.succ)⁻¹)
+                            (fun a_2 h =>
+                              List.Mem.casesOn (motive := fun a x_1 =>
+                                [] = a →
+                                  a_2 ≍ x_1 →
+                                    cfg.2 x y =
+                                      FlatPotentialReconstruction.potentials cfg x y.castSucc *
+                                        (FlatPotentialReconstruction.potentials cfg x y.succ)⁻¹)
+                                a_2 (fun as h => False.elim (noConfusion_of_Nat List.ctorIdx h))
+                                (fun b {as} a h => False.elim (noConfusion_of_Nat List.ctorIdx h)) (Eq.refl [])
+                                (HEq.refl a_2))
+                            (eq_of_heq tail_eq) a_1)
+                        (eq_of_heq head_eq))
+                  (Eq.refl ((fun x1 x2 => (fun i => i) x1 :: x2) ⟨1, Nat.le_refl 2⟩ [])) (HEq.refl a))
+              (eq_of_heq tail_eq) a)
+          (eq_of_heq head_eq))
+    (Eq.refl (List.finRange 2)) (HEq.refl (Fintype.complete x))
+'FlatPotentialReconstruction.vertical_reconstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'vertical_reconstruction_S3' depends on axioms: [propext, Classical.choice, Quot.sound]

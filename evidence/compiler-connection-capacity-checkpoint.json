@@ -1,0 +1,7 @@
+{
+  "time": "2026-12-03T20:02:14.401958+00:00",
+  "action": "temporarily permit one compiler-only connection alongside three active native author teams",
+  "author_capacity": 4,
+  "actual_assistant_limit": 3,
+  "reason": "Two already prepared local-definition support candidates need native compilation while three author mains are running. Official live teams API provides one temporary work slot; the project launcher still strictly permits only three actual Codex children. Return configured teams to3 after LocalOperatorSupport and QuantumCodeDistance are compiled, or if this does not dispatch their queued compiler work. No proof state/credit/statement changes."
+}

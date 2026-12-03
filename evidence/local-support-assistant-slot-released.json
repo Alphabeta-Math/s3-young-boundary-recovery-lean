@@ -1,0 +1,16 @@
+{
+  "count": 0,
+  "assistant": "/root/s3_diagram_bridge",
+  "reason": "Both approved helper assistants completed and stopped. Restore all three native worker slots.",
+  "time": "2026-12-03T19:45:37.940895+00:00",
+  "existing_native_worker": {
+    "time": "2026-12-03T19:30:06.874566+00:00",
+    "pid": 733833,
+    "slot": 0,
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "automatic_compaction_tokens": 500000
+  },
+  "assistants": [],
+  "updated_at": "2026-12-03T20:00:09.426703+00:00"
+}

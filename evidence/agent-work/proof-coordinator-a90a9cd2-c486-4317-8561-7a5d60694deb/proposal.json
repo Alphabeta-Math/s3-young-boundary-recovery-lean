@@ -1,0 +1,81 @@
+{
+  "routes": [
+    {
+      "id": "QuantumCodeDistance",
+      "deps": [
+        "QuantumCodeEncoding",
+        "LocalOperatorSupport"
+      ],
+      "available": [
+        {
+          "module": "Proofs.LocalOperatorSupport",
+          "declaration": "LocalOperatorSupport",
+          "revision": "source sha256:05c92b385ce08cf10a22d8a42f84d87fabaa1923e2119fcf74046f52cee75b42",
+          "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/LocalOperatorSupport.lean",
+          "use": "Now registered at the supplied proofHash. For every n and finite-dimensional complex factor family H, constructs the exact reviewed split, empty-register equivalence, supported predicate and natural weight, with full support, minimum attainment, scalar weight zero and actual permutation transport. No positive factor dimension or n>0 hypothesis is added. QuantumCodeDistance uses its actual returned weight at supportData.2.2.2.1, conjugated through the declared register equivalence. Source and olean SHA256 match evidence/LocalOperatorSupport-compile.json; build and recursive axiom audit both exit 0 with standard axioms only."
+        },
+        {
+          "module": "Proofs.QuantumCodeDistance",
+          "declaration": "QuantumCodeDistance_properties",
+          "revision": "source sha256:4450df4d2166c1636f1513513d68046816a58726eacc95030b9bf9ce7e53c47a",
+          "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/QuantumCodeDistance.lean",
+          "use": "The latest checked source now defines this exact reviewed let-body obligation as a theorem, not a section variable or axiom. Its adapter applies QuantumCodeDistanceHelper.properties to the actual registered LocalOperatorSupport weight. The enclosing definition calls this declaration directly. Current source SHA256 and olean hash match the successful native compile/standard-axiom receipt; context still marks the endpoint queued and held, so this is checked source evidence rather than a claim of completed native registration."
+        },
+        {
+          "module": "Proofs.QuantumCodeDistance",
+          "declaration": "QuantumCodeDistanceHelper.properties",
+          "revision": "source sha256:4450df4d2166c1636f1513513d68046816a58726eacc95030b9bf9ce7e53c47a",
+          "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/QuantumCodeDistance.lean",
+          "use": "Finite-dimensional Hilbert-space lemma for arbitrary weight : End HP → Nat, hK : 1 ≤ finrank Complex HL and an actual isometry V. Proves exactly the projector/detectability/distance fields, rank-one convention, attained minimum for dimension at least two, linearity, below-distance detection and invariance under logical unitaries. It does not assume those conclusions or a decoder. The arbitrary-weight generalization reduces elaboration; the adapter supplies precisely the reviewed physical weight."
+        },
+        {
+          "module": "Mathlib.Analysis.InnerProductSpace.Adjoint",
+          "declaration": "LinearIsometry.adjoint_comp_self'",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Analysis/InnerProductSpace/Adjoint.lean#L1073",
+          "use": "For finite-dimensional source and target, the adjoint of an isometric encoding composed with it is identity. Both finite-dimensional instances must be supplied."
+        }
+      ],
+      "approach": "Concrete change from the previous route: LocalOperatorSupport is now registered and the retained Proofs/QuantumCodeDistance.lean now contains the missing QuantumCodeDistance_properties and its full helper proof. Inspected the current source, including compression_iff, end_scalar_of_dim_one, exists_nonscalar, exists_nondetectable, minimum_properties, projector_unitary and properties, and the adapter to the actual supportData weight. Its endpoint type is the reviewed type modulo whitespace. The current source hash 4450df4d2166c1636f1513513d68046816a58726eacc95030b9bf9ce7e53c47a and compiled olean match evidence/QuantumCodeDistance-compile.json, which currently reports build=0, axiom audit=0 and only propext, Classical.choice, Quot.sound. This evidence is newer than the snapshot hold text. Preserve deps exactly [QuantumCodeEncoding, LocalOperatorSupport] and let the engine reconcile the assigned queued connection, successful receipt and existing hold; this proposal neither clears the hold nor grants registration. No new helper authoring, unchanged full recompilation or upstream rebuild is needed. The former missing-supplier instruction is replaced by the exact import Proofs.LocalOperatorSupport, global declaration LocalOperatorSupport, which is now available in the project compiled closure; connect that same module in the assigned consumer workspace. Carry forward every checked helper named above. The proof follows the portal method: use V*V=I to identify PEP scalar with V*EV scalar; rank one makes every logical endomorphism scalar; for dimension at least two take a logical coordinate rank-one operator on two distinct basis vectors, extend it as V A V*, and show it is nondetectable. Its natural weight gives a nonempty infimum set and Nat.sInf_mem supplies an attaining operator. Logical unitaries preserve VV*, hence the actual detectability set and distance. The smaller algebraic basis construction and arbitrary-weight properties lemma preserve the method and reviewed endpoint; retain their explanatory comments/provenance. QuantumCodeEncoding is imported but not invoked in these proof terms; its existing queued prerequisite stays unchanged, while LocalOperatorSupport is a genuine statement and value dependency. Remaining gap is engine reconciliation of queued/held status, not an unproved mathematical hypothesis. No repairs are requested in this update."
+    },
+    {
+      "id": "LocalOperatorSupport",
+      "deps": [
+        "QuantumCodeEncoding"
+      ],
+      "available": [
+        {
+          "module": "Proofs.LocalOperatorSupport",
+          "declaration": "LocalOperatorSupport_properties",
+          "revision": "source sha256:05c92b385ce08cf10a22d8a42f84d87fabaa1923e2119fcf74046f52cee75b42",
+          "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/LocalOperatorSupport.lean",
+          "use": "The previously absent full obligation is now a proved theorem used by the exact final definition. It supplies all ten reviewed proof fields with no helper assumptions. It uses the checked LocalSupportHelper split, scalar, minimum and wire-transport lemmas; its printed axiom closure and the enclosing endpoint audit contain only standard axioms."
+        },
+        {
+          "module": "Mathlib.LinearAlgebra.PiTensorProduct.Basic",
+          "declaration": "PiTensorProduct.reindex",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/LinearAlgebra/PiTensorProduct/Basic.lean#L677",
+          "use": "Reindexes dependent factors by sigma.symm, as required by the actual wire permutation. This is an algebraic equivalence, not an assumed metric on the tensor register."
+        },
+        {
+          "module": "Mathlib.LinearAlgebra.PiTensorProduct.Basic",
+          "declaration": "PiTensorProduct.tmulEquivDep",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/LinearAlgebra/PiTensorProduct/Basic.lean#L853",
+          "use": "Tensor equivalence for a sum-indexed family. Compose its inverse with reindexing by Equiv.sumCompl to obtain exactly selected factors tensor complement; prove the pure-tensor equation."
+        },
+        {
+          "module": "Mathlib.LinearAlgebra.PiTensorProduct.Basic",
+          "declaration": "PiTensorProduct.isEmptyEquiv",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/LinearAlgebra/PiTensorProduct/Basic.lean#L785",
+          "use": "Canonical empty indexed tensor product equivalence to the scalar ring; requires IsEmpty of the empty support subtype, including n=0."
+        }
+      ],
+      "approach": "Concrete change from the previous route: this endpoint is now in context.proved at supplied proofHash 05c92b385ce08cf10a22d8a42f84d87fabaa1923e2119fcf74046f52cee75b42. Inspected the full retained source and successful native compile/axiom receipt; both source and olean hashes match, and the endpoint type is exactly the reviewed type modulo whitespace. The old unknown-identifier failure is superseded: LocalOperatorSupport_properties is now present and discharges the entire constructor obligation. Carry forward the proved LocalSupportHelper.split_tprod, split_wire, tensor_conj, tensor_factor_of_unit, supported_univ, supported_scalar, supported_wire, weight_attained, weight_le, weight_scalar and weight_wire; do not ask an author to prove them again. The proof preserves the English support method and actual dependent wire permutation: the selected/complement tensor split is defined by sumCompl, reindex and tmulEquivDep.symm, and its square with the full wire is proved on pure tensors. An empty-complement equivalence gives full support, Nat.sInf_mem gives an attained minimum, and support transport plus cardinality preservation gives weight invariance. Empty total registers and zero-dimensional factors remain allowed. Reuse module Proofs.LocalOperatorSupport and the exact declaration/tuple fields in QuantumCodeDistance and later coordinate-support adapters. QuantumCodeEncoding is an existing imported plan prerequisite but is not materially used by this independent algebraic proof; preserve the plan edge during this update and distinguish it from proof-term use at final verification. No further author dispatch, new premise, upstream rebuild or additional proof credit is proposed here; the engine retains registration and final graph authority.",
+      "proofHash": "05c92b385ce08cf10a22d8a42f84d87fabaa1923e2119fcf74046f52cee75b42"
+    }
+  ],
+  "repairs": []
+}

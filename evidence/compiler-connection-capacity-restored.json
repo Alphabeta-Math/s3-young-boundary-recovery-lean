@@ -1,0 +1,6 @@
+{
+  "time": "2026-12-03T20:02:53.292045+00:00",
+  "configured_authoring_teams": 3,
+  "actual_assistant_limit": 3,
+  "reason": "Restore standard authoring capacity after the checked LocalOperatorSupport definition registered. The bounded launcher maintained three actual Codex children throughout. Further prepared queued connections use normal compiler scheduling."
+}

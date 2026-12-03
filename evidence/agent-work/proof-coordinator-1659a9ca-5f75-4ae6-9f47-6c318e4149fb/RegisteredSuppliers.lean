@@ -1,0 +1,12 @@
+import Proofs.FiniteKrausQuantumOperations
+import Proofs.QuantumCodeEncoding
+import Proofs.FiniteProjectiveMeasurement
+import Proofs.FiniteKrausRepresentation
+import Proofs.FiniteQuantumInstrument
+import Proofs.HeraldedVerificationContract
+#print axioms FiniteKrausQuantumOperations
+#print axioms QuantumCodeEncoding
+#print axioms FiniteProjectiveMeasurement
+#print axioms FiniteKrausRepresentation
+#print axioms FiniteQuantumInstrument
+#print axioms HeraldedVerificationContract

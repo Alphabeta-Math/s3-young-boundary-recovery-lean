@@ -1,0 +1,2 @@
+import Proofs.FiniteQuantumInstrument
+#print axioms FiniteQuantumInstrument

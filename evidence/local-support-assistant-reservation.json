@@ -1,0 +1,14 @@
+{
+  "count": 1,
+  "assistant": "/root/s3_diagram_bridge",
+  "reason": "Prove the missing LocalOperatorSupport_properties local helper in an independent scratch workspace while native controller continues. At most two native Codex children plus this one approved Sol assistant.",
+  "time": "2026-12-03T19:45:37.940895+00:00",
+  "existing_native_worker": {
+    "time": "2026-12-03T19:30:06.874566+00:00",
+    "pid": 733833,
+    "slot": 0,
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "automatic_compaction_tokens": 500000
+  }
+}

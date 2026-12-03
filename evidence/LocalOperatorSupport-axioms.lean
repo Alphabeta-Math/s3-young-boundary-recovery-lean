@@ -1,0 +1,2 @@
+import Proofs.LocalOperatorSupport
+#print axioms LocalOperatorSupport
