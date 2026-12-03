@@ -1,0 +1,47 @@
+{
+  "reason": "Owner asked: Have you used anything from physicslib? Surely we need quantum mechanics postulates somewhere. The English revision now explicitly adopts the finite quantum-mechanical model and proves its standard Kraus channel certificate, with an actual physical-instrument application. Preserve all prior endpoints and the continuing coordinator; admit these two owner-requested foundation results through independent endpoint review and native compiled/axiom/graph verification. Compatible Physlib source adaptation and separate import checks are retained; they do not alone grant article proof credit.",
+  "items": [
+    {
+      "id": "FiniteKrausQuantumOperations",
+      "title": "Finite Kraus quantum operations and the normalized Born outcome law",
+      "kind": "theorem",
+      "main": true,
+      "article": {
+        "statement": "\\begin{theorem}[Finite Kraus quantum operations]\nLet $A,B,I$ be finite index sets. In the Hilbert spaces\n$\\mathbb C^A,\\mathbb C^B$ with their orthonormal coordinate bases,\nlet $(M_i)_{i\\in I}$ be a family of matrices representing linear maps\n$\\mathbb C^A\\to\\mathbb C^B$. If $\\sum_iM_i^*M_i=I$, then\n\\[\n \\Phi(X)=\\sum_iM_iXM_i^*\n\\]\nis completely positive and trace preserving: $\\Phi\\otimes\\operatorname{id}_n$\npreserves positive operators for every finite reference dimension $n$,\nand $\\operatorname{tr}\\Phi(X)=\\operatorname{tr}X$. It sends density operators\nto density operators. For every input density operator $\\rho$, the Born\nweights $p_i=\\operatorname{Re}\\operatorname{tr}(M_i\\rho M_i^*)$\nare nonnegative and sum to one.\n\\end{theorem}",
+        "locator": "Appendix A, Theorem A.1, p. 19, owner-requested quantum-foundations revision; english/quantum-foundations.tex. The original core at7d66f623ff4fb45163f11ce7e13ab5f98733b3d1 remains unchanged.",
+        "url": "https://github.com/Alphabeta-Math/s3-young-boundary-recovery-lean/raw/main/english/s3-young-boundary-recovery.pdf"
+      },
+      "portal": null,
+      "deps": [],
+      "external": [
+        "MathlibMatrixTraceCyclicity",
+        "MathlibMatrixPositiveCongruence",
+        "MathlibMatrixKroneckerComposition",
+        "MathlibMatrixKroneckerAdjoint"
+      ]
+    },
+    {
+      "id": "PhysicalInstrumentQuantumMechanicsConnection",
+      "title": "The actual thirteen-edge instrument satisfies the quantum-mechanical channel and Born contracts",
+      "kind": "theorem",
+      "main": true,
+      "article": {
+        "statement": "\\begin{example}[The constructed physical instrument is a quantum operation]\nTake the complete family of preverification abort and terminal operators\nfrom Section 4. Their Kraus-completeness theorem supplies precisely the\nhypothesis above, so this family gives a valid quantum instrument on the\nentire thirteen-edge register. In particular, on encoded input\n$V_G\\rho V_G^*$ the accepted record $r$ has Born weight\n$\\operatorname{Re}\\operatorname{tr}(K_r\\rho K_r^*)/9$ and unnormalized output\n$V_MK_r\\rho K_r^*V_M^*/9$. Summing those accepted weights gives $1/9$.\nThe other physical records account for the remaining probability.\n\\end{example}",
+        "locator": "Appendix A, Example A.2, p. 19, owner-requested quantum-foundations revision; english/quantum-foundations.tex. Its full proof is the final paragraph on p. 19.",
+        "url": "https://github.com/Alphabeta-Math/s3-young-boundary-recovery-lean/raw/main/english/s3-young-boundary-recovery.pdf"
+      },
+      "portal": null,
+      "deps": [
+        "FiniteKrausQuantumOperations",
+        "CompletePhysicalQuantumInstrument",
+        "ParallelProtectedEndpointPrototypeWithHonestCost",
+        "LocalChecksSpecifyExactlyTheEndpointCodes",
+        "RefinementToTheDesiredInstrument"
+      ],
+      "external": [
+        "MathlibMatrixTraceCyclicity",
+        "MathlibMatrixAdjointProduct"
+      ]
+    }
+  ]
+}

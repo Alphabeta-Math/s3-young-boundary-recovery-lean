@@ -72,7 +72,9 @@ $\mathbb C^A\to\mathbb C^B$. If $\sum_iM_i^*M_i=I$, then
 \[
  \Phi(X)=\sum_iM_iXM_i^*
 \]
-is completely positive and trace preserving. It sends density operators
+is completely positive and trace preserving: $\Phi\otimes\operatorname{id}_n$
+preserves positive operators for every finite reference dimension $n$,
+and $\operatorname{tr}\Phi(X)=\operatorname{tr}X$. It sends density operators
 to density operators. For every input density operator $\rho$, the Born
 weights $p_i=\operatorname{Re}\operatorname{tr}(M_i\rho M_i^*)$
 are nonnegative and sum to one.
@@ -83,7 +85,7 @@ from Section 4. Their Kraus-completeness theorem supplies precisely the
 hypothesis above, so this family gives a valid quantum instrument on the
 entire thirteen-edge register. In particular, on encoded input
 $V_G\rho V_G^*$ the accepted record $r$ has Born weight
-$\operatorname{tr}(K_r\rho K_r^*)/9$ and unnormalized output
+$\operatorname{Re}\operatorname{tr}(K_r\rho K_r^*)/9$ and unnormalized output
 $V_MK_r\rho K_r^*V_M^*/9$. Summing those accepted weights gives $1/9$.
 The other physical records account for the remaining probability.
 \end{example}

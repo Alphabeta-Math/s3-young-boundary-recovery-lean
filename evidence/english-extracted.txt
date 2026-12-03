@@ -1035,31 +1035,118 @@ branches agree on arbitrary inputs. No confirmed error in consulted literature w
 Statements about the absence of a prior construction are bounded by this source review; we make
 no claim that this finite prototype settles the full fault-tolerance problem or has worldwide priority.
 References
-[1] Ian
-Xiao,
-Bimodule
-String
-Diagrams
-and
-the
-Generalized
-Mackey
-Decomposi-
-tion,
-paper
-and
-Lean
-companion
-repository,
-https://github.com/Alphabeta-Math/
-mackey-bimodule-diagrams-lean. The compiled supplier snapshot and exact declarations
-used in this project are recorded in the repository’s provenance evidence.
-[2] Ding, Chen and Huang, Hybrid Lattice Surgery between Smooth Boundaries, arXiv:2610.27556v1,
-20 October 2026, Sections II–IV and VI, Appendices C, E.1.1, E.2.1 and F, https://arxiv.
-org/abs/2610.27556v1.
-[3] Manjunath, Mattei, Tiwari and Ellison, Universal quantum computation with group surface
-codes, arXiv:2603.05502v2, 11 September 2026, https://arxiv.org/abs/2603.05502v2.
-[4] Sheng-Jie Huang, Alison Warman, Sakura Schäfer-Nameki, and Yanzhu Chen, Hybrid Lattice
-Surgery: Non-Clifford Gates via Non-Abelian Surface Codes, arXiv:2510.20890v3, 16 September
-2026, Section 6.6.2, equations (6.45)–(6.52), https://arxiv.org/abs/2510.20890v3.
+[1] Ian Xiao, Bimodule String Diagrams and the Generalized Mackey Decomposition, paper and Lean
+companion repository, https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean. The
+compiled supplier snapshot and exact declarations used in this project are recorded in the repository’s
+provenance evidence.
+[2] Ding, Chen and Huang, Hybrid Lattice Surgery between Smooth Boundaries, arXiv:2610.27556v1, 20
+October 2026, Sections II–IV and VI, Appendices C, E.1.1, E.2.1 and F, https://arxiv.org/abs/2610.
+27556v1.
+[3] Manjunath, Mattei, Tiwari and Ellison, Universal quantum computation with group surface codes,
+arXiv:2603.05502v2, 11 September 2026, https://arxiv.org/abs/2603.05502v2.
+[4] Sheng-Jie Huang, Alison Warman, Sakura Schäfer-Nameki, and Yanzhu Chen, Hybrid Lattice Surgery:
+Non-Clifford Gates via Non-Abelian Surface Codes, arXiv:2510.20890v3, 16 September 2026, Section 6.6.2,
+equations (6.45)–(6.52), https://arxiv.org/abs/2510.20890v3.
+[5] Physlib contributors, Physlib. Selected finite-channel sources and compatible proof adaptation: vendor/
+physlib-compat/README.md.
 17
+
+
+A
+Quantum-mechanical foundations
+Quantum-mechanical model and physical assumptions
+We adopt the standard finite-dimensional model of quantum mechanics. The string-diagram and
+subgroup calculations are mathematical statements inside this model; they do not derive its physical
+postulates.
+States and composition.
+An edge is a six-level system with Hilbert space C[S3] and orthonormal
+group basis. The physical register is the tensor product of these thirteen edge spaces. A state is a
+positive semidefinite operator ρ of trace one; a normalized vector |ψ⟩represents |ψ⟩⟨ψ|. A reference
+system is retained by tensoring our operations with its identity. Example. The input and mixed
+output encodings in Definition 3.3 carry different logical spaces into this same physical register. The
+reference-entangled example following Theorem 3.17 explicitly retains the unknown output qubit’s
+entanglement.
+Reversible evolution and ancillas.
+Closed reversible operations act by unitary maps; on
+density operators, ρ 7→UρU∗. A prepared ancilla is adjoined by a tensor product, and ignoring a
+subsystem uses the partial trace. Example. The reversible coset-label addition in Definition 3.11 is
+a permutation of a data–ancilla orthonormal basis. Its use as a measurement does not require the
+coset representatives to form a group.
+Measurements and the Born rule.
+A finite measurement instrument has Kraus operators
+Mr,α with P
+r,α M∗
+r,αMr,α = I. Its recorded branch is
+Ir(ρ) =
+X
+α
+Mr,αρM∗
+r,α,
+p(r) = Re tr Ir(ρ).
+For p(r) > 0 the conditional output is Ir(ρ)/p(r); when p(r) = 0 no conditional state is assigned.
+The Born rule is the physical probability postulate. For one Kraus operator and a pure input it
+gives p(r) = ∥Mrψ∥2. Example. Applied to the exact branch identity DrVG = VMKr/3, this rule
+gives the probabilities stated in Theorem 3.17. The instrument-completeness theorem proves that
+accepted and aborted branches together obey the required normalization, rather than treating
+postselection as deterministic.
+Locality and the declared noise model.
+An operation on one edge acts as identity on the other
+twelve factors. The preverification fault model allows arbitrary local Kraus operators, including
+those arising from interaction with an inaccessible environment. Trusted terminal checks and reliable
+classical processing are additional assumptions of this particular protocol, rather than consequences
+of quantum mechanics. Example. A dedicated readout ancilla touches one data edge and therefore
+gives a covered local instrument. The three-edge common-controller counterexample is outside that
+local-fault assumption.
+Complete positivity and trace preservation of finite Kraus constructions are mathematical
+consequences of these definitions. Our compatibility port reuses the relevant proof methods from
+Physlib [5]: positivity under congruence, extension by the identity on a reference, and cyclicity of
+the trace. The repository records the exact source, version changes and compiler evidence. Formal
+verification establishes consequences within the stated model; it does not establish an empirical
+postulate from pure algebra.
+18
+
+
+Theorem A.1 (Finite Kraus quantum operations). Let A, B, I be finite index sets. In the Hilbert
+spaces CA, CB with their orthonormal coordinate bases, let (Mi)i∈I be a family of matrices repre-
+senting linear maps CA →CB. If P
+i M∗
+i Mi = I, then
+Φ(X) =
+X
+i
+MiXM∗
+i
+is completely positive and trace preserving: Φ ⊗idn preserves positive operators for every finite
+reference dimension n, and tr Φ(X) = tr X. It sends density operators to density operators. For
+every input density operator ρ, the Born weights pi = Re tr(MiρM∗
+i ) are nonnegative and sum to
+one.
+Example A.2 (The constructed physical instrument is a quantum operation). Take the complete
+family of preverification abort and terminal operators from Section 4. Their Kraus-completeness
+theorem supplies precisely the hypothesis above, so this family gives a valid quantum instrument on
+the entire thirteen-edge register. In particular, on encoded input VGρV ∗
+G the accepted record r has
+Born weight Re tr(KrρK∗
+r )/9 and unnormalized output VMKrρK∗
+r V ∗
+M/9. Summing those accepted
+weights gives 1/9. The other physical records account for the remaining probability.
+Proof. For any reference dimension n, each amplified summand is
+(Mi ⊗In)X(Mi ⊗In)∗.
+Congruence preserves positive semidefiniteness, as does a finite sum. This proves complete positivity.
+Cyclicity and linearity of the trace give
+tr Φ(X) = tr
+(
+X
+i
+M∗
+i Mi)X
+ = tr X.
+Positive trace-one inputs therefore remain positive and trace one. Each positive summand has real
+nonnegative trace, and the traces sum to one, proving the outcome-law assertion. These are the
+finite-channel proof methods reused from Physlib, with an explicit identity-reference connection in
+the compatibility port. For the example, substitute the proved identity DrVG = VMKr/3, use that
+VM is an isometry, and sum using P
+r K∗
+r Kr = I.
+19
