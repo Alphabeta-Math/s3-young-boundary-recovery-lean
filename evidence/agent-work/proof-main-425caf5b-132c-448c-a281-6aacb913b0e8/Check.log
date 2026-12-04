@@ -1,0 +1,4 @@
+'HeraldedFinal13.ideal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeraldedFinal13.diagonalInsertion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeraldedFinal13.diagonalReplacement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'checked_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]

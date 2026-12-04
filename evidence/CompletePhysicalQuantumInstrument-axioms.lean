@@ -1,0 +1,2 @@
+import Proofs.CompletePhysicalQuantumInstrument
+#print axioms CompletePhysicalQuantumInstrument

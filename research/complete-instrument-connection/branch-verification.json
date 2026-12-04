@@ -1,0 +1,13 @@
+{
+  "time": "2026-12-04T22:41:46.100721+00:00",
+  "actual_exec_session": 58851,
+  "exit_code": 0,
+  "standard_axioms_only": true,
+  "scope": "Actual CompleteInstrument13 accepted preverification branch identity, reusing registered protected prototype with value-preserving representative transport and matching logical matrix coordinates.",
+  "inputs": {
+    "research/complete-instrument-connection/CanonicalSupport.lean": "f0cf43f348e3c8bf220de78edf634d7ee5e0e0dd2cf96e6aa3f12371a7f9e71b",
+    "research/complete-instrument-connection/Branch.lean.in": "20eb01381ad695c32d4621580e25d60030b525670cd3220eccd8df8ec5a13254",
+    "research/complete-instrument-connection/BranchCheck.lean": "b32dd6bb3402aae81e06e99301dd2e377fc0c82cc2a90ba64d609d5c1e027087",
+    "research/complete-instrument-connection/branch-compile.log": "a53983edd0ae4b15299aaadb5aa3142cea5fdf8e34f1afd7eb23ae09e35a58a2"
+  }
+}

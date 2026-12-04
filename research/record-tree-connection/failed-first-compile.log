@@ -1,0 +1,37 @@
+research/record-tree-connection/Check.lean:30:5: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  DecidablePred fun l =>
+    match l with
+    | Sum.inl val => False
+    | Sum.inr p => p.2 = t0
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+research/record-tree-connection/Check.lean:145:4: error: Tactic `decide` failed to reduce
+  @decide ({1, Equiv.swap 1 2, Equiv.swap 0 2}.card = 3) (instDecidableEqNat {1, Equiv.swap 1 2, Equiv.swap 0 2}.card 3)
+to `true` or `false`.
+
+After unfolding the instances `instDecidableEqBool`, `instDecidableEqNat`, `Bool.decEq`, `Classical.decEq`, `Classical.propDecidable`, and `Nat.decEq`, reduction got stuck at
+  {1, Equiv.swap 1 2, Equiv.swap 0 2}.card.beq 3
+research/record-tree-connection/Check.lean:154:4: error: [Error pretty printing: (deterministic) timeout at `whnf`, maximum number of heartbeats (2000000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.(invalid MessageData.lazy, missing context)]
+research/record-tree-connection/Check.lean:157:4: error: 'change' tactic failed, pattern
+  {l |
+        match l with
+        | Sum.inl val => False
+        | Sum.inr p => p.2 = fun x => 0}.card =
+    3
+is not definitionally equal to target
+  (Finset.filter accepted Finset.univ).card = 3
+research/record-tree-connection/Check.lean:160:4: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (2000000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+research/record-tree-connection/Check.lean:40:0: error: (deterministic) timeout at `isDefEq`, maximum number of heartbeats (2000000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+'RootRecordTreeEndpoint' does not depend on any axioms
+research/record-tree-connection/Check.lean:170:8: error: (kernel) unknown constant 'RootRecordTreeEndpoint'
+'RootRecordTreeClosed' depends on axioms: [RootRecordTreeClosed, propext, Classical.choice, Quot.sound]

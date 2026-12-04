@@ -1,0 +1,29 @@
+'CompleteInstrument13.completeness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompleteInstrument13.terminal_effect_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompleteInstrument13.terminal_zero_VM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompleteInstrument13.preverification_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompleteInstrument13.T_isometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompleteInstrument13.D_effect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompleteInstrument13.rightCoset_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+research/complete-instrument-connection/BranchCheck.lean:486:10: error: maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+research/complete-instrument-connection/BranchCheck.lean:474:32: warning: This simp argument is unused:
+  LocalChecks13.mul_fintype
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [membership_input, VertexOrbits13.H, VertexOrbits13.a, LocalChecks13.swap_decider,
+    LocalChecks13.insert_decider, CoarsePhase.image_decider, filter_decider, LocalChecks13.univ_fintype,
+    LocalChecks13.ite_decider, LocalChecks13.one_decider] at h ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/complete-instrument-connection/BranchCheck.lean:475:31: warning: This simp argument is unused:
+  LocalChecks13.one_decider
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [membership_input, VertexOrbits13.H, VertexOrbits13.a, LocalChecks13.swap_decider,
+    LocalChecks13.insert_decider, CoarsePhase.image_decider, filter_decider, LocalChecks13.univ_fintype,
+    LocalChecks13.mul_fintype, LocalChecks13.ite_decider] at h ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'RootCompleteInstrumentConnection.branch' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

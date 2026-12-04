@@ -1,0 +1,7 @@
+import Proofs.ParallelProtectedEndpointPrototypeWithHonestCost
+import Proofs.HeraldedVerificationContract
+#check ParallelProtectedEndpointPrototypeWithHonestCost
+#check HeraldedVerificationContract
+#check ParallelEndpoint13.trace_kraus
+#print axioms ParallelProtectedEndpointPrototypeWithHonestCost
+#print axioms HeraldedVerificationContract

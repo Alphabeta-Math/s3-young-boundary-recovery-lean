@@ -1,0 +1,135 @@
+ParallelProtectedEndpointPrototypeWithHonestCost :
+  let G := Equiv.Perm (Fin 3);
+  have a := Equiv.swap 0 1;
+  have b := Equiv.swap 1 2;
+  have c := Equiv.swap 0 2;
+  have H := {1, a};
+  have representatives := {1, b, c};
+  let R := ↥representatives;
+  let M := ↥H;
+  let Edge := Fin 3 × Fin 3 ⊕ Fin 2 × Fin 2;
+  let Configuration := Edge → G;
+  let Potential := Fin 2 × Fin 3 → G;
+  let Operator := Matrix Configuration Configuration ℂ;
+  have z := fun g q edge =>
+    match edge with
+    | Sum.inl (x, y) => if x = 0 then g * (q (0, y))⁻¹ else if x = 1 then q (0, y) * (q (1, y))⁻¹ else q (1, y)
+    | Sum.inr (x, y) => q (x, y.castSucc) * (q (x, y.succ))⁻¹;
+  have mixedTuples := {q | ∀ (x : Fin 2), q (x, 2) ∈ H};
+  have VG := fun out g => 1 / 216 * ∑ q, if out = z g q then 1 else 0;
+  have VM := fun out h => 1 / 72 * ∑ q ∈ mixedTuples, if out = z (↑h) q then 1 else 0;
+  have J := fun r g h => if g = ↑h * ↑r then 1 else 0;
+  have K := fun r => (J r).conjTranspose;
+  have rightCoset := fun r => Finset.image (fun h => h * r) H;
+  have P := fun j out inp => if out = inp ∧ inp (Sum.inl (j, 2)) ∈ H then 1 else 0;
+  have Q := fun r out inp => if out = inp ∧ inp (Sum.inl (2, 2)) ∈ rightCoset ↑r then 1 else 0;
+  have boundaryAction := fun r cfg edge =>
+    match edge with
+    | Sum.inl (x, snd) => if x = 2 then cfg edge * r⁻¹ else cfg edge
+    | Sum.inr val => cfg edge;
+  have T := fun r out inp => if out = boundaryAction r inp then 1 else 0;
+  have D := fun r => T ↑r * Q r * P 1 * P 0;
+  have referenceVG := fun n => Matrix.kronecker 1 VG;
+  have referenceVM := fun n => Matrix.kronecker 1 VM;
+  have referenceK := fun n r => Matrix.kronecker 1 (K r);
+  have referenceD := fun n r => Matrix.kronecker 1 (D r);
+  have accepted := fun n r ρ =>
+    referenceD n r * (referenceVG n * ρ * (referenceVG n).conjTranspose) * (referenceD n r).conjTranspose;
+  have successWeight := fun n ρ => (∑ r, accepted n r ρ).trace;
+  have logicalOutcome := fun n r ρ => referenceK n r * ρ * (referenceK n r).conjTranspose;
+  have supported := fun S O =>
+    ∃ A,
+      ∀ (out inp : Configuration),
+        O out inp = if ∀ f ∉ S, out f = inp f then A (fun f => out ↑f) fun f => inp ↑f else 0;
+  have detectable := fun O => ∃ lambda, VM.conjTranspose * O * VM = lambda • 1;
+  have mixedDistance := sInf {k | ∃ S O, S.card = k ∧ supported S O ∧ ¬detectable O};
+  (∀ (r : R), D r * VG = (1 / 3) • (VM * K r)) ∧
+    (VG.conjTranspose * ∑ r, Matrix.conjTranspose (D r) * D r) * VG = (1 / 9) • 1 ∧
+      (∀ (n : ℕ) (ρ : Matrix (Fin n × G) (Fin n × G) ℂ),
+          ρ.PosSemidef →
+            ρ.trace = 1 →
+              successWeight n ρ = 1 / 9 ∧
+                ∀ (r : R),
+                  (successWeight n ρ)⁻¹ • accepted n r ρ =
+                    referenceVM n * logicalOutcome n r ρ * (referenceVM n).conjTranspose) ∧
+        VM.conjTranspose * VM = 1 ∧ mixedDistance = 3
+HeraldedVerificationContract (H K : Type) [NormedAddCommGroup H] [InnerProductSpace ℂ H] [FiniteDimensional ℂ H]
+  [Nontrivial H] [NormedAddCommGroup K] [InnerProductSpace ℂ K] [FiniteDimensional ℂ K] (Ω : Type) [Fintype Ω]
+  [Nonempty Ω] :
+  let EndH := H →ₗ[ℂ] H;
+  let EndK := K →ₗ[ℂ] K;
+  have bH := stdOrthonormalBasis ℂ H;
+  have bK := stdOrthonormalBasis ℂ K;
+  have blockH := fun n X p q => (LinearMap.toMatrix bH.toBasis bH.toBasis) (X p.1 q.1) p.2 q.2;
+  have blockK := fun n Y p q => (LinearMap.toMatrix bK.toBasis bK.toBasis) (Y p.1 q.1) p.2 q.2;
+  let Instrument :=
+    { maps //
+      (∀ (a : Ω) (n : ℕ) (X : Matrix (Fin n) (Fin n) EndH),
+          Matrix.PosSemidef (blockH n X) → Matrix.PosSemidef (blockK n fun i j => (maps a) (X i j))) ∧
+        ∀ (X : EndH), ∑ a, (LinearMap.trace ℂ K) ((maps a) X) = (LinearMap.trace ℂ H) X };
+  let DensityH := { ρ // LinearMap.IsPositive ρ ∧ (LinearMap.trace ℂ H) ρ = 1 };
+  let DensityK := { σ // LinearMap.IsPositive σ ∧ (LinearMap.trace ℂ K) σ = 1 };
+  let OutputChoice :=
+    (C : Type) ×' (C ↪ List Bool) × (Ω → C) ⊕ (A : Type) ×' Fintype A × (A ↪ List Bool) × (Ω → A) ⊕ String;
+  let Preparation := (Ω → EndH →ₗ[ℂ] EndK) × (DensityH → Ω → Option DensityK);
+  have pushforward := fun A f p z => ∑ a, if f a = z then p a else 0;
+  let OutputDeclaration :=
+    (C : Type) ×' (C ↪ List Bool) × (Ω → C) ⊕
+      (A : Type) ×' Fintype A × (A ↪ List Bool) × (Ω → A) × (DensityH → A → ℂ) ⊕ String × Preparation;
+  let ResourceInterface := (Operation : Type) ×' (Operation → NNReal) × List Operation;
+  have interfaceCost := fun d => (List.map d.snd.1 d.snd.2).sum;
+  let Recording := List (List Bool × NNReal);
+  have written := fun r => (List.map Prod.fst r).flatten;
+  have formattingCharge := fun r => (List.map Prod.snd r).sum;
+  have recordingCharge := fun r => ↑(written r).length + formattingCharge r;
+  (I : Instrument) →
+    (success failure : Ω) →
+      success ≠ failure →
+        (declaredOutput : OutputChoice) →
+          (declaredResourceInterfaces : DensityH → Ω → Fin 17 → Option ResourceInterface) →
+            (declaredVerificationInterface declaredFlagInterface : DensityH → Ω → ResourceInterface) →
+              (outputFormatting flagFormatting : DensityH → Ω → Recording) →
+                have payload := fun a =>
+                  match declaredOutput with
+                  | Sum.inl c => c.snd.1 (c.snd.2 a)
+                  | Sum.inr (Sum.inl s) => s.snd.2.1 (s.snd.2.2 a)
+                  | Sum.inr (Sum.inr val) => [];
+                (branch : DensityH → Ω → EndK) ×'
+                  (outcomeProbability : DensityH → Ω → ℂ) ×'
+                    (conditionalState : DensityH → Ω → Option DensityK) ×'
+                      (successProbability : DensityH → ℂ) ×'
+                        (outputDeclaration : OutputDeclaration) ×'
+                          (outputRecording : DensityH → Ω → Recording) ×'
+                            (flagRecording : DensityH → Ω → Recording) ×'
+                              (outputWritten : DensityH → Ω → List Bool) ×'
+                                (flagWritten : DensityH → Ω → List Bool) ×'
+                                  (outputCost : DensityH → Ω → NNReal) ×'
+                                    (resourceInterfaces : DensityH → Ω → Fin 17 → Option ResourceInterface) ×'
+                                      (verificationInterface : DensityH → Ω → ResourceInterface) ×'
+                                        (flagInterface : DensityH → Ω → ResourceInterface) ×'
+                                          (resourceCosts : DensityH → Ω → Fin 17 → Option NNReal) ×'
+                                            (verificationCost : DensityH → Ω → NNReal) ×'
+                                              (successFlagCost : DensityH → Ω → NNReal) ×'
+                                                (conditionalGuarantee : DensityH → DensityK → Prop) ×'
+                                                  (unconditionalGuarantee :
+                                                    Option
+                                                      ((guarantee :
+                                                        DensityH →
+                                                          (Ω → EndK) → (Ω → ℂ) → (Ω → Option DensityK) → Prop) ×'
+                                                        ∀ (ρ : DensityH),
+                                                          guarantee ρ (branch ρ) (outcomeProbability ρ)
+                                                            (conditionalState ρ))) ×'
+                                                    (∀ (ρ : DensityH) (a : Ω), branch ρ a = (↑I a) ↑ρ) ∧
+                                                      (∀ (ρ : DensityH) (a : Ω), LinearMap.IsPositive (branch ρ a)) ∧
+                                                        (∀ (ρ : DensityH) (a : Ω), outcomeProbability ρ a = ⋯) ∧
+                                                          (∀ (ρ : DensityH) (a : Ω), 0 ≤ outcomeProbability ρ a) ∧
+                                                            (∀ (ρ : DensityH),
+                                                                Finset.univ.sum (outcomeProbability ρ) = 1) ∧
+                                                              (∀ (ρ : DensityH) (a : Ω),
+                                                                  (outcomeProbability ρ a).re ≤ 1) ∧
+                                                                ⋯
+ParallelEndpoint13.trace_kraus.{u_2, u_3} {L : Type u_2} {M : Type u_3} [Fintype L] [Fintype M] [DecidableEq L]
+  [DecidableEq M] (K : Matrix M L ℂ) (ρ : Matrix L L ℂ) :
+  (K * ρ * K.conjTranspose).trace = (K.conjTranspose * K * ρ).trace
+'ParallelProtectedEndpointPrototypeWithHonestCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeraldedVerificationContract' depends on axioms: [propext, Classical.choice, Quot.sound]

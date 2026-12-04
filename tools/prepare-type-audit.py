@@ -34,11 +34,12 @@ for item in items:
     snapshots[name] = {'source_sha256': digest,
                        'reviewed_type_sha256': hashlib.sha256(statement['type'].encode()).hexdigest()}
     checks.append('noncomputable def checked_' + name + ' : (\n'
-                  + statement['type'] + '\n) := @' + name + '\n')
+                  + statement['type'] + '\n) := @' + name + '\n'
+                  + '#print axioms checked_' + name + '\n')
 
 text = '\n'.join('import ' + module_root + '.' + item['id'] for item in items)
 text += '\n\nopen scoped TensorProduct Kronecker Matrix ComplexOrder\n'
-text += 'set_option maxHeartbeats 2000000\n\nnamespace EndpointTypeAudit\n\n'
+text += 'set_option maxHeartbeats 2000000\nset_option maxRecDepth 8192\n\nnamespace EndpointTypeAudit\n\n'
 text += '\n'.join(checks) + '\nend EndpointTypeAudit\n'
 output = root / 'evidence/final-endpoint-type-audit.lean'
 output.write_text(text)

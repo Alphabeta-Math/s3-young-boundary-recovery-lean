@@ -1,0 +1,21 @@
+namespace RootCompleteInstrumentConnection
+noncomputable section
+set_option maxHeartbeats 2000000
+set_option maxRecDepth 8192
+
+lemma accepted (r : CompleteInstrument13.R) :
+    CompleteInstrument13.terminal (fun _ => 0) * CompleteInstrument13.D r * LocalChecks13.VG =
+      (1/3 : Complex) • (LocalChecks13.VM * CompleteInstrument13.K r) := by
+  calc
+    _ = CompleteInstrument13.terminal (fun _ => 0) *
+        (CompleteInstrument13.D r * LocalChecks13.VG) := Matrix.mul_assoc _ _ _
+    _ = CompleteInstrument13.terminal (fun _ => 0) *
+        ((1/3 : Complex) • (LocalChecks13.VM * CompleteInstrument13.K r)) := by rw [branch]
+    _ = (1/3 : Complex) • ((CompleteInstrument13.terminal (fun _ => 0) *
+        LocalChecks13.VM) * CompleteInstrument13.K r) := by
+      simp only [Matrix.mul_smul, Matrix.mul_assoc]
+    _ = _ := by rw [CompleteInstrument13.terminal_zero_VM]
+
+#print axioms accepted
+end
+end RootCompleteInstrumentConnection

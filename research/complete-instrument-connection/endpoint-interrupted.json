@@ -1,0 +1,10 @@
+{
+  "time": "2026-12-04T22:58:46.967339+00:00",
+  "actual_exec_session": 62857,
+  "exit_code": 124,
+  "status": "Stopped root duplicate probe after native author submitted a locally checked full endpoint; no proof credit or success is claimed for this interrupted file.",
+  "inputs": {
+    "research/complete-instrument-connection/EndpointCheck.lean": "28c3d3dd2992c2b4bc772ccdf9db05b320407170813b22ee7cd7c3479d242c3b",
+    "research/complete-instrument-connection/endpoint-compile.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "endpoint": "HeraldedCoherentCorrectnessUnderOneFault",
+  "subtask": "Task 3: diagonal insertion, conditional only on exact ideal branch identity",
+  "project_revision": "d37fb6356a6020d60281d3ad29ba70e65edb58c2",
+  "lean": "leanprover/lean4:v4.36.0-rc2",
+  "mathlib": {
+    "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+    "license": "Apache-2.0",
+    "used_declarations": [
+      {
+        "name": "Matrix.ext_iff_mulVec",
+        "source": "Mathlib/Data/Matrix/Mul.lean",
+        "line": 1013
+      },
+      {
+        "name": "Matrix.mulVec_diagonal",
+        "source": "Mathlib/Data/Matrix/Mul.lean",
+        "line": 777
+      }
+    ],
+    "coordinate_algebra": "Also uses Matrix.mulVec_mulVec, mul_assoc, mul_smul; no new external prerequisite is required."
+  },
+  "lean_core": {
+    "declarations": [
+      "List.map_eq_append_iff",
+      "List.foldl_append"
+    ],
+    "license": "Apache-2.0",
+    "pin": "v4.36.0-rc2"
+  },
+  "project_license": "No blanket project license inferred. Existing registered compatible project imports are used locally.",
+  "sources": [
+    {
+      "module": "Proofs.OffDiagonalFaultTermsAreRejected",
+      "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/OffDiagonalFaultTermsAreRejected.lean",
+      "source_sha256": "ef15742c471a286afdcc04b9cc4147dc12af419210af69fcab4a5948f02c8abb",
+      "olean": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/.lake/build/lib/lean/Proofs/OffDiagonalFaultTermsAreRejected.olean",
+      "olean_sha256": "0f13edc09a8ed17016ff4b99a4e6d2efc45b36a1b8411e60005a7141cba447ee"
+    },
+    {
+      "module": "Proofs.TerminalMembershipRestoresMissingSelections",
+      "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/TerminalMembershipRestoresMissingSelections.lean",
+      "source_sha256": "9e830bce1a2f600eb679c0315e4ed1cff738caaa42d891b4b148a191f752e414",
+      "olean": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/.lake/build/lib/lean/Proofs/TerminalMembershipRestoresMissingSelections.olean",
+      "olean_sha256": "d2d9fba46975817b340b5c4606ec07c86f8c1a1af9d944b5a2b780110977db32"
+    },
+    {
+      "module": "Proofs.ExactFullLatticeBranchIdentity",
+      "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/ExactFullLatticeBranchIdentity.lean",
+      "source_sha256": "58551d1ce129888e58678bb1a70d1fde74efbb5e8264b2a171582274e6f9e6b0",
+      "olean": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/.lake/build/lib/lean/Proofs/ExactFullLatticeBranchIdentity.olean",
+      "olean_sha256": "bd087800126b8313da416f0094075613ad212dad5226a43864866ac68aab539e"
+    },
+    {
+      "module": "Proofs.BothEndpointCodesHaveQuantumDistanceThree",
+      "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/BothEndpointCodesHaveQuantumDistanceThree.lean",
+      "source_sha256": "e58e6d12807efaf7924e5928955d0cfc3f9291db92a339841b5a14f3385fa9dc",
+      "olean": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/.lake/build/lib/lean/Proofs/BothEndpointCodesHaveQuantumDistanceThree.olean",
+      "olean_sha256": "18784989839be0172659d6b74b30684da5140dcd3262160f8eec201511529fb9"
+    },
+    {
+      "module": "Proofs.DedicatedAncillaFaultAndExcludedCommonControl",
+      "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/DedicatedAncillaFaultAndExcludedCommonControl.lean",
+      "source_sha256": "40a30cabd95e07a9893ae84d3c8d773130af34ac3132c0ccf20d195fdb3c471f",
+      "olean": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/.lake/build/lib/lean/Proofs/DedicatedAncillaFaultAndExcludedCommonControl.olean",
+      "olean_sha256": "5c95386155578fa9cb3cb07cba9b2774b8b3f8615dd42de535dba4384f963b53"
+    },
+    {
+      "module": "Proofs.HeraldedVerificationContract",
+      "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/HeraldedVerificationContract.lean",
+      "source_sha256": "e2be97f59ced5ff64334724670b96a6e983f848dc58f6c5781fb56ebff177cd4",
+      "olean": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/.lake/build/lib/lean/Proofs/HeraldedVerificationContract.olean",
+      "olean_sha256": "e11368e9d97bd13c0c738fd192a3c1dd9397486d92255be2f5da38b6f8ce2f16"
+    },
+    {
+      "module": "Proofs.LocalChecksSpecifyExactlyTheEndpointCodes",
+      "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/LocalChecksSpecifyExactlyTheEndpointCodes.lean",
+      "source_sha256": "7cdc83f36e7dde0a13de90b907f4a6f3f4ecaaffb3478373d9516885cb51c60a",
+      "olean": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/.lake/build/lib/lean/Proofs/LocalChecksSpecifyExactlyTheEndpointCodes.olean",
+      "olean_sha256": "7177ac2655edd13a03748ccf2f5ea4d463120e0a0604a430d96c4235f5e490b7"
+    }
+  ],
+  "support": {
+    "original": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/evidence/agent-work/proof-main-1bdabd3e-6d61-48ff-9f23-a3834e93266e/SupportOnly.lean",
+    "copy_sha256": "e5154d68e7df48e146ab5abf6a2406eaadd772acd65be499cfac141cbbc76306",
+    "new_source": "Task3Only.lean",
+    "new_source_sha256": "fcfda5737955725733e781a9808f4ceb53c249cb0fdaaf90a78c302aba92a8bd",
+    "proof_use": [
+      "HeraldedConnections13.execute_transport",
+      "HeraldedConnections13.diagonal_unit",
+      "HeraldedConnections13.faulty_mulVec",
+      "HeraldedConnections13.run_one_mulVec",
+      "HeraldedConnections13.localAct_eq",
+      "HeraldedConnections13.runVector_eq",
+      "HeraldedConnections13.one_edge_compression",
+      "HeraldedConnections13.onEdge_supported",
+      "HeraldedConnections13.compress_branch",
+      "OffDiagonal13.schedule_forget",
+      "EndpointDistance13.VM_scalar",
+      "HeraldedConnections13.project_mulVec"
+    ]
+  },
+  "english": {
+    "file": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/english/fault-certificate.tex",
+    "sha256": "403c1fee84243d5ec2c7b51f7e9ba9aed0ceebd516eeb45d153928ac98a53d37",
+    "locator": "unnumbered proof, lines 87-118",
+    "method": "Conjugate a diagonal through suffix permutations, commute past selectors; use ideal branch factor 1/3; compress supported singleton.",
+    "departures": "Only named symbolic matrix/vector adapters and an explicit conditional ideal-branch argument; method and endpoint unchanged. No numbered Alphabeta steps exist here.",
+    "reading_limits": "Read the local theorem/proof, full status-and-corrections ledger, relevant formalization-route notes and the conditional-fault section of research/construction/ENGLISH_REVIEW.md. No fresh remote or PDF check and no translation review."
+  },
+  "verification": {
+    "source": "Check.lean",
+    "source_sha256": "db06b41e720a69def94590f5454bae7e3e50788ec4644ae58359350217e7f210",
+    "log": "Check.log",
+    "log_sha256": "237a68cfac9aed70e33da49f11d83641cc13bb15768a1b449d4685fc44ecd6a3",
+    "exit_code": 0,
+    "command": "bash \"/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh\" \"/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock\" timeout --kill-after=8s 180s \"/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lean\" -j1 Check.lean",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "audits": 8,
+    "final_warnings": 0,
+    "attempts": [
+      {
+        "attempt": 1,
+        "exit_code": 1,
+        "reason": "Kraw lambda binders lacked explicit G/M types; repaired with Matrix.conjTranspose and typed binders. Downstream sorryAx in that failed elaboration was not accepted."
+      },
+      {
+        "attempt": 2,
+        "exit_code": 0,
+        "log": "Check-first-success.log"
+      },
+      {
+        "attempt": 3,
+        "exit_code": 0,
+        "log": "Check.log",
+        "change": "Added literal full-configuration diagonal equality and supported-singleton lemma."
+      },
+      {
+        "attempt": 4,
+        "exit_code": 0,
+        "log": "Check.log",
+        "change": "Added explicit full-register all-pass-projector vector adapter via project_mulVec."
+      }
+    ],
+    "timeouts": 0,
+    "slot_wait_expiries": 0,
+    "memory_failures": 0,
+    "upstream_rebuild": false
+  },
+  "closure_handoff": "No missing compiled closure is identified: task context explicitly states the same-version registered project imports are already available to the controller. Only the supplied existing .olean outputs were loaded. No different-version or unavailable compiled supplier was used.",
+  "remaining_hypotheses": [
+    "Task 1 must supply runMatrix (OffDiagonal13.schedule false s1 s2 r sigma1 sigma2 sigmaR 1) 1 * LocalChecks13.VG = (1/3:Complex) \u2022 (LocalChecks13.VM * HeraldedConnections13.Kraw r).",
+    "For a measurement replacement, Task 2 must first establish accepted equality with the diagonal inserted after the restored ideal measurement; then call inserted_diagonal_of_ideal at that cut."
+  ],
+  "full_endpoint_proved": false,
+  "externalLeanVerifications": "No entries supplied or needed.",
+  "new_prerequisites": [],
+  "agents_spawned": false,
+  "remote_changes": false
+}

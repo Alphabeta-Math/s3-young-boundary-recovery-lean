@@ -1,0 +1,53 @@
+{
+  "project": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean",
+  "project_head_observed": "d37fb6356a6020d60281d3ad29ba70e65edb58c2",
+  "lean": "leanprover/lean4:v4.36.0-rc2",
+  "mathlib": "048fffa1dbcd080d3058fab41d8c188168595c22",
+  "sources": {
+    "Proofs/OffDiagonalFaultTermsAreRejected.lean": "ef15742c471a286afdcc04b9cc4147dc12af419210af69fcab4a5948f02c8abb",
+    "Proofs/TerminalMembershipRestoresMissingSelections.lean": "9e830bce1a2f600eb679c0315e4ed1cff738caaa42d891b4b148a191f752e414",
+    "Proofs/ExactFullLatticeBranchIdentity.lean": "58551d1ce129888e58678bb1a70d1fde74efbb5e8264b2a171582274e6f9e6b0",
+    "Proofs/BothEndpointCodesHaveQuantumDistanceThree.lean": "e58e6d12807efaf7924e5928955d0cfc3f9291db92a339841b5a14f3385fa9dc",
+    "Proofs/DedicatedAncillaFaultAndExcludedCommonControl.lean": "40a30cabd95e07a9893ae84d3c8d773130af34ac3132c0ccf20d195fdb3c471f",
+    "Proofs/HeraldedVerificationContract.lean": "e2be97f59ced5ff64334724670b96a6e983f848dc58f6c5781fb56ebff177cd4",
+    "Proofs/LocalChecksSpecifyExactlyTheEndpointCodes.lean": "7cdc83f36e7dde0a13de90b907f4a6f3f4ecaaffb3478373d9516885cb51c60a",
+    "english/fault-certificate.tex": "403c1fee84243d5ec2c7b51f7e9ba9aed0ceebd516eeb45d153928ac98a53d37",
+    "source/status-and-corrections.md": "bd93356970630b9cdaf79589bf81fdd67cc8d288f8ac258170ef26cd00df7c9d"
+  },
+  "new_prerequisite_ids": [],
+  "missing_compiled_closure": false,
+  "artifacts": {
+    "SupportOnly.lean": "e5154d68e7df48e146ab5abf6a2406eaadd772acd65be499cfac141cbbc76306",
+    "AssemblyOnly.lean": "f2f487c5a037cc12846bb71618f129d8ba6d716a08a2804b813159552a7b7c11",
+    "AdapterOnly.lean": "7900bafd76ca0429586eb2fdf0c21dcbccaa5591271f9bb909ba2fec9c9372ec",
+    "Task4Only.lean": "57eddd1066786a2c96069e356c6b03e03c994ff8b4e1cd3e14c3dc6fee939499",
+    "FullCheck.lean": "4b69c3b380c050c3b60598030b83619e6627656fbd61c64affc38f70730f41d2",
+    "FullCheck.log": "be9731a7e3bcd55f733a0db6fdca3c3212a722220fb84182c6f18671a2ac9c31"
+  },
+  "validation": {
+    "exit_code": 0,
+    "command": "bash \"/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh\" \"/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock\" timeout --kill-after=8s 180s \"/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lean\" -j1 FullCheck.lean",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "warnings": false,
+    "errors": false,
+    "exact_translation_type_preserved": true,
+    "unconditional_article_proof": false,
+    "remaining_hypotheses": [
+      "HeraldedAssembly13.InsertedDiagonal",
+      "HeraldedAssembly13.ReplacedDiagonal"
+    ],
+    "compiler_timeout": false,
+    "memory_failure": false,
+    "separate_slot_wait_deadline": null,
+    "earlier_elaboration_failures": [
+      "AssemblyCheck.log (let-bound ops introduction, repaired)",
+      "FullCheck-attempt1.log (rewrite transparency, repaired)",
+      "FullCheck-attempt2.log (dependent record domain, repaired)",
+      "FullCheck-attempt3.log (congruence assumptions, repaired)"
+    ]
+  }
+}

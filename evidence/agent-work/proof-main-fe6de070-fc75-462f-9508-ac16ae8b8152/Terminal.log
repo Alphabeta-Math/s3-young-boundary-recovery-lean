@@ -1,0 +1,34 @@
+Terminal.lean:377:13: error: Application type mismatch: The argument
+  r
+has type
+  ↥{1, @Equiv.swap (Fin 3) (instDecidableEqFin 3) 1 2, Equiv.swap 0 2}
+but is expected to have type
+  ↥{1, @Equiv.swap (Fin 3) (fun a b => Classical.propDecidable (a = b)) 1 2, Equiv.swap 0 2}
+in the application
+  hh r
+Terminal.lean:377:10: error: (deterministic) timeout at `isDefEq`, maximum number of heartbeats (1000000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+Terminal.lean:353:0: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (1000000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+Terminal.lean:370:41: warning: This simp argument is unused:
+  LocalChecks13.mul_fintype
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [LocalChecks13.univ_fintype, LocalChecks13.ite_decider, LocalChecks13.swap_decider,
+    LocalChecks13.insert_decider, VertexOrbits13.filter_decider] at h ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Terminal.lean:381:6: error: (kernel) unknown constant 'CompleteInstrument13.branch'
+'CompleteInstrument13.completeness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompleteInstrument13.accepted' depends on axioms: [propext,
+ Classical.choice,
+ CompleteInstrument13.accepted,
+ Quot.sound]
+'CompleteInstrument13.terminal_effect_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompleteInstrument13.terminal_zero_VM' depends on axioms: [propext, Classical.choice, Quot.sound]

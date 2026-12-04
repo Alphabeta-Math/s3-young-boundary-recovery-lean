@@ -1,0 +1,9 @@
+GenericPureCheck.lean:100:40: warning: This simp argument is unused:
+  true_and
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [SparseBranch.transition, and_true, Function.comp_apply, List.foldl_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'IdealSchedule13.run_transitions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IdealSchedule13.pure_steps' depends on axioms: [propext, Classical.choice, Quot.sound]

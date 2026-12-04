@@ -1,0 +1,8 @@
+'HeraldedConnections13.diagonal_onEdge_mulVec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeraldedConnections13.onEdge_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeraldedConnections13.final_diagonal_supported' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeraldedConnections13.projected_diagonal_mulVec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeraldedConnections13.runVector_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeraldedConnections13.diagonal_transport_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeraldedConnections13.Kraw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeraldedConnections13.inserted_diagonal_of_ideal' depends on axioms: [propext, Classical.choice, Quot.sound]

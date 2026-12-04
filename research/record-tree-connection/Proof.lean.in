@@ -1,0 +1,30 @@
+by
+  classical
+  intro G a H V E C F I O src tgt action word B avg membership outputChecks b c representatives R Operator rightCoset cosetProjector binary preverification boundaryAction T D checkOrder TerminalRecord terminal AbortPair Leaf accepted kraus
+  have hR : Fintype.card R = 3 := by
+    change Fintype.card {r : G // r ∈ representatives} = 3
+    rw [Fintype.card_coe]
+    dsimp only [representatives, b, c, G]
+    simpa only [LocalChecks13.swap_decider, LocalChecks13.insert_decider] using RootRecordTree.reps_card
+  have hA : Fintype.card AbortPair = 3 := by
+    change Fintype.card {ij : Fin 2 × Fin 2 // ¬ ij = (0,0)} = 3
+    rw [Fintype.card_subtype_compl]
+    simp
+  have hO : Fintype.card O = 15 := by
+    dsimp only [O, I, F, V]
+    norm_num
+  refine ⟨?_, ?_, ?_⟩
+  · change Fintype.card (Sum (AbortPair × R) (R × (O → Fin 2))) = _
+    simp only [Fintype.card_sum, Fintype.card_prod, Fintype.card_fun,
+      hA, hR, hO, Fintype.card_fin]
+  · change (Finset.univ.filter (fun l : Sum (AbortPair × R) (R × TerminalRecord) =>
+      match l with | .inl _ => False | .inr p => p.2 = (fun _ => 0))).card = 3
+    rw [RootRecordTree.accepted_card, hR]
+  · intro X
+    apply RootRecordTree.trace_preserving kraus _ X
+    have h := CompletePhysicalQuantumInstrument.1
+    dsimp only [kraus, Leaf]
+    simp only [Fintype.sum_sum_type, Fintype.sum_prod_type]
+    rw [← Finset.sum_subtype (Finset.univ.filter (fun ij : Fin 2 × Fin 2 => ij ≠ (0,0)))
+      (by intro ij; simp)]
+    exact h

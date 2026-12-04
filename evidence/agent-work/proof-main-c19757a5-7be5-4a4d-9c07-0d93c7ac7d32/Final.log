@@ -1,0 +1,102 @@
+Final.lean:614:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Final.lean:584:4: warning: Variable name `preverification` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _preverification
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Final.lean:604:4: warning: Variable name `abortPairs` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _abortPairs
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Final.lean:631:8: warning: Unused tactic linter: `exact Subsingleton.elim _ _` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Final.lean:634:8: warning: Unused tactic linter: `split` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Final.lean:635:22: warning: Unused tactic linter: `assumption` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Final.lean:635:41: warning: Unused tactic linter: `(funext motive i hp hv; cases i <;> rfl)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Final.lean:635:41: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Final.lean:773:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Final.lean:721:4: warning: Variable name `VG` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _VG
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Final.lean:724:4: warning: Variable name `VM` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _VM
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Final.lean:734:4: warning: Variable name `K` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _K
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Final.lean:813:6: warning: Unused tactic linter: `try` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Final.lean:815:10: warning: Unused tactic linter: `exact Subsingleton.elim _ _` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Final.lean:816:10: warning: Unused tactic linter: `with_reducible rfl` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Final.lean:827:10: warning: Unused tactic linter: `simp only [LocalChecks13.mul_fintype]` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Final.lean:829:10: warning: Unused tactic linter: `exact Subsingleton.elim _ _` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Final.lean:830:10: warning: Unused tactic linter: `with_reducible rfl` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Final.lean:840:8: warning: Unused tactic linter: `exact Subsingleton.elim _ _` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Final.lean:850:8: warning: Unused tactic linter: `exact Subsingleton.elim _ _` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Final.lean:851:8: warning: Unused tactic linter: `with_reducible rfl` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Final.lean:864:8: warning: Unused tactic linter: `exact Subsingleton.elim _ _` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Final.lean:865:8: warning: Unused tactic linter: `with_reducible rfl` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Final.lean:875:8: warning: Unused tactic linter: `exact Subsingleton.elim _ _` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'CompletePhysicalQuantumInstrument' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompleteInstrument13.reviewedCompleteness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompleteInstrument13.reviewedAccepted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompleteInstrument13.preverification_complete_reindex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompleteInstrument13.prod_fintype_decider' depends on axioms: [propext, Classical.choice, Quot.sound]

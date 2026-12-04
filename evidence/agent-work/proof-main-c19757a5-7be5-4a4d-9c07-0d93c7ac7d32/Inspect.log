@@ -1,0 +1,118 @@
+theorem LocalChecks13.insert_decider.{u_1} : ∀ {α : Type u_1} (a : α) (S : Finset α) (d : DecidableEq α),
+  @Eq (Finset α) (@insert α (Finset α) (@Finset.instInsert α d) a S)
+    (@insert α (Finset α) (@Finset.instInsert α (Classical.decEq α)) a S) :=
+fun {α} a S d =>
+  @Finset.ext α (@insert α (Finset α) (@Finset.instInsert α d) a S)
+    (@insert α (Finset α) (@Finset.instInsert α (Classical.decEq α)) a S) fun b =>
+    @of_eq_true
+      (Iff
+        (@Membership.mem α (Finset α) (@SetLike.instMembership (Finset α) α (@Finset.instSetLike α))
+          (@insert α (Finset α) (@Finset.instInsert α d) a S) b)
+        (@Membership.mem α (Finset α) (@SetLike.instMembership (Finset α) α (@Finset.instSetLike α))
+          (@insert α (Finset α) (@Finset.instInsert α (Classical.decEq α)) a S) b))
+      (@Eq.trans Prop
+        (Iff
+          (@Membership.mem α (Finset α) (@SetLike.instMembership (Finset α) α (@Finset.instSetLike α))
+            (@insert α (Finset α) (@Finset.instInsert α d) a S) b)
+          (@Membership.mem α (Finset α) (@SetLike.instMembership (Finset α) α (@Finset.instSetLike α))
+            (@insert α (Finset α) (@Finset.instInsert α (Classical.decEq α)) a S) b))
+        (Iff
+          (Or (@Eq α b a)
+            (@Membership.mem α (Finset α) (@SetLike.instMembership (Finset α) α (@Finset.instSetLike α)) S b))
+          (Or (@Eq α b a)
+            (@Membership.mem α (Finset α) (@SetLike.instMembership (Finset α) α (@Finset.instSetLike α)) S b)))
+        True
+        (@congr Prop Prop
+          (Iff
+            (@Membership.mem α (Finset α) (@SetLike.instMembership (Finset α) α (@Finset.instSetLike α))
+              (@insert α (Finset α) (@Finset.instInsert α d) a S) b))
+          (Iff
+            (Or (@Eq α b a)
+              (@Membership.mem α (Finset α) (@SetLike.instMembership (Finset α) α (@Finset.instSetLike α)) S b)))
+          (@Membership.mem α (Finset α) (@SetLike.instMembership (Finset α) α (@Finset.instSetLike α))
+            (@insert α (Finset α) (@Finset.instInsert α (Classical.decEq α)) a S) b)
+          (Or (@Eq α b a)
+            (@Membership.mem α (Finset α) (@SetLike.instMembership (Finset α) α (@Finset.instSetLike α)) S b))
+          (@congrArg Prop (Prop → Prop)
+            (@Membership.mem α (Finset α) (@SetLike.instMembership (Finset α) α (@Finset.instSetLike α))
+              (@insert α (Finset α) (@Finset.instInsert α d) a S) b)
+            (Or (@Eq α b a)
+              (@Membership.mem α (Finset α) (@SetLike.instMembership (Finset α) α (@Finset.instSetLike α)) S b))
+            Iff (@LocalChecks13.insert_decider._simp_1_1 α d S b a))
+          (@LocalChecks13.insert_decider._simp_1_1 α (Classical.decEq α) S b a))
+        (iff_self
+          (Or (@Eq α b a)
+            (@Membership.mem α (Finset α) (@SetLike.instMembership (Finset α) α (@Finset.instSetLike α)) S b))))
+theorem LocalChecks13.swap_decider.{u_1} : ∀ {α : Type u_1} (x y : α) (d : DecidableEq α),
+  @Eq (Equiv.Perm α) (@Equiv.swap α d x y) (@Equiv.swap α (Classical.decEq α) x y) :=
+fun {α} x y d =>
+  @Eq.casesOn (DecidableEq α) d
+    (fun a t =>
+      @Eq (DecidableEq α) (Classical.decEq α) a →
+        @HEq (@Eq (DecidableEq α) d (Classical.decEq α))
+            (@Subsingleton.elim (DecidableEq α)
+              (@Pi.instSubsingleton α (fun a => (b : α) → Decidable (@Eq α a b)) fun a =>
+                @Pi.instSubsingleton α (fun b => Decidable (@Eq α a b)) fun a_1 =>
+                  instSubsingletonDecidable (@Eq α a a_1))
+              d (Classical.decEq α))
+            (@Eq (DecidableEq α) d a) t →
+          @Eq (Equiv.Perm α) (@Equiv.swap α d x y) (@Equiv.swap α (Classical.decEq α) x y))
+    (Classical.decEq α)
+    (@Subsingleton.elim (DecidableEq α)
+      (@Pi.instSubsingleton α (fun a => (b : α) → Decidable (@Eq α a b)) fun a =>
+        @Pi.instSubsingleton α (fun b => Decidable (@Eq α a b)) fun a_1 => instSubsingletonDecidable (@Eq α a a_1))
+      d (Classical.decEq α))
+    (fun h =>
+      @Eq.ndrec (DecidableEq α) (Classical.decEq α)
+        (fun d =>
+          ∀ (x_1 : @Eq (DecidableEq α) d (Classical.decEq α)),
+            @HEq (@Eq (DecidableEq α) d (Classical.decEq α)) x_1 (@Eq (DecidableEq α) d d)
+                (@Eq.refl (DecidableEq α) d) →
+              @Eq (Equiv.Perm α) (@Equiv.swap α d x y) (@Equiv.swap α (Classical.decEq α) x y))
+        (fun x_1 h => @Eq.refl (Equiv.Perm α) (@Equiv.swap α (Classical.decEq α) x y)) d h
+        (@Subsingleton.elim (DecidableEq α)
+          (@Pi.instSubsingleton α (fun a => (b : α) → Decidable (@Eq α a b)) fun a =>
+            @Pi.instSubsingleton α (fun b => Decidable (@Eq α a b)) fun a_1 => instSubsingletonDecidable (@Eq α a a_1))
+          d (Classical.decEq α)))
+    (@Eq.refl (DecidableEq α) (Classical.decEq α))
+    (@HEq.refl (@Eq (DecidableEq α) d (Classical.decEq α))
+      (@Subsingleton.elim (DecidableEq α)
+        (@Pi.instSubsingleton α (fun a => (b : α) → Decidable (@Eq α a b)) fun a =>
+          @Pi.instSubsingleton α (fun b => Decidable (@Eq α a b)) fun a_1 => instSubsingletonDecidable (@Eq α a a_1))
+        d (Classical.decEq α)))
+@Fintype.decidableEqEquivFintype : {α : Type u_1} →
+  {β : Type u_2} → [DecidableEq β] → [Fintype α] → DecidableEq (Equiv α β)
+def CompleteInstrument13.representatives : Finset VertexOrbits13.G :=
+@insert VertexOrbits13.G (Finset VertexOrbits13.G)
+  (@Finset.instInsert VertexOrbits13.G fun a b =>
+    @Fintype.decidableEqEquivFintype (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+      (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+      (instDecidableEqFin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+      (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) a b)
+  (@OfNat.ofNat VertexOrbits13.G (nat_lit 1)
+    (@One.toOfNat1 VertexOrbits13.G
+      (@Equiv.Perm.instOne (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))))
+  (@insert (Equiv.Perm (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))) (Finset VertexOrbits13.G)
+    (@Finset.instInsert VertexOrbits13.G fun a b =>
+      @Fintype.decidableEqEquivFintype (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+        (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+        (instDecidableEqFin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+        (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) a b)
+    (@Equiv.swap (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+      (instDecidableEqFin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+      (@OfNat.ofNat (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) (nat_lit 1)
+        (@Fin.instOfNat (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))
+          CompleteInstrument13.representatives._proof_1 (nat_lit 1)))
+      (@OfNat.ofNat (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) (nat_lit 2)
+        (@Fin.instOfNat (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))
+          CompleteInstrument13.representatives._proof_1 (nat_lit 2))))
+    (@singleton (Equiv.Perm (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))) (Finset VertexOrbits13.G)
+      (@Finset.instSingleton VertexOrbits13.G)
+      (@Equiv.swap (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+        (instDecidableEqFin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+        (@OfNat.ofNat (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) (nat_lit 0)
+          (@Fin.instOfNat (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))
+            CompleteInstrument13.representatives._proof_1 (nat_lit 0)))
+        (@OfNat.ofNat (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) (nat_lit 2)
+          (@Fin.instOfNat (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))
+            CompleteInstrument13.representatives._proof_1 (nat_lit 2))))))

@@ -1,0 +1,83 @@
+Completeness.lean:119:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+D connected
+preverification connected
+preverification complete
+branch effect connected
+check suppliers connected
+Completeness.lean:67:4: warning: Variable name `VG` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _VG
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Completeness.lean:70:4: warning: Variable name `VM` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _VM
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Completeness.lean:80:4: warning: Variable name `K` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _K
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Completeness.lean:159:6: warning: Unused tactic linter: `try` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Completeness.lean:161:10: warning: Unused tactic linter: `exact Subsingleton.elim _ _` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Completeness.lean:162:10: warning: Unused tactic linter: `with_reducible rfl` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Completeness.lean:164:2: warning: Unused tactic linter: `trace "D connected"` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Completeness.lean:174:10: warning: Unused tactic linter: `simp only [LocalChecks13.mul_fintype]` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Completeness.lean:176:10: warning: Unused tactic linter: `exact Subsingleton.elim _ _` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Completeness.lean:177:10: warning: Unused tactic linter: `with_reducible rfl` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Completeness.lean:179:2: warning: Unused tactic linter: `trace "preverification connected"` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Completeness.lean:188:8: warning: Unused tactic linter: `exact Subsingleton.elim _ _` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Completeness.lean:191:2: warning: Unused tactic linter: `trace "preverification complete"` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Completeness.lean:199:8: warning: Unused tactic linter: `exact Subsingleton.elim _ _` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Completeness.lean:200:8: warning: Unused tactic linter: `with_reducible rfl` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Completeness.lean:202:2: warning: Unused tactic linter: `trace "branch effect connected"` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Completeness.lean:209:2: warning: Unused tactic linter: `trace "check suppliers connected"` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Completeness.lean:215:8: warning: Unused tactic linter: `exact Subsingleton.elim _ _` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Completeness.lean:216:8: warning: Unused tactic linter: `with_reducible rfl` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Completeness.lean:226:8: warning: Unused tactic linter: `exact Subsingleton.elim _ _` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'reviewedCompleteness' depends on axioms: [propext, Classical.choice, Quot.sound]

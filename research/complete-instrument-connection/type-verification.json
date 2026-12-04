@@ -1,0 +1,11 @@
+{
+  "time": "2026-12-04T22:56:58.474611+00:00",
+  "actual_exec_session": 7577,
+  "exit_code": 0,
+  "scope": "Well-formedness of exact reviewed CompletePhysicalQuantumInstrument type only; this is not an endpoint proof.",
+  "standard_axioms_only": true,
+  "inputs": {
+    "research/complete-instrument-connection/TypeCheck.lean": "da4769d9af261f4d155e0bb4ed5419541a51ac15edd9b55097c526d3fc74379e",
+    "research/complete-instrument-connection/type-compile.log": "f20f5e46d9f53caa1083b6bc7f28c2413f45989aec5503f95459d691e440d830"
+  }
+}

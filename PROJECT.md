@@ -5004,7 +5004,7 @@ Files: [reviewed translation](translations/FixedRecordSelectedTupleBijection.jso
 
 ## ParallelAcceptedComponentForAnUnknownQubit: Example 3.16: Accepted and aborted components for an unknown b-coset qubit
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -6343,7 +6343,7 @@ Immediate internal dependencies: ParallelProtectedEndpointPrototypeWithHonestCos
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: WidthRetryIndependentFiniteTails, WidthRetryLIntegralTsum, WidthRetryENNRealGeometricSeries (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
 Files: [reviewed translation](translations/KnownInputRetryCostAndWidthDependentYield.json), [proof](Proofs/KnownInputRetryCostAndWidthDependentYield.lean), [compilation evidence](evidence/KnownInputRetryCostAndWidthDependentYield-compile.json).
 
@@ -6678,7 +6678,7 @@ Files: [reviewed translation](translations/BinaryAbortRetainsNonidentityCosetCoh
 
 ## CompletePhysicalQuantumInstrument: Theorem 4.3: A complete physical quantum instrument
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -8109,7 +8109,7 @@ Files: [reviewed translation](translations/OneRightmostEdgeChangeIsRejected.json
 
 ## HeraldedCoherentCorrectnessUnderOneFault: Theorem 5.5: Heralded coherent correctness under one fault
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -8402,7 +8402,7 @@ Immediate internal dependencies: OffDiagonalFaultTermsAreRejected, TerminalMembe
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: MathlibMatrixUnitBasis, MathlibMatrixAdjointProduct, MathlibReferenceTensorComposition, MathlibReferenceTensorScalar (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: MathlibMatrixUnitBasis, MathlibMatrixAdjointProduct, MathlibReferenceTensorComposition, MathlibReferenceTensorScalar, MathlibPermutedTupleOrder (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
 Files: [reviewed translation](translations/HeraldedCoherentCorrectnessUnderOneFault.json), [proof](Proofs/HeraldedCoherentCorrectnessUnderOneFault.lean), [compilation evidence](evidence/HeraldedCoherentCorrectnessUnderOneFault-compile.json).
 
@@ -8988,7 +8988,7 @@ Files: [reviewed translation](translations/TerminalMembershipRestoresMissingSele
 
 ## SingleFaultCertificateForTheParallelFastPath: Theorem 5.7: Single-fault certificate for the parallel fast path
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -9282,7 +9282,7 @@ Immediate internal dependencies: OffDiagonalFaultTermsAreRejected, TerminalMembe
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: MathlibMatrixUnitBasis, MathlibReferenceTensorComposition, MathlibReferenceTensorScalar (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: MathlibMatrixUnitBasis, MathlibReferenceTensorComposition, MathlibReferenceTensorScalar, MathlibPermutedTupleOrder (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
 Files: [reviewed translation](translations/SingleFaultCertificateForTheParallelFastPath.json), [proof](Proofs/SingleFaultCertificateForTheParallelFastPath.lean), [compilation evidence](evidence/SingleFaultCertificateForTheParallelFastPath-compile.json).
 

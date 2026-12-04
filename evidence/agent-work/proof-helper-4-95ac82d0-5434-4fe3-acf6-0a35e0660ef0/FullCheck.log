@@ -1,0 +1,8 @@
+'HeraldedConnections13.faultLinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeraldedConnections13.scalar_of_units' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeraldedConnections13.inserted_offdiagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeraldedConnections13.replaced_offdiagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeraldedConnections13.reference_of_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeraldedAssembly13.assemble' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeraldedAssembly13.conditional_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeraldedAssembly13.reviewed_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]

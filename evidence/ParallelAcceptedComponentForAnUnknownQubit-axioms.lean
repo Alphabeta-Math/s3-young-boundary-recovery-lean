@@ -1,0 +1,2 @@
+import Proofs.ParallelAcceptedComponentForAnUnknownQubit
+#print axioms ParallelAcceptedComponentForAnUnknownQubit

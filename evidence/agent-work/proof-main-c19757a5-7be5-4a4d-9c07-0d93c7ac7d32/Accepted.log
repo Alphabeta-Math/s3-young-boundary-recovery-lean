@@ -1,0 +1,60 @@
+Accepted.lean:114:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+start branch
+branch connected
+idempotence connected
+range connected
+checks fix encoding
+terminal fixes encoding
+Accepted.lean:84:4: warning: Variable name `preverification` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _preverification
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Accepted.lean:104:4: warning: Variable name `abortPairs` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _abortPairs
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Accepted.lean:115:2: warning: Unused tactic linter: `trace "start branch"` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Accepted.lean:132:8: warning: Unused tactic linter: `exact Subsingleton.elim _ _` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Accepted.lean:135:8: warning: Unused tactic linter: `split` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Accepted.lean:136:22: warning: Unused tactic linter: `assumption` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Accepted.lean:136:41: warning: Unused tactic linter: `(funext motive i hp hv; cases i <;> rfl)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Accepted.lean:137:2: warning: Unused tactic linter: `trace "branch connected"` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Accepted.lean:141:2: warning: Unused tactic linter: `trace "idempotence connected"` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Accepted.lean:146:2: warning: Unused tactic linter: `trace "range connected"` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Accepted.lean:153:2: warning: Unused tactic linter: `trace "checks fix encoding"` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Accepted.lean:157:2: warning: Unused tactic linter: `trace "terminal fixes encoding"` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Accepted.lean:136:41: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'reviewedAccepted' depends on axioms: [propext, Classical.choice, Quot.sound]
