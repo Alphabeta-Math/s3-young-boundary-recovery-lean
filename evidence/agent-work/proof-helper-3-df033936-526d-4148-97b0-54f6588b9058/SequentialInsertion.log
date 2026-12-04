@@ -1,0 +1,13 @@
+SequentialInsertion.lean:256:2: warning: Try this: intro G a b c H R Q C V z mixedTuples VM P selector diagonal vertexAction W boundaryAction T selected
+  sequential fastLabels parallel s hs j d ψ
+
+Note: This linter can be disabled with `set_option linter.tacticAnalysis.introMerge false`
+'SequentialInsertion13.coordinate_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SequentialInsertion13.coordinate_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SequentialInsertion13.coordinate_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SequentialInsertion13.insertion_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SequentialInsertion13.insertion_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SequentialInsertion13.insertion_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SequentialInsertion13.pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'projectionCongruence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sequentialFirstConjunct' depends on axioms: [propext, Classical.choice, Quot.sound]

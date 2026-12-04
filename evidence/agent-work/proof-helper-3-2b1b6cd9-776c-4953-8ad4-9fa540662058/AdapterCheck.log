@@ -1,0 +1,4 @@
+'FullBranch13.K_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullBranch13.VMK_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullBranch13.VMK_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'endpointPresentationAdapter' depends on axioms: [propext, Classical.choice, Quot.sound]

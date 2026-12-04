@@ -3867,7 +3867,7 @@ Files: [reviewed translation](translations/QutritCosetReadoutIsUnitary.json), [p
 
 ## CoarseCosetReadoutPreservesPhase: Example 3.12: Coarse coset readout and the logical Kraus identities
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -4078,13 +4078,13 @@ Immediate internal dependencies: QutritCosetReadoutIsUnitary, RefinementToTheDes
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: MathlibEuclideanPermutationBasisAction (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
 Files: [reviewed translation](translations/CoarseCosetReadoutPreservesPhase.json), [proof](Proofs/CoarseCosetReadoutPreservesPhase.lean), [compilation evidence](evidence/CoarseCosetReadoutPreservesPhase-compile.json).
 
 ## ExactFullLatticeBranchIdentity: Theorem 3.13: Exact full-lattice branch identity
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 

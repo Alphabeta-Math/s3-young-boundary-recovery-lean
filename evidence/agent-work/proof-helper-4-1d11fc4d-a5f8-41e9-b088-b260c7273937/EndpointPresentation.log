@@ -1,0 +1,18 @@
+EvaluatedMackeyLocal.s3_memH (g : Equiv.Perm (Fin 3)) :
+  g ∈ Subgroup.zpowers (Equiv.swap 0 1) ↔ g = 1 ∨ g = Equiv.swap 0 1
+ActualCosetCoordinates.equivalence : ActualCosetCoordinates.R × ↥ActualCosetCoordinates.H ≃ ActualCosetCoordinates.G
+RefinedInstrument.rows_complete.{u_1, u_2, u_3} {R : Type u_1} {H : Type u_2} {G : Type u_3} [Fintype R] [Fintype H]
+  [Fintype G] (f : R × H ≃ G) : ∑ r, (RefinedInstrument.row f r).conjTranspose * RefinedInstrument.row f r = 1
+'RefinementToTheDesiredInstrument' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualCosetCoordinates.equivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RefinedInstrument.rows_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarsePhase.ite_decider' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarsePhase.insert_decider' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarsePhase.image_decider' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarsePhase.biUnion_decider' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarsePhase.swap_decider' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarsePhase.univ_fintype' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarsePhase.mul_fintype' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarsePhase.mulVec_fintype' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarsePhase.one_decider' depends on axioms: [propext, Classical.choice, Quot.sound]
+'checked_endpoint_presentation' depends on axioms: [propext, Classical.choice, Quot.sound]

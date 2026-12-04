@@ -1,0 +1,12 @@
+Parallel.lean:200:4: warning: Variable name `sequential` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _sequential
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'TerminalParallel.parallel_pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalParallel.fastLabels_values' depends on axioms: [propext]
+'TerminalParallel.z_supported' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalParallel.P_congr_supported' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalParallel.parallel_projected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalParallel.parallel_reviewed_conjunct' depends on axioms: [propext, Classical.choice, Quot.sound]

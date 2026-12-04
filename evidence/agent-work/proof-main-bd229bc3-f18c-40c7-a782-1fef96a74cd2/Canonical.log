@@ -1,0 +1,26 @@
+Canonical.lean:59:31: error: Type mismatch
+  Pi.single (x, f x) 1 p
+has type
+  ?m.311 p
+but is expected to have type
+  ℂ
+Canonical.lean:235:17: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+Canonical.lean:235:49: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+Canonical.lean:235:82: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+Canonical.lean:264:4: error: Type mismatch: After simplification, term
+  hv
+ has type
+  ∑ c ∈ R.attach, ((K ↑c).conjTranspose * K ↑c) x y =
+    @ite ℂ (x = y) (RefinedInstrument.instDecidable_proofs (x = y)) 1 0
+but is expected to have type
+  ∑ c ∈ R, ((K c).conjTranspose * K c) x y = @ite ℂ (x = y) (Fintype.decidableEqEquivFintype x y) 1 0
+'CoarsePhase.canonical' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

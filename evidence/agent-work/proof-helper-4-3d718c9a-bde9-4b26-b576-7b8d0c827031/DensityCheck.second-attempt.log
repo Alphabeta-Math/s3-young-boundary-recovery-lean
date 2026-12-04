@@ -1,0 +1,14 @@
+DensityCheck.lean:176:8: error: synthesized type class instance is not definitionally equal to expression inferred by typing rules, synthesized
+  @Pi.instFintype (Fin 3 × Fin 3 ⊕ Fin 2 × Fin 2) (fun a => Equiv.Perm (Fin 3)) (fun a b => instDecidableEqSum a b)
+    (instFintypeSum (Fin 3 × Fin 3) (Fin 2 × Fin 2)) fun a => Equiv.instFintype
+inferred
+  @Pi.instFintype (Fin 3 × Fin 3 ⊕ Fin 2 × Fin 2) (fun a => Equiv.Perm (Fin 3))
+    (fun a b => Classical.propDecidable (a = b)) (instFintypeSum (Fin 3 × Fin 3) (Fin 2 × Fin 2)) fun a =>
+    Equiv.instFintype
+DensityCheck.lean:177:2: error: No goals to be solved
+'FullBranch13.density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullBranch13.card_R' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullBranch13.nine_records' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullBranch13.scalar_conjugation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullBranch13.endpoint_from_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactEndpointFromSuppliedIdentity' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

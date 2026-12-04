@@ -1,0 +1,13 @@
+{
+  "time": "2026-12-04T21:36:24.890764+00:00",
+  "exit_code": 0,
+  "actual_exec_session": 81747,
+  "standard_axioms_only": true,
+  "scope": "Completeness of all ordered binary terminal records for any finite list of self-adjoint idempotent matrices; no commutation assumption. Concrete article record/check identification remains required.",
+  "inputs": {
+    "research/instrument-completion-helper/Completion.lean": "8c7664270741ba4067d25f35203cd40e56092b2c8421d62a8078da91eb13cac3",
+    "research/instrument-completion-helper/Terminal.lean.in": "f9a02d5589233f018ac99f0b2b6653d46d281e2693187a1b5a9f17b1821768f9",
+    "research/instrument-completion-helper/TerminalCheck.lean": "b1c7433e9787d3e3724f3272a3a63b495212223d9e726f1517bcb8f397f4b620",
+    "research/instrument-completion-helper/terminal-compile.log": "0d085511e527fe918201ebf4a796dc411044785c7902f679228a800e4025c107"
+  }
+}

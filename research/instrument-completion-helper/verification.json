@@ -1,0 +1,11 @@
+{
+  "time": "2026-12-04T21:32:36.045269+00:00",
+  "exit_code": 0,
+  "actual_exec_session": 20572,
+  "standard_axioms_only": true,
+  "scope": "Nine generic composition/completion/cardinality and physical-state channel consequences. Actual project families and their required hypotheses remain concrete native obligations.",
+  "inputs": {
+    "research/instrument-completion-helper/Completion.lean": "8c7664270741ba4067d25f35203cd40e56092b2c8421d62a8078da91eb13cac3",
+    "research/instrument-completion-helper/compile.log": "55f3c1552f8615a7455f32140d56e0c96ffb343e186c23e5661512052066db4b"
+  }
+}

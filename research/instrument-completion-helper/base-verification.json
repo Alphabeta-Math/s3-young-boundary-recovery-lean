@@ -1,0 +1,11 @@
+{
+  "time": "2026-12-04T10:26:26.499139+00:00",
+  "exit_code": 0,
+  "actual_exec_session": 32465,
+  "standard_axioms_only": true,
+  "scope": "Four generic normalization/channel lemmas only; physical families still require their concrete proofs.",
+  "inputs": {
+    "research/instrument-completion-helper/BaseCompletion.lean": "c16a4f56b550008a17f28fafbba77bf2134d80ea2a3a8d2061f1c0581bad6321",
+    "research/instrument-completion-helper/base-compile.log": "300a15e617d6550bdb5cf03412971c1c4d095e61a996d30eff1400037caf5950"
+  }
+}

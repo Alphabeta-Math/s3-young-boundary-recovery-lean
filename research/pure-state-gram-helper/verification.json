@@ -1,0 +1,11 @@
+{
+  "time": "2026-12-04T21:43:39.927512+00:00",
+  "exit_code": 0,
+  "actual_exec_session": 76530,
+  "standard_axioms_only": true,
+  "scope": "A generic coordinate squared-norm identity from an actual matrix Gram identity; no physical encoding is assumed isometric.",
+  "inputs": {
+    "research/pure-state-gram-helper/Norm.lean": "193bce6fbad720bf8df259e9b4fd942be2958a56681d9c1c185edc9a180a9056",
+    "research/pure-state-gram-helper/compile.log": "f91896b87907490bf43e87cf7e98ad4923e47a8ce78c8df044c0c6625e63800d"
+  }
+}

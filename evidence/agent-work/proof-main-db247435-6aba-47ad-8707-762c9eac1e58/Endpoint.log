@@ -1,0 +1,8 @@
+'CoarseCosetReadoutPreservesPhase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarsePhase.canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarsePhase.shift_matches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarsePhase.shift_ket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QutritCosetReadoutIsUnitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualCosetCoordinates.equivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RefinedInstrument.rows_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvaluatedMackeyLocal.s3_memH' depends on axioms: [propext, Classical.choice, Quot.sound]

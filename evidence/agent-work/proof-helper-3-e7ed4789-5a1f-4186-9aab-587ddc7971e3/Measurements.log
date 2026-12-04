@@ -1,0 +1,34 @@
+Measurements.lean:85:4: warning: Variable name `K` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _K
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Measurements.lean:87:4: warning: Variable name `jointKet` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _jointKet
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Measurements.lean:89:4: warning: Variable name `prepare` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _prepare
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Measurements.lean:91:4: warning: Variable name `labelsCosets` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _labelsCosets
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Measurements.lean:93:4: warning: Variable name `U` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _U
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'CoarsePhase.diagonal_ket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarsePhase.diagonal_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarsePhase.fine_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarsePhase.measurements' depends on axioms: [propext, Classical.choice, Quot.sound]

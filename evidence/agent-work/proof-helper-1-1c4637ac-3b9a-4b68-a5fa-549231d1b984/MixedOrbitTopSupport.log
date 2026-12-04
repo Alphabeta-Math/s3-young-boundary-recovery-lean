@@ -1,0 +1,18 @@
+'MissingSelectionSupport.H_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MissingSelectionSupport.z_toSum' depends on axioms: [propext, Quot.sound]
+'MissingSelectionSupport.mixedTuples_permitted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MissingSelectionSupport.mixedOrbit_top_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VertexOrbits13.top_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+MixedOrbitTopSupport.lean:73:4: warning: Variable name `R` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _R
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+MixedOrbitTopSupport.lean:76:4: warning: Variable name `V` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _V
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'terminalMembership_localSupport' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,8 @@
+'projectionCongruence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'reviewedProjectionCongruence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VertexOrbits13.top_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalChecks13.insert_decider' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalChecks13.swap_decider' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.ProjectionCongruence.0.symbolicProjectionCongruence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

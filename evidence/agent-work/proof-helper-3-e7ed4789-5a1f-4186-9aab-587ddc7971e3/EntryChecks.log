@@ -1,0 +1,12 @@
+EntryChecks.lean:85:30: warning: This simp argument is unused:
+  hpq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [e, ψ, density, ket, Ne.symm hpq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'CoarsePhase.diagonal_ket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarsePhase.diagonal_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarsePhase.fine_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarsePhase.readout_entries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarsePhase.actual_counterentries' depends on axioms: [propext, Classical.choice, Quot.sound]

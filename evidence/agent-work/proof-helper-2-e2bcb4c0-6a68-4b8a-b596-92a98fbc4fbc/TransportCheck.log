@@ -1,0 +1,8 @@
+'FullBranch13.z_pack' depends on axioms: [propext, Quot.sound]
+'FullBranch13.va_pack' depends on axioms: [propext, Quot.sound]
+'FullBranch13.ba_pack' depends on axioms: [propext, Quot.sound]
+'FullBranch13.pack_injective' does not depend on any axioms
+'FullBranch13.branch_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullBranch13.negative_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullBranch13.identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullBranch13.normalization' depends on axioms: [propext, Classical.choice, Quot.sound]

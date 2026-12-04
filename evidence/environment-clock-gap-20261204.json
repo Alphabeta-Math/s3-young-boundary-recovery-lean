@@ -1,0 +1,6 @@
+{
+  "recorded_at": "2026-12-04T21:29:32.697419+00:00",
+  "observation": "Native heartbeats jump from 2026-12-04 10:27 UTC to 21:28 UTC. Surviving wrapper process elapsed times are only 12\u201313 minutes; this indicates an environment suspension or wall-clock discontinuity, not eleven hours of active mathematical work. The controller and three capped native calls survived. No restart or proof credit was fabricated.",
+  "registered_items": 53,
+  "action": "Continue the surviving owned run and inspect fresh work; do not kill active workers on wall-clock age alone."
+}

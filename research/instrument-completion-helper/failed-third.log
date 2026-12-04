@@ -1,0 +1,41 @@
+research/instrument-completion-helper/Completion.lean:30:85: warning: This simp argument is unused:
+  one_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mul_one, Matrix.mul_assoc, hU]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/instrument-completion-helper/Completion.lean:41:0: warning: automatically included section variable(s) unused in theorem `InstrumentCompletion.partition`:
+  [Fintype C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+research/instrument-completion-helper/Completion.lean:83:4: error: Type mismatch: After simplification, term
+  postprocessing_complete (A i) 1 B
+    (of_eq_true
+      (Eq.trans
+        (congrFun' (congrArg Eq (Eq.trans (congrFun' (congrArg HMul.hMul Matrix.conjTranspose_one) 1) (mul_one 1))) 1)
+        (eq_self 1)))
+    hB
+ has type
+  ∑ t, (B t * 1 * A i).conjTranspose * (B t * 1 * A i) = (A i).conjTranspose * A i
+but is expected to have type
+  ∑ t, (B t * A i).conjTranspose * (B t * A i) = (A i).conjTranspose * A i
+research/instrument-completion-helper/Completion.lean:94:59: error(lean.unknownIdentifier): Unknown constant `Bool.true_eq_true`
+research/instrument-completion-helper/Completion.lean:102:8: error: Function expected at
+  Fintype.card_sum
+but this term has type
+  Fintype.card (?m.19 ⊕ ?m.20) = Fintype.card ?m.19 + Fintype.card ?m.20
+
+Note: Expected a function because this term is being applied to the argument
+  _
+'InstrumentCompletion.compose_complete' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'InstrumentCompletion.binary_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InstrumentCompletion.record_card' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'InstrumentCompletion.record_98313' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'InstrumentCompletion.states_and_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InstrumentCompletion.postprocessing_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InstrumentCompletion.partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InstrumentCompletion.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InstrumentCompletion.channel' depends on axioms: [propext, Classical.choice, Quot.sound]

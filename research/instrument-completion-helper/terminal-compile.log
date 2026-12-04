@@ -1,0 +1,24 @@
+research/instrument-completion-helper/TerminalCheck.lean:30:85: warning: This simp argument is unused:
+  one_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mul_one, Matrix.mul_assoc, hU]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/instrument-completion-helper/TerminalCheck.lean:41:0: warning: automatically included section variable(s) unused in theorem `InstrumentCompletion.partition`:
+  [Fintype C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'InstrumentCompletion.compose_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InstrumentCompletion.binary_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InstrumentCompletion.record_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InstrumentCompletion.record_98313' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InstrumentCompletion.states_and_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InstrumentCompletion.postprocessing_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InstrumentCompletion.partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InstrumentCompletion.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InstrumentCompletion.channel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InstrumentCompletion.terminal_cons' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InstrumentCompletion.terminal_complete' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'FullBranch13.logical_membership' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullBranch13.logical_K_connection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullBranch13.c_identity_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullBranch13.c_a_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]

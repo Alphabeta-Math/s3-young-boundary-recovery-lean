@@ -1,0 +1,22 @@
+DensityCheck.lean:2:0: warning: 
+'Mathlib.Data.Complex.Basic' has been deprecated: please replace this import by
+
+import Mathlib.Basic.Complex.Basic
+DensityCheck.lean:33:6: error: `FullBranch13.insert_decider` has already been declared
+DensityCheck.lean:41:6: error: `FullBranch13.swap_decider` has already been declared
+DensityCheck.lean:190:8: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (200000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+DensityCheck.lean:116:0: error: (deterministic) timeout at `isDefEq`, maximum number of heartbeats (200000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+'FullBranch13.density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullBranch13.card_R' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullBranch13.nine_records' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullBranch13.scalar_conjugation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullBranch13.endpoint_from_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactEndpointFromSuppliedIdentity' does not depend on any axioms

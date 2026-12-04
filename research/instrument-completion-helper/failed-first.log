@@ -1,0 +1,33 @@
+research/instrument-completion-helper/Completion.lean:30:85: warning: This simp argument is unused:
+  one_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mul_one, Matrix.mul_assoc, hU]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/instrument-completion-helper/Completion.lean:41:0: warning: automatically included section variable(s) unused in theorem `InstrumentCompletion.partition`:
+  [Fintype C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+research/instrument-completion-helper/Completion.lean:58:51: error: Tactic `assumption` failed
+
+C : Type u_1
+I : Type u_2
+T : Type u_3
+inst✝² : Fintype C
+inst✝¹ : Fintype I
+inst✝ : Fintype T
+pass : I → Prop
+F U : I → Matrix C C ℂ
+P : T → Matrix C C ℂ
+hF : ∑ i, (F i).conjTranspose * F i = 1
+hU : ∀ (i : I), pass i → (U i).conjTranspose * U i = 1
+hP : ∑ t, (P t).conjTranspose * P t = 1
+⊢ pass ?m.168
+research/instrument-completion-helper/Completion.lean:58:11: error: `simp` made no progress
+'InstrumentCompletion.postprocessing_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InstrumentCompletion.partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InstrumentCompletion.complete' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'InstrumentCompletion.channel' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

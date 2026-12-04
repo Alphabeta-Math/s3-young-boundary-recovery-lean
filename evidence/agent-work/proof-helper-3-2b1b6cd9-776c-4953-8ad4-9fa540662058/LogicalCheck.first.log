@@ -1,0 +1,32 @@
+LogicalCheck.lean:106:75: error: unsolved goals
+case pos
+r : R
+h : M
+g : G
+he : g = ↑h * ↑r
+⊢ 1 = Matrix.conjTranspose (fun g' h' => if g' = ↑h' * ↑r then 1 else 0) ⟨↑h, ⋯⟩ (↑h * ↑r)
+
+case neg
+r : R
+h : M
+g : G
+he : ¬g = ↑h * ↑r
+⊢ 0 = Matrix.conjTranspose (fun g' h' => if g' = ↑h' * ↑r then 1 else 0) ⟨↑h, ⋯⟩ g
+LogicalCheck.lean:109:10: warning: This simp argument is unused:
+  Matrix.conjTranspose_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [logicalEquiv, he]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+LogicalCheck.lean:111:31: error: unsolved goals
+⊢ Equiv.swap 0 2 = Equiv.swap 1 2 ∨ Equiv.swap 0 2 = Equiv.swap 0 2
+LogicalCheck.lean:113:31: error: unsolved goals
+⊢ Equiv.swap 0 1 = Equiv.swap 0 1
+LogicalCheck.lean:116:8: warning: declaration uses `sorry`
+LogicalCheck.lean:121:8: warning: declaration uses `sorry`
+LogicalCheck.lean:121:12: warning: declaration uses `sorry`
+'FullBranch13.logical_membership' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullBranch13.logical_K_connection' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'FullBranch13.c_identity_coefficient' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'FullBranch13.c_a_coefficient' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

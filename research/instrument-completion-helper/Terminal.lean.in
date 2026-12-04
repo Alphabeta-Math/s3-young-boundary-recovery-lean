@@ -1,0 +1,49 @@
+namespace InstrumentCompletion
+noncomputable section
+local instance : ∀ p : Prop, Decidable p := Classical.propDecidable
+variable {C : Type*} [Fintype C]
+
+def terminal {n : Nat} (P : Fin n → Matrix C C Complex) (bits : Fin n → Bool) :
+    Matrix C C Complex := (List.ofFn (fun j => binary (P j) (bits j))).prod
+
+lemma terminal_cons {n : Nat} (P : Fin (n+1) → Matrix C C Complex)
+    (b : Bool) (bits : Fin n → Bool) :
+    terminal P (Fin.cons b bits) =
+      binary (P 0) b * terminal (fun j => P j.succ) bits := by
+  simp [terminal, List.ofFn_succ]
+
+theorem terminal_complete (n : Nat) (P : Fin n → Matrix C C Complex)
+    (hself : ∀ j, (P j).conjTranspose = P j)
+    (hid : ∀ j, P j * P j = P j) :
+    (∑ bits : Fin n → Bool, (terminal P bits).conjTranspose * terminal P bits) = 1 := by
+  induction n with
+  | zero => simp [terminal]
+  | succ n ih =>
+    let tailP : Fin n → Matrix C C Complex := fun j => P j.succ
+    have ht : (∑ bits : Fin n → Bool,
+        (terminal tailP bits).conjTranspose * terminal tailP bits) = 1 :=
+      ih tailP (fun j => hself j.succ) (fun j => hid j.succ)
+    let e : ((Fin n → Bool) × Bool) ≃ (Fin (n+1) → Bool) :=
+      (Equiv.prodComm _ _).trans (Fin.consEquiv (fun _ => Bool))
+    have he (z : (Fin n → Bool) × Bool) : e z = Fin.cons z.2 z.1 := rfl
+    have hk (z : (Fin n → Bool) × Bool) :
+        terminal P (e z) = binary (P 0) z.2 * terminal tailP z.1 := by
+      rw [he]
+      exact terminal_cons P z.2 z.1
+    calc
+      (∑ bits : Fin (n+1) → Bool, (terminal P bits).conjTranspose * terminal P bits) =
+          ∑ z : (Fin n → Bool) × Bool,
+            (terminal P (e z)).conjTranspose * terminal P (e z) := by
+        symm
+        apply Fintype.sum_equiv e
+        intro z
+        rfl
+      _ = 1 := by
+        simp_rw [hk]
+        exact compose_complete (terminal tailP) (binary (P 0)) ht
+          (binary_complete (P 0) (hself 0) (hid 0))
+
+#print axioms terminal_cons
+#print axioms terminal_complete
+end
+end InstrumentCompletion

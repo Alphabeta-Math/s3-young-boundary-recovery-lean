@@ -1,0 +1,36 @@
+LogicalCheck.lean:114:23: error: Application type mismatch: The argument
+  rfl
+has type
+  ?m.16 = ?m.16
+but is expected to have type
+  True
+in the application
+  Or.inr rfl
+LogicalCheck.lean:117:15: error: Application type mismatch: The argument
+  rfl
+has type
+  ?m.10 = ?m.10
+but is expected to have type
+  True
+in the application
+  Or.inl rfl
+LogicalCheck.lean:120:15: error: Application type mismatch: The argument
+  rfl
+has type
+  ?m.14 = ?m.14
+but is expected to have type
+  True
+in the application
+  Or.inr rfl
+LogicalCheck.lean:123:8: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+LogicalCheck.lean:126:8: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+'FullBranch13.logical_membership' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullBranch13.logical_K_connection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullBranch13.c_identity_coefficient' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'FullBranch13.c_a_coefficient' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

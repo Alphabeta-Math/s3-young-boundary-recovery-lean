@@ -161,3 +161,39 @@ The entire reviewed ExactFullLatticeBranchIdentity, with density and nine-record
 sum consequences, is queued through the normal controller connection API.
 Native registration still owns credit. The earlier caveat about the adapter
 being uncertified is historical and superseded by this source-bound receipt.
+
+### Checked complete-instrument composition and Physicslib states
+
+`research/instrument-completion-helper/Completion.lean` now compiles with exit
+zero and only standard axioms (source-bound verification.json). It proves
+normalization of a full family with initial abort records and continuing
+records followed by conditional unitaries and a normalized terminal family.
+It also proves normalized-family composition, binary-projector completeness,
+the full record-card formula and its 98313 specialization. Its channel and
+states_and_weights lemmas actually reuse the ported Physicslib channel,
+density and Born-weight theorems. Concrete physical input/terminal families,
+unitary/completeness hypotheses and the record-coordinate equivalence still
+must be supplied. These are ordinary local helpers for the existing complete
+physical instrument and Appendix A.2 endpoints, not new plan items or
+assumed correctness of the article's instrument.
+
+Update: `research/instrument-completion-helper/TerminalCheck.lean` compiles
+in full with only standard axioms. `InstrumentCompletion.terminal_complete`
+proves completeness for the products of all binary choices P_j / (I-P_j)
+for an arbitrary Fin n list of self-adjoint idempotents, without a commutation
+hypothesis. Its exact ordered list-product convention is defined in terminal.
+Use the article's actual check/order and record bijection, and supply the
+registered self-adjointness/idempotence facts. terminal-verification.json
+binds the actual successful combined source and log. This fills ordinary
+local terminal-family algebra for the existing complete-instrument endpoint.
+
+### Checked pure-vector probability bridge
+
+`research/pure-state-gram-helper/Norm.lean` compiles with standard axioms and
+proves `PureStateGram.normSq_mulVec`: from V.conjTranspose*V=I, the actual
+coordinate sum of Complex.normSq of V*vec is the input sum. This avoids using
+a default Finsupp sup norm or adding an assumed encoding-isometry hypothesis.
+Apply the concrete registered VG/VM Gram identities after their coordinate
+connections. The exact source and successful log are bound in verification.json.
+It is ordinary local algebra for the existing pure-state, sequential worked,
+reference-entangled and nonstabilizer-output examples; it creates no plan ID.

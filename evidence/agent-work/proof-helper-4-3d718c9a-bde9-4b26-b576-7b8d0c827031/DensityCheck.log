@@ -1,0 +1,14 @@
+DensityCheck.lean:174:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'FullBranch13.density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullBranch13.card_R' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullBranch13.nine_records' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullBranch13.scalar_conjugation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullBranch13.endpoint_from_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactEndpointFromSuppliedIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]

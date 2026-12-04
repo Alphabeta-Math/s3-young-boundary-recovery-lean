@@ -1,0 +1,14 @@
+Support.lean:57:2: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [Matrix.toEuclideanLin, Matrix.toLpLin_apply, EuclideanSpace.single, PiLp.ofLp_single, PiLp.single_apply,
+    ket, Matrix.mulVec, dotProduct]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+Support.lean:76:34: error: unsolved goals
+ι : Type u_1
+inst✝¹ : Fintype ι
+inst✝ : DecidableEq ι
+ρ : Matrix ι ι ℂ
+x y : ι
+⊢ (if x = y then ρ x x else 0) = ∑ x_1, ρ x x_1 * (starRingEnd ℂ) (if x = y then if x = x_1 then 1 else 0 else 0)

@@ -1,0 +1,3 @@
+'CoarsePhase.diagonal_ket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarsePhase.diagonal_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarsePhase.fine_two' depends on axioms: [propext, Classical.choice, Quot.sound]
