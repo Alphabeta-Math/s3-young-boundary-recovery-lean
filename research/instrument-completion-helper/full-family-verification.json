@@ -1,0 +1,19 @@
+{
+  "time": "2026-12-04T22:17:05.936256+00:00",
+  "actual_exec_session": 88788,
+  "exit_code": 0,
+  "standard_axioms_only": true,
+  "scope": "The actual BinaryAbort13.recordKraus full physical family is normalized; its actual channel is completely positive and trace preserving via the ported Physlib theorem. The complete reviewed article endpoint must still be connected.",
+  "inputs": {
+    "research/instrument-completion-helper/FullFamily.lean.in": "66f918a2704538effa13af4747d4f98b8cd6ee87c35d4994d0127ea6479ad684",
+    "research/instrument-completion-helper/FullFamilyCheck.lean": "a7345f8ba3c0a37091b3758d80bfc49469a845f6e1cfd7fb4ff7c52ed9ccdd40",
+    "research/instrument-completion-helper/full-family-compile.log": "7cd7ef2d6f9599c645ea7c230f1a841b48d93d56e6ad95e297a678ffb315ebe8",
+    "research/instrument-completion-helper/PreFamily.lean.in": "8e32efc56f5fa5069c0ece7ea5b844d627233d08898eb253bca5d14f23e9a6cc",
+    "research/instrument-completion-helper/PreCheck.lean": "315b09eefe9c34c074934b83fdacdb4a7fb5ad201967cb56450dad136f70382a",
+    "research/instrument-completion-helper/Initial.lean.in": "66c9d2696f5db7eb35fadc0c9a154ccd192518b6b5ccbdead9293062067ff431",
+    "research/instrument-completion-helper/Correction.lean.in": "1568ab4a4d7d1a19f6d65075935cb2bc2c8661fda469ffcebc13f8fdf44d557c",
+    "research/instrument-completion-helper/ActualTerminal.lean.in": "224129adef8e8c3638770b225326f0a0b21fa17296db1089d5f8df4dc1cfaeb9",
+    "research/instrument-completion-helper/Completion.lean": "8c7664270741ba4067d25f35203cd40e56092b2c8421d62a8078da91eb13cac3",
+    "research/instrument-completion-helper/Terminal.lean.in": "f9a02d5589233f018ac99f0b2b6653d46d281e2693187a1b5a9f17b1821768f9"
+  }
+}

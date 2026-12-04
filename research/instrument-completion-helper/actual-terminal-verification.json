@@ -1,0 +1,14 @@
+{
+  "time": "2026-12-04T21:52:16.352336+00:00",
+  "actual_exec_session": 29149,
+  "exit_code": 0,
+  "standard_axioms_only": true,
+  "scope": "The actual ordered fifteen-check binary terminal family BinaryAbort13.terminal is Kraus-complete. This is one component, not the full article instrument endpoint.",
+  "inputs": {
+    "research/instrument-completion-helper/ActualTerminal.lean.in": "224129adef8e8c3638770b225326f0a0b21fa17296db1089d5f8df4dc1cfaeb9",
+    "research/instrument-completion-helper/ActualTerminalCheck.lean": "557b54d2c0d3b0793319a1940194657d57ed688bb21b1a07152b35c5969d84d4",
+    "research/instrument-completion-helper/actual-terminal-compile.log": "bc0c5f68e9e7ae3496feffe91423b3a7e505ce3b3409b3e5ef0e3391dff07f5c",
+    "research/instrument-completion-helper/Completion.lean": "8c7664270741ba4067d25f35203cd40e56092b2c8421d62a8078da91eb13cac3",
+    "research/instrument-completion-helper/Terminal.lean.in": "f9a02d5589233f018ac99f0b2b6653d46d281e2693187a1b5a9f17b1821768f9"
+  }
+}

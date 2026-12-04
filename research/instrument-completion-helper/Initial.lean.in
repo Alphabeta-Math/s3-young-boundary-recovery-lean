@@ -1,0 +1,117 @@
+namespace InstrumentCompletion
+noncomputable section
+local instance : ∀ p : Prop, Decidable p := Classical.propDecidable
+variable {A I : Type*} [Fintype A] [Fintype I]
+
+theorem masks_complete (p : I → A → Prop)
+    (h : ∀ a, (∑ i, if p i a then (1 : Complex) else 0) = 1) :
+    (∑ i, (BinaryAbort13.mask (p i)).conjTranspose * BinaryAbort13.mask (p i)) =
+      (1 : Matrix A A Complex) := by
+  have hi (i : I) : (BinaryAbort13.mask (p i)).conjTranspose * BinaryAbort13.mask (p i) =
+      BinaryAbort13.mask (p i) := by
+    rw [BinaryAbort13.mask_adjoint, BinaryAbort13.mask_mul]
+    apply congrArg BinaryAbort13.mask
+    funext a
+    exact propext and_self_iff
+  simp_rw [hi]
+  ext a b
+  by_cases hab : a = b
+  · subst b
+    simpa [BinaryAbort13.mask, Matrix.sum_apply] using h a
+  · simp [BinaryAbort13.mask, Matrix.sum_apply, Matrix.diagonal_apply, hab]
+end
+end InstrumentCompletion
+
+namespace ActualInitialCompletion
+noncomputable section
+local instance : ∀ p : Prop, Decidable p := Classical.propDecidable
+set_option maxHeartbeats 2000000
+set_option maxRecDepth 8192
+abbrev G := BinaryAbort13.G
+abbrev R := BinaryAbort13.Representative
+abbrev C := BinaryAbort13.Configuration
+abbrev Op := Matrix C C Complex
+
+theorem binary_complete (j : Fin 3) :
+    (∑ b : Bool, (BinaryAbort13.B b (BinaryAbort13.top j)).conjTranspose *
+      BinaryAbort13.B b (BinaryAbort13.top j)) = 1 := by
+  have hs : (BinaryAbort13.PH (BinaryAbort13.top j)).conjTranspose =
+      BinaryAbort13.PH (BinaryAbort13.top j) := by
+    rw [BinaryAbort13.PH_eq]
+    exact LocalChecks13.output_selfAdjoint (Sum.inr j)
+  have hi : BinaryAbort13.PH (BinaryAbort13.top j) * BinaryAbort13.PH (BinaryAbort13.top j) =
+      BinaryAbort13.PH (BinaryAbort13.top j) := by
+    rw [BinaryAbort13.PH_eq]
+    exact LocalChecks13.output_idempotent (Sum.inr j)
+  have hb (b : Bool) : BinaryAbort13.B b (BinaryAbort13.top j) =
+      InstrumentCompletion.binary (BinaryAbort13.PH (BinaryAbort13.top j)) b := by
+    cases b <;> simp only [BinaryAbort13.B, InstrumentCompletion.binary, ↓reduceIte,
+      LocalChecks13.one_decider]
+  have hh := InstrumentCompletion.binary_complete (BinaryAbort13.PH (BinaryAbort13.top j)) hs hi
+  simp_rw [hb]
+  simpa only [LocalChecks13.one_decider] using hh
+
+theorem cover : BinaryAbort13.representatives.biUnion BinaryAbort13.rightCoset = Finset.univ := by
+  have h := CoarsePhase.canonical.1
+  delta BinaryAbort13.representatives BinaryAbort13.rightCoset BinaryAbort13.H
+    BinaryAbort13.b BinaryAbort13.c BinaryAbort13.a
+  refine Eq.mp ?_ h
+  repeat' first
+    | exact Subsingleton.elim _ _
+    | fail_if_no_progress congr! (config := {closePre := false, closePost := false, transparency := .default, typeEqs := true}) 1
+    | rfl
+
+theorem disjoint : ∀ r : G, r ∈ BinaryAbort13.representatives →
+    ∀ s : G, s ∈ BinaryAbort13.representatives → r ≠ s →
+    Disjoint (BinaryAbort13.rightCoset r) (BinaryAbort13.rightCoset s) := by
+  have h := CoarsePhase.canonical.2.1
+  delta BinaryAbort13.representatives BinaryAbort13.rightCoset BinaryAbort13.H
+    BinaryAbort13.b BinaryAbort13.c BinaryAbort13.a
+  refine Eq.mp ?_ h
+  repeat' first
+    | exact Subsingleton.elim _ _
+    | fail_if_no_progress congr! (config := {closePre := false, closePost := false, transparency := .default, typeEqs := true}) 1
+    | rfl
+
+theorem unique_coset (g : G) : ∃! r : R, g ∈ BinaryAbort13.rightCoset r.val := by
+  have hg : g ∈ BinaryAbort13.representatives.biUnion BinaryAbort13.rightCoset := by
+    rw [cover]; exact Finset.mem_univ g
+  obtain ⟨r,hr,hgr⟩ := Finset.mem_biUnion.mp hg
+  refine ⟨⟨r,hr⟩, hgr, ?_⟩
+  intro s hgs
+  apply Subtype.ext
+  by_contra hne
+  exact (Finset.disjoint_left.mp (disjoint s.val s.property r hr hne)) hgs hgr
+
+theorem coset_weight (g : G) :
+    (∑ r : R, if g ∈ BinaryAbort13.rightCoset r.val then (1 : Complex) else 0) = 1 := by
+  obtain ⟨r, hr, hu⟩ := unique_coset g
+  rw [Finset.sum_eq_single r]
+  · simp [hr]
+  · intro s _ hne
+    have hs : g ∉ BinaryAbort13.rightCoset s.val := fun h => hne (hu s h)
+    simp [hs]
+  · simp
+
+theorem q_complete :
+    (∑ r : R, (BinaryAbort13.Q r.val (BinaryAbort13.top 2)).conjTranspose *
+      BinaryAbort13.Q r.val (BinaryAbort13.top 2)) = 1 := by
+  simp_rw [BinaryAbort13.Q_mask]
+  have h := InstrumentCompletion.masks_complete
+    (fun r : R => fun cfg : C => cfg (BinaryAbort13.top 2) ∈ BinaryAbort13.rightCoset r.val)
+    (fun cfg => by simpa only [CoarsePhase.ite_decider] using coset_weight (cfg (BinaryAbort13.top 2)))
+  simp only [LocalChecks13.one_decider] at h ⊢
+  refine Eq.mp ?_ h
+  repeat' first
+    | exact Subsingleton.elim _ _
+    | fail_if_no_progress congr! (config := {closePre := false, closePost := false, transparency := .default, typeEqs := true}) 1
+    | rfl
+
+#print axioms binary_complete
+#print axioms cover
+#print axioms disjoint
+#print axioms unique_coset
+#print axioms coset_weight
+#print axioms q_complete
+end
+end ActualInitialCompletion

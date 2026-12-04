@@ -1,0 +1,57 @@
+Main3.lean:19:0: warning: automatically included section variable(s) unused in theorem `ParallelEndpoint13.success_operator`:
+  [Fintype L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Main3.lean:48:0: warning: automatically included section variable(s) unused in theorem `ParallelEndpoint13.trace_kraus`:
+  [DecidableEq L]
+  [DecidableEq M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq L] [DecidableEq M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Main3.lean:76:0: warning: automatically included section variable(s) unused in theorem `ParallelEndpoint13.amplify_branch`:
+  [Fintype L]
+  [DecidableEq L]
+  [DecidableEq M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype L] [DecidableEq L] [DecidableEq M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Main3.lean:84:0: warning: automatically included section variable(s) unused in theorem `ParallelEndpoint13.amplify_isometry`:
+  [Fintype M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Main3.lean:91:0: warning: automatically included section variable(s) unused in theorem `ParallelEndpoint13.amplify_complete`:
+  [Fintype L]
+  [DecidableEq M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype L] [DecidableEq M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Main3.lean:215:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Main3.lean:305:4: error: `simp` made no progress
+Main3.lean:111:0: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (800000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+Main3.lean:269:6: warning: This simp argument is unused:
+  LocalChecks13.one_decider
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [LocalChecks13.univ_fintype, LocalChecks13.mul_fintype, LocalChecks13.ite_decider,
+    LocalChecks13.swap_decider, LocalChecks13.insert_decider, VertexOrbits13.filter_decider] at h ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ParallelProtectedEndpointPrototypeWithHonestCost' does not depend on any axioms

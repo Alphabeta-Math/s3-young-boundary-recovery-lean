@@ -1,0 +1,276 @@
+Support.lean:20:27: warning: This simp argument is unused:
+  H
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [VertexOrbits13.H]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Support.lean:21:27: warning: This simp argument is unused:
+  H
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [VertexOrbits13.H]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Support.lean:39:2: error: unsolved goals
+case inl
+r : G
+out : C
+x y : Fin 3
+⊢ (if x = 2 then if x = 2 then out (Sum.inl (x, y)) else out (Sum.inl (x, y)) * r⁻¹
+    else if x = 2 then out (Sum.inl (x, y)) * r else out (Sum.inl (x, y))) =
+    out (Sum.inl (x, y))
+Support.lean:68:2: error: unsolved goals
+case pos
+r : G
+ψ : C → ℂ
+hb :
+  ActualBranchTransport.Bop 1 1 r =
+    SparseBranch.transition (boundary r) fun cfg =>
+      ActualBranchTransport.test 1 0 cfg ∧ ActualBranchTransport.test 1 1 cfg ∧ ActualBranchTransport.test r 2 cfg
+out : ActualBranchTransport.C
+he : ∀ (inp : C), out = boundary r inp ↔ inp = boundary r⁻¹ out
+h0 : boundary r⁻¹ out (Sum.inl (0, 2)) ∈ H
+h1 : boundary r⁻¹ out (Sum.inl (1, 2)) ∈ H
+h2 : boundary r⁻¹ out (Sum.inl (2, 2)) * r⁻¹ ∈ H
+⊢ (boundary r⁻¹ out (Sum.inl (0, 2)) ∈ FixedTuple13.H →
+      boundary r⁻¹ out (Sum.inl (1, 2)) ∈ FixedTuple13.H → boundary r⁻¹ out (Sum.inl (2, 2)) * r⁻¹ ∉ FixedTuple13.H) →
+    0 = ψ (boundary r⁻¹ out)
+
+case neg
+r : G
+ψ : C → ℂ
+hb :
+  ActualBranchTransport.Bop 1 1 r =
+    SparseBranch.transition (boundary r) fun cfg =>
+      ActualBranchTransport.test 1 0 cfg ∧ ActualBranchTransport.test 1 1 cfg ∧ ActualBranchTransport.test r 2 cfg
+out : ActualBranchTransport.C
+he : ∀ (inp : C), out = boundary r inp ↔ inp = boundary r⁻¹ out
+h0 : boundary r⁻¹ out (Sum.inl (0, 2)) ∈ H
+h1 : boundary r⁻¹ out (Sum.inl (1, 2)) ∈ H
+h2 : boundary r⁻¹ out (Sum.inl (2, 2)) * r⁻¹ ∉ H
+⊢ boundary r⁻¹ out (Sum.inl (0, 2)) ∈ FixedTuple13.H →
+    boundary r⁻¹ out (Sum.inl (1, 2)) ∈ FixedTuple13.H →
+      boundary r⁻¹ out (Sum.inl (2, 2)) * r⁻¹ ∈ FixedTuple13.H → ψ (boundary r⁻¹ out) = 0
+
+case pos
+r : G
+ψ : C → ℂ
+hb :
+  ActualBranchTransport.Bop 1 1 r =
+    SparseBranch.transition (boundary r) fun cfg =>
+      ActualBranchTransport.test 1 0 cfg ∧ ActualBranchTransport.test 1 1 cfg ∧ ActualBranchTransport.test r 2 cfg
+out : ActualBranchTransport.C
+he : ∀ (inp : C), out = boundary r inp ↔ inp = boundary r⁻¹ out
+h0 : boundary r⁻¹ out (Sum.inl (0, 2)) ∈ H
+h1 : boundary r⁻¹ out (Sum.inl (1, 2)) ∉ H
+h2 : boundary r⁻¹ out (Sum.inl (2, 2)) * r⁻¹ ∈ H
+⊢ boundary r⁻¹ out (Sum.inl (0, 2)) ∈ FixedTuple13.H →
+    boundary r⁻¹ out (Sum.inl (1, 2)) ∈ FixedTuple13.H →
+      boundary r⁻¹ out (Sum.inl (2, 2)) * r⁻¹ ∈ FixedTuple13.H → ψ (boundary r⁻¹ out) = 0
+
+case neg
+r : G
+ψ : C → ℂ
+hb :
+  ActualBranchTransport.Bop 1 1 r =
+    SparseBranch.transition (boundary r) fun cfg =>
+      ActualBranchTransport.test 1 0 cfg ∧ ActualBranchTransport.test 1 1 cfg ∧ ActualBranchTransport.test r 2 cfg
+out : ActualBranchTransport.C
+he : ∀ (inp : C), out = boundary r inp ↔ inp = boundary r⁻¹ out
+h0 : boundary r⁻¹ out (Sum.inl (0, 2)) ∈ H
+h1 : boundary r⁻¹ out (Sum.inl (1, 2)) ∉ H
+h2 : boundary r⁻¹ out (Sum.inl (2, 2)) * r⁻¹ ∉ H
+⊢ boundary r⁻¹ out (Sum.inl (0, 2)) ∈ FixedTuple13.H →
+    boundary r⁻¹ out (Sum.inl (1, 2)) ∈ FixedTuple13.H →
+      boundary r⁻¹ out (Sum.inl (2, 2)) * r⁻¹ ∈ FixedTuple13.H → ψ (boundary r⁻¹ out) = 0
+
+case pos
+r : G
+ψ : C → ℂ
+hb :
+  ActualBranchTransport.Bop 1 1 r =
+    SparseBranch.transition (boundary r) fun cfg =>
+      ActualBranchTransport.test 1 0 cfg ∧ ActualBranchTransport.test 1 1 cfg ∧ ActualBranchTransport.test r 2 cfg
+out : ActualBranchTransport.C
+he : ∀ (inp : C), out = boundary r inp ↔ inp = boundary r⁻¹ out
+h0 : boundary r⁻¹ out (Sum.inl (0, 2)) ∉ H
+h1 : boundary r⁻¹ out (Sum.inl (1, 2)) ∈ H
+h2 : boundary r⁻¹ out (Sum.inl (2, 2)) * r⁻¹ ∈ H
+⊢ boundary r⁻¹ out (Sum.inl (0, 2)) ∈ FixedTuple13.H →
+    boundary r⁻¹ out (Sum.inl (1, 2)) ∈ FixedTuple13.H →
+      boundary r⁻¹ out (Sum.inl (2, 2)) * r⁻¹ ∈ FixedTuple13.H → ψ (boundary r⁻¹ out) = 0
+
+case neg
+r : G
+ψ : C → ℂ
+hb :
+  ActualBranchTransport.Bop 1 1 r =
+    SparseBranch.transition (boundary r) fun cfg =>
+      ActualBranchTransport.test 1 0 cfg ∧ ActualBranchTransport.test 1 1 cfg ∧ ActualBranchTransport.test r 2 cfg
+out : ActualBranchTransport.C
+he : ∀ (inp : C), out = boundary r inp ↔ inp = boundary r⁻¹ out
+h0 : boundary r⁻¹ out (Sum.inl (0, 2)) ∉ H
+h1 : boundary r⁻¹ out (Sum.inl (1, 2)) ∈ H
+h2 : boundary r⁻¹ out (Sum.inl (2, 2)) * r⁻¹ ∉ H
+⊢ boundary r⁻¹ out (Sum.inl (0, 2)) ∈ FixedTuple13.H →
+    boundary r⁻¹ out (Sum.inl (1, 2)) ∈ FixedTuple13.H →
+      boundary r⁻¹ out (Sum.inl (2, 2)) * r⁻¹ ∈ FixedTuple13.H → ψ (boundary r⁻¹ out) = 0
+
+case pos
+r : G
+ψ : C → ℂ
+hb :
+  ActualBranchTransport.Bop 1 1 r =
+    SparseBranch.transition (boundary r) fun cfg =>
+      ActualBranchTransport.test 1 0 cfg ∧ ActualBranchTransport.test 1 1 cfg ∧ ActualBranchTransport.test r 2 cfg
+out : ActualBranchTransport.C
+he : ∀ (inp : C), out = boundary r inp ↔ inp = boundary r⁻¹ out
+h0 : boundary r⁻¹ out (Sum.inl (0, 2)) ∉ H
+h1 : boundary r⁻¹ out (Sum.inl (1, 2)) ∉ H
+h2 : boundary r⁻¹ out (Sum.inl (2, 2)) * r⁻¹ ∈ H
+⊢ boundary r⁻¹ out (Sum.inl (0, 2)) ∈ FixedTuple13.H →
+    boundary r⁻¹ out (Sum.inl (1, 2)) ∈ FixedTuple13.H →
+      boundary r⁻¹ out (Sum.inl (2, 2)) * r⁻¹ ∈ FixedTuple13.H → ψ (boundary r⁻¹ out) = 0
+
+case neg
+r : G
+ψ : C → ℂ
+hb :
+  ActualBranchTransport.Bop 1 1 r =
+    SparseBranch.transition (boundary r) fun cfg =>
+      ActualBranchTransport.test 1 0 cfg ∧ ActualBranchTransport.test 1 1 cfg ∧ ActualBranchTransport.test r 2 cfg
+out : ActualBranchTransport.C
+he : ∀ (inp : C), out = boundary r inp ↔ inp = boundary r⁻¹ out
+h0 : boundary r⁻¹ out (Sum.inl (0, 2)) ∉ H
+h1 : boundary r⁻¹ out (Sum.inl (1, 2)) ∉ H
+h2 : boundary r⁻¹ out (Sum.inl (2, 2)) * r⁻¹ ∉ H
+⊢ boundary r⁻¹ out (Sum.inl (0, 2)) ∈ FixedTuple13.H →
+    boundary r⁻¹ out (Sum.inl (1, 2)) ∈ FixedTuple13.H →
+      boundary r⁻¹ out (Sum.inl (2, 2)) * r⁻¹ ∈ FixedTuple13.H → ψ (boundary r⁻¹ out) = 0
+Support.lean:68:15: warning: This simp argument is unused:
+  ite_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Support.lean:90:39: error: Expected type must not contain free variables
+  ↑⟨1, hh⟩ * b = ↑⟨1, hk⟩ * 1 ↔ 1 = b ∧ ⟨1, hh⟩ = ⟨1, hk⟩
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+Support.lean:90:39: error: Expected type must not contain free variables
+  ↑⟨1, hh⟩ * b = ↑⟨1, hk⟩ * b ↔ b = b ∧ ⟨1, hh⟩ = ⟨1, hk⟩
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+Support.lean:90:39: error: Expected type must not contain free variables
+  ↑⟨1, hh⟩ * b = ↑⟨1, hk⟩ * Equiv.swap 0 2 ↔ Equiv.swap 0 2 = b ∧ ⟨1, hh⟩ = ⟨1, hk⟩
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+Support.lean:90:39: error: Expected type must not contain free variables
+  ↑⟨1, hh⟩ * b = ↑⟨VertexOrbits13.a, hk⟩ * 1 ↔ 1 = b ∧ ⟨1, hh⟩ = ⟨VertexOrbits13.a, hk⟩
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+Support.lean:90:39: error: Expected type must not contain free variables
+  ↑⟨1, hh⟩ * b = ↑⟨VertexOrbits13.a, hk⟩ * b ↔ b = b ∧ ⟨1, hh⟩ = ⟨VertexOrbits13.a, hk⟩
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+Support.lean:90:39: error: Expected type must not contain free variables
+  ↑⟨1, hh⟩ * b = ↑⟨VertexOrbits13.a, hk⟩ * Equiv.swap 0 2 ↔ Equiv.swap 0 2 = b ∧ ⟨1, hh⟩ = ⟨VertexOrbits13.a, hk⟩
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+Support.lean:90:39: error: Expected type must not contain free variables
+  ↑⟨VertexOrbits13.a, hh⟩ * b = ↑⟨1, hk⟩ * 1 ↔ 1 = b ∧ ⟨VertexOrbits13.a, hh⟩ = ⟨1, hk⟩
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+Support.lean:90:39: error: Expected type must not contain free variables
+  ↑⟨VertexOrbits13.a, hh⟩ * b = ↑⟨1, hk⟩ * b ↔ b = b ∧ ⟨VertexOrbits13.a, hh⟩ = ⟨1, hk⟩
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+Support.lean:90:39: error: Expected type must not contain free variables
+  ↑⟨VertexOrbits13.a, hh⟩ * b = ↑⟨1, hk⟩ * Equiv.swap 0 2 ↔ Equiv.swap 0 2 = b ∧ ⟨VertexOrbits13.a, hh⟩ = ⟨1, hk⟩
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+Support.lean:90:39: error: Expected type must not contain free variables
+  ↑⟨VertexOrbits13.a, hh⟩ * b = ↑⟨VertexOrbits13.a, hk⟩ * 1 ↔ 1 = b ∧ ⟨VertexOrbits13.a, hh⟩ = ⟨VertexOrbits13.a, hk⟩
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+Support.lean:90:39: error: Expected type must not contain free variables
+  ↑⟨VertexOrbits13.a, hh⟩ * b = ↑⟨VertexOrbits13.a, hk⟩ * b ↔ b = b ∧ ⟨VertexOrbits13.a, hh⟩ = ⟨VertexOrbits13.a, hk⟩
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+Support.lean:90:39: error: Expected type must not contain free variables
+  ↑⟨VertexOrbits13.a, hh⟩ * b = ↑⟨VertexOrbits13.a, hk⟩ * Equiv.swap 0 2 ↔
+    Equiv.swap 0 2 = b ∧ ⟨VertexOrbits13.a, hh⟩ = ⟨VertexOrbits13.a, hk⟩
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+Support.lean:87:13: warning: This simp argument is unused:
+  H
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [VertexOrbits13.H, Finset.mem_insert, Finset.mem_singleton] at hh hk
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Support.lean:101:30: error: Application type mismatch: The argument
+  hhk
+has type
+  h = k
+but is expected to have type
+  ?m.104 ≠ ?m.105
+in the application
+  Ne.symm hhk
+Support.lean:101:30: error: Application type mismatch: The argument
+  hhk
+has type
+  h = k
+but is expected to have type
+  ?m.104 ≠ ?m.105
+in the application
+  Ne.symm hhk
+Support.lean:93:68: error: unsolved goals
+case pos
+r : G
+hr : r ∈ Rset
+h : M
+hk : (fun k => ActualBranchTransport.K r k (↑h * b)) = if r = b then SparseBranch.ket h else 0
+hc : D r (VG (↑h * b)) = (1 / 3) • ActualBranchTransport.VM.mulVec (if r = b then SparseBranch.ket h else 0)
+h✝ : r = b
+⊢ ActualBranchTransport.VM.col h = VM h
+Support.lean:101:53: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hrb, hhk, Ne.symm hhk, SparseBranch.ket]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Support.lean:107:40: warning: This simp argument is unused:
+  Matrix.mulVec_single_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [SparseBranch.ket, VM]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Support.lean:107:66: warning: This simp argument is unused:
+  VM
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [SparseBranch.ket, Matrix.mulVec_single_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Support.lean:118:2: error: unsolved goals
+case e_a.a
+h : M
+out : C
+q : FixedTuple13.Q
+a✝ : q ∈ VertexOrbits13.QH
+⊢ (if out = VertexOrbits13.z (↑h) q then 1 else 0) = if out = VertexOrbits13.z (↑h) q then 1 else 0
+Support.lean:130:6: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (2000000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+Support.lean:121:0: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (2000000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.

@@ -1,0 +1,118 @@
+before hVM
+after hVM
+after hdist
+before hseq
+after hseq
+Probe5.lean:64:4: warning: Variable name `referenceVM` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _referenceVM
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Probe5.lean:77:4: warning: Variable name `successWeight` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _successWeight
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Probe5.lean:80:4: warning: Variable name `logicalOutcome` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _logicalOutcome
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Probe5.lean:93:4: warning: Variable name `mixedDistance` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _mixedDistance
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Probe5.lean:161:6: warning: This simp argument is unused:
+  LocalChecks13.one_decider
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [LocalChecks13.univ_fintype, LocalChecks13.mul_fintype, LocalChecks13.ite_decider,
+    LocalChecks13.swap_decider, LocalChecks13.insert_decider, VertexOrbits13.filter_decider] at h ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Probe5.lean:118:41: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Probe5.lean:135:41: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Probe5.lean:170:41: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Probe5.lean:104:2: warning: Unused tactic linter: `run_tac
+  Lean.logInfo "before hVM"` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Probe5.lean:111:4: warning: Unused tactic linter: `first
+| with_reducible exact h
+| skip` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Probe5.lean:114:8: warning: Unused tactic linter: `exact Subsingleton.elim _ _` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Probe5.lean:117:8: warning: Unused tactic linter: `split` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Probe5.lean:118:22: warning: Unused tactic linter: `assumption` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Probe5.lean:118:41: warning: Unused tactic linter: `(funext motive i hp hv; cases i <;> rfl)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Probe5.lean:120:2: warning: Unused tactic linter: `run_tac
+  Lean.logInfo "after hVM"` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Probe5.lean:128:4: warning: Unused tactic linter: `first
+| with_reducible exact h
+| skip` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Probe5.lean:131:8: warning: Unused tactic linter: `exact Subsingleton.elim _ _` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Probe5.lean:134:8: warning: Unused tactic linter: `split` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Probe5.lean:135:22: warning: Unused tactic linter: `assumption` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Probe5.lean:135:41: warning: Unused tactic linter: `(funext motive i hp hv; cases i <;> rfl)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Probe5.lean:137:2: warning: Unused tactic linter: `run_tac
+  Lean.logInfo "after hdist"` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Probe5.lean:154:2: warning: Unused tactic linter: `run_tac
+  Lean.logInfo "before hseq"` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Probe5.lean:163:4: warning: Unused tactic linter: `first
+| with_reducible exact h
+| skip` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Probe5.lean:166:8: warning: Unused tactic linter: `exact Subsingleton.elim _ _` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Probe5.lean:169:8: warning: Unused tactic linter: `split` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Probe5.lean:170:22: warning: Unused tactic linter: `assumption` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Probe5.lean:170:41: warning: Unused tactic linter: `(funext motive i hp hv; cases i <;> rfl)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Probe5.lean:172:2: warning: Unused tactic linter: `run_tac
+  Lean.logInfo "after hseq"` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'probe' depends on axioms: [propext, Classical.choice, Quot.sound]

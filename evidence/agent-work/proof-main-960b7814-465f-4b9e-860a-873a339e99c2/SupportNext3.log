@@ -1,0 +1,49 @@
+SupportNext3.lean:11:0: warning: automatically included section variable(s) unused in theorem `ParallelEndpoint13.success_operator`:
+  [Fintype L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+SupportNext3.lean:40:0: warning: automatically included section variable(s) unused in theorem `ParallelEndpoint13.trace_kraus`:
+  [DecidableEq L]
+  [DecidableEq M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq L] [DecidableEq M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+SupportNext3.lean:73:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  kroneckerMap (fun x1 x2 => x1 * x2) ?A ?A' * kroneckerMap (fun x1 x2 => x1 * x2) ?B ?B'
+in the target expression
+  kronecker 1 D * kronecker 1 V = (1 / 3) • (kronecker 1 W * kronecker 1 K)
+
+C : Type u_1
+L : Type u_2
+M : Type u_3
+inst✝⁵ : Fintype C
+inst✝⁴ : Fintype L
+inst✝³ : Fintype M
+inst✝² : DecidableEq L
+inst✝¹ : DecidableEq M
+inst✝ : DecidableEq C
+n : ℕ
+D : Matrix C C ℂ
+V : Matrix C L ℂ
+W : Matrix C M ℂ
+K : Matrix M L ℂ
+h : D * V = (1 / 3) • (W * K)
+⊢ kronecker 1 D * kronecker 1 V = (1 / 3) • (kronecker 1 W * kronecker 1 K)
+SupportNext3.lean:78:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  (kroneckerMap (fun x1 x2 => x1 * x2) ?x ?y)ᴴ
+in the target expression
+  (kronecker 1 W)ᴴ * kronecker 1 W = 1
+
+C : Type u_1
+M : Type u_3
+inst✝² : Fintype C
+inst✝¹ : Fintype M
+inst✝ : DecidableEq M
+n : ℕ
+W : Matrix C M ℂ
+h : Wᴴ * W = 1
+⊢ (kronecker 1 W)ᴴ * kronecker 1 W = 1
+SupportNext3.lean:85:11: error: `simp` made no progress

@@ -1,0 +1,174 @@
+Checked.lean:90:0: warning: automatically included section variable(s) unused in theorem `ParallelEndpoint13.success_operator`:
+  [Fintype L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Checked.lean:119:0: warning: automatically included section variable(s) unused in theorem `ParallelEndpoint13.trace_kraus`:
+  [DecidableEq L]
+  [DecidableEq M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq L] [DecidableEq M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Checked.lean:147:0: warning: automatically included section variable(s) unused in theorem `ParallelEndpoint13.amplify_branch`:
+  [Fintype L]
+  [DecidableEq L]
+  [DecidableEq M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype L] [DecidableEq L] [DecidableEq M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Checked.lean:155:0: warning: automatically included section variable(s) unused in theorem `ParallelEndpoint13.amplify_isometry`:
+  [Fintype M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Checked.lean:162:0: warning: automatically included section variable(s) unused in theorem `ParallelEndpoint13.amplify_complete`:
+  [Fintype L]
+  [DecidableEq M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype L] [DecidableEq M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Checked.lean:182:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Checked.lean:183:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Checked.lean:304:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Checked.lean:356:6: warning: This simp argument is unused:
+  LocalChecks13.one_decider
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [LocalChecks13.univ_fintype, LocalChecks13.mul_fintype, LocalChecks13.ite_decider,
+    LocalChecks13.swap_decider, LocalChecks13.insert_decider, VertexOrbits13.filter_decider] at h ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Checked.lean:477:40: warning: This simp argument is unused:
+  LocalChecks13.one_decider
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [LocalChecks13.mul_fintype, LocalChecks13.univ_fintype, ParallelEndpoint13.trace_fintype] at hs ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Checked.lean:317:41: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Checked.lean:332:41: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Checked.lean:364:41: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Checked.lean:446:10: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Checked.lean:458:10: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Checked.lean:471:10: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Checked.lean:483:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Checked.lean:313:8: warning: Unused tactic linter: `exact Subsingleton.elim _ _` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Checked.lean:316:8: warning: Unused tactic linter: `split` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Checked.lean:317:22: warning: Unused tactic linter: `assumption` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Checked.lean:317:41: warning: Unused tactic linter: `(funext motive i hp hv; cases i <;> rfl)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Checked.lean:328:8: warning: Unused tactic linter: `exact Subsingleton.elim _ _` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Checked.lean:331:8: warning: Unused tactic linter: `split` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Checked.lean:332:22: warning: Unused tactic linter: `assumption` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Checked.lean:332:41: warning: Unused tactic linter: `(funext motive i hp hv; cases i <;> rfl)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Checked.lean:360:8: warning: Unused tactic linter: `exact Subsingleton.elim _ _` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Checked.lean:363:8: warning: Unused tactic linter: `split` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Checked.lean:364:22: warning: Unused tactic linter: `assumption` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Checked.lean:364:41: warning: Unused tactic linter: `(funext motive i hp hv; cases i <;> rfl)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Checked.lean:444:10: warning: Unused tactic linter: `exact Subsingleton.elim _ _` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Checked.lean:446:10: warning: Unused tactic linter: `fail_if_no_progress
+  congr! (config := { closePre := false, closePost := false, transparency := .reducible, typeEqs := true })
+    1` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Checked.lean:456:10: warning: Unused tactic linter: `exact Subsingleton.elim _ _` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Checked.lean:458:10: warning: Unused tactic linter: `fail_if_no_progress
+  congr! (config := { closePre := false, closePost := false, transparency := .reducible, typeEqs := true })
+    1` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Checked.lean:469:10: warning: Unused tactic linter: `exact Subsingleton.elim _ _` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Checked.lean:471:10: warning: Unused tactic linter: `fail_if_no_progress
+  congr! (config := { closePre := false, closePost := false, transparency := .reducible, typeEqs := true })
+    1` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Checked.lean:481:6: warning: Unused tactic linter: `exact Subsingleton.elim _ _` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Checked.lean:483:6: warning: Unused tactic linter: `fail_if_no_progress
+  congr! (config := { closePre := false, closePost := false, transparency := .reducible, typeEqs := true })
+    1` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'ParallelProtectedEndpointPrototypeWithHonestCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParallelEndpoint13.success_operator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParallelEndpoint13.state_conclusions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParallelEndpoint13.amplify_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParallelEndpoint13.amplify_isometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParallelEndpoint13.amplify_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactFullLatticeBranchIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalChecksSpecifyExactlyTheEndpointCodes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EndpointDistance13.exact_distance_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualCosetCoordinates.equivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RefinedInstrument.rows_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullBranchAdapters.encoded_branch' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,85 @@
+Main6.lean:19:0: warning: automatically included section variable(s) unused in theorem `ParallelEndpoint13.success_operator`:
+  [Fintype L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Main6.lean:48:0: warning: automatically included section variable(s) unused in theorem `ParallelEndpoint13.trace_kraus`:
+  [DecidableEq L]
+  [DecidableEq M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq L] [DecidableEq M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Main6.lean:76:0: warning: automatically included section variable(s) unused in theorem `ParallelEndpoint13.amplify_branch`:
+  [Fintype L]
+  [DecidableEq L]
+  [DecidableEq M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype L] [DecidableEq L] [DecidableEq M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Main6.lean:84:0: warning: automatically included section variable(s) unused in theorem `ParallelEndpoint13.amplify_isometry`:
+  [Fintype M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Main6.lean:91:0: warning: automatically included section variable(s) unused in theorem `ParallelEndpoint13.amplify_complete`:
+  [Fintype L]
+  [DecidableEq M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype L] [DecidableEq M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Main6.lean:111:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Main6.lean:112:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Main6.lean:229:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+PHASE have hB
+Main6.lean:321:4: error: No goals to be solved
+PHASE have hbranch
+PHASE have hbr
+PHASE have hcomplete
+PHASE refine ⟨hbranch
+PHASE intro n ρ
+PHASE have hbr
+PHASE have hwm
+PHASE have hkc
+PHASE exact ParallelEndpoint13.state_conclusions
+Main6.lean:283:6: warning: This simp argument is unused:
+  LocalChecks13.one_decider
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [LocalChecks13.univ_fintype, LocalChecks13.mul_fintype, LocalChecks13.ite_decider,
+    LocalChecks13.swap_decider, LocalChecks13.insert_decider, VertexOrbits13.filter_decider] at h ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Main6.lean:417:40: warning: This simp argument is unused:
+  LocalChecks13.one_decider
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [LocalChecks13.mul_fintype, LocalChecks13.univ_fintype, ParallelEndpoint13.trace_fintype] at hs ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ParallelProtectedEndpointPrototypeWithHonestCost' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

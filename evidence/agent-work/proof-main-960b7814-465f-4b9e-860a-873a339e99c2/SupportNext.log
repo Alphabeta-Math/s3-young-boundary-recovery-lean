@@ -1,0 +1,40 @@
+SupportNext.lean:11:0: warning: automatically included section variable(s) unused in theorem `ParallelEndpoint13.success_operator`:
+  [Fintype L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+SupportNext.lean:40:0: warning: automatically included section variable(s) unused in theorem `ParallelEndpoint13.trace_kraus`:
+  [DecidableEq L]
+  [DecidableEq M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq L] [DecidableEq M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+SupportNext.lean:71:59: error: typeclass instance problem is stuck
+  OfNat (Matrix (Fin n) ?m.32 ℂ) 1
+
+Note: Lean will not try to resolve this typeclass instance problem because the first type argument to `OfNat` contains metavariables. This argument must be fully determined before Lean will try to resolve the typeclass.
+
+Hint: Adding type annotations and supplying implicit arguments to functions can give Lean more information for typeclass resolution. For example, if you have a variable `x` that you intend to be a `Nat`, but Lean reports it as having an unresolved type like `?m`, replacing `x` with `(x : Nat)` can get typeclass resolution un-stuck.
+numerals are polymorphic in Lean, but the numeral `1` cannot be used in a context where the expected type is
+  Matrix (Fin n) ?m.32 ℂ
+due to the absence of the instance above
+SupportNext.lean:77:75: error: typeclass instance problem is stuck
+  OfNat (Matrix ?m.25 ?m.26 ℂ) 1
+
+Note: Lean will not try to resolve this typeclass instance problem because the first type argument to `OfNat` contains metavariables. This argument must be fully determined before Lean will try to resolve the typeclass.
+
+Hint: Adding type annotations and supplying implicit arguments to functions can give Lean more information for typeclass resolution. For example, if you have a variable `x` that you intend to be a `Nat`, but Lean reports it as having an unresolved type like `?m`, replacing `x` with `(x : Nat)` can get typeclass resolution un-stuck.
+numerals are polymorphic in Lean, but the numeral `1` cannot be used in a context where the expected type is
+  Matrix ?m.25 ?m.26 ℂ
+due to the absence of the instance above
+SupportNext.lean:84:16: error: typeclass instance problem is stuck
+  OfNat (Matrix (Fin n) ?m.69 ℂ) 1
+
+Note: Lean will not try to resolve this typeclass instance problem because the first type argument to `OfNat` contains metavariables. This argument must be fully determined before Lean will try to resolve the typeclass.
+
+Hint: Adding type annotations and supplying implicit arguments to functions can give Lean more information for typeclass resolution. For example, if you have a variable `x` that you intend to be a `Nat`, but Lean reports it as having an unresolved type like `?m`, replacing `x` with `(x : Nat)` can get typeclass resolution un-stuck.
+numerals are polymorphic in Lean, but the numeral `1` cannot be used in a context where the expected type is
+  Matrix (Fin n) ?m.69 ℂ
+due to the absence of the instance above

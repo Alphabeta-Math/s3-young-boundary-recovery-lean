@@ -1,0 +1,8 @@
+FinalEndpoint.lean:311:2: warning: Try this: intro G a b c H R Q C V z mixedTuples VM P selector diagonal vertexAction W boundaryAction T selected
+  sequential fastLabels parallel s hs j d ψ
+
+Note: This linter can be disabled with `set_option linter.tacticAnalysis.introMerge false`
+'checkedEndpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'projectionCongruence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sequentialFirstConjunct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalParallel.parallel_reviewed_conjunct' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,104 @@
+research/instrument-completion-helper/PreCheck.lean:32:85: warning: This simp argument is unused:
+  one_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mul_one, Matrix.mul_assoc, hU]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/instrument-completion-helper/PreCheck.lean:43:0: warning: automatically included section variable(s) unused in theorem `InstrumentCompletion.partition`:
+  [Fintype C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'InstrumentCompletion.compose_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InstrumentCompletion.binary_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InstrumentCompletion.record_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InstrumentCompletion.record_98313' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InstrumentCompletion.states_and_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InstrumentCompletion.postprocessing_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InstrumentCompletion.partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InstrumentCompletion.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InstrumentCompletion.channel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InstrumentCompletion.terminal_cons' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InstrumentCompletion.terminal_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+research/instrument-completion-helper/PreCheck.lean:220:6: warning: Unused tactic linter: `exact Subsingleton.elim _ _` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+research/instrument-completion-helper/PreCheck.lean:222:6: warning: Unused tactic linter: `rfl` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+research/instrument-completion-helper/PreCheck.lean:222:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'ActualTerminalCompletion.check_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualTerminalCompletion.check_properties' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualTerminalCompletion.terminal_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualTerminalCompletion.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+research/instrument-completion-helper/PreCheck.lean:259:48: warning: This simp argument is unused:
+  Matrix.diagonal_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [BinaryAbort13.mask, Matrix.sum_apply, hab]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/instrument-completion-helper/PreCheck.lean:298:6: warning: Unused tactic linter: `exact Subsingleton.elim _ _` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+research/instrument-completion-helper/PreCheck.lean:300:6: warning: Unused tactic linter: `rfl` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+research/instrument-completion-helper/PreCheck.lean:300:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+research/instrument-completion-helper/PreCheck.lean:310:6: warning: Unused tactic linter: `exact Subsingleton.elim _ _` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+research/instrument-completion-helper/PreCheck.lean:344:6: warning: Unused tactic linter: `exact Subsingleton.elim _ _` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+research/instrument-completion-helper/PreCheck.lean:346:6: warning: Unused tactic linter: `rfl` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+research/instrument-completion-helper/PreCheck.lean:346:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'ActualInitialCompletion.binary_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualInitialCompletion.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualInitialCompletion.disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualInitialCompletion.unique_coset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualInitialCompletion.coset_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualInitialCompletion.q_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+research/instrument-completion-helper/PreCheck.lean:376:56: error: Application type mismatch: The argument
+  q_complete
+has type
+  ∑ r, Matrix.conjTranspose (BinaryAbort13.Q (↑r) (BinaryAbort13.top 2)) * BinaryAbort13.Q (↑r) (BinaryAbort13.top 2) =
+    @OfNat.ofNat (Matrix BinaryAbort13.Configuration BinaryAbort13.Configuration ℂ) 1
+      (@One.toOfNat1 (Matrix BinaryAbort13.Configuration BinaryAbort13.Configuration ℂ)
+        (@Matrix.one BinaryAbort13.Configuration ℂ (fun a b => Fintype.decidablePiFintype a b) Complex.instZero
+          Complex.instOne))
+but is expected to have type
+  ∑ i, Matrix.conjTranspose (Q i) * Q i =
+    @OfNat.ofNat (Matrix C C ℂ) 1
+      (@One.toOfNat1 (Matrix C C ℂ)
+        (@Matrix.one C ℂ (fun a b => InstrumentCompletion.instDecidable_research (a = b)) Complex.instZero
+          Complex.instOne))
+in the application
+  InstrumentCompletion.compose_complete Q B1 q_complete
+research/instrument-completion-helper/PreCheck.lean:378:10: error: Application type mismatch: The argument
+  binary_complete 0
+has type
+  ∑ b, Matrix.conjTranspose (BinaryAbort13.B b (BinaryAbort13.top 0)) * BinaryAbort13.B b (BinaryAbort13.top 0) =
+    @OfNat.ofNat (Matrix BinaryAbort13.Configuration BinaryAbort13.Configuration ℂ) 1
+      (@One.toOfNat1 (Matrix BinaryAbort13.Configuration BinaryAbort13.Configuration ℂ)
+        (@Matrix.one BinaryAbort13.Configuration ℂ (fun a b => Fintype.decidablePiFintype a b) Complex.instZero
+          Complex.instOne))
+but is expected to have type
+  ∑ t, Matrix.conjTranspose (B0 t) * B0 t =
+    @OfNat.ofNat (Matrix C C ℂ) 1
+      (@One.toOfNat1 (Matrix C C ℂ)
+        (@Matrix.one C ℂ (fun a b => InstrumentCompletion.instDecidable_research (a = b)) Complex.instZero
+          Complex.instOne))
+in the application
+  InstrumentCompletion.compose_complete (fun z => B1 z.2 * Q z.1) B0 h1 (binary_complete 0)
+'ActualInitialCompletion.full_pre_complete' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

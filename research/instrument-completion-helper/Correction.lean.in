@@ -1,0 +1,63 @@
+namespace InstrumentCompletion
+noncomputable section
+local instance : ∀ p : Prop, Decidable p := Classical.propDecidable
+variable {A : Type*} [Fintype A]
+
+def permutation (e : A ≃ A) : Matrix A A Complex :=
+  fun out inp => if out = e inp then 1 else 0
+
+theorem permutation_complete (e : A ≃ A) :
+    (permutation e).conjTranspose * permutation e = 1 := by
+  ext c d
+  rw [Matrix.mul_apply, Finset.sum_eq_single (e c)]
+  · by_cases h : c = d
+    · subst d
+      simp [permutation, Matrix.conjTranspose_apply, Matrix.one_apply]
+    · have he : e c ≠ e d := e.injective.ne h
+      simp [permutation, Matrix.conjTranspose_apply, Matrix.one_apply, h, he]
+  · intro x _ hne
+    simp [permutation, Matrix.conjTranspose_apply, hne]
+  · simp
+end
+end InstrumentCompletion
+
+namespace ActualCorrectionCompletion
+noncomputable section
+local instance : ∀ p : Prop, Decidable p := Classical.propDecidable
+set_option maxHeartbeats 2000000
+set_option maxRecDepth 8192
+abbrev G := BinaryAbort13.G
+abbrev C := BinaryAbort13.Configuration
+
+def boundaryEquiv (r : G) : C ≃ C where
+  toFun := BinaryAbort13.boundaryAction r
+  invFun := BinaryAbort13.boundaryAction r⁻¹
+  left_inv cfg := by
+    funext edge
+    rcases edge with ⟨x,y⟩ | ⟨x,y⟩
+    · by_cases hx : x = 2 <;> simp [BinaryAbort13.boundaryAction, hx, mul_assoc]
+    · rfl
+  right_inv cfg := by
+    funext edge
+    rcases edge with ⟨x,y⟩ | ⟨x,y⟩
+    · by_cases hx : x = 2 <;> simp [BinaryAbort13.boundaryAction, hx, mul_assoc]
+    · rfl
+
+lemma T_eq (r : BinaryAbort13.Representative) :
+    BinaryAbort13.T r = InstrumentCompletion.permutation (boundaryEquiv r.val) := by
+  ext out inp
+  simp only [BinaryAbort13.T, InstrumentCompletion.permutation,
+    boundaryEquiv, Equiv.coe_fn_mk, LocalChecks13.ite_decider]
+  rfl
+
+theorem complete (r : BinaryAbort13.Representative) :
+    (BinaryAbort13.T r).conjTranspose * BinaryAbort13.T r = 1 := by
+  rw [T_eq]
+  have h := InstrumentCompletion.permutation_complete (boundaryEquiv r.val)
+  simpa only [LocalChecks13.one_decider] using h
+
+#print axioms InstrumentCompletion.permutation_complete
+#print axioms T_eq
+#print axioms complete
+end
+end ActualCorrectionCompletion

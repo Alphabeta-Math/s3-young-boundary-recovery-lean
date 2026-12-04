@@ -1,0 +1,59 @@
+ConnectionCheck.lean:104:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+ConnectionCheck.lean:59:4: warning: Variable name `referenceVM` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _referenceVM
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ConnectionCheck.lean:72:4: warning: Variable name `successWeight` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _successWeight
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ConnectionCheck.lean:75:4: warning: Variable name `logicalOutcome` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _logicalOutcome
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ConnectionCheck.lean:117:41: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ConnectionCheck.lean:132:41: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ConnectionCheck.lean:113:8: warning: Unused tactic linter: `exact Subsingleton.elim _ _` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ConnectionCheck.lean:116:8: warning: Unused tactic linter: `split` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ConnectionCheck.lean:117:22: warning: Unused tactic linter: `assumption` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ConnectionCheck.lean:117:41: warning: Unused tactic linter: `(funext motive i hp hv; cases i <;> rfl)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ConnectionCheck.lean:128:8: warning: Unused tactic linter: `exact Subsingleton.elim _ _` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ConnectionCheck.lean:131:8: warning: Unused tactic linter: `split` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ConnectionCheck.lean:132:22: warning: Unused tactic linter: `assumption` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ConnectionCheck.lean:132:41: warning: Unused tactic linter: `(funext motive i hp hv; cases i <;> rfl)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'EndpointConnection4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalChecksSpecifyExactlyTheEndpointCodes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EndpointDistance13.exact_distance_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]

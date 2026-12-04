@@ -1,0 +1,31 @@
+LocalCheck.lean:81:27: warning: This simp argument is unused:
+  H
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [VertexOrbits13.H]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+LocalCheck.lean:82:27: warning: This simp argument is unused:
+  H
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [VertexOrbits13.H]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+LocalCheck.lean:136:15: warning: This simp argument is unused:
+  ite_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+LocalCheck.lean:141:75: warning: This simp argument is unused:
+  true_and
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [← H_fixed, D, h0, h1, h2, and_self, and_false, false_and, ite_true, ite_false, one_mul, zero_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'UnknownParallel.boundary_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnknownParallel.topAction_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnknownParallel.matrix_pullback' depends on axioms: [propext, Classical.choice, Quot.sound]

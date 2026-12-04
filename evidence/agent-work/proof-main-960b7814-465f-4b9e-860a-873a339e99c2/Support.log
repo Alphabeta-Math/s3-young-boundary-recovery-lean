@@ -1,0 +1,122 @@
+Support.lean:21:49: error: unsolved goals
+C : Type u_1
+L : Type u_2
+M : Type u_3
+R : Type u_4
+inst✝⁵ : Fintype C
+inst✝⁴ : Fintype L
+inst✝³ : Fintype M
+inst✝² : Fintype R
+inst✝¹ : DecidableEq L
+inst✝ : DecidableEq M
+D : R → Matrix C C ℂ
+V : Matrix C L ℂ
+W : Matrix C M ℂ
+K : R → Matrix M L ℂ
+hb : ∀ (r : R), D r * V = (1 / 3) • (W * K r)
+hw : Wᴴ * W = 1
+hk : ∑ r, (K r)ᴴ * K r = 1
+r : R
+⊢ Vᴴ * ((D r)ᴴ * D r) * V = Vᴴ * (D r)ᴴ * (D r * V)
+Support.lean:29:14: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  ?a * ?b * ?c
+in the target expression
+  (K r)ᴴ * Wᴴ * (W * K r) = (K r)ᴴ * K r
+
+C : Type u_1
+L : Type u_2
+M : Type u_3
+R : Type u_4
+inst✝⁵ : Fintype C
+inst✝⁴ : Fintype L
+inst✝³ : Fintype M
+inst✝² : Fintype R
+inst✝¹ : DecidableEq L
+inst✝ : DecidableEq M
+D : R → Matrix C C ℂ
+V : Matrix C L ℂ
+W : Matrix C M ℂ
+K : R → Matrix M L ℂ
+hb : ∀ (r : R), D r * V = (1 / 3) • (W * K r)
+hw : Wᴴ * W = 1
+hk : ∑ r, (K r)ᴴ * K r = 1
+r : R
+⊢ (K r)ᴴ * Wᴴ * (W * K r) = (K r)ᴴ * K r
+Support.lean:30:12: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  (K r)ᴴ * Wᴴ * (W * K r)
+in the target expression
+  star (1 / 3) • ((K r)ᴴ * Wᴴ * (1 / 3) • (W * K r)) = (1 / 9) • ((K r)ᴴ * K r)
+
+C : Type u_1
+L : Type u_2
+M : Type u_3
+R : Type u_4
+inst✝⁵ : Fintype C
+inst✝⁴ : Fintype L
+inst✝³ : Fintype M
+inst✝² : Fintype R
+inst✝¹ : DecidableEq L
+inst✝ : DecidableEq M
+D : R → Matrix C C ℂ
+V : Matrix C L ℂ
+W : Matrix C M ℂ
+K : R → Matrix M L ℂ
+hb : ∀ (r : R), D r * V = (1 / 3) • (W * K r)
+hw : Wᴴ * W = 1
+hk : ∑ r, (K r)ᴴ * K r = 1
+r : R
+hmid : (K r)ᴴ * Wᴴ * (W * K r) = (K r)ᴴ * K r
+⊢ star (1 / 3) • ((K r)ᴴ * Wᴴ * (1 / 3) • (W * K r)) = (1 / 9) • ((K r)ᴴ * K r)
+Support.lean:32:13: error(lean.unknownIdentifier): Unknown identifier `mul_sum`
+Support.lean:32:22: error(lean.unknownIdentifier): Unknown identifier `sum_mul`
+Support.lean:32:2: error: `simp` made no progress
+Support.lean:22:38: warning: This simp argument is unused:
+  mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [conjTranspose_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Support.lean:25:68: warning: This simp argument is unused:
+  mul_smul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [conjTranspose_smul, conjTranspose_mul, smul_mul, smul_smul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Support.lean:26:10: warning: This simp argument is unused:
+  smul_smul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [conjTranspose_smul, conjTranspose_mul, smul_mul, mul_smul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Support.lean:38:22: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  ?a * (?b * ?c)
+in the target expression
+  (Wᴴ * (W * X)).trace = X.trace
+
+C : Type u_1
+M : Type u_3
+inst✝² : Fintype C
+inst✝¹ : Fintype M
+inst✝ : DecidableEq M
+W : Matrix C M ℂ
+hw : Wᴴ * W = 1
+X : Matrix M M ℂ
+⊢ (Wᴴ * (W * X)).trace = X.trace
+Support.lean:42:22: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  ?a * (?b * ?c)
+in the target expression
+  (Kᴴ * (K * ρ)).trace = (Kᴴ * K * ρ).trace
+
+L : Type u_2
+M : Type u_3
+inst✝³ : Fintype L
+inst✝² : Fintype M
+inst✝¹ : DecidableEq L
+inst✝ : DecidableEq M
+K : Matrix M L ℂ
+ρ : Matrix L L ℂ
+⊢ (Kᴴ * (K * ρ)).trace = (Kᴴ * K * ρ).trace
+Support.lean:61:23: error(lean.unknownIdentifier): Unknown identifier `sum_mul`

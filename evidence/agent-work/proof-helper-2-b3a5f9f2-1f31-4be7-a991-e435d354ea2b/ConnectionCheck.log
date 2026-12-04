@@ -1,0 +1,14 @@
+ConnectionCheck.lean:12:0: warning: automatically included section variable(s) unused in theorem `ParallelEndpoint13.success_operator`:
+  [Fintype L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualCosetCoordinates.equivalence_apply (z : ActualCosetCoordinates.R × ↥ActualCosetCoordinates.H) :
+  ActualCosetCoordinates.equivalence z = ↑z.2 * ↑z.1
+RefinedInstrument.rows_complete.{u_1, u_2, u_3} {R : Type u_1} {H : Type u_2} {G : Type u_3} [Fintype R] [Fintype H]
+  [Fintype G] (f : R × H ≃ G) : ∑ r, (RefinedInstrument.row f r).conjTranspose * RefinedInstrument.row f r = 1
+'ActualCosetCoordinates.equivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RefinedInstrument.rows_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConcreteConnection.connection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParallelEndpoint13.success_operator' depends on axioms: [propext, Classical.choice, Quot.sound]

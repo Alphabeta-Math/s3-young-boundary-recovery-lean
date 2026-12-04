@@ -1,0 +1,37 @@
+namespace ActualInitialCompletion
+noncomputable section
+local instance : ∀ p : Prop, Decidable p := Classical.propDecidable
+set_option maxHeartbeats 2000000
+set_option maxRecDepth 8192
+abbrev Pre := Bool × Bool × R
+
+def reorder : ((R × Bool) × Bool) ≃ Pre where
+  toFun z := (z.2, z.1.2, z.1.1)
+  invFun z := ((z.2.2, z.2.1), z.1)
+  left_inv _ := rfl
+  right_inv _ := rfl
+
+theorem full_pre_complete :
+    (∑ i : Pre, (BinaryAbort13.F i.1 i.2.1 i.2.2).conjTranspose *
+      BinaryAbort13.F i.1 i.2.1 i.2.2) = 1 := by
+  let Q : R → Op := fun r => BinaryAbort13.Q r.val (BinaryAbort13.top 2)
+  let B1 : Bool → Op := fun b => BinaryAbort13.B b (BinaryAbort13.top 1)
+  let B0 : Bool → Op := fun b => BinaryAbort13.B b (BinaryAbort13.top 0)
+  have h1 := InstrumentCompletion.compose_complete Q B1 (by simpa only [LocalChecks13.one_decider] using q_complete) (by simpa only [LocalChecks13.one_decider] using binary_complete 1)
+  have h0 := InstrumentCompletion.compose_complete (fun z : R × Bool => B1 z.2 * Q z.1)
+    B0 (by simpa only [LocalChecks13.one_decider] using h1) (by simpa only [LocalChecks13.one_decider] using binary_complete 0)
+  have hs : (∑ i : Pre, (BinaryAbort13.F i.1 i.2.1 i.2.2).conjTranspose *
+      BinaryAbort13.F i.1 i.2.1 i.2.2) =
+      ∑ z : (R × Bool) × Bool,
+        (B0 z.2 * (B1 z.1.2 * Q z.1.1)).conjTranspose *
+          (B0 z.2 * (B1 z.1.2 * Q z.1.1)) := by
+    symm
+    apply Fintype.sum_equiv reorder
+    intro z
+    simp only [reorder, Equiv.coe_fn_mk, BinaryAbort13.F, Q, B1, B0, Matrix.mul_assoc]
+  rw [hs]
+  simpa only [LocalChecks13.one_decider] using h0
+
+#print axioms full_pre_complete
+end
+end ActualInitialCompletion

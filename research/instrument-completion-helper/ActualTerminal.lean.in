@@ -1,0 +1,48 @@
+namespace ActualTerminalCompletion
+noncomputable section
+local instance : ∀ p : Prop, Decidable p := Classical.propDecidable
+set_option maxHeartbeats 2000000
+set_option maxRecDepth 8192
+abbrev C := BinaryAbort13.Configuration
+abbrev Op := Matrix C C Complex
+
+def check (j : Fin 15) : Op := BinaryAbort13.checks.getD j.val 1
+
+lemma check_mem (j : Fin 15) : check j ∈ BinaryAbort13.checks := by
+  have hj : j.val < BinaryAbort13.checks.length := by
+    rw [BinaryAbort13.checks_length]
+    exact j.isLt
+  rw [check, List.getD_eq_getElem _ _ hj]
+  exact List.getElem_mem _
+
+lemma check_properties (j : Fin 15) :
+    (check j).conjTranspose = check j ∧ check j * check j = check j := by
+  have hm := check_mem j
+  rw [BinaryAbort13.checks_eq, List.mem_map] at hm
+  obtain ⟨i, _, he⟩ := hm
+  rw [← he]
+  exact ⟨LocalChecks13.output_selfAdjoint i, LocalChecks13.output_idempotent i⟩
+
+lemma terminal_eq (bits : Fin 15 → Bool) :
+    BinaryAbort13.terminal bits = InstrumentCompletion.terminal check bits := by
+  delta BinaryAbort13.terminal InstrumentCompletion.terminal InstrumentCompletion.binary check
+  simp only [LocalChecks13.one_decider]
+  repeat' first
+    | exact Subsingleton.elim _ _
+    | fail_if_no_progress congr! (config := {closePre := false, closePost := false, transparency := .default, typeEqs := true}) 1
+    | rfl
+
+theorem complete :
+    (∑ bits : Fin 15 → Bool,
+      (BinaryAbort13.terminal bits).conjTranspose * BinaryAbort13.terminal bits) = 1 := by
+  simp_rw [terminal_eq]
+  have h := InstrumentCompletion.terminal_complete 15 check
+    (fun j => (check_properties j).1) (fun j => (check_properties j).2)
+  simpa only [LocalChecks13.one_decider] using h
+
+#print axioms check_mem
+#print axioms check_properties
+#print axioms terminal_eq
+#print axioms complete
+end
+end ActualTerminalCompletion

@@ -197,3 +197,30 @@ Apply the concrete registered VG/VM Gram identities after their coordinate
 connections. The exact source and successful log are bound in verification.json.
 It is ordinary local algebra for the existing pure-state, sequential worked,
 reference-entangled and nonstabilizer-output examples; it creates no plan ID.
+
+Update: the ACTUAL terminal family is now connected and normalized in
+`research/instrument-completion-helper/ActualTerminalCheck.lean`.
+`ActualTerminalCompletion.complete` proves the full Kraus-completeness sum
+for BinaryAbort13.terminal over all Fin 15 Boolean records, using the actual
+check list, checks_eq/length and LocalChecks13.output_selfAdjoint/idempotent.
+Whole-file exit0/std3 bound by actual-terminal-verification.json. This is a
+checked actual supplier connection for the existing complete-instrument
+endpoint, with no assumed terminal normalization. Initial premeasurement
+completeness, conditional right-boundary unitaries and the full record
+correspondence still need their actual connections. The helper sources can
+be ordinary local support; only already registered project imports are used.
+
+Update: the entire actual canonical family is now proved normalized/CPTP in
+`research/instrument-completion-helper/FullFamilyCheck.lean`, whole exit0/std3
+bound by full-family-verification.json. ActualInstrumentCompletion.complete
+normalizes BinaryAbort13.recordKraus, and channel actually calls the ported
+Physicslib CPTP theorem. Its initial, conditional-unitary and terminal
+hypotheses are all proved from registered actual project suppliers; none is
+assumed. It includes actual premeasurement completeness and a recordEquiv
+connecting the generic abort/continuation construction to BinaryAbort13.Record.
+The reviewed CompletePhysicalQuantumInstrument uses Fin 2 flags and terminal
+O→Fin 2 labels; it still requires that precise coordinate/record correspondence
+and the ideal accepted branch conclusion. The canonical normalization is an
+actual checked supplier connection, not a new plan item or an external axiom.
+Use the named component sources as ordinary support and retain their imports
+of the registered CoarseCosetReadoutPreservesPhase and BinaryAbort result.

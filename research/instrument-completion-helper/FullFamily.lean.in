@@ -1,0 +1,108 @@
+namespace ActualInstrumentCompletion
+noncomputable section
+local instance : ∀ p : Prop, Decidable p := Classical.propDecidable
+set_option maxHeartbeats 2000000
+set_option maxRecDepth 8192
+abbrev Pre := ActualInitialCompletion.Pre
+abbrev C := BinaryAbort13.Configuration
+abbrev Bits := Fin 15 → Bool
+
+def pass (i : Pre) : Prop := i.1 = false ∧ i.2.1 = false
+
+def F (i : Pre) : Matrix C C Complex := BinaryAbort13.F i.1 i.2.1 i.2.2
+def U (i : Pre) : Matrix C C Complex := BinaryAbort13.T i.2.2
+
+lemma abort_iff (i : Pre) : ¬ pass i ↔ i.1 = true ∨ i.2.1 = true := by
+  rcases i with ⟨b0,b1,r⟩
+  cases b0 <;> cases b1 <;> simp [pass]
+
+def abortEquiv : InstrumentCompletion.Abort pass ≃ BinaryAbort13.AbortRecord where
+  toFun i := ⟨i.val, (abort_iff i.val).mp i.property⟩
+  invFun i := ⟨i.val, (abort_iff i.val).mpr i.property⟩
+  left_inv _ := rfl
+  right_inv _ := rfl
+
+def acceptEquiv : InstrumentCompletion.Accept pass ≃ BinaryAbort13.Representative where
+  toFun i := i.val.2.2
+  invFun r := ⟨(false,false,r), by simp [pass]⟩
+  left_inv i := by
+    rcases i with ⟨⟨b0,b1,r⟩,hi⟩
+    change b0 = false ∧ b1 = false at hi
+    apply Subtype.ext
+    change (false,false,r) = (b0,b1,r)
+    simp only [hi.1,hi.2]
+  right_inv _ := rfl
+
+def recordEquiv : InstrumentCompletion.Record (T := Bits) pass ≃ BinaryAbort13.Record :=
+  Equiv.sumCongr abortEquiv (Equiv.prodCongr acceptEquiv (Equiv.refl Bits))
+
+lemma D_eq (r : BinaryAbort13.Representative) :
+    BinaryAbort13.D r = BinaryAbort13.T r * BinaryAbort13.F false false r := by
+  simp only [BinaryAbort13.D, BinaryAbort13.F, BinaryAbort13.B, Bool.false_eq_true, if_false, ↓reduceIte,
+    Matrix.mul_assoc, BinaryAbort13.PH_mask, BinaryAbort13.Q_mask, BinaryAbort13.mask_mul]
+  have hm : BinaryAbort13.mask (fun cfg : C =>
+      (cfg (BinaryAbort13.top 2) ∈ BinaryAbort13.rightCoset r.val ∧
+      cfg (BinaryAbort13.top 1) ∈ BinaryAbort13.H) ∧ cfg (BinaryAbort13.top 0) ∈ BinaryAbort13.H) =
+      BinaryAbort13.mask (fun cfg : C => (cfg (BinaryAbort13.top 0) ∈ BinaryAbort13.H ∧
+      cfg (BinaryAbort13.top 1) ∈ BinaryAbort13.H) ∧ cfg (BinaryAbort13.top 2) ∈ BinaryAbort13.rightCoset r.val) := by
+    apply congrArg BinaryAbort13.mask
+    funext cfg
+    apply propext
+    tauto
+  rw [hm]
+
+lemma branch_eq (r : InstrumentCompletion.Record (T := Bits) pass) :
+    BinaryAbort13.recordKraus (recordEquiv r) =
+      InstrumentCompletion.branch pass F U BinaryAbort13.terminal r := by
+  cases r with
+  | inl i => rfl
+  | inr r =>
+    rcases r with ⟨⟨⟨b0,b1,r⟩,hi⟩,bits⟩
+    change b0 = false ∧ b1 = false at hi
+    have he : (⟨(b0,b1,r),hi⟩ : InstrumentCompletion.Accept pass) =
+        ⟨(false,false,r), by simp [pass]⟩ := by
+      apply Subtype.ext
+      change (b0,b1,r) = (false,false,r)
+      simp only [hi.1,hi.2]
+    rw [he]
+    change BinaryAbort13.terminal bits * BinaryAbort13.D r =
+      BinaryAbort13.terminal bits * BinaryAbort13.T r * BinaryAbort13.F false false r
+    rw [D_eq, Matrix.mul_assoc]
+
+theorem complete :
+    (∑ r : BinaryAbort13.Record,
+      (BinaryAbort13.recordKraus r).conjTranspose * BinaryAbort13.recordKraus r) = 1 := by
+  have hF : (∑ i : Pre, (F i).conjTranspose * F i) = 1 :=
+    ActualInitialCompletion.full_pre_complete
+  have hU (i : Pre) (_hi : pass i) : (U i).conjTranspose * U i = 1 :=
+    ActualCorrectionCompletion.complete i.2.2
+  have h := InstrumentCompletion.complete pass F U BinaryAbort13.terminal
+    (by simpa only [LocalChecks13.one_decider] using hF)
+    (fun i hi => by simpa only [LocalChecks13.one_decider] using hU i hi)
+    (by simpa only [LocalChecks13.one_decider] using ActualTerminalCompletion.complete)
+  have hs : (∑ r : BinaryAbort13.Record,
+      (BinaryAbort13.recordKraus r).conjTranspose * BinaryAbort13.recordKraus r) =
+      ∑ r : InstrumentCompletion.Record (T := Bits) pass,
+        (InstrumentCompletion.branch pass F U BinaryAbort13.terminal r).conjTranspose *
+          InstrumentCompletion.branch pass F U BinaryAbort13.terminal r := by
+    symm
+    apply Fintype.sum_equiv recordEquiv
+    intro r
+    rw [branch_eq]
+  rw [hs]
+  simpa only [LocalChecks13.one_decider] using h
+
+theorem channel :
+    S3PhysicslibCompat.IsCompletelyPositive
+      (S3PhysicslibCompat.ofKraus BinaryAbort13.recordKraus BinaryAbort13.recordKraus) ∧
+    S3PhysicslibCompat.IsTracePreserving
+      (S3PhysicslibCompat.ofKraus BinaryAbort13.recordKraus BinaryAbort13.recordKraus) :=
+  S3PhysicslibCompat.kraus_channel _ complete
+
+#print axioms abort_iff
+#print axioms D_eq
+#print axioms branch_eq
+#print axioms complete
+#print axioms channel
+end
+end ActualInstrumentCompletion

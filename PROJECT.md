@@ -4327,7 +4327,7 @@ Files: [reviewed translation](translations/ExactFullLatticeBranchIdentity.json),
 
 ## SequentialMicroscopicWorkedBranch: Example 3.14: A fully worked sequential microscopic branch
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -5252,7 +5252,7 @@ Files: [reviewed translation](translations/ParallelAcceptedComponentForAnUnknown
 
 ## ParallelProtectedEndpointPrototypeWithHonestCost: Theorem 3.17: Parallel protected-endpoint prototype with honest cost
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -5544,7 +5544,7 @@ Immediate internal dependencies: ExactFullLatticeBranchIdentity, BothEndpointCod
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: MathlibMatrixAdjointProduct, MathlibReferenceTensorComposition, MathlibReferenceTensorScalar (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: MathlibMatrixAdjointProduct, MathlibReferenceTensorComposition, MathlibReferenceTensorScalar, MathlibFiniteReferenceKroneckerComposition, MathlibFiniteReferenceKroneckerAdjoint, MathlibFiniteReferenceKroneckerScalar, MathlibFiniteKrausTraceCyclicity (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
 Files: [reviewed translation](translations/ParallelProtectedEndpointPrototypeWithHonestCost.json), [proof](Proofs/ParallelProtectedEndpointPrototypeWithHonestCost.lean), [compilation evidence](evidence/ParallelProtectedEndpointPrototypeWithHonestCost-compile.json).
 
@@ -8708,7 +8708,7 @@ Files: [reviewed translation](translations/WrongReadoutRejectionAndScalarAccepte
 
 ## TerminalMembershipRestoresMissingSelections: Terminal membership inserts the missing ideal selection for accepted diagonal faulty-instrument terms
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 

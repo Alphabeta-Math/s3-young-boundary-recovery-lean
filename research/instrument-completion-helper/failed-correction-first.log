@@ -1,0 +1,59 @@
+research/instrument-completion-helper/CorrectionCheck.lean:31:85: warning: This simp argument is unused:
+  one_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mul_one, Matrix.mul_assoc, hU]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/instrument-completion-helper/CorrectionCheck.lean:42:0: warning: automatically included section variable(s) unused in theorem `InstrumentCompletion.partition`:
+  [Fintype C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'InstrumentCompletion.compose_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InstrumentCompletion.binary_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InstrumentCompletion.record_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InstrumentCompletion.record_98313' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InstrumentCompletion.states_and_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InstrumentCompletion.postprocessing_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InstrumentCompletion.partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InstrumentCompletion.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InstrumentCompletion.channel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InstrumentCompletion.terminal_cons' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InstrumentCompletion.terminal_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+research/instrument-completion-helper/CorrectionCheck.lean:219:6: warning: Unused tactic linter: `exact Subsingleton.elim _ _` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+research/instrument-completion-helper/CorrectionCheck.lean:221:6: warning: Unused tactic linter: `rfl` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+research/instrument-completion-helper/CorrectionCheck.lean:221:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'ActualTerminalCompletion.check_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualTerminalCompletion.check_properties' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualTerminalCompletion.terminal_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualTerminalCompletion.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+research/instrument-completion-helper/CorrectionCheck.lean:252:53: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [permutation, Matrix.conjTranspose_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/instrument-completion-helper/CorrectionCheck.lean:254:53: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [permutation, Matrix.conjTranspose_apply, h, he]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/instrument-completion-helper/CorrectionCheck.lean:284:82: error: unsolved goals
+r : BinaryAbort13.Representative
+out inp : BinaryAbort13.Configuration
+⊢ (if out = BinaryAbort13.boundaryAction (↑r) inp then 1 else 0) =
+    if out = BinaryAbort13.boundaryAction (↑r) inp then 1 else 0
+'InstrumentCompletion.permutation_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualCorrectionCompletion.T_eq' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'ActualCorrectionCompletion.complete' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

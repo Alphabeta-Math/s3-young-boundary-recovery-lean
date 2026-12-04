@@ -1,0 +1,6 @@
+'UnknownParallel.boundary_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnknownParallel.boundary_inv_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnknownParallel.topAction_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnknownParallel.Wop_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnknownParallel.matrix_pullback' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnknownParallel.D_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]

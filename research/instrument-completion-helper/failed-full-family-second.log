@@ -1,0 +1,138 @@
+research/instrument-completion-helper/FullFamilyCheck.lean:32:85: warning: This simp argument is unused:
+  one_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mul_one, Matrix.mul_assoc, hU]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/instrument-completion-helper/FullFamilyCheck.lean:43:0: warning: automatically included section variable(s) unused in theorem `InstrumentCompletion.partition`:
+  [Fintype C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'InstrumentCompletion.compose_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InstrumentCompletion.binary_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InstrumentCompletion.record_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InstrumentCompletion.record_98313' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InstrumentCompletion.states_and_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InstrumentCompletion.postprocessing_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InstrumentCompletion.partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InstrumentCompletion.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InstrumentCompletion.channel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InstrumentCompletion.terminal_cons' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InstrumentCompletion.terminal_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+research/instrument-completion-helper/FullFamilyCheck.lean:220:6: warning: Unused tactic linter: `exact Subsingleton.elim _ _` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+research/instrument-completion-helper/FullFamilyCheck.lean:222:6: warning: Unused tactic linter: `rfl` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+research/instrument-completion-helper/FullFamilyCheck.lean:222:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'ActualTerminalCompletion.check_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualTerminalCompletion.check_properties' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualTerminalCompletion.terminal_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualTerminalCompletion.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+research/instrument-completion-helper/FullFamilyCheck.lean:259:48: warning: This simp argument is unused:
+  Matrix.diagonal_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [BinaryAbort13.mask, Matrix.sum_apply, hab]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/instrument-completion-helper/FullFamilyCheck.lean:298:6: warning: Unused tactic linter: `exact Subsingleton.elim _ _` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+research/instrument-completion-helper/FullFamilyCheck.lean:300:6: warning: Unused tactic linter: `rfl` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+research/instrument-completion-helper/FullFamilyCheck.lean:300:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+research/instrument-completion-helper/FullFamilyCheck.lean:310:6: warning: Unused tactic linter: `exact Subsingleton.elim _ _` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+research/instrument-completion-helper/FullFamilyCheck.lean:344:6: warning: Unused tactic linter: `exact Subsingleton.elim _ _` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+research/instrument-completion-helper/FullFamilyCheck.lean:346:6: warning: Unused tactic linter: `rfl` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+research/instrument-completion-helper/FullFamilyCheck.lean:346:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'ActualInitialCompletion.binary_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualInitialCompletion.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualInitialCompletion.disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualInitialCompletion.unique_coset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualInitialCompletion.coset_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualInitialCompletion.q_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualInitialCompletion.full_pre_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+research/instrument-completion-helper/FullFamilyCheck.lean:409:53: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [permutation, Matrix.conjTranspose_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/instrument-completion-helper/FullFamilyCheck.lean:411:53: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [permutation, Matrix.conjTranspose_apply, h, he]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'InstrumentCompletion.permutation_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualCorrectionCompletion.T_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualCorrectionCompletion.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+research/instrument-completion-helper/FullFamilyCheck.lean:490:4: error: `simp` made no progress
+research/instrument-completion-helper/FullFamilyCheck.lean:509:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  BinaryAbort13.mask fun cfg =>
+    cfg (BinaryAbort13.top 2) ∈ BinaryAbort13.rightCoset ↑r ∧
+      cfg (BinaryAbort13.top 1) ∈ BinaryAbort13.H ∧ cfg (BinaryAbort13.top 0) ∈ BinaryAbort13.H
+in the target expression
+  (BinaryAbort13.T r *
+      BinaryAbort13.mask fun x =>
+        (x (BinaryAbort13.top 2) ∈ BinaryAbort13.rightCoset ↑r ∧ x (BinaryAbort13.top 1) ∈ BinaryAbort13.H) ∧
+          x (BinaryAbort13.top 0) ∈ BinaryAbort13.H) =
+    BinaryAbort13.T r *
+      ((if false = true then 1 - BinaryAbort13.mask fun x => x (BinaryAbort13.top 0) ∈ BinaryAbort13.H
+        else BinaryAbort13.mask fun x => x (BinaryAbort13.top 0) ∈ BinaryAbort13.H) *
+        ((if false = true then 1 - BinaryAbort13.mask fun x => x (BinaryAbort13.top 1) ∈ BinaryAbort13.H
+          else BinaryAbort13.mask fun x => x (BinaryAbort13.top 1) ∈ BinaryAbort13.H) *
+          BinaryAbort13.mask fun x => x (BinaryAbort13.top 2) ∈ BinaryAbort13.rightCoset ↑r))
+
+r : BinaryAbort13.Representative
+hm :
+  (BinaryAbort13.mask fun cfg =>
+      cfg (BinaryAbort13.top 2) ∈ BinaryAbort13.rightCoset ↑r ∧
+        cfg (BinaryAbort13.top 1) ∈ BinaryAbort13.H ∧ cfg (BinaryAbort13.top 0) ∈ BinaryAbort13.H) =
+    BinaryAbort13.mask fun cfg =>
+      cfg (BinaryAbort13.top 0) ∈ BinaryAbort13.H ∧
+        cfg (BinaryAbort13.top 1) ∈ BinaryAbort13.H ∧ cfg (BinaryAbort13.top 2) ∈ BinaryAbort13.rightCoset ↑r
+⊢ (BinaryAbort13.T r *
+      BinaryAbort13.mask fun x =>
+        (x (BinaryAbort13.top 2) ∈ BinaryAbort13.rightCoset ↑r ∧ x (BinaryAbort13.top 1) ∈ BinaryAbort13.H) ∧
+          x (BinaryAbort13.top 0) ∈ BinaryAbort13.H) =
+    BinaryAbort13.T r *
+      ((if false = true then 1 - BinaryAbort13.mask fun x => x (BinaryAbort13.top 0) ∈ BinaryAbort13.H
+        else BinaryAbort13.mask fun x => x (BinaryAbort13.top 0) ∈ BinaryAbort13.H) *
+        ((if false = true then 1 - BinaryAbort13.mask fun x => x (BinaryAbort13.top 1) ∈ BinaryAbort13.H
+          else BinaryAbort13.mask fun x => x (BinaryAbort13.top 1) ∈ BinaryAbort13.H) *
+          BinaryAbort13.mask fun x => x (BinaryAbort13.top 2) ∈ BinaryAbort13.rightCoset ↑r))
+research/instrument-completion-helper/FullFamilyCheck.lean:498:64: warning: This simp argument is unused:
+  ↓reduceIte
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [BinaryAbort13.D, BinaryAbort13.F, BinaryAbort13.B, Matrix.mul_assoc, BinaryAbort13.PH_mask,
+    BinaryAbort13.Q_mask, BinaryAbort13.mask_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/instrument-completion-helper/FullFamilyCheck.lean:522:6: error: `simp` made no progress
+'ActualInstrumentCompletion.abort_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualInstrumentCompletion.D_eq' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'ActualInstrumentCompletion.branch_eq' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'ActualInstrumentCompletion.complete' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'ActualInstrumentCompletion.channel' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

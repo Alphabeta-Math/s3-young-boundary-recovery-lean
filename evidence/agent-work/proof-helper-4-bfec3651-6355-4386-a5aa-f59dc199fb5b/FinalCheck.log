@@ -1,0 +1,66 @@
+FinalCheck.lean:84:27: warning: This simp argument is unused:
+  H
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [VertexOrbits13.H]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FinalCheck.lean:85:27: warning: This simp argument is unused:
+  H
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [VertexOrbits13.H]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FinalCheck.lean:139:15: warning: This simp argument is unused:
+  ite_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FinalCheck.lean:144:75: warning: This simp argument is unused:
+  true_and
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [← H_fixed, D, h0, h1, h2, and_self, and_false, false_and, ite_true, ite_false, one_mul, zero_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FinalCheck.lean:158:13: warning: This simp argument is unused:
+  H
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [VertexOrbits13.H, Finset.mem_insert, Finset.mem_singleton] at hh hk
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FinalCheck.lean:162:35: warning: This simp argument is unused:
+  Subtype.coe_mk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Subtype.mk.injEq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FinalCheck.lean:180:15: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+FinalCheck.lean:182:15: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+FinalCheck.lean:173:49: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hrb, hhk, eq_comm, SparseBranch.ket]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FinalCheck.lean:316:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'ParallelAcceptedComponentForAnUnknownQubit' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,12 @@
+{
+  "time": "2026-12-04T22:02:42.467423+00:00",
+  "actual_exec_session": 8010,
+  "exit_code": 0,
+  "standard_axioms_only": true,
+  "scope": "Actual binary-check completeness and actual coset-projector family completeness, from the registered coset cover/disjointness. Full initial product-family and full instrument connection remain required.",
+  "inputs": {
+    "research/instrument-completion-helper/Initial.lean.in": "66c9d2696f5db7eb35fadc0c9a154ccd192518b6b5ccbdead9293062067ff431",
+    "research/instrument-completion-helper/InitialCheck.lean": "24843a1d5ead0211178d7e862e42d770fb2197709a17e7c1fe74869a9c809004",
+    "research/instrument-completion-helper/initial-compile.log": "5551bc93d659602b1ef6104c3aa3386ab7794d35973fc628356e009e502b9593"
+  }
+}

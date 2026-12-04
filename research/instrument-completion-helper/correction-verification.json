@@ -1,0 +1,12 @@
+{
+  "time": "2026-12-04T22:07:45.638543+00:00",
+  "actual_exec_session": 35117,
+  "exit_code": 0,
+  "standard_axioms_only": true,
+  "scope": "Actual right-boundary corrections BinaryAbort13.T have T-adjoint*T=I, using a constructed inverse configuration permutation.",
+  "inputs": {
+    "research/instrument-completion-helper/Correction.lean.in": "1568ab4a4d7d1a19f6d65075935cb2bc2c8661fda469ffcebc13f8fdf44d557c",
+    "research/instrument-completion-helper/CorrectionCheck.lean": "acc1675b3247fa9acc707757ec272afeacf0f26f2852470f07782e80068c739e",
+    "research/instrument-completion-helper/correction-compile.log": "723bb6a6918f8cedcfbbec580bc976ab113dab1dd3f91f92e3d4812f748d132f"
+  }
+}
