@@ -1,0 +1,30 @@
+research/undecorated-sum-helper/Sum.lean:15:54: error: unsolved goals
+R : Type u_1
+H : Type u_2
+G : Type u_3
+inst✝² : Fintype R
+inst✝¹ : Fintype H
+inst✝ : Fintype G
+f : R × H ≃ G
+h k : H
+s : R
+⊢ (if h = k then 1 else 0) = ↑{x | s = x ∧ h = k}.card
+research/undecorated-sum-helper/Sum.lean:33:71: error: unsolved goals
+R : Type u_1
+H : Type u_2
+G : Type u_3
+inst✝² : Fintype R
+inst✝¹ : Fintype H
+inst✝ : Fintype G
+f : R × H ≃ G
+h k : H
+⊢ ↑(if h = k then Finset.univ else ∅).card = if h = k then ↑(Fintype.card R) else 0
+research/undecorated-sum-helper/Sum.lean:34:53: warning: This simp argument is unused:
+  eq_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Fintype.sum_prod_type, Matrix.one_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'UndecoratedSum.entry' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'UndecoratedSum.gram' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

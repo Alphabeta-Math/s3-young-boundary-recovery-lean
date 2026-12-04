@@ -1,0 +1,48 @@
+'TopEdgeProjectorScalarCompression' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TopCompression13.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalChecks13.VG_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalChecks13.VM_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VertexOrbits13.bG_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VertexOrbits13.bM_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VertexOrbits13.bG_other' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VertexOrbits13.bM_other' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitSizes13.card_G' depends on axioms: [propext, Classical.choice, Quot.sound]
+Verification.lean:344:27: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.smul_apply, hne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Verification.lean:350:27: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.smul_apply, hne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Verification.lean:358:27: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.smul_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Verification.lean:363:27: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.smul_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'TopCompression13.compressG' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TopCompression13.compressM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalChecks13.diag_mulVec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AssignedConnectionChecks.qH_permitted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AssignedConnectionChecks.mixed_supplier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AssignedConnectionChecks.full_off_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AssignedConnectionChecks.mixed_off_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AssignedConnectionChecks.full_normalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AssignedConnectionChecks.mixed_normalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AssignedConnectionChecks.full_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AssignedConnectionChecks.mixed_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]

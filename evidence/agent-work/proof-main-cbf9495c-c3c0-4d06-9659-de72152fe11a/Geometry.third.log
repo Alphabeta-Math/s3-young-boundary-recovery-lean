@@ -1,0 +1,10 @@
+Geometry.lean:216:27: warning: This simp argument is unused:
+  forall_const
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [implies_true, ite_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'EndpointDistance13.supplier_outside_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EndpointDistance13.twist_to_logical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EndpointDistance13.twist_allowed' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,12 @@
+research/universal-recovery-helper/SpanRecovery.lean:21:34: error: unexpected token 'λ'; expected '_' or identifier
+research/universal-recovery-helper/SpanRecovery.lean:48:34: error: unexpected token 'λ'; expected '_' or identifier
+research/universal-recovery-helper/SpanRecovery.lean:65:0: warning: automatically included section variable(s) unused in theorem `FixedFrameRecovery.encoded_channel_complete`:
+  [Fintype L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+research/universal-recovery-helper/SpanRecovery.lean:77:14: error(lean.unknownIdentifier): Unknown constant `frame_linear_extension`
+'FixedFrameRecovery.normalized_scalar_is_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+research/universal-recovery-helper/SpanRecovery.lean:79:14: error(lean.unknownIdentifier): Unknown constant `recover_every_normalized_span_channel`
+'FixedFrameRecovery.encoded_channel_complete' depends on axioms: [propext, Classical.choice, Quot.sound]

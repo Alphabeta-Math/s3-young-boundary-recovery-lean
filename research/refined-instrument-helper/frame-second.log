@@ -1,0 +1,496 @@
+research/refined-instrument-helper/FrameCheck.lean:79:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+research/refined-instrument-helper/FrameCheck.lean:80:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+research/refined-instrument-helper/FrameCheck.lean:121:20: error: don't know how to synthesize implicit argument `b`
+  @mul_right_cancel G Equiv.Perm.instMul
+    Group.toCancelMonoid.toRightCancelMonoid.toRightCancelSemigroup.toIsRightCancelMul ↑h ?m.854 1
+    (Eq.mpr
+      (id
+        (Eq.trans (Eq.trans (congrArg (Eq (↑h * ?m.854)) (one_mul ?m.854)) mul_eq_right._simp_2)
+          OneMemClass.coe_eq_one._simp_2))
+      (Eq.mp (Eq.trans mul_eq_right._simp_2 OneMemClass.coe_eq_one._simp_2) (Eq.symm he)))
+context:
+G : Type := ⋯
+a : G := ⋯
+b : G := ⋯
+c : G := ⋯
+H : Subgroup G := ⋯
+T : Subgroup G := ⋯
+inc : MackeyDiagrams.ConjEmbedding H T := ⋯
+tr : MackeyDiagrams.ConjEmbedding ⊥ H := ⋯
+d1 : MackeyDiagrams.Dot (inc.comp tr) (inc.comp tr) := ⋯
+X : MackeyDiagrams.Biset ↥H ↥H := ⋯
+B1 : MackeyDiagrams.Biset ↥H ↥H := ⋯
+M : Type := ⋯
+M1 : Type := ⋯
+fromG : (G →₀ ℂ) →ₗ[ℂ]
+  ((MackeyDiagrams.Biset.restriction inc).tensor (MackeyDiagrams.Biset.induction inc)).carrier →₀ ℂ := ⋯
+finite1 : ∀ (z : X.carrier), {w | MackeyDiagrams.Generator.mixedMultiplicationBasis inc inc tr tr d1 w = z}.Finite := ⋯
+p1 : M →ₗ[ℂ] M1 := ⋯
+ketG : G → M := ⋯
+ket1 : ↥H → ↥H → M1 := ⋯
+eH : ↥H := ⋯
+aH : ↥H := ⋯
+ketH : ↥H → ↥H → ℂ := ⋯
+J : G → Matrix G ↥H ℂ := ⋯
+K : G → Matrix (↥H) G ℂ := ⋯
+Ra : Matrix ↥H ↥H ℂ := ⋯
+this✝ : Fintype G := ⋯
+this : Fintype ↥H := ⋯
+hH : ∀ (g : Equiv.Perm (Fin 3)), g ∈ Subgroup.zpowers (Equiv.swap 0 1) ↔ g = 1 ∨ g = Equiv.swap 0 1
+hc : Equiv.swap 0 2 = Equiv.swap 0 1 * Equiv.swap 1 2 * Equiv.swap 0 1
+E0 :
+  (((MackeyDiagrams.Biset.induction (MackeyDiagrams.ConjEmbedding.id (Subgroup.zpowers (Equiv.swap 0 1)))).tensor
+          (MackeyDiagrams.Biset.restriction
+            (MackeyDiagrams.ConjEmbedding.id (Subgroup.zpowers (Equiv.swap 0 1))))).carrier →₀
+      ℂ) ≃ₗ[ℂ]
+    ↥(Subgroup.zpowers (Equiv.swap 0 1)) →₀ ℂ
+E1 :
+  (((MackeyDiagrams.Biset.induction { toHom := 1, hasRepresentative := ⋯ }).tensor
+          (MackeyDiagrams.Biset.restriction { toHom := 1, hasRepresentative := ⋯ })).carrier →₀
+      ℂ) ≃ₗ[ℂ]
+    ↥(Subgroup.zpowers (Equiv.swap 0 1)) × ↥(Subgroup.zpowers (Equiv.swap 0 1)) →₀ ℂ
+he0 :
+  ∀ (k h : ↥(Subgroup.zpowers (Equiv.swap 0 1))),
+    E0
+        ((fun k h =>
+            fun₀
+            |
+              (MackeyDiagrams.Biset.induction
+                      (MackeyDiagrams.ConjEmbedding.id (Subgroup.zpowers (Equiv.swap 0 1)))).pair
+                  (MackeyDiagrams.Biset.restriction
+                    (MackeyDiagrams.ConjEmbedding.id (Subgroup.zpowers (Equiv.swap 0 1))))
+                  k h =>
+                1)
+          k h) =
+      fun₀ | k * h => 1
+he1 :
+  ∀ (k h : ↥(Subgroup.zpowers (Equiv.swap 0 1))),
+    E1
+        ((fun k h =>
+            fun₀
+            |
+              (MackeyDiagrams.Biset.induction { toHom := 1, hasRepresentative := ⋯ }).pair
+                  (MackeyDiagrams.Biset.restriction { toHom := 1, hasRepresentative := ⋯ }) k h =>
+                1)
+          k h) =
+      fun₀ | (k, h) => 1
+rows :
+  ((E0
+          (((MackeyDiagrams.Diagram.mixedProjection
+                    { toHom := { toFun := fun h => ⟨↑h, ⋯⟩, map_one' := ⋯, map_mul' := ⋯ }, hasRepresentative := ⋯ }
+                    { toHom := { toFun := fun h => ⟨↑h, ⋯⟩, map_one' := ⋯, map_mul' := ⋯ }, hasRepresentative := ⋯ }
+                    (MackeyDiagrams.ConjEmbedding.id (Subgroup.zpowers (Equiv.swap 0 1)))
+                    (MackeyDiagrams.ConjEmbedding.id (Subgroup.zpowers (Equiv.swap 0 1)))
+                    (MackeyDiagrams.Dot.id
+                      ({ toHom := { toFun := fun h => ⟨↑h, ⋯⟩, map_one' := ⋯, map_mul' := ⋯ },
+                            hasRepresentative := ⋯ }.comp
+                        (MackeyDiagrams.ConjEmbedding.id (Subgroup.zpowers (Equiv.swap 0 1)))))
+                    ⋯).eval.toLinearMap ∘ₗ
+              Finsupp.lmapDomain ℂ ℂ fun g =>
+                MackeyDiagrams.Generator.mixedPair
+                  { toHom := { toFun := fun h => ⟨↑h, ⋯⟩, map_one' := ⋯, map_mul' := ⋯ }, hasRepresentative := ⋯ }
+                  { toHom := { toFun := fun h => ⟨↑h, ⋯⟩, map_one' := ⋯, map_mul' := ⋯ }, hasRepresentative := ⋯ }
+                  ⟨g, ⋯⟩)
+            fun₀ | 1 => 1) =
+        fun₀ | 1 => 1) ∧
+      E1
+            (((MackeyDiagrams.Diagram.mixedProjection
+                      { toHom := { toFun := fun h => ⟨↑h, ⋯⟩, map_one' := ⋯, map_mul' := ⋯ }, hasRepresentative := ⋯ }
+                      { toHom := { toFun := fun h => ⟨↑h, ⋯⟩, map_one' := ⋯, map_mul' := ⋯ }, hasRepresentative := ⋯ }
+                      { toHom := 1, hasRepresentative := ⋯ } { toHom := 1, hasRepresentative := ⋯ }
+                      { element := ⟨Equiv.swap 1 2, ⋯⟩, intertwines := ⋯ } ⋯).eval.toLinearMap ∘ₗ
+                Finsupp.lmapDomain ℂ ℂ fun g =>
+                  MackeyDiagrams.Generator.mixedPair
+                    { toHom := { toFun := fun h => ⟨↑h, ⋯⟩, map_one' := ⋯, map_mul' := ⋯ }, hasRepresentative := ⋯ }
+                    { toHom := { toFun := fun h => ⟨↑h, ⋯⟩, map_one' := ⋯, map_mul' := ⋯ }, hasRepresentative := ⋯ }
+                    ⟨g, ⋯⟩)
+              fun₀ | 1 => 1) =
+          0 ∧
+        1 ∈ {1, Equiv.swap 1 2, Equiv.swap 0 2} ∧
+          (LinearMap.adjoint (Matrix.toEuclideanLin fun g h => if g = ↑h * 1 then 1 else 0))
+                (EuclideanSpace.single 1 1) =
+              EuclideanSpace.single 1 1 ∧
+            ∀ s ∈ {1, Equiv.swap 1 2, Equiv.swap 0 2},
+              s ≠ 1 →
+                (LinearMap.adjoint (Matrix.toEuclideanLin fun g h => if g = ↑h * s then 1 else 0))
+                    (EuclideanSpace.single 1 1) =
+                  0) ∧
+    ((E0
+            (((MackeyDiagrams.Diagram.mixedProjection
+                      { toHom := { toFun := fun h => ⟨↑h, ⋯⟩, map_one' := ⋯, map_mul' := ⋯ }, hasRepresentative := ⋯ }
+                      { toHom := { toFun := fun h => ⟨↑h, ⋯⟩, map_one' := ⋯, map_mul' := ⋯ }, hasRepresentative := ⋯ }
+                      (MackeyDiagrams.ConjEmbedding.id (Subgroup.zpowers (Equiv.swap 0 1)))
+                      (MackeyDiagrams.ConjEmbedding.id (Subgroup.zpowers (Equiv.swap 0 1)))
+                      (MackeyDiagrams.Dot.id
+                        ({ toHom := { toFun := fun h => ⟨↑h, ⋯⟩, map_one' := ⋯, map_mul' := ⋯ },
+                              hasRepresentative := ⋯ }.comp
+                          (MackeyDiagrams.ConjEmbedding.id (Subgroup.zpowers (Equiv.swap 0 1)))))
+                      ⋯).eval.toLinearMap ∘ₗ
+                Finsupp.lmapDomain ℂ ℂ fun g =>
+                  MackeyDiagrams.Generator.mixedPair
+                    { toHom := { toFun := fun h => ⟨↑h, ⋯⟩, map_one' := ⋯, map_mul' := ⋯ }, hasRepresentative := ⋯ }
+                    { toHom := { toFun := fun h => ⟨↑h, ⋯⟩, map_one' := ⋯, map_mul' := ⋯ }, hasRepresentative := ⋯ }
+                    ⟨g, ⋯⟩)
+              fun₀ | Equiv.swap 0 1 => 1) =
+          fun₀ | ⟨Equiv.swap 0 1, ⋯⟩ => 1) ∧
+        E1
+              (((MackeyDiagrams.Diagram.mixedProjection
+                        { toHom := { toFun := fun h => ⟨↑h, ⋯⟩, map_one' := ⋯, map_mul' := ⋯ }, hasRepresentative := ⋯ }
+                        { toHom := { toFun := fun h => ⟨↑h, ⋯⟩, map_one' := ⋯, map_mul' := ⋯ }, hasRepresentative := ⋯ }
+                        { toHom := 1, hasRepresentative := ⋯ } { toHom := 1, hasRepresentative := ⋯ }
+                        { element := ⟨Equiv.swap 1 2, ⋯⟩, intertwines := ⋯ } ⋯).eval.toLinearMap ∘ₗ
+                  Finsupp.lmapDomain ℂ ℂ fun g =>
+                    MackeyDiagrams.Generator.mixedPair
+                      { toHom := { toFun := fun h => ⟨↑h, ⋯⟩, map_one' := ⋯, map_mul' := ⋯ }, hasRepresentative := ⋯ }
+                      { toHom := { toFun := fun h => ⟨↑h, ⋯⟩, map_one' := ⋯, map_mul' := ⋯ }, hasRepresentative := ⋯ }
+                      ⟨g, ⋯⟩)
+                fun₀ | Equiv.swap 0 1 => 1) =
+            0 ∧
+          1 ∈ {1, Equiv.swap 1 2, Equiv.swap 0 2} ∧
+            (LinearMap.adjoint (Matrix.toEuclideanLin fun g h => if g = ↑h * 1 then 1 else 0))
+                  (EuclideanSpace.single (Equiv.swap 0 1) 1) =
+                EuclideanSpace.single ⟨Equiv.swap 0 1, ⋯⟩ 1 ∧
+              ∀ s ∈ {1, Equiv.swap 1 2, Equiv.swap 0 2},
+                s ≠ 1 →
+                  (LinearMap.adjoint (Matrix.toEuclideanLin fun g h => if g = ↑h * s then 1 else 0))
+                      (EuclideanSpace.single (Equiv.swap 0 1) 1) =
+                    0) ∧
+      (E0
+              (((MackeyDiagrams.Diagram.mixedProjection
+                        { toHom := { toFun := fun h => ⟨↑h, ⋯⟩, map_one' := ⋯, map_mul' := ⋯ }, hasRepresentative := ⋯ }
+                        { toHom := { toFun := fun h => ⟨↑h, ⋯⟩, map_one' := ⋯, map_mul' := ⋯ }, hasRepresentative := ⋯ }
+                        (MackeyDiagrams.ConjEmbedding.id (Subgroup.zpowers (Equiv.swap 0 1)))
+                        (MackeyDiagrams.ConjEmbedding.id (Subgroup.zpowers (Equiv.swap 0 1)))
+                        (MackeyDiagrams.Dot.id
+                          ({ toHom := { toFun := fun h => ⟨↑h, ⋯⟩, map_one' := ⋯, map_mul' := ⋯ },
+                                hasRepresentative := ⋯ }.comp
+                            (MackeyDiagrams.ConjEmbedding.id (Subgroup.zpowers (Equiv.swap 0 1)))))
+                        ⋯).eval.toLinearMap ∘ₗ
+                  Finsupp.lmapDomain ℂ ℂ fun g =>
+                    MackeyDiagrams.Generator.mixedPair
+                      { toHom := { toFun := fun h => ⟨↑h, ⋯⟩, map_one' := ⋯, map_mul' := ⋯ }, hasRepresentative := ⋯ }
+                      { toHom := { toFun := fun h => ⟨↑h, ⋯⟩, map_one' := ⋯, map_mul' := ⋯ }, hasRepresentative := ⋯ }
+                      ⟨g, ⋯⟩)
+                fun₀ | Equiv.swap 1 2 => 1) =
+            0 ∧
+          (E1
+                (((MackeyDiagrams.Diagram.mixedProjection
+                          { toHom := { toFun := fun h => ⟨↑h, ⋯⟩, map_one' := ⋯, map_mul' := ⋯ },
+                            hasRepresentative := ⋯ }
+                          { toHom := { toFun := fun h => ⟨↑h, ⋯⟩, map_one' := ⋯, map_mul' := ⋯ },
+                            hasRepresentative := ⋯ }
+                          { toHom := 1, hasRepresentative := ⋯ } { toHom := 1, hasRepresentative := ⋯ }
+                          { element := ⟨Equiv.swap 1 2, ⋯⟩, intertwines := ⋯ } ⋯).eval.toLinearMap ∘ₗ
+                    Finsupp.lmapDomain ℂ ℂ fun g =>
+                      MackeyDiagrams.Generator.mixedPair
+                        { toHom := { toFun := fun h => ⟨↑h, ⋯⟩, map_one' := ⋯, map_mul' := ⋯ }, hasRepresentative := ⋯ }
+                        { toHom := { toFun := fun h => ⟨↑h, ⋯⟩, map_one' := ⋯, map_mul' := ⋯ }, hasRepresentative := ⋯ }
+                        ⟨g, ⋯⟩)
+                  fun₀ | Equiv.swap 1 2 => 1) =
+              fun₀ | (1, 1) => 1) ∧
+            Equiv.swap 1 2 ∈ {1, Equiv.swap 1 2, Equiv.swap 0 2} ∧
+              (LinearMap.adjoint (Matrix.toEuclideanLin fun g h => if g = ↑h * Equiv.swap 1 2 then 1 else 0))
+                    (EuclideanSpace.single (Equiv.swap 1 2) 1) =
+                  EuclideanSpace.single 1 1 ∧
+                ∀ s ∈ {1, Equiv.swap 1 2, Equiv.swap 0 2},
+                  s ≠ Equiv.swap 1 2 →
+                    (LinearMap.adjoint (Matrix.toEuclideanLin fun g h => if g = ↑h * s then 1 else 0))
+                        (EuclideanSpace.single (Equiv.swap 1 2) 1) =
+                      0) ∧
+        (E0
+                (((MackeyDiagrams.Diagram.mixedProjection
+                          { toHom := { toFun := fun h => ⟨↑h, ⋯⟩, map_one' := ⋯, map_mul' := ⋯ },
+                            hasRepresentative := ⋯ }
+                          { toHom := { toFun := fun h => ⟨↑h, ⋯⟩, map_one' := ⋯, map_mul' := ⋯ },
+                            hasRepresentative := ⋯ }
+                          (MackeyDiagrams.ConjEmbedding.id (Subgroup.zpowers (Equiv.swap 0 1)))
+                          (MackeyDiagrams.ConjEmbedding.id (Subgroup.zpowers (Equiv.swap 0 1)))
+                          (MackeyDiagrams.Dot.id
+                            ({ toHom := { toFun := fun h => ⟨↑h, ⋯⟩, map_one' := ⋯, map_mul' := ⋯ },
+                                  hasRepresentative := ⋯ }.comp
+                              (MackeyDiagrams.ConjEmbedding.id (Subgroup.zpowers (Equiv.swap 0 1)))))
+                          ⋯).eval.toLinearMap ∘ₗ
+                    Finsupp.lmapDomain ℂ ℂ fun g =>
+                      MackeyDiagrams.Generator.mixedPair
+                        { toHom := { toFun := fun h => ⟨↑h, ⋯⟩, map_one' := ⋯, map_mul' := ⋯ }, hasRepresentative := ⋯ }
+                        { toHom := { toFun := fun h => ⟨↑h, ⋯⟩, map_one' := ⋯, map_mul' := ⋯ }, hasRepresentative := ⋯ }
+                        ⟨g, ⋯⟩)
+                  fun₀ | Equiv.swap 0 1 * Equiv.swap 1 2 => 1) =
+              0 ∧
+            (E1
+                  (((MackeyDiagrams.Diagram.mixedProjection
+                            { toHom := { toFun := fun h => ⟨↑h, ⋯⟩, map_one' := ⋯, map_mul' := ⋯ },
+                              hasRepresentative := ⋯ }
+                            { toHom := { toFun := fun h => ⟨↑h, ⋯⟩, map_one' := ⋯, map_mul' := ⋯ },
+                              hasRepresentative := ⋯ }
+                            { toHom := 1, hasRepresentative := ⋯ } { toHom := 1, hasRepresentative := ⋯ }
+                            { element := ⟨Equiv.swap 1 2, ⋯⟩, intertwines := ⋯ } ⋯).eval.toLinearMap ∘ₗ
+                      Finsupp.lmapDomain ℂ ℂ fun g =>
+                        MackeyDiagrams.Generator.mixedPair
+                          { toHom := { toFun := fun h => ⟨↑h, ⋯⟩, map_one' := ⋯, map_mul' := ⋯ },
+                            hasRepresentative := ⋯ }
+                          { toHom := { toFun := fun h => ⟨↑h, ⋯⟩, map_one' := ⋯, map_mul' := ⋯ },
+                            hasRepresentative := ⋯ }
+                          ⟨g, ⋯⟩)
+                    fun₀ | Equiv.swap 0 1 * Equiv.swap 1 2 => 1) =
+                fun₀ | (⟨Equiv.swap 0 1, ⋯⟩, 1) => 1) ∧
+              Equiv.swap 1 2 ∈ {1, Equiv.swap 1 2, Equiv.swap 0 2} ∧
+                (LinearMap.adjoint (Matrix.toEuclideanLin fun g h => if g = ↑h * Equiv.swap 1 2 then 1 else 0))
+                      (EuclideanSpace.single (Equiv.swap 0 1 * Equiv.swap 1 2) 1) =
+                    EuclideanSpace.single ⟨Equiv.swap 0 1, ⋯⟩ 1 ∧
+                  ∀ s ∈ {1, Equiv.swap 1 2, Equiv.swap 0 2},
+                    s ≠ Equiv.swap 1 2 →
+                      (LinearMap.adjoint (Matrix.toEuclideanLin fun g h => if g = ↑h * s then 1 else 0))
+                          (EuclideanSpace.single (Equiv.swap 0 1 * Equiv.swap 1 2) 1) =
+                        0) ∧
+          (E0
+                  (((MackeyDiagrams.Diagram.mixedProjection
+                            { toHom := { toFun := fun h => ⟨↑h, ⋯⟩, map_one' := ⋯, map_mul' := ⋯ },
+                              hasRepresentative := ⋯ }
+                            { toHom := { toFun := fun h => ⟨↑h, ⋯⟩, map_one' := ⋯, map_mul' := ⋯ },
+                              hasRepresentative := ⋯ }
+                            (MackeyDiagrams.ConjEmbedding.id (Subgroup.zpowers (Equiv.swap 0 1)))
+                            (MackeyDiagrams.ConjEmbedding.id (Subgroup.zpowers (Equiv.swap 0 1)))
+                            (MackeyDiagrams.Dot.id
+                              ({ toHom := { toFun := fun h => ⟨↑h, ⋯⟩, map_one' := ⋯, map_mul' := ⋯ },
+                                    hasRepresentative := ⋯ }.comp
+                                (MackeyDiagrams.ConjEmbedding.id (Subgroup.zpowers (Equiv.swap 0 1)))))
+                            ⋯).eval.toLinearMap ∘ₗ
+                      Finsupp.lmapDomain ℂ ℂ fun g =>
+                        MackeyDiagrams.Generator.mixedPair
+                          { toHom := { toFun := fun h => ⟨↑h, ⋯⟩, map_one' := ⋯, map_mul' := ⋯ },
+                            hasRepresentative := ⋯ }
+                          { toHom := { toFun := fun h => ⟨↑h, ⋯⟩, map_one' := ⋯, map_mul' := ⋯ },
+                            hasRepresentative := ⋯ }
+                          ⟨g, ⋯⟩)
+                    fun₀ | Equiv.swap 1 2 * Equiv.swap 0 1 => 1) =
+                0 ∧
+              (E1
+                    (((MackeyDiagrams.Diagram.mixedProjection
+                              { toHom := { toFun := fun h => ⟨↑h, ⋯⟩, map_one' := ⋯, map_mul' := ⋯ },
+                                hasRepresentative := ⋯ }
+                              { toHom := { toFun := fun h => ⟨↑h, ⋯⟩, map_one' := ⋯, map_mul' := ⋯ },
+                                hasRepresentative := ⋯ }
+                              { toHom := 1, hasRepresentative := ⋯ } { toHom := 1, hasRepresentative := ⋯ }
+                              { element := ⟨Equiv.swap 1 2, ⋯⟩, intertwines := ⋯ } ⋯).eval.toLinearMap ∘ₗ
+                        Finsupp.lmapDomain ℂ ℂ fun g =>
+                          MackeyDiagrams.Generator.mixedPair
+                            { toHom := { toFun := fun h => ⟨↑h, ⋯⟩, map_one' := ⋯, map_mul' := ⋯ },
+                              hasRepresentative := ⋯ }
+                            { toHom := { toFun := fun h => ⟨↑h, ⋯⟩, map_one' := ⋯, map_mul' := ⋯ },
+                              hasRepresentative := ⋯ }
+                            ⟨g, ⋯⟩)
+                      fun₀ | Equiv.swap 1 2 * Equiv.swap 0 1 => 1) =
+                  fun₀ | (1, ⟨Equiv.swap 0 1, ⋯⟩) => 1) ∧
+                Equiv.swap 0 2 ∈ {1, Equiv.swap 1 2, Equiv.swap 0 2} ∧
+                  (LinearMap.adjoint (Matrix.toEuclideanLin fun g h => if g = ↑h * Equiv.swap 0 2 then 1 else 0))
+                        (EuclideanSpace.single (Equiv.swap 1 2 * Equiv.swap 0 1) 1) =
+                      EuclideanSpace.single ⟨Equiv.swap 0 1, ⋯⟩ 1 ∧
+                    ∀ s ∈ {1, Equiv.swap 1 2, Equiv.swap 0 2},
+                      s ≠ Equiv.swap 0 2 →
+                        (LinearMap.adjoint (Matrix.toEuclideanLin fun g h => if g = ↑h * s then 1 else 0))
+                            (EuclideanSpace.single (Equiv.swap 1 2 * Equiv.swap 0 1) 1) =
+                          0) ∧
+            E0
+                  (((MackeyDiagrams.Diagram.mixedProjection
+                            { toHom := { toFun := fun h => ⟨↑h, ⋯⟩, map_one' := ⋯, map_mul' := ⋯ },
+                              hasRepresentative := ⋯ }
+                            { toHom := { toFun := fun h => ⟨↑h, ⋯⟩, map_one' := ⋯, map_mul' := ⋯ },
+                              hasRepresentative := ⋯ }
+                            (MackeyDiagrams.ConjEmbedding.id (Subgroup.zpowers (Equiv.swap 0 1)))
+                            (MackeyDiagrams.ConjEmbedding.id (Subgroup.zpowers (Equiv.swap 0 1)))
+                            (MackeyDiagrams.Dot.id
+                              ({ toHom := { toFun := fun h => ⟨↑h, ⋯⟩, map_one' := ⋯, map_mul' := ⋯ },
+                                    hasRepresentative := ⋯ }.comp
+                                (MackeyDiagrams.ConjEmbedding.id (Subgroup.zpowers (Equiv.swap 0 1)))))
+                            ⋯).eval.toLinearMap ∘ₗ
+                      Finsupp.lmapDomain ℂ ℂ fun g =>
+                        MackeyDiagrams.Generator.mixedPair
+                          { toHom := { toFun := fun h => ⟨↑h, ⋯⟩, map_one' := ⋯, map_mul' := ⋯ },
+                            hasRepresentative := ⋯ }
+                          { toHom := { toFun := fun h => ⟨↑h, ⋯⟩, map_one' := ⋯, map_mul' := ⋯ },
+                            hasRepresentative := ⋯ }
+                          ⟨g, ⋯⟩)
+                    fun₀ | Equiv.swap 0 2 => 1) =
+                0 ∧
+              (E1
+                    (((MackeyDiagrams.Diagram.mixedProjection
+                              { toHom := { toFun := fun h => ⟨↑h, ⋯⟩, map_one' := ⋯, map_mul' := ⋯ },
+                                hasRepresentative := ⋯ }
+                              { toHom := { toFun := fun h => ⟨↑h, ⋯⟩, map_one' := ⋯, map_mul' := ⋯ },
+                                hasRepresentative := ⋯ }
+                              { toHom := 1, hasRepresentative := ⋯ } { toHom := 1, hasRepresentative := ⋯ }
+                              { element := ⟨Equiv.swap 1 2, ⋯⟩, intertwines := ⋯ } ⋯).eval.toLinearMap ∘ₗ
+                        Finsupp.lmapDomain ℂ ℂ fun g =>
+                          MackeyDiagrams.Generator.mixedPair
+                            { toHom := { toFun := fun h => ⟨↑h, ⋯⟩, map_one' := ⋯, map_mul' := ⋯ },
+                              hasRepresentative := ⋯ }
+                            { toHom := { toFun := fun h => ⟨↑h, ⋯⟩, map_one' := ⋯, map_mul' := ⋯ },
+                              hasRepresentative := ⋯ }
+                            ⟨g, ⋯⟩)
+                      fun₀ | Equiv.swap 0 2 => 1) =
+                  fun₀ | (⟨Equiv.swap 0 1, ⋯⟩, ⟨Equiv.swap 0 1, ⋯⟩) => 1) ∧
+                Equiv.swap 0 2 ∈ {1, Equiv.swap 1 2, Equiv.swap 0 2} ∧
+                  (LinearMap.adjoint (Matrix.toEuclideanLin fun g h => if g = ↑h * Equiv.swap 0 2 then 1 else 0))
+                        (EuclideanSpace.single (Equiv.swap 0 2) 1) =
+                      EuclideanSpace.single 1 1 ∧
+                    ∀ s ∈ {1, Equiv.swap 1 2, Equiv.swap 0 2},
+                      s ≠ Equiv.swap 0 2 →
+                        (LinearMap.adjoint (Matrix.toEuclideanLin fun g h => if g = ↑h * s then 1 else 0))
+                            (EuclideanSpace.single (Equiv.swap 0 2) 1) =
+                          0
+hba : Equiv.swap 1 2 ≠ Equiv.swap 0 2
+tail :
+  Module.finrank ℂ
+        (((MackeyDiagrams.Biset.induction { toHom := 1, hasRepresentative := ⋯ }).tensor
+              (MackeyDiagrams.Biset.restriction { toHom := 1, hasRepresentative := ⋯ })).carrier →₀
+          ℂ) =
+      4 ∧
+    Module.finrank ℂ
+          ↥(Submodule.span ℂ
+              {(fun k h =>
+                    fun₀
+                    |
+                      (MackeyDiagrams.Biset.induction { toHom := 1, hasRepresentative := ⋯ }).pair
+                          (MackeyDiagrams.Biset.restriction { toHom := 1, hasRepresentative := ⋯ }) k h =>
+                        1)
+                  1 1,
+                (fun k h =>
+                    fun₀
+                    |
+                      (MackeyDiagrams.Biset.induction { toHom := 1, hasRepresentative := ⋯ }).pair
+                          (MackeyDiagrams.Biset.restriction { toHom := 1, hasRepresentative := ⋯ }) k h =>
+                        1)
+                  ⟨Equiv.swap 0 1, ⋯⟩ 1}) =
+        2 ∧
+      Module.finrank ℂ
+            ↥(Submodule.span ℂ
+                {(fun k h =>
+                      fun₀
+                      |
+                        (MackeyDiagrams.Biset.induction { toHom := 1, hasRepresentative := ⋯ }).pair
+                            (MackeyDiagrams.Biset.restriction { toHom := 1, hasRepresentative := ⋯ }) k h =>
+                          1)
+                    1 ⟨Equiv.swap 0 1, ⋯⟩,
+                  (fun k h =>
+                      fun₀
+                      |
+                        (MackeyDiagrams.Biset.induction { toHom := 1, hasRepresentative := ⋯ }).pair
+                            (MackeyDiagrams.Biset.restriction { toHom := 1, hasRepresentative := ⋯ }) k h =>
+                          1)
+                    ⟨Equiv.swap 0 1, ⋯⟩ ⟨Equiv.swap 0 1, ⋯⟩}) =
+          2 ∧
+        Disjoint
+            (Submodule.span ℂ
+              {(fun k h =>
+                    fun₀
+                    |
+                      (MackeyDiagrams.Biset.induction { toHom := 1, hasRepresentative := ⋯ }).pair
+                          (MackeyDiagrams.Biset.restriction { toHom := 1, hasRepresentative := ⋯ }) k h =>
+                        1)
+                  1 1,
+                (fun k h =>
+                    fun₀
+                    |
+                      (MackeyDiagrams.Biset.induction { toHom := 1, hasRepresentative := ⋯ }).pair
+                          (MackeyDiagrams.Biset.restriction { toHom := 1, hasRepresentative := ⋯ }) k h =>
+                        1)
+                  ⟨Equiv.swap 0 1, ⋯⟩ 1})
+            (Submodule.span ℂ
+              {(fun k h =>
+                    fun₀
+                    |
+                      (MackeyDiagrams.Biset.induction { toHom := 1, hasRepresentative := ⋯ }).pair
+                          (MackeyDiagrams.Biset.restriction { toHom := 1, hasRepresentative := ⋯ }) k h =>
+                        1)
+                  1 ⟨Equiv.swap 0 1, ⋯⟩,
+                (fun k h =>
+                    fun₀
+                    |
+                      (MackeyDiagrams.Biset.induction { toHom := 1, hasRepresentative := ⋯ }).pair
+                          (MackeyDiagrams.Biset.restriction { toHom := 1, hasRepresentative := ⋯ }) k h =>
+                        1)
+                  ⟨Equiv.swap 0 1, ⋯⟩ ⟨Equiv.swap 0 1, ⋯⟩}) ∧
+          Submodule.span ℂ
+                {(fun k h =>
+                      fun₀
+                      |
+                        (MackeyDiagrams.Biset.induction { toHom := 1, hasRepresentative := ⋯ }).pair
+                            (MackeyDiagrams.Biset.restriction { toHom := 1, hasRepresentative := ⋯ }) k h =>
+                          1)
+                    1 1,
+                  (fun k h =>
+                      fun₀
+                      |
+                        (MackeyDiagrams.Biset.induction { toHom := 1, hasRepresentative := ⋯ }).pair
+                            (MackeyDiagrams.Biset.restriction { toHom := 1, hasRepresentative := ⋯ }) k h =>
+                          1)
+                    ⟨Equiv.swap 0 1, ⋯⟩ 1} ⊔
+              Submodule.span ℂ
+                {(fun k h =>
+                      fun₀
+                      |
+                        (MackeyDiagrams.Biset.induction { toHom := 1, hasRepresentative := ⋯ }).pair
+                            (MackeyDiagrams.Biset.restriction { toHom := 1, hasRepresentative := ⋯ }) k h =>
+                          1)
+                    1 ⟨Equiv.swap 0 1, ⋯⟩,
+                  (fun k h =>
+                      fun₀
+                      |
+                        (MackeyDiagrams.Biset.induction { toHom := 1, hasRepresentative := ⋯ }).pair
+                            (MackeyDiagrams.Biset.restriction { toHom := 1, hasRepresentative := ⋯ }) k h =>
+                          1)
+                    ⟨Equiv.swap 0 1, ⋯⟩ ⟨Equiv.swap 0 1, ⋯⟩} =
+            ⊤
+hcolumn : E1 (p1 (ketG c)) = fun₀ | (aH, aH) => 1
+hproj : p1 (ketG c) = ket1 aH aH
+haa : aH * aH = eH
+hne : aH ≠ eH
+hselected : (fun h => (E1 (p1 (ketG c))) (h, aH)) = ketH aH
+hinput : (fun g => (ketG c) g) = Pi.single c 1
+hket : ∀ (v : ↥H), ketH v = Pi.single v 1
+h : ↥H
+hh : ¬h = eH
+hval : ↑h ≠ 1
+he : c = ↑h * c
+⊢ G
+research/refined-instrument-helper/FrameCheck.lean:109:18: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ketH]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/refined-instrument-helper/FrameCheck.lean:110:18: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ketH, hh, Ne.symm hh]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/refined-instrument-helper/FrameCheck.lean:110:39: warning: This simp argument is unused:
+  Ne.symm hh
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ketH, Pi.single_apply, hh]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'RootFrameCorrection' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+research/refined-instrument-helper/FrameCheck.lean:136:0: warning: Definition `RootFrameClosed` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'RootFrameClosed' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

@@ -1,0 +1,69 @@
+Support.lean:47:19: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  (d (rightmost 1))⁻¹ * (d (Sum.inr (1, 0)))⁻¹
+in the target expression
+  (if True ∧ Fin.castSucc 0 = 0 then a else d (Sum.inl (2, Fin.castSucc 0))) *
+      ((if True ∧ Fin.succ 0 = 0 then a else d (Sum.inl (2, Fin.succ 0)))⁻¹ *
+        (if Sum.inr (1, 0) = Sum.inl (2, 0) then a else d (Sum.inr (1, 0)))⁻¹) ≠
+    1
+
+case «0»
+d : C
+hd : flat d
+hy : d (rightmost 0) = 1
+hf : (d (rightmost 1))⁻¹ * (d (Sum.inr (1, 0)))⁻¹ = 1
+⊢ (if True ∧ Fin.castSucc 0 = 0 then a else d (Sum.inl (2, Fin.castSucc 0))) *
+      ((if True ∧ Fin.succ 0 = 0 then a else d (Sum.inl (2, Fin.succ 0)))⁻¹ *
+        (if Sum.inr (1, 0) = Sum.inl (2, 0) then a else d (Sum.inr (1, 0)))⁻¹) ≠
+    1
+Support.lean:57:6: error: Type mismatch: After simplification, term
+  hn
+ has type
+  @Eq G
+    ((if True ∧ Fin.castSucc 0 = 1 then a else d (Sum.inl (2, Fin.castSucc 0))) *
+        (if True ∧ Fin.succ 0 = 1 then a else d (Sum.inl (2, Fin.succ 0)))⁻¹ *
+      (if Sum.inr (1, 0) = Sum.inl (2, 1) then a else d (Sum.inr (1, 0)))⁻¹)
+    1
+but is expected to have type
+  @Eq G (d (Sum.inl (2, 0)) * a⁻¹ * (d (Sum.inr (1, 0)))⁻¹) 1
+Support.lean:71:6: error: Type mismatch: After simplification, term
+  hn
+ has type
+  @Eq G
+    ((if True ∧ Fin.castSucc 1 = 2 then a else d (Sum.inl (2, Fin.castSucc 1))) *
+        (if True ∧ Fin.succ 1 = 2 then a else d (Sum.inl (2, Fin.succ 1)))⁻¹ *
+      (if Sum.inr (1, 1) = Sum.inl (2, 2) then a else d (Sum.inr (1, 1)))⁻¹)
+    1
+but is expected to have type
+  @Eq G (d (Sum.inl (2, 1)) * a⁻¹ * (d (Sum.inr (1, 1)))⁻¹) 1
+Support.lean:46:21: warning: This simp argument is unused:
+  Fin.reduceEq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [rightWord, rightmost, Function.update_apply, Sum.inl.injEq, Prod.mk.injEq, and_self, and_true,
+    ↓reduceIte]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Support.lean:46:35: warning: This simp argument is unused:
+  and_self
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [rightWord, rightmost, Function.update_apply, Sum.inl.injEq, Prod.mk.injEq, Fin.reduceEq, and_true,
+    ↓reduceIte]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Support.lean:46:45: warning: This simp argument is unused:
+  and_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [rightWord, rightmost, Function.update_apply, Sum.inl.injEq, Prod.mk.injEq, Fin.reduceEq, and_self,
+    ↓reduceIte]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Support.lean:46:55: warning: This simp argument is unused:
+  ↓reduceIte
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [rightWord, rightmost, Function.update_apply, Sum.inl.injEq, Prod.mk.injEq, Fin.reduceEq, and_self,
+    and_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

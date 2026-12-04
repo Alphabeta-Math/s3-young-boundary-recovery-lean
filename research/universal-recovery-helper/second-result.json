@@ -1,0 +1,6 @@
+{
+  "exit_code": 1,
+  "source_sha256": "cfbc8b20011fc356d5c9e6d88c0ab41799cf4cfd52d77c2b50822db8b04e6227",
+  "log_sha256": "9ffb451447c8af59c6317c800d466b121587868c9efee75e0d67b42853449262",
+  "status": "unsuccessful; the final scalar double sum needs explicit distribution and interchange"
+}

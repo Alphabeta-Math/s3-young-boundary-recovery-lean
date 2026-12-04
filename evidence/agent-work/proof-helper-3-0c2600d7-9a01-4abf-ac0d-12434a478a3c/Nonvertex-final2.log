@@ -1,0 +1,2 @@
+'LCE63.accepted_flux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LCE63.accepted_membership' depends on axioms: [propext, Classical.choice, Quot.sound]

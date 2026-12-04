@@ -1,0 +1,34 @@
+by
+  classical
+  intro G a b c H R J K S
+  let RR := {r : G // r ∈ R}
+  let label : H ≃ ActualCosetCoordinates.H :=
+    PhysicalModelBridges.subgroupLabelEquiv _ _ (fun g => by
+      simpa only [Finset.mem_insert, Finset.mem_singleton] using
+        (EvaluatedMackeyLocal.s3_memH g).symm)
+  let f : (RR × H) ≃ G :=
+    (Equiv.prodCongr (Equiv.refl RR) label).trans ActualCosetCoordinates.equivalence
+  have hf (r : RR) (h : H) : f (r,h) = h.val * r.val := rfl
+  have hK (r : RR) : K r.val = RefinedInstrument.row f r := by
+    ext h g
+    change star (if g = h.val * r.val then (1 : Complex) else 0) =
+      (if g = f (r,h) then 1 else 0)
+    rw [hf]
+    split <;> simp_all
+  have hS : S = UndecoratedSum.sumRows f := by
+    change (∑ r ∈ R, K r) = _
+    rw [← Finset.sum_coe_sort R K]
+    exact Finset.sum_congr rfl (fun r _ => hK r)
+  have cardR : Fintype.card RR = 3 := by
+    change Fintype.card {r : Equiv.Perm (Fin 3) //
+      r ∈ ({1, Equiv.swap 1 2, Equiv.swap 0 2} : Finset _)} = 3
+    rw [Fintype.card_coe]
+    decide
+  have hgram : S * S.conjTranspose = (3 : Complex) • (1 : Matrix H H Complex) := by
+    rw [hS, UndecoratedSum.gram, cardR]
+    rfl
+  refine ⟨hgram, ?_⟩
+  rintro ⟨_, hh⟩
+  rw [hgram] at hh
+  have hc := congrArg (fun A : Matrix H H Complex => A ⟨1, by simp⟩ ⟨1, by simp⟩) hh
+  norm_num at hc

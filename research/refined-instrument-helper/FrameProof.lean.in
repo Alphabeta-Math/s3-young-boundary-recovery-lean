@@ -1,0 +1,60 @@
+by
+  classical
+  intro G a b c H T inc tr d1 X B1 M M1 fromG finite1 p1 ketG ket1
+    eH aH ketH J K Ra
+  letI : Fintype G := Fintype.ofFinite G
+  letI : Fintype H := Fintype.ofFinite H
+  obtain ⟨hH, hc, ⟨E0, E1, he0, he1, rows⟩, hba, tail⟩ :=
+    FullSixVectorMackeyEvaluation
+  dsimp only at rows
+  have hcolumn : E1 (p1 (ketG c)) = Finsupp.single (aH, aH) (1 : Complex) :=
+    rows.2.2.2.2.2.2.1
+  have hproj : p1 (ketG c) = ket1 aH aH := by
+    apply E1.injective
+    rw [hcolumn, he1]
+  have haa : aH * aH = eH := by
+    apply Subtype.ext
+    decide
+  have hne : aH ≠ eH := by
+    intro he
+    have hval := congrArg Subtype.val he
+    exact (by decide : a ≠ (1 : G)) hval
+  refine ⟨hproj, E1, he1, hcolumn, ?_⟩
+  dsimp only
+  have hselected : (fun h : H => E1 (p1 (ketG c)) (h, aH)) = ketH aH := by
+    funext h
+    rw [hcolumn]
+    simp [Finsupp.single_apply, ketH, eq_comm]
+  have hinput : (fun g : G => ketG c g) = Pi.single c (1 : Complex) := by
+    change (⇑(Finsupp.single c (1 : Complex))) = _
+    exact Finsupp.single_eq_pi_single _ _
+  have hket (v : H) : ketH v = Pi.single v (1 : Complex) := by
+    funext h
+    by_cases hh : h = v
+    · subst h
+      simp [ketH, Pi.single_apply]
+    · simp [ketH, Pi.single_apply, hh, Ne.symm hh]
+  have houtput : Matrix.mulVec (K c) (fun g => ketG c g) = ketH eH := by
+    rw [hinput, Matrix.mulVec_single_one]
+    funext h
+    change star (if c = (h : G) * c then (1 : Complex) else 0) = _
+    by_cases hh : h = eH
+    · subst h
+      simp [eH, ketH]
+    · have hval : (h : G) ≠ 1 := fun he => hh (Subtype.ext he)
+      have hcne : c ≠ (h : G) * c := by
+        intro he
+        have he' : (h : G) * c = (1 : G) * c := by
+          simpa only [one_mul] using he.symm
+        exact hval (mul_right_cancel he')
+      simp [hcne, ketH, hh]
+  refine ⟨hselected, ?_, houtput, ?_⟩
+  · rw [hselected, houtput]
+    rw [hket aH, Matrix.mulVec_single_one]
+    funext h
+    simp only [Matrix.col_apply, Ra, haa, ketH,
+      RefinedMackeyCoordinates.ite_classical]
+  · rw [hselected, houtput]
+    intro he
+    have hv := congrFun he aH
+    norm_num [ketH, hne] at hv

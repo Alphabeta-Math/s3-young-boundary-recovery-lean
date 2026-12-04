@@ -1,0 +1,30 @@
+research/universal-recovery-helper/SpanRecovery.lean:27:73: error: unsolved goals
+C : Type u_1
+L : Type u_2
+I : Type u_3
+B : Type u_4
+inst✝³ : Fintype C
+inst✝² : Fintype L
+inst✝¹ : Fintype I
+inst✝ : Fintype B
+D : Matrix C C ℂ →ₗ[ℂ] Matrix L L ℂ
+F : I → Matrix C L ℂ
+weights : I → I → ℂ
+hD : ∀ (i j : I) (ρ : Matrix L L ℂ), D (F i * ρ * (F j)ᴴ) = weights i j • ρ
+coeff : B → I → ℂ
+ρ : Matrix L L ℂ
+⊢ (∑ i, ∑ i_1, star (coeff i i_1) * ∑ i_2, coeff i i_2 * weights i_2 i_1) • ρ =
+    (∑ x, ∑ x_1, ∑ x_2, coeff x x_1 * (star (coeff x x_2) * weights x_1 x_2)) • ρ
+research/universal-recovery-helper/SpanRecovery.lean:65:0: warning: automatically included section variable(s) unused in theorem `FixedFrameRecovery.encoded_channel_complete`:
+  [Fintype L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'FixedFrameRecovery.frame_linear_extension' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'FixedFrameRecovery.normalized_scalar_is_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedFrameRecovery.recover_every_normalized_span_channel' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'FixedFrameRecovery.encoded_channel_complete' depends on axioms: [propext, Classical.choice, Quot.sound]

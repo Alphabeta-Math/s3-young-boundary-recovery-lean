@@ -1,0 +1,32 @@
+research/undecorated-sum-helper/Sum.lean:14:0: warning: automatically included section variable(s) unused in theorem `UndecoratedSum.entry`:
+  [Fintype H]
+  [Fintype G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype H] [Fintype G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+research/undecorated-sum-helper/Sum.lean:19:41: warning: This simp argument is unused:
+  eq_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [sumRows, Matrix.sum_apply, RefinedInstrument.row, RefinedInstrument.W, f.injective.eq_iff,
+    Prod.mk.injEq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/undecorated-sum-helper/Sum.lean:38:89: error: Application type mismatch: The argument
+  hk
+has type
+  h = k
+but is expected to have type
+  ?m.160 ≠ ?m.161
+in the application
+  Ne.symm hk
+research/undecorated-sum-helper/Sum.lean:38:59: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Fintype.sum_prod_type, hk, Ne.symm hk]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'UndecoratedSum.entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UndecoratedSum.gram' depends on axioms: [propext, Classical.choice, Quot.sound]

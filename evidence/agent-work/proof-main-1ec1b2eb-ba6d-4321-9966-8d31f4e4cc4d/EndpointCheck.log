@@ -1,0 +1,2 @@
+EndpointCheck.lean:408:2: error: No goals to be solved
+'BinaryAbortRetainsNonidentityCosetCoherence' depends on axioms: [propext, Classical.choice, Quot.sound]

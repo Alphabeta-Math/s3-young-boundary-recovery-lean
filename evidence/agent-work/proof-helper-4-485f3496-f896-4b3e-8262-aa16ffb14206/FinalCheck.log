@@ -1,0 +1,3 @@
+'SharedControl13.intertwine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharedControl13.accepted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckedEndpoint' depends on axioms: [propext, Classical.choice, Quot.sound]

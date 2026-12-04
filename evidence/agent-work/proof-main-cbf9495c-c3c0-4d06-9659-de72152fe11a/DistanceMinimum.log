@@ -1,0 +1,8 @@
+DistanceMinimum.lean:18:68: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  b ≥ 3
+  0 ≤ a ≤ 2
+where
+ a := ↑(sInf {k | ∃ S A, S.card = k ∧ supp S A ∧ ¬detect A})
+ b := ↑(sInf W)
+'EndpointDistance13.distance_eq_three' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

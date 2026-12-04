@@ -1,0 +1,61 @@
+'Bell13.gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bell13.P_col' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bell13.P_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bell13.P_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bell13.terminal_state' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bell13.terminal_faulty' depends on axioms: [propext, Classical.choice, Quot.sound]
+ReviewedTerminal.lean:160:2: error: Tactic `delta` failed: did not delta reduce [Bell13.faulty,
+ Bell13.terminal,
+ Bell13.bell,
+ Bell13.β,
+ Bell13.P,
+ Bell13.VM,
+ Bell13.lab,
+ Bell13.label,
+ Bell13.boundary,
+ Bell13.J,
+ LocalChecks13.VM,
+ LocalChecks13.mixedTuples,
+ VertexOrbits13.z,
+ VertexOrbits13.H,
+ VertexOrbits13.a,
+ VertexOrbits13.G,
+ VertexOrbits13.M,
+ VertexOrbits13.V,
+ VertexOrbits13.Q,
+ VertexOrbits13.E,
+ VertexOrbits13.C] at h
+
+h : Bell13.terminal Bell13.faulty = Bell13.faulty
+⊢ let G := Equiv.Perm (Fin 3);
+  let a := Equiv.swap 0 1;
+  let b := Equiv.swap 1 2;
+  let c := Equiv.swap 0 2;
+  let H := {1, a};
+  let symbol := fun r => if r = 0 then 1 else if r = 1 then b else c;
+  let label := fun h => if h = 0 then 1 else a;
+  let V := Fin 2 × Fin 3;
+  let Q := V → G;
+  let E := Fin 3 × Fin 3 ⊕ Fin 2 × Fin 2;
+  let C := E → G;
+  let z := fun g q e =>
+    match e with
+    | Sum.inl (x, y) => if x = 0 then g * (q (0, y))⁻¹ else if x = 1 then q (0, y) * (q (1, y))⁻¹ else q (1, y)
+    | Sum.inr (x, y) => q (x, y.castSucc) * (q (x, y.succ))⁻¹;
+  let mixedTuples := {q | ∀ (x : Fin 2), q (x, 2) ∈ H};
+  let VM := fun cfg h => 1 / 72 * ∑ q ∈ mixedTuples, if cfg = z (label h) q then 1 else 0;
+  let boundary := fun r cfg e =>
+    match e with
+    | Sum.inl (x, snd) => if x = 2 then cfg e * r⁻¹ else cfg e
+    | Sum.inr val => cfg e;
+  let P := fun ψ cfg => ∑ h, VM cfg h * ∑ d, star (VM d h) * ψ d;
+  let J := Fin 3 × G × C;
+  let β := (↑√2)⁻¹;
+  let bell := fun x => if x.1 = 0 then β * ∑ h, if x.2.1 = label h then VM x.2.2 h else 0 else 0;
+  let flippedBell := fun x =>
+    if x.1 = 0 then β * ∑ h, if x.2.1 = label h then VM x.2.2 (if h = 0 then 1 else 0) else 0 else 0;
+  let faulty := fun x => bell (x.1, x.2.1, boundary a⁻¹ x.2.2);
+  let inner := fun ψ φ => ∑ x, star (ψ x) * φ x;
+  let terminal := fun ψ x => P (fun cfg => ψ (x.1, x.2.1, cfg)) x.2.2;
+  terminal faulty = faulty
+'ReviewedTerminal' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

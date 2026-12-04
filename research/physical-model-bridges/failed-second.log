@@ -1,0 +1,7 @@
+research/physical-model-bridges/Bridges.lean:60:22: error(lean.unknownIdentifier): Unknown identifier `Function.uncurry_apply`
+research/physical-model-bridges/Bridges.lean:93:29: error(lean.unknownIdentifier): Unknown identifier `Function.uncurry_apply`
+'PhysicalModelBridges.s3Label_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicalModelBridges.configuration_z' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicalModelBridges.configuration_top_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicalModelBridges.configuration_boundary_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicalModelBridges.configuration_basis' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+{
+  "exit_code": 1,
+  "source_sha256": "b441040523c896dcf48e19e4625e8e8298b1096641ce63f3a969bafdfec9cfc5",
+  "log_sha256": "a624b2efe1ed385f963cb0021624b75c77fffd54a52699b726a48b43e2e19e0e",
+  "status": "unsuccessful; right-cancellation argument needs its explicit group factor"
+}

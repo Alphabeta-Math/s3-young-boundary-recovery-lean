@@ -1,0 +1,9 @@
+'TopCompression13.splitG' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TopCompression13.label_assemble' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TopCompression13.card_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TopCompression13.fiberG' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TopCompression13.countG' depends on axioms: [propext, Classical.choice, Quot.sound]
+FullGCheck.lean:63:0: error: Unexpected name `TopCompression13` after `end`: The current section is unnamed
+
+Hint: Delete the name `TopCompression13` to end the current unnamed scope; outer named scopes can then be closed using additional `end` command(s):
+  end ̵T̵o̵p̵C̵o̵m̵p̵r̵e̵s̵s̵i̵o̵n̵1̵3̵

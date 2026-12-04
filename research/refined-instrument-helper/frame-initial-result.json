@@ -1,0 +1,6 @@
+{
+  "exit_code": 1,
+  "source_sha256": "f01acf6a9956e1258abeb91b1b130c5e328be3265ee4030f9c1ab25a4d985fd6",
+  "log_sha256": "f1ca2a340534f9aa665dbe148c62ccf427ee1261dfcf7d1e960f8c04304be9f7",
+  "status": "unsuccessful; sparse basis-function coercion was not unfolded by simp"
+}

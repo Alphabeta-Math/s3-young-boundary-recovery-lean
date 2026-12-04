@@ -1,0 +1,12 @@
+research/fresh-input-retry-helper/Retry.lean:36:14: error(lean.unknownIdentifier): Unknown constant `Set.preimage_singleton_eq_setOf`
+research/fresh-input-retry-helper/Retry.lean:36:2: error: Type mismatch: After simplification, term
+  rfl
+ has type
+  True
+but is expected to have type
+  ∏ i ∈ Finset.range k, μ (trial i ⁻¹' {false}) = q ^ k
+'FreshInputRetry.prefix_probability' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'FreshInputRetry.expected_attempts_from_failure_probability' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,7 @@
+'Correlated13.allowedEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Correlated13.allowed_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Correlated13.completion_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Correlated13.completion_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Correlated13.forced_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Correlated13.fiberEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Correlated13.fiber_card' depends on axioms: [propext, Classical.choice, Quot.sound]

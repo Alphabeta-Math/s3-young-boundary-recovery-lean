@@ -88,3 +88,43 @@ code-distance theorem. Both generic lemmas compile under full project
 imports with standard axioms; README, log and source-bound receipt specify
 remaining concrete obligations. This is ordinary local decomposition within
 the unchanged endpoint, not a new plan ID or an assumed code property.
+
+
+## Checked fixed-recovery span extension
+
+`research/universal-recovery-helper/SpanRecovery.lean` proves four generic
+local lemmas: complex sesquilinear frame expansion, scalar normalization by
+trace preservation, exact recovery of every normalized channel in that
+span by the SAME D, and completeness of E_b V through the code isometry.
+Actual compilation exit0/std3, source-bound receipt and README are retained.
+The normalization actually uses the ported Physlib TP theorem. Supply the
+actual registered KL recovery's off-diagonal law (respect its index order),
+fixed recovery completeness, actual frame/span coefficients, and a logical
+trace-one witness; no per-channel decoder is chosen. These local helpers do
+not replace the actual thirteen-edge compression/frame proofs or add a plan ID.
+
+### Checked presentation adapters (4 December 2026)
+
+`research/physical-model-bridges/Bridges.lean` now compiles in its entirety
+with exit code zero and only the standard three axioms. Its source/log hashes
+are recorded in the adjacent `verification.json`. It connects the actual
+finite-set H labels to the subgroup H labels, and the Sum-edge lattice
+configuration to `FixedTuple13.C`. The configuration equivalence respects z,
+top vertex actions and right-boundary translations, and its Finsupp basis
+transport is explicit. These are ordinary local adapters for the existing
+full-lattice branch endpoint, not assumed circuit identities or new plan IDs.
+A Finsupp basis equivalence alone must not be used as an identification of
+the default Finsupp norm with the Euclidean-space Hilbert norm.
+
+### Checked fresh-input retry calculation
+
+`research/fresh-input-retry-helper/Retry.lean` compiled in full with exit zero
+and only standard axioms (receipt and log adjacent). It proves the exact
+nonnegative tail-sum integral appearing in the two retry endpoints for
+independent measurable Boolean trials. A common success probability p gives
+p inverse; checked specializations give 9 and 54/5. The mathematical
+finite-independence, lintegral/sum interchange, and geometric-series proof
+uses actual pinned mathlib results. The endpoints still require their actual
+physical probabilities (including the width-dependent probability in
+KnownInputRetryCostAndWidthDependentYield), with fresh supplied preparations.
+This local algebra does not permit retrying an unknown abort state.

@@ -1,0 +1,61 @@
+research/physical-model-bridges/Bridges.lean:60:22: error(lean.unknownIdentifier): Unknown identifier `Function.uncurry_apply`
+research/physical-model-bridges/Bridges.lean:57:2: error: unsolved goals
+case fst
+g : VertexOrbits13.G
+q : VertexOrbits13.Q
+x y : Fin 3
+⊢ ({ toFun := fun c => (Function.uncurry fun x y => c (Sum.inl (x, y)), Function.uncurry fun x y => c (Sum.inr (x, y))),
+            invFun := fun c => VertexOrbits13.pack (fun x y => c.1 (x, y), fun x y => c.2 (x, y)), left_inv := ⋯,
+            right_inv := ⋯ }
+          (VertexOrbits13.z g q)).1
+      (x, y) =
+    if x = 0 then g * (q (0, y))⁻¹ else if x = 1 then q (0, y) * (q (1, y))⁻¹ else q (1, y)
+research/physical-model-bridges/Bridges.lean:59:58: warning: This simp argument is unused:
+  VertexOrbits13.z
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [configurationEquiv, VertexOrbits13.unpack, FixedTuple13.z, Function.uncurry_apply,
+    RefinedMackeyCoordinates.ite_classical]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/physical-model-bridges/Bridges.lean:93:29: error(lean.unknownIdentifier): Unknown identifier `Function.uncurry_apply`
+research/physical-model-bridges/Bridges.lean:90:2: error: unsolved goals
+case fst
+r : VertexOrbits13.G
+cfg : VertexOrbits13.C
+x y : Fin 3
+⊢ ({ toFun := fun c => (Function.uncurry fun x y => c (Sum.inl (x, y)), Function.uncurry fun x y => c (Sum.inr (x, y))),
+            invFun := fun c => VertexOrbits13.pack (fun x y => c.1 (x, y), fun x y => c.2 (x, y)), left_inv := ⋯,
+            right_inv := ⋯ }
+          (boundaryAction r cfg)).1
+      (x, y) =
+    if x = 2 then
+      ({
+                toFun := fun c =>
+                  (Function.uncurry fun x y => c (Sum.inl (x, y)), Function.uncurry fun x y => c (Sum.inr (x, y))),
+                invFun := fun c => VertexOrbits13.pack (fun x y => c.1 (x, y), fun x y => c.2 (x, y)), left_inv := ⋯,
+                right_inv := ⋯ }
+              cfg).1
+          (x, y) *
+        r⁻¹
+    else
+      ({
+              toFun := fun c =>
+                (Function.uncurry fun x y => c (Sum.inl (x, y)), Function.uncurry fun x y => c (Sum.inr (x, y))),
+              invFun := fun c => VertexOrbits13.pack (fun x y => c.1 (x, y), fun x y => c.2 (x, y)), left_inv := ⋯,
+              right_inv := ⋯ }
+            cfg).1
+        (x, y)
+research/physical-model-bridges/Bridges.lean:92:35: warning: This simp argument is unused:
+  boundaryAction
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [configurationEquiv, FixedTuple13.T, VertexOrbits13.unpack, Function.uncurry_apply,
+    RefinedMackeyCoordinates.ite_classical]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'PhysicalModelBridges.s3Label_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicalModelBridges.configuration_z' depends on axioms: [propext, sorryAx, Quot.sound]
+'PhysicalModelBridges.configuration_top_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicalModelBridges.configuration_boundary_action' depends on axioms: [propext, sorryAx, Quot.sound]
+'PhysicalModelBridges.configuration_basis' depends on axioms: [propext, Classical.choice, Quot.sound]

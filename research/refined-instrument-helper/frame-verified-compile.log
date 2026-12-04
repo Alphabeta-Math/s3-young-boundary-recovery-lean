@@ -1,0 +1,42 @@
+research/refined-instrument-helper/FrameCheck.lean:79:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+research/refined-instrument-helper/FrameCheck.lean:80:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+research/refined-instrument-helper/FrameCheck.lean:109:18: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ketH]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/refined-instrument-helper/FrameCheck.lean:110:18: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ketH, hh, Ne.symm hh]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/refined-instrument-helper/FrameCheck.lean:110:39: warning: This simp argument is unused:
+  Ne.symm hh
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ketH, Pi.single_apply, hh]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'RootFrameCorrection' depends on axioms: [propext, Classical.choice, Quot.sound]
+research/refined-instrument-helper/FrameCheck.lean:138:0: warning: Definition `RootFrameClosed` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'RootFrameClosed' depends on axioms: [propext, Classical.choice, Quot.sound]

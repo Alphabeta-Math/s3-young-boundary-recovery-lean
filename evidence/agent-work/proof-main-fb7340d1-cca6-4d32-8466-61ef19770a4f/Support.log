@@ -1,0 +1,57 @@
+Support.lean:27:2: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [a] at h0
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+Support.lean:42:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  d (rightmost ((fun i => i) ⟨0, ⋯⟩))
+in the target expression
+  d (rightmost 0) * (d (rightmost 1))⁻¹ * (d (Sum.inr (1, 0)))⁻¹ = 1
+
+case «0»
+d : C
+hd : flat d
+hy : d (rightmost ((fun i => i) ⟨0, ⋯⟩)) = 1
+hf : d (rightmost 0) * (d (rightmost 1))⁻¹ * (d (Sum.inr (1, 0)))⁻¹ = 1
+⊢ rightWord (Function.update d (rightmost ((fun i => i) ⟨0, ⋯⟩)) a) 0 ≠ 1
+Support.lean:50:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  d (rightmost ((fun i => i) ⟨1, ⋯⟩))
+in the target expression
+  d (rightmost 0) * (d (rightmost 1))⁻¹ * (d (Sum.inr (1, 0)))⁻¹ = 1
+
+case «1»
+d : C
+hd : flat d
+hy : d (rightmost ((fun i => i) ⟨1, ⋯⟩)) = 1
+hf : d (rightmost 0) * (d (rightmost 1))⁻¹ * (d (Sum.inr (1, 0)))⁻¹ = 1
+⊢ rightWord (Function.update d (rightmost ((fun i => i) ⟨1, ⋯⟩)) a) 0 ≠ 1
+Support.lean:64:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  d (rightmost ((fun i => i) ⟨2, ⋯⟩))
+in the target expression
+  d (rightmost 1) * (d (rightmost 2))⁻¹ * (d (Sum.inr (1, 1)))⁻¹ = 1
+
+case «2»
+d : C
+hd : flat d
+hy : d (rightmost ((fun i => i) ⟨2, ⋯⟩)) = 1
+hf : d (rightmost 1) * (d (rightmost 2))⁻¹ * (d (Sum.inr (1, 1)))⁻¹ = 1
+⊢ rightWord (Function.update d (rightmost ((fun i => i) ⟨2, ⋯⟩)) a) 1 ≠ 1
+Support.lean:87:18: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+Support.lean:130:20: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+Support.lean:132:19: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+Support.lean:132:2: error: Type mismatch: After simplification, term
+  hc
+ has type
+  0 = if True then 1 else 0
+but is expected to have type
+  False

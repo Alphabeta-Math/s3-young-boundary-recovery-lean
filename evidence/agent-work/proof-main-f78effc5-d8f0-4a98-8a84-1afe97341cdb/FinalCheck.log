@@ -1,0 +1,3 @@
+'CheckedEndpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharedControl13.VM_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VertexOrbits13.inner_bM' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,10 @@
+'Bell13.gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bell13.P_col' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bell13.P_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bell13.P_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bell13.terminal_state' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bell13.terminal_faulty' depends on axioms: [propext, Classical.choice, Quot.sound]
+ReviewedTerminal.lean:169:8: error: maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+'ReviewedTerminal' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

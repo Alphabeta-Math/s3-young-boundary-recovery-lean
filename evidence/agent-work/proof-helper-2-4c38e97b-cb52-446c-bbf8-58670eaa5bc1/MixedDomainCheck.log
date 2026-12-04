@@ -1,0 +1,7 @@
+'TopCompression13.countM_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TopCompression13.splitM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TopCompression13.fiberM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TopCompression13.countM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TopCompression13.actual_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TopCompression13.lower_unrestricted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TopCompression13.card_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]

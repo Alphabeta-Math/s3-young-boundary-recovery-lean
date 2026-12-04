@@ -1,0 +1,44 @@
+by
+  classical
+  intro G a b c H R J K S
+  letI : ∀ p : Prop, Decidable p := Classical.propDecidable
+  have ha : a = ActualCosetCoordinates.a := by
+    exact UndecoratedInstanceAdapters.swap_eq _ _ _ _
+  have hb : b = ActualCosetCoordinates.b := by
+    exact UndecoratedInstanceAdapters.swap_eq _ _ _ _
+  have hc : c = ActualCosetCoordinates.c := by
+    exact UndecoratedInstanceAdapters.swap_eq _ _ _ _
+  let RR := {r : G // r ∈ R}
+  let label : H ≃ ActualCosetCoordinates.H :=
+    PhysicalModelBridges.subgroupLabelEquiv _ _ (fun g => by
+      simpa only [ha, ActualCosetCoordinates.H, ActualCosetCoordinates.a, Finset.mem_insert, Finset.mem_singleton] using
+        (EvaluatedMackeyLocal.s3_memH g).symm)
+  let reps : RR ≃ ActualCosetCoordinates.R := {
+    toFun := fun r => ⟨r.val, by simpa only [R, ActualCosetCoordinates.Rset, hb, hc, Finset.mem_insert, Finset.mem_singleton] using r.property⟩
+    invFun := fun r => ⟨r.val, by simpa only [R, ActualCosetCoordinates.Rset, hb, hc, Finset.mem_insert, Finset.mem_singleton] using r.property⟩
+    left_inv := fun _ => rfl
+    right_inv := fun _ => rfl }
+  let f : (RR × H) ≃ G :=
+    (Equiv.prodCongr reps label).trans ActualCosetCoordinates.equivalence
+  have hf (r : RR) (h : H) : f (r,h) = h.val * r.val := rfl
+  have hK (r : RR) : K r.val = RefinedInstrument.row f r := by
+    ext h g
+    simp only [K, J, Matrix.conjTranspose_apply, RefinedInstrument.row, RefinedInstrument.W, hf, RefinedMackeyCoordinates.ite_classical]
+    by_cases he : g = h.val * r.val <;> simp [he]
+  have hS : S = UndecoratedSum.sumRows f := by
+    change (∑ r ∈ R, K r) = _
+    rw [← Finset.sum_coe_sort R K]
+    exact Finset.sum_congr rfl (fun r _ => hK r)
+  have cardR : Fintype.card RR = 3 := by
+    rw [Fintype.card_congr reps]
+    exact UndecoratedInstanceAdapters.representative_card
+  have hgram : S * S.conjTranspose = (3 : Complex) • (1 : Matrix H H Complex) := by
+    rw [hS, UndecoratedSum.gram, cardR]
+    apply Matrix.ext; intro h k
+    simp only [Matrix.smul_apply, Matrix.one_apply, RefinedMackeyCoordinates.ite_classical]
+    rfl
+  refine ⟨hgram, ?_⟩
+  rintro ⟨_, hh⟩
+  rw [hgram] at hh
+  have hc := congrArg (fun A : Matrix H H Complex => A ⟨1, by simp⟩ ⟨1, by simp⟩) hh
+  exact UndecoratedInstanceAdapters.three_ne_one (by simpa using hc)

@@ -1,0 +1,6 @@
+{
+  "exit_code": 1,
+  "source_sha256": "8ded6e790d2c7a70b3917c714171807eddcb8ed0ac7b3369d36871d4fd145ade",
+  "log_sha256": "85403c421d3fb1ab6677acb8f7c530c91d4a91b58ccf8acf374d53221c214048",
+  "status": "unsuccessful; two coordinate equalities did not unfold the equivalence coercion under a restricted simp set"
+}

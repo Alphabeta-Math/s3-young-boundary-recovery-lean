@@ -1,0 +1,10 @@
+Geometry.lean:125:33: warning: This simp argument is unused:
+  SimpleGraph.Reachable.refl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [potential, twist, L]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'EndpointDistance13.supplier_outside_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EndpointDistance13.twist_to_logical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EndpointDistance13.twist_allowed' depends on axioms: [propext, Classical.choice, Quot.sound]

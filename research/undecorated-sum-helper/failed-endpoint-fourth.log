@@ -1,0 +1,65 @@
+research/undecorated-sum-helper/EndpointCheck.lean:15:0: warning: automatically included section variable(s) unused in theorem `UndecoratedSum.entry`:
+  [Fintype H]
+  [Fintype G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype H] [Fintype G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+research/undecorated-sum-helper/EndpointCheck.lean:20:41: warning: This simp argument is unused:
+  eq_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [sumRows, Matrix.sum_apply, RefinedInstrument.row, RefinedInstrument.W, f.injective.eq_iff,
+    Prod.mk.injEq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/undecorated-sum-helper/EndpointCheck.lean:40:46: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Fintype.sum_prod_type]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/undecorated-sum-helper/EndpointCheck.lean:41:37: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Fintype.sum_prod_type, hk, Ne.symm hk]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/undecorated-sum-helper/EndpointCheck.lean:41:59: warning: This simp argument is unused:
+  Ne.symm hk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Fintype.sum_prod_type, Matrix.one_apply, hk]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'UndecoratedSum.entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UndecoratedSum.gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+research/undecorated-sum-helper/EndpointCheck.lean:93:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+research/undecorated-sum-helper/EndpointCheck.lean:125:4: error: Tactic `decide` failed to reduce
+  @decide (ActualCosetCoordinates.Rset.card = 3) (this (ActualCosetCoordinates.Rset.card = 3))
+to `true` or `false`.
+
+After unfolding the instance `Classical.propDecidable`, reduction got stuck at
+  Classical.choice ⋯
+
+Hint: Reduction got stuck on `Classical.choice`, which indicates that a `Decidable` instance is defined using classical reasoning, proving an instance exists rather than giving a concrete construction. The `decide` tactic works by evaluating a decision procedure via reduction, and it cannot make progress with such instances. This can occur due to the `open scoped Classical` command, which enables the instance `Classical.propDecidable`.
+research/undecorated-sum-helper/EndpointCheck.lean:74:8: error: (kernel) application type mismatch
+  eq_false_of_decide (Eq.refl false)
+argument has type
+  false = false
+but function has type
+  decide (2 = 0) = false → (2 = 0) = False
+'RootUndecorated' depends on axioms: [RootUndecorated, propext, Classical.choice, Quot.sound]
+research/undecorated-sum-helper/EndpointCheck.lean:139:0: warning: Definition `RootUndecoratedClosed` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'RootUndecoratedClosed' depends on axioms: [RootUndecorated, propext, Classical.choice, Quot.sound]

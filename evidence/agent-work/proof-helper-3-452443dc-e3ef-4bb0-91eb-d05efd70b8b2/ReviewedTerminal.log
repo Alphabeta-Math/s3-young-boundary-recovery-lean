@@ -1,0 +1,25 @@
+'Bell13.gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bell13.P_col' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bell13.P_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bell13.P_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bell13.terminal_state' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bell13.terminal_faulty' depends on axioms: [propext, Classical.choice, Quot.sound]
+ReviewedTerminal.lean:119:4: warning: Variable name `symbol` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _symbol
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ReviewedTerminal.lean:149:4: warning: Variable name `flippedBell` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _flippedBell
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ReviewedTerminal.lean:154:4: warning: Variable name `inner` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _inner
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ReviewedTerminal' depends on axioms: [propext, Classical.choice, Quot.sound]

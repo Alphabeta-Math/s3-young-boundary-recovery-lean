@@ -1,0 +1,44 @@
+Compression.lean:19:24: error(lean.unknownIdentifier): Unknown identifier `star_ite`
+Compression.lean:21:2: error: `simp` made no progress
+
+Note: The target expression is not type-correct under the `implicit` transparency level, which may have triggered the failure. This is usually caused by unfolding of semireducible definitions in prior tactic steps. Use `set_option linter.tacticCheckInstances true` to investigate the source of the issue.
+Full error:
+  function expected
+    O x
+Compression.lean:19:34: warning: This simp argument is unused:
+  star_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.mul_apply, Matrix.conjTranspose_apply, orbit, star_mul, star_sum, star_ite, star_zero,
+    Finset.sum_mul, Finset.mul_sum]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Compression.lean:19:44: warning: This simp argument is unused:
+  star_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.mul_apply, Matrix.conjTranspose_apply, orbit, star_mul, star_sum, star_ite, star_one,
+    Finset.sum_mul, Finset.mul_sum]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Compression.lean:28:60: error: unsolved goals
+C : Type u_1
+Q : Type u_2
+J : Type u_3
+inst✝² : Fintype C
+inst✝¹ : Fintype Q
+inst✝ : Fintype J
+z : J → Q → C
+T : Finset Q
+r : ℂ
+O : Matrix C C ℂ
+j k : J
+⊢ ∑ x ∈ T, ∑ x_1 ∈ T, (starRingEnd ℂ) r * (O (z j x_1) (z k x) * r) =
+    ∑ x ∈ T, ∑ x_1 ∈ T, (starRingEnd ℂ) r * (r * O (z j x) (z k x_1))
+Compression.lean:35:19: warning: This simp argument is unused:
+  Finset.mul_sum
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

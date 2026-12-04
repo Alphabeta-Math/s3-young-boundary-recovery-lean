@@ -1,0 +1,9 @@
+Debug2.lean:587:23: warning: This simp argument is unused:
+  h0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [fluxEdges, h1, fluxShift, fluxZero, fluxResult, word]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'LCE63.accepted_flux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LCE63.accepted_membership' depends on axioms: [propext, Classical.choice, Quot.sound]

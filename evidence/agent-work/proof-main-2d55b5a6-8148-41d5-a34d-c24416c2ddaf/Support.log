@@ -1,0 +1,34 @@
+Support.lean:146:4: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [completion]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+Support.lean:216:10: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  labels h q
+in the target expression
+  (if p = p' ∧ ∀ (e : E), e ≠ f₀ → e ≠ f₁ → True then 1 else 0) = if p = p' then 1 else 0
+
+case pos
+h : G
+q : Q
+hq : q ∈ mixedTuples
+p p' : P
+hself : ∀ (e : E), e ≠ f₀ → e ≠ f₁ → z h q e = z h q e
+hp : labels h q = p
+⊢ (if p = p' ∧ ∀ (e : E), e ≠ f₀ → e ≠ f₁ → True then 1 else 0) = if p = p' then 1 else 0
+Support.lean:213:15: warning: This simp argument is unused:
+  hself
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [and_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Support.lean:213:22: warning: This simp argument is unused:
+  and_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hself]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Correlated13.endpoint' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

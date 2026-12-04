@@ -1,0 +1,28 @@
+research/fresh-input-retry-helper/Retry.lean:20:39: error(lean.unknownIdentifier): Unknown identifier `ht`
+research/fresh-input-retry-helper/Retry.lean:27:15: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+research/fresh-input-retry-helper/Retry.lean:32:10: error(lean.unknownIdentifier): Unknown identifier `hi.measure_inter_preimage_eq_mul`
+research/fresh-input-retry-helper/Retry.lean:23:58: error: unsolved goals
+Ω : Type u_1
+inst✝¹ : MeasurableSpace Ω
+μ : Measure Ω
+inst✝ : IsProbabilityMeasure μ
+trial : ℕ → Ω → Bool
+q : ℝ≥0∞
+k : ℕ
+he : {ω | ∀ (j : Fin k), trial (↑j) ω = false} = ⋂ j ∈ Finset.range k, trial j ⁻¹' {false}
+⊢ μ (⋂ j ∈ Finset.range k, trial j ⁻¹' {false}) = q ^ k
+research/fresh-input-retry-helper/Retry.lean:45:50: error(lean.unknownIdentifier): Unknown identifier `ht`
+research/fresh-input-retry-helper/Retry.lean:57:46: error(lean.unknownIdentifier): Unknown identifier `hi`
+research/fresh-input-retry-helper/Retry.lean:55:37: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+research/fresh-input-retry-helper/Retry.lean:56:71: error(lean.unknownIdentifier): Unknown identifier `ht`
+'FreshInputRetry.prefix_probability' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'FreshInputRetry.expected_attempts_from_failure_probability' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]

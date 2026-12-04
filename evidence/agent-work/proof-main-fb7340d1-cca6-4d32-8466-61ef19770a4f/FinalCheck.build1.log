@@ -1,0 +1,74 @@
+FinalCheck.lean:47:34: warning: This simp argument is unused:
+  Function.update_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [rightWord, rightmost, mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FinalCheck.lean:225:2: error: Tactic `delta` failed: did not delta reduce [RightEdge13.rightmost,
+ RightEdge13.rightWord,
+ RightEdge13.boundary,
+ RightEdge13.ket,
+ RightEdge13.change,
+ OffDiagonal13.rawProject,
+ OffDiagonal13.rawOutputBasis,
+ OffDiagonal13.onEdge,
+ OffDiagonal13.matrixUnit,
+ OffDiagonal13.LocalMatrix,
+ OffDiagonal13.Vector,
+ VertexOrbits13.QH,
+ VertexOrbits13.permitted,
+ VertexOrbits13.z,
+ VertexOrbits13.G,
+ VertexOrbits13.M,
+ VertexOrbits13.V,
+ VertexOrbits13.Q,
+ VertexOrbits13.E,
+ VertexOrbits13.C] at h
+
+h :
+  (∀ (g : VertexOrbits13.G) (q : VertexOrbits13.Q) (y : Fin 3),
+      VertexOrbits13.z g q (RightEdge13.rightmost y) = 1 →
+        have d := VertexOrbits13.z g q;
+        have changed := Function.update d (RightEdge13.rightmost y) VertexOrbits13.a;
+        (∃ j, (y = j.castSucc ∨ y = j.succ) ∧ RightEdge13.rightWord changed j ≠ 1) ∧
+          OffDiagonal13.rawProject (RightEdge13.ket changed) = 0 ∧ changed ≠ RightEdge13.boundary d) ∧
+    (∀ (y : Fin 3) (ψ : VertexOrbits13.C → ℂ),
+        (∀ (c : VertexOrbits13.C), ψ c ≠ 0 → ∃ g q, c = VertexOrbits13.z g q) →
+          OffDiagonal13.rawProject (OffDiagonal13.onEdge (RightEdge13.rightmost y) RightEdge13.change ψ) = 0) ∧
+      ∀ (d : VertexOrbits13.C) (e : VertexOrbits13.E) (m : OffDiagonal13.LocalMatrix),
+        OffDiagonal13.onEdge e m (RightEdge13.ket d) ≠ RightEdge13.ket (RightEdge13.boundary d)
+⊢ let G := Equiv.Perm (Fin 3);
+  let a := Equiv.swap 0 1;
+  let H := {1, a};
+  let Logical := ↥H;
+  let Edge := Fin 3 × Fin 3 ⊕ Fin 2 × Fin 2;
+  let Configuration := Edge → G;
+  let Potential := Fin 2 × Fin 3 → G;
+  let Vector := Configuration → ℂ;
+  let LocalMatrix := Matrix G G ℂ;
+  let rightmost := fun y => Sum.inl (2, y);
+  let z := fun g q edge =>
+    match edge with
+    | Sum.inl (x, y) => if x = 0 then g * (q (0, y))⁻¹ else if x = 1 then q (0, y) * (q (1, y))⁻¹ else q (1, y)
+    | Sum.inr (x, y) => q (x, y.castSucc) * (q (x, y.succ))⁻¹;
+  let mixedTuples := {q | ∀ (x : Fin 2), q (x, 2) ∈ H};
+  let outputBasis := fun h cfg => 1 / 72 * ∑ q ∈ mixedTuples, if cfg = z (↑h) q then 1 else 0;
+  let P := fun ψ cfg => ∑ h, outputBasis h cfg * ∑ cfg', star (outputBasis h cfg') * ψ cfg';
+  let ket := fun cfg out => if out = cfg then 1 else 0;
+  let rightWord := fun cfg j => cfg (rightmost j.castSucc) * (cfg (rightmost j.succ))⁻¹ * (cfg (Sum.inr (1, j)))⁻¹;
+  let boundary := fun cfg edge =>
+    match edge with
+    | Sum.inl (x, snd) => if x = 2 then cfg edge * a⁻¹ else cfg edge
+    | Sum.inr val => cfg edge;
+  let onEdge := fun edge m ψ cfg => ∑ t, m (cfg edge) t * ψ (Function.update cfg edge t);
+  let change := fun out inp => if out = a ∧ inp = 1 then 1 else 0;
+  (∀ (g : G) (q : Potential) (y : Fin 3),
+      z g q (rightmost y) = 1 →
+        let cfg := z g q;
+        let changed := Function.update cfg (rightmost y) a;
+        (∃ j, (y = j.castSucc ∨ y = j.succ) ∧ rightWord changed j ≠ 1) ∧ P (ket changed) = 0 ∧ changed ≠ boundary cfg) ∧
+    (∀ (y : Fin 3) (ψ : Vector),
+        (∀ (cfg : Configuration), ψ cfg ≠ 0 → ∃ g q, cfg = z g q) → P (onEdge (rightmost y) change ψ) = 0) ∧
+      ∀ (cfg : Configuration) (edge : Edge) (m : LocalMatrix), onEdge edge m (ket cfg) ≠ ket (boundary cfg)
+'OneRightmostEdgeChangeIsRejected' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

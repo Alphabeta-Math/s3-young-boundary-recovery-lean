@@ -1,0 +1,60 @@
+research/fresh-input-retry-helper/Retry.lean:24:0: warning: automatically included section variable(s) unused in theorem `FreshInputRetry.prefix_probability`:
+  [IsProbabilityMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure μ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+research/fresh-input-retry-helper/Retry.lean:69:10: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  μ (trial k ⁻¹' {true})ᶜ
+in the target expression
+  μ {ω | trial k ω = true}ᶜ = 1 - p
+
+Ω : Type u_1
+inst✝¹ : MeasurableSpace Ω
+μ : Measure Ω
+inst✝ : IsProbabilityMeasure μ
+trial : ℕ → Ω → Bool
+ht : ∀ (k : ℕ), Measurable (trial k)
+p : ℝ≥0∞
+hs : ∀ (k : ℕ), μ {ω | trial k ω = true} = p
+k : ℕ
+he : {ω | trial k ω = false} = {ω | trial k ω = true}ᶜ
+⊢ μ {ω | trial k ω = true}ᶜ = 1 - p
+research/fresh-input-retry-helper/Retry.lean:82:54: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  AddLeftReflectLE ℝ≥0∞
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+research/fresh-input-retry-helper/Retry.lean:77:15: error: unsolved goals
+Ω : Type u_1
+inst✝¹ : MeasurableSpace Ω
+μ : Measure Ω
+inst✝ : IsProbabilityMeasure μ
+trial : ℕ → Ω → Bool
+ht : ∀ (k : ℕ), Measurable (trial k)
+hi : iIndepFun trial μ
+p : ℝ≥0∞
+hs : ∀ (k : ℕ), μ {ω | trial k ω = true} = p
+hp : p ≤ 1
+⊢ (1 - (1 - p))⁻¹ = p⁻¹
+research/fresh-input-retry-helper/Retry.lean:97:25: error: unsolved goals
+Ω : Type u_1
+inst✝¹ : MeasurableSpace Ω
+μ : Measure Ω
+inst✝ : IsProbabilityMeasure μ
+trial : ℕ → Ω → Bool
+ht : ∀ (k : ℕ), Measurable (trial k)
+hi : iIndepFun trial μ
+hs : ∀ (k : ℕ), μ {ω | trial k ω = true} = 5 / 54
+⊢ (5 / 54)⁻¹ = 54 / 5
+'FreshInputRetry.false_probability_from_success' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'FreshInputRetry.expected_attempts_from_success_probability' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'FreshInputRetry.expected_attempts_ninth' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'FreshInputRetry.expected_attempts_five_over_fiftyfour' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'FreshInputRetry.prefix_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FreshInputRetry.expected_attempts_from_failure_probability' depends on axioms: [propext, Classical.choice, Quot.sound]

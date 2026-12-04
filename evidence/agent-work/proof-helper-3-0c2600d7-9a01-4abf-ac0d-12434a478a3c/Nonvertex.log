@@ -1,0 +1,76 @@
+Nonvertex.lean:550:2: error: Tactic `rfl` failed: The left-hand side
+  if out.1 = inp.1 ∧ ↑out.2 = ↑inp.2 * if t.2 = true then (inp.1 t.1)⁻¹ else inp.1 t.1 then 1 else 0
+is not definitionally equal to the right-hand side
+  if out.1 = inp.1 ∧ out.2 = ⟨↑inp.2 * if t.2 = true then (inp.1 t.1)⁻¹ else inp.1 t.1, ⋯⟩ then 1 else 0
+
+p : F
+t : E × Bool
+out inp : C × Ancilla (fluxIndex p)
+⊢ (if out.1 = inp.1 ∧ ↑out.2 = ↑inp.2 * if t.2 = true then (inp.1 t.1)⁻¹ else inp.1 t.1 then 1 else 0) =
+    if out.1 = inp.1 ∧ out.2 = ⟨↑inp.2 * if t.2 = true then (inp.1 t.1)⁻¹ else inp.1 t.1, ⋯⟩ then 1 else 0
+Nonvertex.lean:549:4: warning: This simp argument is unused:
+  Subtype.mk.injEq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [gate, fluxIndex, TriangleFlux.graph, fluxShift, Prod.ext_iff]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Nonvertex.lean:565:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  List.foldl (fun U t => TriangleFlux.graph (?f t) * U) (TriangleFlux.graph ?h) ?l
+in the target expression
+  List.foldl (fun U t => TriangleFlux.graph (fluxShift p t) * U) (1 * TriangleFlux.graph fun c => (c, fluxZero p))
+      (fluxEdges p) =
+    TriangleFlux.graph fun c => (c, ⟨word p c, ⋯⟩)
+
+p : F
+⊢ List.foldl (fun U t => TriangleFlux.graph (fluxShift p t) * U) (1 * TriangleFlux.graph fun c => (c, fluxZero p))
+      (fluxEdges p) =
+    TriangleFlux.graph fun c => (c, ⟨word p c, ⋯⟩)
+
+Note: The target expression is not type-correct under the `implicit` transparency level, which may have triggered the failure. This is usually caused by unfolding of semireducible definitions in prior tactic steps. Use `set_option linter.tacticCheckInstances true` to investigate the source of the issue.
+Full error:
+  Application type mismatch: The argument
+    of_eq_true (Finset.mem_univ._simp_1 (word p c))
+  has type
+    word p c ∈ Finset.univ
+  but is expected to have type
+    word p c ∈ alphabet (Sum.inl (Sum.inl p))
+  in the application
+    ⟨word p c, ⋯⟩
+Nonvertex.lean:564:13: warning: This simp argument is unused:
+  one_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [flux_gate_graph, flux_prepare_graph, controls, fluxIndex]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Nonvertex.lean:574:70: error: unsolved goals
+p : F
+c d : C
+⊢ (if c = d ∧ ⟨word p c, ⋯⟩ = ⟨1, fluxZero._proof_1⟩ then 1 else 0) = if c = d ∧ word p c = 1 then 1 else 0
+Nonvertex.lean:578:16: warning: This simp argument is unused:
+  Subtype.mk.injEq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [B, fluxZero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Nonvertex.lean:595:2: error: 'change' tactic failed, pattern
+  gate (memberIndex x) (Sum.inl (x, 2), false) * 1 * ?m.27 = ?m.29
+is not definitionally equal to target
+  circuit (memberIndex x) * prepare (memberIndex x) = TriangleFlux.graph fun c => (c, memberResult x c)
+Nonvertex.lean:607:79: error: unsolved goals
+case neg
+x : Fin 3
+c d : C
+hm : c (Sum.inl (x, 2)) ∉ H
+⊢ c = d → ¬⟨LCE63.a, ⋯⟩ = ⟨1, memberZero._proof_1⟩
+Nonvertex.lean:612:52: warning: This simp argument is unused:
+  a_ne_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [membership, memberResult, memberZero, hm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'LCE63.accepted_flux' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'LCE63.accepted_membership' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

@@ -1,0 +1,11 @@
+{
+  "time": "2026-12-04T09:32:58.636242+00:00",
+  "exit_code": 0,
+  "actual_exec_session": 65567,
+  "standard_axioms_only": true,
+  "scope": "Generic independent-trial expectation and two rational specializations only; physical probabilities are still required.",
+  "inputs": {
+    "research/fresh-input-retry-helper/Retry.lean": "dde0222253e68a84692e661da637af4c3700363fd75297a461077616247fe52f",
+    "research/fresh-input-retry-helper/compile.log": "603917ae4b4beba3aef45cf673bd73f205c93b30b7e67692698603d0dd2e7d45"
+  }
+}

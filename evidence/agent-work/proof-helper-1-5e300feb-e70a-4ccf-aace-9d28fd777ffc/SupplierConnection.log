@@ -1,0 +1,13 @@
+@OrbitSizes13.inv_mem_H : ∀ {g : OrbitSizes13.G}, g ∈ OrbitSizes13.H → g⁻¹ ∈ OrbitSizes13.H
+@OrbitSizes13.mul_mem_H : ∀ {g g' : OrbitSizes13.G}, g ∈ OrbitSizes13.H → g' ∈ OrbitSizes13.H → g * g' ∈ OrbitSizes13.H
+OrbitSizes13.mixed_card_nat : OrbitSizes13.mixedTuples.card = 5184
+OrbitSizes13.logical_card : Fintype.card OrbitSizes13.Logical = 2
+Correlated13.mixed_card : mixedTuples.card = 5184
+Correlated13.logical_card : Fintype.card Logical = 2
+'Correlated13.mem_H' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Correlated13.inv_H' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Correlated13.mul_H' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Correlated13.mixedEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Correlated13.mixed_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Correlated13.logical_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Correlated13.mixedEquiv_both_top' depends on axioms: [propext, Classical.choice, Quot.sound]

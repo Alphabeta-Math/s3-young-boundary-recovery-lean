@@ -1,0 +1,159 @@
+Geometry.lean:82:28: error: Application type mismatch: The argument
+  hall v
+has type
+  f v = 1
+but is expected to have type
+  (potential g q v)⁻¹ * potential g' q' v = 1
+in the application
+  inv_mul_eq_one.mp (hall v)
+Geometry.lean:100:2: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  Decidable ((graph S).Reachable L v)
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+Geometry.lean:103:2: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  Decidable ((graph S).Reachable L (Sum.inr v))
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+Geometry.lean:106:39: error: unsolved goals
+case pos
+Γ : Type u_1
+inst✝ : Group Γ
+S : Finset Edge
+k : Γ
+q : Potential Γ
+v : Fin 2 × Fin 3
+h : (graph S).Reachable L (Sum.inr v)
+⊢ sorry () = q v
+
+case neg
+Γ : Type u_1
+inst✝ : Group Γ
+S : Finset Edge
+k : Γ
+q : Potential Γ
+v : Fin 2 × Fin 3
+h : ¬(graph S).Reachable L (Sum.inr v)
+⊢ sorry () = q v
+Geometry.lean:109:56: warning: declaration uses `sorry`
+Geometry.lean:109:63: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [twistQ]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Geometry.lean:124:4: error: unsolved goals
+case inl.«0»
+Γ : Type u_1
+inst✝ : Group Γ
+S : Finset Edge
+hs : S.card ≤ 2
+g k : Γ
+q : Potential Γ
+⊢ g * k = sorry ()
+Geometry.lean:126:41: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+Geometry.lean:124:23: warning: declaration uses `sorry`
+Geometry.lean:124:30: warning: This simp argument is unused:
+  L
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [potential, twist, SimpleGraph.Reachable.refl]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Geometry.lean:124:33: warning: This simp argument is unused:
+  SimpleGraph.Reachable.refl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [potential, twist, L]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Geometry.lean:137:2: error: unsolved goals
+case pos
+Γ : Type u_1
+inst✝ : Group Γ
+S : Finset Edge
+hs : S.card ≤ 2
+g k : Γ
+q : Potential Γ
+e : Edge
+he : e ∈ S
+hc : (graph S).Reachable L (src e) ↔ (graph S).Reachable L (tgt e)
+h : (graph S).Reachable L (src e)
+ht : (graph S).Reachable L (tgt e)
+⊢ 1 = potential g q (src e) * (potential g q (tgt e))⁻¹
+Geometry.lean:139:2: error: unsolved goals
+case neg
+Γ : Type u_1
+inst✝ : Group Γ
+S : Finset Edge
+hs : S.card ≤ 2
+g k : Γ
+q : Potential Γ
+e : Edge
+he : e ∈ S
+hc : (graph S).Reachable L (src e) ↔ (graph S).Reachable L (tgt e)
+h : ¬(graph S).Reachable L (src e)
+ht : ¬(graph S).Reachable L (tgt e)
+⊢ 1 = potential g q (src e) * (potential g q (tgt e))⁻¹
+Geometry.lean:138:10: warning: declaration uses `sorry`
+Geometry.lean:138:16: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [twist, ht, mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Geometry.lean:138:18: warning: This simp argument is unused:
+  ht
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [twist, h, mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Geometry.lean:138:22: warning: This simp argument is unused:
+  mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [twist, h, ht]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Geometry.lean:140:16: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [twist, ht]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Geometry.lean:140:18: warning: This simp argument is unused:
+  ht
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [twist, h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Geometry.lean:156:2: error: unsolved goals
+case neg
+Γ : Type u_1
+inst✝ : Group Γ
+S : Finset Edge
+k : Γ
+A : Fin 2 × Fin 3 → Γ → Prop
+hA : ∀ (v : Fin 2 × Fin 3) (x : Γ), A v (x * k) ↔ A v x
+q : Potential Γ
+v : Fin 2 × Fin 3
+h : ¬(graph S).Reachable L (Sum.inr v)
+⊢ A v (sorry ()) ↔ A v (q v)
+Geometry.lean:155:11: warning: declaration uses `sorry`
+Geometry.lean:156:17: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [twistQ]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'EndpointDistance13.supplier_outside_injective' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'EndpointDistance13.twist_to_logical' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'EndpointDistance13.twist_allowed' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

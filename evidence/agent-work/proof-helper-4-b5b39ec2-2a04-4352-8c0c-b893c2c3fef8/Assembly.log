@@ -1,0 +1,5 @@
+'Correlated13.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckedEndpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Correlated13.rho_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Correlated13.rho_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Correlated13.nonproduct' depends on axioms: [propext, Classical.choice, Quot.sound]

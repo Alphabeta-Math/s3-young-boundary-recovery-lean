@@ -1,0 +1,15 @@
+FixedDecoder.lean:191:0: warning: automatically included section variable(s) unused in theorem `EndpointFixedDecoder.encoded_frame_coefficients`:
+  [Fintype L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'EndpointFixedDecoder.frame_linear_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EndpointFixedDecoder.decoder_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EndpointFixedDecoder.normalized_family_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EndpointFixedDecoder.recover_normalized_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EndpointFixedDecoder.encoded_channel_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EndpointFixedDecoder.reencoded_decoder_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EndpointFixedDecoder.physical_recovery_from_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EndpointFixedDecoder.encoded_frame_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EndpointFixedDecoder.physical_recovery_from_spanning_frame' depends on axioms: [propext, Classical.choice, Quot.sound]

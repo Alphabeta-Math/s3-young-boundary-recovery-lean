@@ -1,0 +1,8 @@
+'Bell13.label_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bell13.label_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bell13.flip_lab' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bell13.boundary_inverse_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bell13.lab_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bell13.gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bell13.VM_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bell13.faulty_eq' depends on axioms: [propext, Classical.choice, Quot.sound]

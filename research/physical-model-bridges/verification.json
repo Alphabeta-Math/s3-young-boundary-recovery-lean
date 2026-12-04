@@ -1,0 +1,10 @@
+{
+  "time": "2026-12-04T09:20:56.217486+00:00",
+  "exit_code": 0,
+  "standard_axioms_only": true,
+  "scope": "Label, configuration, action and basis adapters only; no implicit Hilbert-norm identification and no native endpoint credit.",
+  "inputs": {
+    "research/physical-model-bridges/Bridges.lean": "4cf7d4dbdd47bd65aff5cb72761fcfc78bd4d994f72c056d3a7a5f5317d1ae76",
+    "research/physical-model-bridges/verified-compile.log": "7eb6915e4a57274e760b0d8a69a561bcd8b0ebce8a55017779cc73661a196b6e"
+  }
+}

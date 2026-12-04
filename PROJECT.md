@@ -1093,7 +1093,7 @@ Files: [reviewed translation](translations/RefinementToTheDesiredInstrument.json
 
 ## NecessaryCosetFrameCorrection: Example 2.10: The necessary frame correction on the c branch
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -2859,7 +2859,7 @@ Files: [reviewed translation](translations/VertexGaugePotentialActionAndEndpoint
 
 ## TopEdgeProjectorScalarCompression: Example 3.8: Top-edge rank-one projector compression in both codes
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -3261,7 +3261,7 @@ Files: [reviewed translation](translations/BothEndpointCodesHaveQuantumDistanceT
 
 ## CorrelatedTwoEdgeMarginalDoesNotRevealTheQubit: Example 3.10: A genuine correlation that does not reveal the qubit
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -6349,7 +6349,7 @@ Files: [reviewed translation](translations/KnownInputRetryCostAndWidthDependentY
 
 ## BinaryAbortRetainsNonidentityCosetCoherence: Example 4.2: Binary abort preserves coherence lost by a finer coset readout
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -6672,7 +6672,7 @@ Immediate internal dependencies: RightCosetPartitionAndPhasePreservingBranch, Fi
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: MathlibCommuteListProduct (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
 Files: [reviewed translation](translations/BinaryAbortRetainsNonidentityCosetCoherence.json), [proof](Proofs/BinaryAbortRetainsNonidentityCosetCoherence.lean), [compilation evidence](evidence/BinaryAbortRetainsNonidentityCosetCoherence-compile.json).
 
@@ -9587,7 +9587,7 @@ Files: [reviewed translation](translations/FaultyBinaryAcceptReportIsFilteredByT
 
 ## SharedClassicalControlCanInvalidateTheCertificate: Theorem 5.9: Shared classical control can invalidate the certificate
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -10326,7 +10326,7 @@ Files: [reviewed translation](translations/TriangularFluxAncillaExtraction.json)
 
 ## LocalCheckExtractionAndResourceCount: Proposition 6.3: Local check extraction and resource count
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -10714,7 +10714,7 @@ Immediate internal dependencies: LocalChecksSpecifyExactlyTheEndpointCodes, Tria
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: MathlibMatrixAdjointProduct (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: MathlibMatrixAdjointProduct, MathlibOrthonormalPrescribedIndexExtension, MathlibOrthonormalCoordinatesConjTransposeMul, MathlibOrthonormalCoordinatesMulConjTranspose (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
 Files: [reviewed translation](translations/LocalCheckExtractionAndResourceCount.json), [proof](Proofs/LocalCheckExtractionAndResourceCount.lean), [compilation evidence](evidence/LocalCheckExtractionAndResourceCount-compile.json).
 
@@ -10941,7 +10941,7 @@ Files: [reviewed translation](translations/ExplicitVertexAndFluxAcceptedExtracti
 
 ## TerminalFineRecordStorageCount: Fine-record storage uses 35 terminal bits and 39 bits including the fast path
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 

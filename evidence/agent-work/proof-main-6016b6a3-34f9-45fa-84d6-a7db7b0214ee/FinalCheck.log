@@ -1,0 +1,5 @@
+'SharedControl13.boundary_z' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharedControl13.sum_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharedControl13.intertwine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharedControl13.accepted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckedEndpoint' depends on axioms: [propext, Classical.choice, Quot.sound]

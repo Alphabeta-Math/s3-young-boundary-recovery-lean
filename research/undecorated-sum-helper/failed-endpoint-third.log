@@ -1,0 +1,156 @@
+research/undecorated-sum-helper/EndpointCheck.lean:15:0: warning: automatically included section variable(s) unused in theorem `UndecoratedSum.entry`:
+  [Fintype H]
+  [Fintype G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype H] [Fintype G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+research/undecorated-sum-helper/EndpointCheck.lean:20:41: warning: This simp argument is unused:
+  eq_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [sumRows, Matrix.sum_apply, RefinedInstrument.row, RefinedInstrument.W, f.injective.eq_iff,
+    Prod.mk.injEq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/undecorated-sum-helper/EndpointCheck.lean:40:46: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Fintype.sum_prod_type]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/undecorated-sum-helper/EndpointCheck.lean:41:37: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Fintype.sum_prod_type, hk, Ne.symm hk]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/undecorated-sum-helper/EndpointCheck.lean:41:59: warning: This simp argument is unused:
+  Ne.symm hk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Fintype.sum_prod_type, Matrix.one_apply, hk]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'UndecoratedSum.entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UndecoratedSum.gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+research/undecorated-sum-helper/EndpointCheck.lean:105:33: error: Type mismatch: After simplification, term
+  r.property
+ has type
+  ↑r ∈
+    insert 1
+      (@insert G (Finset G) (@Finset.instInsert G fun a b => Classical.propDecidable (a = b)) ActualCosetCoordinates.b
+        {ActualCosetCoordinates.c})
+but is expected to have type
+  ↑r ∈
+    insert 1
+      (@insert ActualCosetCoordinates.G (Finset ActualCosetCoordinates.G)
+        (@Finset.instInsert ActualCosetCoordinates.G fun a b => Fintype.decidableEqEquivFintype a b)
+        ActualCosetCoordinates.b {ActualCosetCoordinates.c})
+research/undecorated-sum-helper/EndpointCheck.lean:106:34: error: Type mismatch: After simplification, term
+  r.property
+ has type
+  ↑r ∈
+    insert 1
+      (@insert ActualCosetCoordinates.G (Finset ActualCosetCoordinates.G)
+        (@Finset.instInsert ActualCosetCoordinates.G fun a b => Fintype.decidableEqEquivFintype a b)
+        ActualCosetCoordinates.b {ActualCosetCoordinates.c})
+but is expected to have type
+  ↑r ∈
+    insert 1
+      (@insert G (Finset G) (@Finset.instInsert G fun a b => Classical.propDecidable (a = b)) ActualCosetCoordinates.b
+        {ActualCosetCoordinates.c})
+research/undecorated-sum-helper/EndpointCheck.lean:114:4: error: 'change' tactic failed, pattern
+  star (if g = ↑h * ↑r then 1 else 0) = if g = f (r, h) then 1 else 0
+is not definitionally equal to target
+  K (↑r) h g = RefinedInstrument.row f r h g
+research/undecorated-sum-helper/EndpointCheck.lean:129:4: error: Tactic `rfl` failed: The left-hand side
+  ↑3 •
+    @OfNat.ofNat (Matrix H H ℂ) 1
+      (@One.toOfNat1 (Matrix H H ℂ)
+        (@Matrix.one H ℂ (fun a b => UndecoratedSum.instDecidable_research (a = b)) Complex.instZero Complex.instOne))
+is not definitionally equal to the right-hand side
+  3 •
+    @OfNat.ofNat (Matrix H H ℂ) 1
+      (@One.toOfNat1 (Matrix H H ℂ)
+        (@Matrix.one H ℂ (fun a_1 b => Subtype.instDecidableEq a_1 b) Complex.instZero Complex.instOne))
+
+G : Type := Equiv.Perm (Fin 3)
+a : G := Equiv.swap 0 1
+b : G := Equiv.swap 1 2
+c : G := Equiv.swap 0 2
+H : Type := ↥{1, a}
+R : Finset G := {1, b, c}
+J : G → Matrix G H ℂ := fun r g h => if g = ↑h * r then 1 else 0
+K : G → Matrix H G ℂ := fun r => (J r)ᴴ
+S : Matrix H G ℂ := R.sum K
+ha : a = ActualCosetCoordinates.a
+hb : b = ActualCosetCoordinates.b
+hc : c = ActualCosetCoordinates.c
+RR : Type := ↥R
+label : H ≃ ↥ActualCosetCoordinates.H := PhysicalModelBridges.subgroupLabelEquiv {1, a} ActualCosetCoordinates.H ⋯
+reps : RR ≃ ActualCosetCoordinates.R :=
+  { toFun := fun r => ⟨↑r, ⋯⟩, invFun := fun r => ⟨↑r, ⋯⟩, left_inv := ⋯, right_inv := ⋯ }
+f : RR × H ≃ G := (reps.prodCongr label).trans ActualCosetCoordinates.equivalence
+hf : ∀ (r : RR) (h : H), f (r, h) = ↑h * ↑r
+hK : ∀ (r : RR), K ↑r = RefinedInstrument.row f r
+hS : S = UndecoratedSum.sumRows f
+cardR : Fintype.card RR = 3
+⊢ ↑3 • 1 = 3 • 1
+research/undecorated-sum-helper/EndpointCheck.lean:130:10: error: Application type mismatch: The argument
+  hgram
+has type
+  @HMul.hMul (Matrix H G ℂ) (Matrix G H ℂ) (Matrix H H ℂ)
+      (@Matrix.instHMulOfFintypeOfMulOfAddCommMonoid H G H ℂ
+        (@Equiv.instFintype (Fin 3) (Fin 3) (instDecidableEqFin 3) (instDecidableEqFin 3) (Fin.fintype 3)
+          (Fin.fintype 3))
+        Complex.instMul Complex.instAddCommMonoid)
+      S Sᴴ =
+    3 • 1
+but is expected to have type
+  @HMul.hMul (Matrix H G ℂ) (Matrix G H ℂ) (Matrix H H ℂ)
+      (@Matrix.instHMulOfFintypeOfMulOfAddCommMonoid H G H ℂ
+        (@Equiv.instFintype (Fin 3) (Fin 3) (fun a b => Classical.propDecidable (a = b))
+          (fun a b => Classical.propDecidable (a = b)) (Fin.fintype 3) (Fin.fintype 3))
+        Complex.instMul Complex.instAddCommMonoid)
+      S Sᴴ =
+    3 • 1
+in the application
+  And.intro hgram
+research/undecorated-sum-helper/EndpointCheck.lean:132:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  S * Sᴴ
+in the target expression
+  S * Sᴴ = 1
+
+G : Type := Equiv.Perm (Fin 3)
+a : G := Equiv.swap 0 1
+b : G := Equiv.swap 1 2
+c : G := Equiv.swap 0 2
+H : Type := ↥{1, a}
+R : Finset G := {1, b, c}
+J : G → Matrix G H ℂ := fun r g h => if g = ↑h * r then 1 else 0
+K : G → Matrix H G ℂ := fun r => (J r)ᴴ
+S : Matrix H G ℂ := R.sum K
+ha : a = ActualCosetCoordinates.a
+hb : b = ActualCosetCoordinates.b
+hc : c = ActualCosetCoordinates.c
+RR : Type := ↥R
+label : H ≃ ↥ActualCosetCoordinates.H := PhysicalModelBridges.subgroupLabelEquiv {1, a} ActualCosetCoordinates.H ⋯
+reps : RR ≃ ActualCosetCoordinates.R :=
+  { toFun := fun r => ⟨↑r, ⋯⟩, invFun := fun r => ⟨↑r, ⋯⟩, left_inv := ⋯, right_inv := ⋯ }
+f : RR × H ≃ G := (reps.prodCongr label).trans ActualCosetCoordinates.equivalence
+hf : ∀ (r : RR) (h : H), f (r, h) = ↑h * ↑r
+hK : ∀ (r : RR), K ↑r = RefinedInstrument.row f r
+hS : S = UndecoratedSum.sumRows f
+cardR : Fintype.card RR = 3
+hgram : S * Sᴴ = 3 • 1
+left✝ : Sᴴ * S = 1
+hh : S * Sᴴ = 1
+⊢ False
+'RootUndecorated' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+research/undecorated-sum-helper/EndpointCheck.lean:138:0: warning: Definition `RootUndecoratedClosed` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'RootUndecoratedClosed' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

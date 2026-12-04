@@ -1,0 +1,13 @@
+{
+  "checked_at": "2026-12-04T09:05:08.612633+00:00",
+  "exit_code": 0,
+  "actual_exec_session": 87910,
+  "source_sha256": "012a5ff7625a572767bae6a5c9e29f54c87d3a9e226acf75655104fcefc2bdc1",
+  "log_sha256": "7fda51e5ef63a28745c642b985787255f7b08252f88100af936bb135bdc6cca8",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "scope": "four generic local recovery-extension lemmas only; actual thirteen-edge distance/recovery endpoint not yet certified"
+}

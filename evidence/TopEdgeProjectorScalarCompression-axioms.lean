@@ -1,0 +1,2 @@
+import Proofs.TopEdgeProjectorScalarCompression
+#print axioms TopEdgeProjectorScalarCompression

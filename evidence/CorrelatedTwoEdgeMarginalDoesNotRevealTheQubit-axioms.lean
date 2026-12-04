@@ -1,0 +1,2 @@
+import Proofs.CorrelatedTwoEdgeMarginalDoesNotRevealTheQubit
+#print axioms CorrelatedTwoEdgeMarginalDoesNotRevealTheQubit

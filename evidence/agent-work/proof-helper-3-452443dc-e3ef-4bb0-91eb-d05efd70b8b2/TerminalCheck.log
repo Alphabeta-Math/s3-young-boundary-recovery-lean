@@ -1,0 +1,6 @@
+'Bell13.gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bell13.P_col' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bell13.P_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bell13.P_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bell13.terminal_state' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bell13.terminal_faulty' depends on axioms: [propext, Classical.choice, Quot.sound]

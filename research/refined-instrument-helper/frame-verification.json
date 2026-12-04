@@ -1,0 +1,15 @@
+{
+  "checked_at": "2026-12-04T08:56:11.953167+00:00",
+  "exit_code": 0,
+  "actual_exec_session": 17578,
+  "source_sha256": "611c2a9e91cc0b5aff7b8abb556217ed0048573f2c585c797bdef257904bf879",
+  "log_sha256": "12ea718109a6c8f03d8af4cf86648f0e62a27d941114867b3b31d63dd04a180f",
+  "reviewed_type_sha256": "5405353273ef80eab7cac02e83af34432438cf27970ad3f9f03692a2699b74ec",
+  "closed_type_check": "RootFrameClosed := @RootFrameCorrection",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "status": "Entire unchanged frame-necessity endpoint checked; native registration pending"
+}

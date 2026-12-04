@@ -1,0 +1,269 @@
+import Proofs.TwoEdgeErasureGraphProperties
+import Proofs.WeightThreeLogicalSignOperator
+import Proofs.KnillLaflammeSyndromeRecovery
+import Proofs.QuantumCodeDistance
+
+/- Local geometry for the unchanged Theorem 3.9 endpoint.
+This follows the unnumbered proof in physical-construction.tex, lines 244–280
+at 7d66f623ff4fb45163f11ce7e13ab5f98733b3d1. The only presentation departure
+is to prove the path argument for an arbitrary group and an arbitrary vertex
+function before specializing it. The graph supplier's connectivity and no-path
+hypotheses are discharged by its registered proofs, not assumed. No product
+marginal claim is used. The concrete coordinate, finite sums, and mixed filter
+remain symbolic. There is no statement change or new prerequisite.
+Actual proof suppliers used below: Erasure13.complement_connected,
+Erasure13.small_no_path. LocalChecks13 and WeightThreeSign13 are imported
+only for subsequent checked coordinate connections; no recovery result is yet
+claimed. context.externalLeanVerifications is empty. -/
+noncomputable section
+namespace EndpointDistance13
+open Erasure13 (Vertex Edge L R src tgt graph)
+open scoped BigOperators
+local instance : (p : Prop) → Decidable p := Classical.propDecidable
+
+lemma reachable_eq {A : Type*} (T : Finset Edge) (f : Vertex → A)
+    (hf : ∀ e ∈ T, f (src e) = f (tgt e)) {u v : Vertex}
+    (h : (graph T).Reachable u v) : f u = f v := by
+  obtain ⟨p⟩ := h
+  induction p with
+  | nil => rfl
+  | @cons u w v ha p ih =>
+      have heq : f u = f w := by
+        rcases ha.2 with ⟨e,he,hu,hw⟩ | ⟨e,he,hw,hu⟩
+        · simpa [hu,hw] using hf e he
+        · simpa [hu,hw] using (hf e he).symm
+      exact heq.trans ih
+
+variable {Γ : Type*} [Group Γ]
+abbrev Potential (Γ : Type*) := Fin 2 × Fin 3 → Γ
+
+def potential (g : Γ) (q : Potential Γ) : Vertex → Γ
+  | .inl b => if b = 0 then g else 1
+  | .inr v => q v
+
+def label (g : Γ) (q : Potential Γ) (e : Edge) : Γ :=
+  potential g q (src e) * (potential g q (tgt e))⁻¹
+
+@[simp] lemma potential_L (g : Γ) (q : Potential Γ) : potential g q L = g := by
+  simp [potential, L]
+@[simp] lemma potential_R (g : Γ) (q : Potential Γ) : potential g q R = 1 := by
+  simp [potential, R]
+@[simp] lemma potential_internal (g : Γ) (q : Potential Γ) (v : Fin 2 × Fin 3) :
+    potential g q (.inr v) = q v := rfl
+
+lemma label_coordinates (g : Γ) (q : Potential Γ) (e : Edge) :
+    label g q e = (match e with
+      | .inl (x,y) => if x = 0 then g * (q (0,y))⁻¹
+          else if x = 1 then q (0,y) * (q (1,y))⁻¹ else q (1,y)
+      | .inr (x,y) => q (x,Fin.castSucc y) * (q (x,Fin.succ y))⁻¹) := by
+  rcases e with ⟨x,y⟩ | ⟨x,y⟩
+  · fin_cases x <;> simp [label, src, tgt, potential, L, R]
+  · rfl
+
+lemma multiplier_eq (a b c d : Γ) (h : a * b⁻¹ = c * d⁻¹) :
+    c⁻¹ * a = d⁻¹ * b := by
+  calc
+    c⁻¹ * a = c⁻¹ * (a * b⁻¹) * b := by group
+    _ = c⁻¹ * (c * d⁻¹) * b := by rw [h]
+    _ = d⁻¹ * b := by group
+
+lemma outside_injective (S : Finset Edge) (hs : S.card ≤ 2)
+    (g g' : Γ) (q q' : Potential Γ)
+    (h : ∀ e, e ∉ S → label g q e = label g' q' e) :
+    g = g' ∧ q = q' := by
+  let f : Vertex → Γ := fun v => (potential g' q' v)⁻¹ * potential g q v
+  have hf : ∀ e ∈ Finset.univ \ S, f (src e) = f (tgt e) := by
+    intro e he
+    exact multiplier_eq _ _ _ _ (h e (Finset.mem_sdiff.mp he).2)
+  have hall (v : Vertex) : f v = 1 := by
+    have hr := reachable_eq (Finset.univ \ S) f hf
+      ((Erasure13.complement_connected S hs).preconnected v R)
+    simpa [f] using hr
+  have heq (v : Vertex) : potential g q v = potential g' q' v := by
+    exact (inv_mul_eq_one.mp (hall v)).symm
+  refine ⟨?_, ?_⟩
+  · simpa using heq L
+  · funext v
+    exact heq (.inr v)
+
+lemma edge_ne : ∀ e : Edge, src e ≠ tgt e := by decide
+
+lemma edge_adj (S : Finset Edge) (e : Edge) (he : e ∈ S) :
+    (graph S).Adj (src e) (tgt e) :=
+  ⟨edge_ne e, Or.inl ⟨e, he, rfl, rfl⟩⟩
+
+lemma component_edge (S : Finset Edge) (e : Edge) (he : e ∈ S) :
+    (graph S).Reachable L (src e) ↔ (graph S).Reachable L (tgt e) := by
+  have ha := (edge_adj S e he).reachable
+  exact ⟨fun h => h.trans ha, fun h => h.trans ha.symm⟩
+
+def twist (S : Finset Edge) (k : Γ) (u : Vertex → Γ) (v : Vertex) : Γ :=
+  if (graph S).Reachable L v then u v * k else u v
+
+def twistQ (S : Finset Edge) (k : Γ) (q : Potential Γ) (v : Fin 2 × Fin 3) : Γ :=
+  if (graph S).Reachable L (.inr v) then q v * k else q v
+
+lemma twistQ_inv (S : Finset Edge) (k : Γ) (q : Potential Γ) :
+    twistQ S k⁻¹ (twistQ S k q) = q := by
+  classical
+  funext v
+  by_cases h : (graph S).Reachable L (.inr v) <;> simp [twistQ,h]
+
+def twistEquiv (S : Finset Edge) (k : Γ) : Potential Γ ≃ Potential Γ where
+  toFun := twistQ S k
+  invFun := twistQ S k⁻¹
+  left_inv := twistQ_inv S k
+  right_inv := by intro q; simpa using twistQ_inv S k⁻¹ q
+
+lemma potential_twist (S : Finset Edge) (hs : S.card ≤ 2)
+    (g k : Γ) (q : Potential Γ) :
+    potential (g*k) (twistQ S k q) = twist S k (potential g q) := by
+  classical
+  funext v
+  rcases v with b | v
+  · fin_cases b
+    · simp [potential, twist, L]
+    · have hn := Erasure13.small_no_path S hs
+      simpa [potential, twist, R] using (ite_eq_right hn :
+        (if (graph S).Reachable L R then (1 : Γ) * k else 1) = 1).symm
+  · rfl
+
+lemma twist_label (S : Finset Edge) (hs : S.card ≤ 2) (g k : Γ)
+    (q : Potential Γ) (e : Edge) (he : e ∈ S) :
+    label (g*k) (twistQ S k q) e = label g q e := by
+  classical
+  simp only [label, potential_twist S hs]
+  have hc := component_edge S e he
+  by_cases h : (graph S).Reachable L (src e)
+  · have ht := hc.mp h
+    simp [twist,h,ht, mul_assoc]
+  · have ht : ¬ (graph S).Reachable L (tgt e) := fun hh => h (hc.mpr hh)
+    simp [twist,h,ht]
+
+lemma twist_to_logical (S : Finset Edge) (hs : S.card ≤ 2) (g g' : Γ)
+    (q : Potential Γ) (e : Edge) (he : e ∈ S) :
+    label g' (twistEquiv S (g⁻¹*g') q) e = label g q e := by
+  simpa [twistEquiv] using twist_label S hs g (g⁻¹*g') q e he
+
+lemma twist_allowed (S : Finset Edge) (k : Γ)
+    (A : (Fin 2 × Fin 3) → Γ → Prop)
+    (hA : ∀ v x, A v (x*k) ↔ A v x) (q : Potential Γ) :
+    (∀ v, A v (twistQ S k q v)) ↔ ∀ v, A v (q v) := by
+  classical
+  apply forall_congr'
+  intro v
+  by_cases h : (graph S).Reachable L (.inr v)
+  · simpa [twistQ,h] using hA v (q v)
+  · simp [twistQ,h]
+
+/- The coordinate adapter uses the actual registered z. -/
+lemma label_supplier (g : VertexOrbits13.G) (q : VertexOrbits13.Q) :
+    label g q = VertexOrbits13.z g q := by
+  funext e
+  exact label_coordinates g q e
+
+lemma supplier_outside_injective (S : Finset Edge) (hs : S.card ≤ 2)
+    (g g' : VertexOrbits13.G) (q q' : VertexOrbits13.Q)
+    (h : ∀ e, e ∉ S → VertexOrbits13.z g q e = VertexOrbits13.z g' q' e) :
+    g = g' ∧ q = q' := by
+  apply outside_injective S hs g g' q q'
+  simpa only [label_supplier] using h
+
+lemma H_mul_iff (k x : VertexOrbits13.G) (hk : k ∈ VertexOrbits13.H) :
+    x*k ∈ VertexOrbits13.H ↔ x ∈ VertexOrbits13.H := by
+  constructor
+  · intro h
+    have hh := VertexOrbits13.mul_mem_H h (VertexOrbits13.inv_mem_H hk)
+    simpa using hh
+  · intro h
+    exact VertexOrbits13.mul_mem_H h hk
+
+lemma twist_mixed (S : Finset Edge) (k : VertexOrbits13.G)
+    (hk : k ∈ VertexOrbits13.H) (q : VertexOrbits13.Q) :
+    twistQ S k q ∈ LocalChecks13.mixedTuples ↔ q ∈ LocalChecks13.mixedTuples := by
+  simp only [LocalChecks13.mixedTuples, Finset.mem_filter, Finset.mem_univ, true_and]
+  apply forall_congr'
+  intro x
+  by_cases h : (graph S).Reachable L (.inr (x,2))
+  · simpa [twistQ,h] using H_mul_iff k (q (x,2)) hk
+  · simp [twistQ,h]
+
+lemma mixed_logical_multiplier (h h' : VertexOrbits13.M) :
+    h.val⁻¹*h'.val ∈ VertexOrbits13.H :=
+  VertexOrbits13.mul_mem_H (VertexOrbits13.inv_mem_H h.property) h'.property
+
+lemma supplier_twist_to_logical (S : Finset Edge) (hs : S.card ≤ 2)
+    (g g' : VertexOrbits13.G) (q : VertexOrbits13.Q) (e : Edge) (he : e ∈ S) :
+    VertexOrbits13.z g' (twistEquiv S (g⁻¹*g') q) e = VertexOrbits13.z g q e := by
+  simpa only [← label_supplier] using twist_to_logical S hs g g' q e he
+
+/- Coordinate support is exactly Definition 3.7, with the full complementary
+identity and local coefficients independent of complementary labels. -/
+def supported (S : Finset Edge)
+    (O : Matrix VertexOrbits13.C VertexOrbits13.C ℂ) : Prop :=
+  ∃ A : Matrix ({e : Edge // e ∈ S} → VertexOrbits13.G)
+      ({e : Edge // e ∈ S} → VertexOrbits13.G) ℂ,
+    ∀ out inp : VertexOrbits13.C,
+      O out inp = if ∀ e : Edge, e ∉ S → out e = inp e
+        then A (fun e => out e.val) (fun e => inp e.val) else 0
+
+lemma supported_diagonal_eq (S : Finset Edge)
+    (O : Matrix VertexOrbits13.C VertexOrbits13.C ℂ) (hO : supported S O)
+    (c c' : VertexOrbits13.C) (hc : ∀ e ∈ S, c e = c' e) :
+    O c c = O c' c' := by
+  obtain ⟨A,hA⟩ := hO
+  rw [hA c c, hA c' c']
+  simp only [implies_true, forall_const, ite_true]
+  have hh : (fun e : {e : Edge // e ∈ S} => c e.val) =
+      (fun e : {e : Edge // e ∈ S} => c' e.val) := by
+    funext e
+    exact hc e.val e.property
+  rw [hh]
+
+lemma supported_orbit_offdiag (S : Finset Edge) (hs : S.card ≤ 2)
+    (O : Matrix VertexOrbits13.C VertexOrbits13.C ℂ) (hO : supported S O)
+    (g g' : VertexOrbits13.G) (q q' : VertexOrbits13.Q)
+    (hne : g ≠ g' ∨ q ≠ q') :
+    O (VertexOrbits13.z g q) (VertexOrbits13.z g' q') = 0 := by
+  obtain ⟨A,hA⟩ := hO
+  rw [hA]
+  apply ite_eq_right
+  intro h
+  obtain ⟨hg,hq⟩ := supplier_outside_injective S hs g g' q q' h
+  rcases hne with hn | hn
+  · exact (hn hg).elim
+  · exact (hn hq).elim
+
+lemma diagonal_sum_invariant (S : Finset Edge) (hs : S.card ≤ 2)
+    (O : Matrix VertexOrbits13.C VertexOrbits13.C ℂ) (hO : supported S O)
+    (T : Finset VertexOrbits13.Q) (g g' : VertexOrbits13.G)
+    (hT : ∀ q, q ∈ T ↔ twistEquiv S (g⁻¹*g') q ∈ T) :
+    (∑ q ∈ T, O (VertexOrbits13.z g q) (VertexOrbits13.z g q)) =
+      ∑ q ∈ T, O (VertexOrbits13.z g' q) (VertexOrbits13.z g' q) := by
+  apply Finset.sum_equiv (twistEquiv S (g⁻¹*g')) hT
+  intro q hq
+  apply supported_diagonal_eq S O hO
+  intro e he
+  exact (supplier_twist_to_logical S hs g g' q e he).symm
+
+lemma input_diagonal_sum_invariant (S : Finset Edge) (hs : S.card ≤ 2)
+    (O : Matrix VertexOrbits13.C VertexOrbits13.C ℂ) (hO : supported S O)
+    (g g' : VertexOrbits13.G) :
+    (∑ q : VertexOrbits13.Q, O (VertexOrbits13.z g q) (VertexOrbits13.z g q)) =
+      ∑ q : VertexOrbits13.Q, O (VertexOrbits13.z g' q) (VertexOrbits13.z g' q) :=
+  diagonal_sum_invariant S hs O hO Finset.univ g g' (by simp)
+
+lemma mixed_diagonal_sum_invariant (S : Finset Edge) (hs : S.card ≤ 2)
+    (O : Matrix VertexOrbits13.C VertexOrbits13.C ℂ) (hO : supported S O)
+    (h h' : VertexOrbits13.M) :
+    (∑ q ∈ LocalChecks13.mixedTuples, O (VertexOrbits13.z h.val q) (VertexOrbits13.z h.val q)) =
+      ∑ q ∈ LocalChecks13.mixedTuples, O (VertexOrbits13.z h'.val q) (VertexOrbits13.z h'.val q) := by
+  apply diagonal_sum_invariant S hs O hO LocalChecks13.mixedTuples h.val h'.val
+  intro q
+  exact (twist_mixed S _ (mixed_logical_multiplier h h') q).symm
+
+end EndpointDistance13
+end
+#print axioms EndpointDistance13.supplier_outside_injective
+#print axioms EndpointDistance13.twist_to_logical
+#print axioms EndpointDistance13.twist_allowed

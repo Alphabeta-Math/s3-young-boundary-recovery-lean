@@ -1,0 +1,6 @@
+{
+  "exit_code": 1,
+  "source_sha256": "7614106d5b6a7bb94a6ac74bcc09806e487ac8eb78b30278632f7bc4d43e36f8",
+  "log_sha256": "d210f405fddd34e455392e2ca136c922af8b88af65cf789fac040def6433ded5",
+  "status": "unsuccessful; lambda character is a reserved Lean token, not a variable name. Two other declarations compiled but no whole-file success claimed."
+}

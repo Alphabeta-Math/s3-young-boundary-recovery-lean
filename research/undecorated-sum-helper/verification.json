@@ -1,0 +1,14 @@
+{
+  "time": "2026-12-04T09:28:24.421249+00:00",
+  "exit_code": 0,
+  "standard_axioms_only": true,
+  "fresh_closed_exact_reviewed_type_check": true,
+  "type_sha256": "135c480c1ccd80cddcc7b49ba384aba424f46e7518f013b7c542d6aae830af97",
+  "inputs": {
+    "research/undecorated-sum-helper/Sum.lean": "13a1810faed328accb320a637771fefed7d1e3310be4a05bdc1d635b2dd7448c",
+    "research/undecorated-sum-helper/EndpointProof.lean.in": "24f269cd4ba1ba09d87ba0237093e5ef19a64cac9c13882f3926992bca40ecb9",
+    "research/undecorated-sum-helper/EndpointCheck.lean": "39e57a963cdd2959e0f9929f5a1d06fe2b5b1a11ed4d8c3ee9400fb36c33303e",
+    "research/undecorated-sum-helper/endpoint-compile.log": "2f22cb4fcec44a4da42bac92516324c8d0340c022456d4ca6e46213ef7144d99",
+    "research/undecorated-sum-helper/native-connection.json": "9572204aa4d3091dbe57e36b6f67035ff29077731b895152a21eed9bcbbb4375"
+  }
+}

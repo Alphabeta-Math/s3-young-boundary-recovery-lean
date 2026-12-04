@@ -1,0 +1,2 @@
+import Proofs.LocalCheckExtractionAndResourceCount
+#print axioms LocalCheckExtractionAndResourceCount
