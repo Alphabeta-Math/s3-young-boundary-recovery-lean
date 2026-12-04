@@ -1,0 +1,11 @@
+{
+  "time": "2026-12-04T04:39:56.757659+00:00",
+  "action": "Remove stale native lock after confirmed interruption",
+  "old_lock_pid": 724812,
+  "old_pid_exists": false,
+  "matching_project_workers": [],
+  "last_native_event": "2026-12-03T23:20:58.082Z; no cause of interruption inferred",
+  "registered_proofs_retained": 33,
+  "coordinator_session": "01a23d59-36df-7813-b34f-31685a8b1864",
+  "authority": "Native Lean workflow README stale-lock recovery; owner explicitly requested continuation"
+}

@@ -1,0 +1,14 @@
+{
+  "checked_at": "2026-12-04T08:39:45.006907+00:00",
+  "exit_code": 0,
+  "actual_exec_session": 19763,
+  "source_sha256": "1373532049f863850fd4b8d7ccfd9d115c3bb9c4f3265c2288df8ff93e0af99c",
+  "log_sha256": "6accc715ceb569e49cd922ddaecb897e55779a4b132a425619d13ec3b8928838",
+  "audited_declarations": 3,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "scope": "local reusable helpers, not native endpoint credit"
+}

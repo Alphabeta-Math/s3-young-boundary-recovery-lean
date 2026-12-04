@@ -1,0 +1,18 @@
+SharedControl13.VM_boundary (c : VertexOrbits13.C) (h : VertexOrbits13.M) :
+  LocalChecks13.VM (SharedControl13.boundary c) h = LocalChecks13.VM c (SharedControl13.flip h)
+SharedControl13.logical_mulVec (ψ : VertexOrbits13.M → ℂ) (h : VertexOrbits13.M) :
+  SharedControl13.logical.mulVec ψ h = ψ (SharedControl13.flip h)
+SharedControl13.fault_mulVec (w : VertexOrbits13.C → ℂ) (c : VertexOrbits13.C) :
+  SharedControl13.fault.mulVec w c = w (SharedControl13.boundary c)
+SharedControl13.intertwine (ψ : VertexOrbits13.M → ℂ) :
+  SharedControl13.fault.mulVec (LocalChecks13.VM.mulVec ψ) = LocalChecks13.VM.mulVec (SharedControl13.logical.mulVec ψ)
+'SharedControl13.VM_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharedControl13.logical_mulVec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharedControl13.fault_mulVec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharedControl13.intertwine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharedControl13.audit_VM_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharedControl13.audit_shift_mem_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharedControl13.audit_flip_bijective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharedControl13.audit_boundary_bijective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharedControl13.audit_basis_flip_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharedControl13.audit_basis_flip_a' depends on axioms: [propext, Classical.choice, Quot.sound]

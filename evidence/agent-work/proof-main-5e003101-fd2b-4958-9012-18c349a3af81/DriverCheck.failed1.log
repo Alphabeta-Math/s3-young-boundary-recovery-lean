@@ -1,0 +1,30 @@
+DriverCheck.lean:158:27: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [← h]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+DriverCheck.lean:190:2: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [aug, map_sum, map_smul, hr, hc] at hh
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'WeightThreeLogicalSignOperator' depends on axioms: [propext, Classical.choice, Quot.sound]
+DriverCheck.lean:307:43: error: unsolved goals
+g : G
+⊢ g = 1 ∨ g = Equiv.swap 0 1 ↔ g = 1 ∨ g = Equiv.swap 0 1
+DriverCheck.lean:345:8: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (1500000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+'WeightThreeSign13.z_supplier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightThreeSign13.H_supplier' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'WeightThreeSign13.mixed_supplier' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'WeightThreeSign13.orbit_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightThreeSign13.VG_matrix_connection' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'WeightThreeSign13.VM_matrix_connection' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'WeightThreeSign13.VG_supplier_column' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'WeightThreeSign13.VM_supplier_column' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'LocalChecksSpecifyExactlyTheEndpointCodes' depends on axioms: [propext, Classical.choice, Quot.sound]

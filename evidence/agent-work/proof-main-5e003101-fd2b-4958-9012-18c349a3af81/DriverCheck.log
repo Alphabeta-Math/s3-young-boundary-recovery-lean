@@ -1,0 +1,22 @@
+DriverCheck.lean:158:27: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [← h]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+DriverCheck.lean:190:2: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [aug, map_sum, map_smul, hr, hc] at hh
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'WeightThreeLogicalSignOperator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightThreeSign13.z_supplier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightThreeSign13.H_supplier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightThreeSign13.mixed_supplier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightThreeSign13.orbit_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightThreeSign13.VG_matrix_connection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightThreeSign13.VM_matrix_connection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightThreeSign13.VG_supplier_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightThreeSign13.VM_supplier_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalChecksSpecifyExactlyTheEndpointCodes' depends on axioms: [propext, Classical.choice, Quot.sound]

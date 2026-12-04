@@ -1,0 +1,8 @@
+Support.lean:18:27: warning: This simp argument is unused:
+  PiLp.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.toEuclideanLin, Matrix.toLpLin_apply, EuclideanSpace.single, PiLp.ofLp_single,
+    WithLp.ofLp_toLp, Matrix.mulVec_single_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

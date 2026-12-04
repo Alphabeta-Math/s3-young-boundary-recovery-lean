@@ -1,0 +1,6 @@
+{
+  "exit_code": 1,
+  "source_sha256": "929517234d071e125378033a9370097ae5db4d0d735bac9ff74c7a23bf4c6446",
+  "log_sha256": "777dd5cd88cd0b8dcd33a286b178753e11527d0edd24f005a9a33cb838c5f68d",
+  "status": "unsuccessful; star-conditional API name, selector sum simplification, and underspecified index types"
+}

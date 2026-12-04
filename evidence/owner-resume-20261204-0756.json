@@ -1,0 +1,11 @@
+{
+  "time": "2026-12-04T07:56:24.792713+00:00",
+  "owner_request": "Continue; explicitly resumes prior pause",
+  "old_lock_pid": "9367",
+  "old_controller_exists": false,
+  "project_workers_before_resume": [],
+  "retained_verified_items": 34,
+  "continuing_coordinator": "01a23d59-36df-7813-b34f-31685a8b1864",
+  "interrupted_sources": "evidence/owner-pause-20261204/",
+  "action": "Remove only a confirmed stale project lock if present, then resume native bounded controller"
+}

@@ -1,0 +1,34 @@
+{
+  "source_sha256": "a7801dfb125e9d886f28b71e62b79da01d2c976167b76e93eb8f3807c0933919",
+  "commands": [
+    [
+      "bash",
+      "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh",
+      "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock",
+      "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lean",
+      "-j1",
+      "-o",
+      ".lake/build/lib/lean/Proofs/WeightThreeLogicalSignOperator.olean",
+      "Proofs/WeightThreeLogicalSignOperator.lean"
+    ],
+    [
+      "bash",
+      "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh",
+      "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock",
+      "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lean",
+      "-j1",
+      "evidence/WeightThreeLogicalSignOperator-axioms.lean"
+    ]
+  ],
+  "build": {
+    "code": 0,
+    "output": "Proofs/WeightThreeLogicalSignOperator.lean:278:27: warning: `simp` already closes the goal\n\nHint: Use `simp` instead of `simpa`:\n  [apply] simp [← h]\n\nNote: This linter can be disabled with `set_option linter.unnecessarySimpa false`\nProofs/WeightThreeLogicalSignOperator.lean:310:2: warning: `simp` already closes the goal\n\nHint: Use `simp` instead of `simpa`:\n  [apply] simp [aug, map_sum, map_smul, hr, hc] at hh\n\nNote: This linter can be disabled with `set_option linter.unnecessarySimpa false`\n"
+  },
+  "axioms": {
+    "code": 0,
+    "output": "'WeightThreeLogicalSignOperator' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "ok": true,
+  "workspace_sha256": "006357c750d5a338f14c5dfe5c74e34912d6181a8e0f2b4d8f1dbb2740dcf22a",
+  "olean_sha256": "6c902b52f6ef23038b53f7d35ac993ad71991e95808473466e8a7271e5c453a1"
+}

@@ -1,0 +1,14 @@
+VertexOrbits13.mul_mem_H {g k : VertexOrbits13.G} (hg : g ∈ VertexOrbits13.H) (hk : k ∈ VertexOrbits13.H) :
+  g * k ∈ VertexOrbits13.H
+Equiv.swap_mul_self.{u_4} {α : Type u_4} [DecidableEq α] (i j : α) : Equiv.swap i j * Equiv.swap i j = 1
+Finset.sum_bij.{u_1, u_2, u_3} {ι : Type u_1} {κ : Type u_2} {M : Type u_3} [AddCommMonoid M] {s : Finset ι}
+  {t : Finset κ} {f : ι → M} {g : κ → M} (i : (a : ι) → a ∈ s → κ) (hi : ∀ (a : ι) (ha : a ∈ s), i a ha ∈ t)
+  (i_inj : ∀ (a₁ : ι) (ha₁ : a₁ ∈ s) (a₂ : ι) (ha₂ : a₂ ∈ s), i a₁ ha₁ = i a₂ ha₂ → a₁ = a₂)
+  (i_surj : ∀ b ∈ t, ∃ a, ∃ (ha : a ∈ s), i a ha = b) (h : ∀ (a : ι) (ha : a ∈ s), f a = g (i a ha)) :
+  ∑ x ∈ s, f x = ∑ x ∈ t, g x
+'SharedControl13.shift_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharedControl13.shift_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharedControl13.sum_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharedControl13.shift_mem_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharedControl13.permittedShift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharedControl13.mixedTuples_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

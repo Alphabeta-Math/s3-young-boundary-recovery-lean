@@ -1,0 +1,6 @@
+{
+  "exit_code": 1,
+  "source_sha256": "daf226710c0d591b695188ee969df6f2f983d805f02e706032ee543d88809ca7",
+  "log_sha256": "a34efc175c84dfa573343b0858ad2c42391df4c1e35a5160180fa193fb037a02",
+  "status": "unsuccessful; include the intended ordinary-embedding parameter explicitly and type the selector matrix"
+}

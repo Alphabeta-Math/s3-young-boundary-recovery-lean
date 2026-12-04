@@ -1,0 +1,6 @@
+{
+  "exit_code": 1,
+  "source_sha256": "249839ab9827cabe171b00056976c615ae470dfd1fd18599caf13593eb3433e7",
+  "log_sha256": "b6ec50c4737e183cdde43763caf72c6cbdb10147593fdc381b316f54e4f7f1e6",
+  "status": "unsuccessful; remaining errors are fresh raw-lambda matrix multiplication inference in selector statements"
+}

@@ -1,0 +1,58 @@
+{
+  "time": "2026-12-04T04:59:11.851960+00:00",
+  "request": "Owner explicitly requested pause",
+  "action": "Stop only this project resource slice after saving interrupted development sources; these snapshots are unverified and grant no proof credit",
+  "resource_slice": "leanworkflow-fbf3fbaca44fd3f4.slice",
+  "kernel_checked_items": 34,
+  "planned_items": 69,
+  "coordinator_session": "01a23d59-36df-7813-b34f-31685a8b1864",
+  "active_workers": [
+    {
+      "pid": 17090,
+      "wrapper": 16153,
+      "item": "WeightThreeLogicalSignOperator",
+      "workspace": "/tmp/lean-agent-qG9K7a",
+      "snapshot": "evidence/owner-pause-20261204/lean-agent-qG9K7a",
+      "files": {
+        "DriverCheck.log": "d8758cf988035f9db125912749d9a151a285100dbdc000e2cb168821b7abcad5",
+        "SupplierCoordinates.log": "00bdecd281d28da9d49f1bb8a2d7af8356ade073e7a19b9a3b5306977c627bb5",
+        "DriverCheck.lean": "0c9a9756a91bb2067221c8e93a664bf2ffd89fd715b5d56ae6dc5a402fa2a4a6",
+        "SupplierCoordinates.lean": "5527faed17b8ce4e3cee8d346b57a981054a5f9f55004d1e55528c7f34ebde0c",
+        "Check.log": "55241ced070fbf67a6e41e2c216c8671e0b9f20d4987f18bfb4186fdef4021f7",
+        "Check.lean": "4cd421ec9202f226e123c813ea4c4f5261d703bc9c595f08ff8645c01fd87b04",
+        "support.lean": "8dba9c84199137d4914f5f3eb7de69af188a611b80a2c153ee6ba98034d8a9db"
+      }
+    },
+    {
+      "pid": 17302,
+      "wrapper": 17299,
+      "item": "OffDiagonalFaultTermsAreRejected",
+      "workspace": "/tmp/lean-agent-2nWsDB",
+      "snapshot": "evidence/owner-pause-20261204/lean-agent-2nWsDB",
+      "files": {}
+    },
+    {
+      "pid": 17490,
+      "wrapper": 17489,
+      "item": "FullSixVectorMackeyEvaluation",
+      "workspace": "/tmp/lean-agent-IfcXZ1",
+      "snapshot": "evidence/owner-pause-20261204/lean-agent-IfcXZ1",
+      "files": {
+        "FinalCheck.log": "c6873e3616230491cbbaac0845372deebb5b3cfad519f2c7911012e104e0cdf2",
+        "FinalCheck.lean": "157cb76100ed7ed626c720d1566549e6ad83692e287cf39dd697ab3c5b17edf4",
+        "support.lean": "40a642af4aedd20ed24ac07a8413505890525359da4bc94857cd0dfcfca13073"
+      }
+    }
+  ],
+  "public_checkpoint": "16da6a5",
+  "final_graph_verified": false,
+  "status": "paused by explicit owner request",
+  "stopped_at": "2026-12-04T05:00:05.895571+00:00",
+  "post_stop_active_codex_calls": 0,
+  "post_stop_resource_slice": "inactive",
+  "controller_exit_code": 143,
+  "controller_exit_disposition": "Expected SIGTERM from owner-requested pause; not a proof or transport defect",
+  "new_registered_since_public_checkpoint": [
+    "BalancedSummandHilbertIsometries"
+  ]
+}

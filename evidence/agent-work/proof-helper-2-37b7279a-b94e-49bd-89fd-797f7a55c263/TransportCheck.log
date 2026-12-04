@@ -1,0 +1,74 @@
+'OffDiagonal13.Step.along' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffDiagonal13.leftStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffDiagonal13.rightStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffDiagonal13.measureStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffDiagonal13.onEdge_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffDiagonal13.step_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffDiagonal13.execute_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffDiagonal13.act_agree_off' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffDiagonal13.act_ne_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffDiagonal13.evolve_agree_off' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffDiagonal13.evolve_ne_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffDiagonal13.unit_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffDiagonal13.transported_unit_rejected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffDiagonal13.VG_nonflat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffDiagonal13.richSchedule_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffDiagonal13.richSchedule_measurement_id' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffDiagonal13.rich_insert_rejected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffDiagonal13.rich_replace_rejected' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem OffDiagonal13.transported_unit_rejected : ∀ (before after : List OffDiagonal13.Step) (e : VertexOrbits13.E)
+  (u v : VertexOrbits13.G),
+  u ≠ v →
+    ∀ (ψ : OffDiagonal13.Vector),
+      (∀ (c : VertexOrbits13.C), ¬VertexOrbits13.flat c → ψ c = 0) →
+        (∀ (c : VertexOrbits13.C),
+            VertexOrbits13.flat c → VertexOrbits13.flat (OffDiagonal13.evolve (before ++ after) c)) →
+          OffDiagonal13.project
+              (OffDiagonal13.execute after
+                (OffDiagonal13.onEdge e (OffDiagonal13.matrixUnit u v) (OffDiagonal13.execute before ψ))) =
+            0 :=
+fun before after e u v huv ψ hψ hfull =>
+  OffDiagonal13.project_zero_of_flat_zero
+    (OffDiagonal13.execute after
+      (OffDiagonal13.onEdge e (OffDiagonal13.matrixUnit u v) (OffDiagonal13.execute before ψ)))
+    fun d hd =>
+    Decidable.byContradiction fun hne =>
+      Exists.casesOn
+        (OffDiagonal13.execute_support after
+          (OffDiagonal13.onEdge e (OffDiagonal13.matrixUnit u v) (OffDiagonal13.execute before ψ)) d hne)
+        fun c h =>
+        And.casesOn h fun hc hcd =>
+          And.casesOn (OffDiagonal13.unit_support e u v (OffDiagonal13.execute before ψ) c hc) fun hcu hcb =>
+            Exists.casesOn (OffDiagonal13.execute_support before ψ (Function.update c e v) hcb) fun b h =>
+              And.casesOn h fun hb hbeq =>
+                have hflatb := Decidable.byContradiction fun hn => hb (hψ b hn);
+                have hflat0 :=
+                  Eq.mpr (id (congrArg (fun _a => VertexOrbits13.flat (OffDiagonal13.evolve after _a)) hbeq))
+                    (Eq.mpr
+                      (id
+                        (congrArg (fun _a => VertexOrbits13.flat _a)
+                          (Eq.symm (OffDiagonal13.evolve_append before after b))))
+                      (hfull b hflatb));
+                have hoff := fun f hf =>
+                  of_eq_true
+                    (Eq.trans
+                      (congrArg (Eq (c f))
+                        ((fun x_0 v f_1 => (fun x_0 => Function.update_of_ne hf) x_0 v f_1) (fun a => VertexOrbits13.G)
+                          v c))
+                      (eq_self (c f)));
+                have hneat := Eq.mpr (id (congr (congrArg Ne hcu) (Function.update_self e v c))) huv;
+                have hfinal :=
+                  OffDiagonal13.flat_eq_of_agree_off d (OffDiagonal13.evolve after (Function.update c e v)) hd hflat0 e
+                    (Eq.mpr
+                      (id
+                        (congrArg
+                          (fun _a =>
+                            ∀ (f : VertexOrbits13.E),
+                              f ≠ e → _a f = OffDiagonal13.evolve after (Function.update c e v) f)
+                          hcd))
+                      (OffDiagonal13.evolve_agree_off after c (Function.update c e v) e hoff));
+                OffDiagonal13.evolve_ne_at after c (Function.update c e v) e hneat
+                  (Eq.mpr
+                    (id
+                      (congrArg (fun _a => _a e = OffDiagonal13.evolve after (Function.update c e v) e) (Eq.symm hcd)))
+                    (congrFun hfinal e))

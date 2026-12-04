@@ -1,0 +1,18 @@
+FinalCheck.lean:328:6: warning: Unused tactic linter: `exact Subsingleton.elim _ _` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+FinalCheck.lean:329:6: warning: Unused tactic linter: `assumption` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+FinalCheck.lean:333:6: warning: Unused tactic linter: `split` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+FinalCheck.lean:335:6: warning: Unused tactic linter: `assumption` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+FinalCheck.lean:337:42: warning: Unused tactic linter: `rfl` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'SharedClassicalControlCanInvalidateTheCertificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalChecksSpecifyExactlyTheEndpointCodes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RightBoundaryTranslationOfPotentials' depends on axioms: [propext, Classical.choice, Quot.sound]

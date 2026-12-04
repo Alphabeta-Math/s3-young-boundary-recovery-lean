@@ -1,0 +1,3 @@
+'ActualCosetCoordinates.product_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualCosetCoordinates.product_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualCosetCoordinates.equivalence_apply' depends on axioms: [propext, Classical.choice, Quot.sound]

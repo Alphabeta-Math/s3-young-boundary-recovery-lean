@@ -1,0 +1,13 @@
+Support.lean:604:51: warning: This simp argument is unused:
+  List.map_ofFn
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [richSchedule, schedule, List.map_append, gauge_forget, correctionSteps, correction, measureStep,
+    measure, rightStep, Step.forget]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'OffDiagonal13.flat_eq_of_agree_off' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffDiagonal13.changed_edge_nonflat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffDiagonal13.project_zero_of_flat_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffDiagonal13.transported_unit_rejected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffDiagonal13.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]

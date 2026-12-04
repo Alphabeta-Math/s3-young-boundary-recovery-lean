@@ -1,0 +1,5 @@
+{
+  "status": "unsuccessful; multiplication inference did not unfold a semireducible alias of the actual subgroup",
+  "source_sha256": "221a1b9c15ba7dfaa7c9e3e1562a1f24c98efb7b59a58ab7a2076beb04dbc8a4",
+  "log_sha256": "7decf36df9570deab26e0930f21984153d19aae65f47f26a62aa59a8679c46e3"
+}

@@ -1,0 +1,31 @@
+{
+  "checked_at": "2026-12-04T04:51:52.275974+00:00",
+  "command": [
+    "systemd-run",
+    "--user",
+    "--scope",
+    "--quiet",
+    "--slice=leanworkflow-fbf3fbaca44fd3f4.slice",
+    "bash",
+    "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh",
+    "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock",
+    "timeout",
+    "--kill-after=8s",
+    "180s",
+    "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lake",
+    "env",
+    "lean",
+    "-j1",
+    "research/logical-sign-helper/Support.lean"
+  ],
+  "exit_code": 0,
+  "exit_evidence": "Actual exec session 27600 completed with code0, observed by root",
+  "source_sha256": "85275d6e65e0d50174becf27ccdcbb7ccaffda83ec972939592741811987b835",
+  "log_sha256": "ebc2bda30a9d1ad61aa337cde729c35d5de7474c24ec11c3a29a65d26c855871",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "status": "Generic local support lemmas only; no endpoint proof credit"
+}

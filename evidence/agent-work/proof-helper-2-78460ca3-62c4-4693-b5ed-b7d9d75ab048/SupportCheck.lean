@@ -1,0 +1,254 @@
+import Mathlib.Basic.Complex.Basic
+import Mathlib.GroupTheory.Perm.Sign
+import Mathlib.GroupTheory.Perm.Fin
+import Mathlib.LinearAlgebra.Finsupp.LinearCombination
+import Mathlib.Tactic.NormNum
+import Mathlib.Tactic.FinCases
+import Mathlib.Tactic.Ring
+
+/- Isolated exact-support check. Source file retained in provenance.json.
+No code-distance theorem, supplier assumption, or endpoint amendment is used. -/
+set_option maxHeartbeats 1500000
+set_option maxRecDepth 8192
+noncomputable section
+namespace WeightThreeSign13
+open scoped BigOperators
+open scoped Classical
+
+lemma f01 : (0 : Fin 3) ≠ 1 := by decide
+lemma f02 : (0 : Fin 3) ≠ 2 := by decide
+lemma f10 : (1 : Fin 3) ≠ 0 := by decide
+lemma f12 : (1 : Fin 3) ≠ 2 := by decide
+lemma f20 : (2 : Fin 3) ≠ 0 := by decide
+lemma f21 : (2 : Fin 3) ≠ 1 := by decide
+
+lemma fin3_cases (x : Fin 3) : x = 0 ∨ x = 1 ∨ x = 2 := by
+  fin_cases x <;> decide
+
+local instance (priority := 2000) propDec (p : Prop) : Decidable p := Classical.propDecidable p
+noncomputable abbrev G := Equiv.Perm (Fin 3)
+noncomputable def a : G := Equiv.swap 0 1
+noncomputable def H : Finset G := {1, a}
+noncomputable abbrev M := {h : G // h ∈ H}
+noncomputable abbrev Q := Fin 2 × Fin 3 → G
+noncomputable abbrev E := Sum (Fin 3 × Fin 3) (Fin 2 × Fin 2)
+noncomputable abbrev C := E → G
+noncomputable def z : G → Q → C := fun g q e =>
+  match e with
+  | Sum.inl (x, y) =>
+    if x = 0 then g * (q (0, y))⁻¹
+    else if x = 1 then q (0, y) * (q (1, y))⁻¹
+    else q (1, y)
+  | Sum.inr (x, y) =>
+    q (x, Fin.castSucc y) * (q (x, Fin.succ y))⁻¹
+noncomputable def mixedTuples : Finset Q :=
+  Finset.filter (fun q => ∀ x : Fin 2, q (x, 2) ∈ H) Finset.univ
+noncomputable def VG : G → Finsupp C Complex := fun g =>
+  (1 / 216 : Complex) •
+    Finset.sum Finset.univ (fun q : Q => Finsupp.single (z g q) (1 : Complex))
+noncomputable def VM : M → Finsupp C Complex := fun h =>
+  (1 / 72 : Complex) •
+    Finset.sum mixedTuples (fun q => Finsupp.single (z (Subtype.val h) q) (1 : Complex))
+noncomputable def sign : G → Complex := fun g => ((Equiv.Perm.sign g : Int) : Complex)
+noncomputable def edgeZ : E → Module.End Complex (Finsupp C Complex) := fun f =>
+  Finsupp.linearCombination Complex
+    (fun w : C => sign (w f) • Finsupp.single w (1 : Complex))
+noncomputable def top : Finset E :=
+  Finset.image (fun x : Fin 3 => (Sum.inl (x, 2) : E)) Finset.univ
+noncomputable def Z : Module.End Complex (Finsupp C Complex) :=
+  LinearMap.comp (edgeZ (Sum.inl (0, 2)))
+    (LinearMap.comp (edgeZ (Sum.inl (1, 2))) (edgeZ (Sum.inl (2, 2))))
+noncomputable def supported : Finset E → Module.End Complex (Finsupp C Complex) → Prop :=
+  fun S O =>
+    ∃ A : ({f : E // f ∈ S} → G) → ({f : E // f ∈ S} → G) → Complex,
+      ∀ w w' : C,
+        O (Finsupp.single w' (1 : Complex)) w =
+          if ∀ f : E, f ∉ S → w f = w' f
+          then A (fun f => w (Subtype.val f)) (fun f => w' (Subtype.val f))
+          else 0
+
+
+noncomputable def phase (w : C) : Complex :=
+  sign (w (Sum.inl (0,2))) * sign (w (Sum.inl (1,2))) * sign (w (Sum.inl (2,2)))
+
+lemma sign_mul (g h : G) : sign (g*h) = sign g * sign h := by
+  simp [sign, Equiv.Perm.sign_mul]
+
+lemma sign_one : sign 1 = 1 := by simp [sign]
+lemma sign_a : sign a = -1 := by norm_num [sign, a, Equiv.Perm.sign_swap]
+
+lemma phase_z (g : G) (q : Q) : phase (z g q) = sign g := by
+  unfold phase
+  rw [← sign_mul, ← sign_mul]
+  congr 1
+  simp only [z, f10, f20, f21, ite_false, ite_true, mul_assoc,
+    inv_mul_cancel, mul_one]
+
+lemma edge_single (f : E) (w : C) :
+    edgeZ f (Finsupp.single w 1) = sign (w f) • Finsupp.single w 1 := by
+  simp [edgeZ]
+
+lemma Z_single (w : C) : Z (Finsupp.single w 1) = phase w • Finsupp.single w 1 := by
+  simp only [Z, LinearMap.comp_apply, edge_single, map_smul, smul_smul]
+  congr 1
+  unfold phase
+  ring
+
+lemma Z_coeff (w w' : C) : Z (Finsupp.single w' 1) w =
+    if w = w' then phase w else 0 := by
+  rw [Z_single]
+  by_cases h : w = w'
+  · subst w'; simp
+  · simp [h]
+
+lemma top_card : top.card = 3 := by
+  rw [top, Finset.card_image_of_injective]
+  · simp
+  · intro x y h; exact congrArg Prod.fst (Sum.inl.inj h)
+
+lemma top_mem (x : Fin 3) : Sum.inl (x,2) ∈ top := by
+  exact Finset.mem_image.mpr ⟨x, Finset.mem_univ _, rfl⟩
+
+lemma support_top : supported top Z := by
+  classical
+  refine ⟨fun u v => if u = v then
+    sign (u ⟨Sum.inl (0,2), top_mem 0⟩) *
+    sign (u ⟨Sum.inl (1,2), top_mem 1⟩) *
+    sign (u ⟨Sum.inl (2,2), top_mem 2⟩) else 0, ?_⟩
+  intro w w'
+  rw [Z_coeff]
+  by_cases hout : ∀ f : E, f ∉ top → w f = w' f
+  · rw [ite_eq_left hout]
+    by_cases hin : (fun f : {f : E // f ∈ top} => w f.val) = (fun f => w' f.val)
+    · have he : w = w' := by
+        funext f
+        by_cases hf : f ∈ top
+        · exact congrFun hin ⟨f,hf⟩
+        · exact hout f hf
+      simp [he, phase]
+    · have he : w ≠ w' := fun h => hin (by rw [h])
+      simp [hin, he]
+  · have he : w ≠ w' := by
+      intro h; apply hout; intro f hf; rw [h]
+    rw [ite_eq_right hout, ite_eq_right he]
+
+-- A changed omitted edge is invisible to the claimed local matrix kernel.
+lemma top_subset (S : Finset E) (hs : supported S Z) : top ⊆ S := by
+  classical
+  rcases hs with ⟨A,hA⟩
+  intro f hf
+  by_contra hnot
+  obtain ⟨x, _, rfl⟩ := Finset.mem_image.mp hf
+  let w : C := fun _ => 1
+  let w' : C := Function.update w (Sum.inl (x,2)) a
+  have heq : (fun e : {e : E // e ∈ S} => w e.val) =
+      (fun e : {e : E // e ∈ S} => w' e.val) := by
+    funext e
+    have hn : e.val ≠ Sum.inl (x,2) := by
+      intro h; apply hnot; simpa [← h] using e.property
+    simp [w', Function.update_of_ne hn]
+  have h0 := hA w w
+  have h1 := hA w' w'
+  simp only [Z_coeff, ite_true] at h0 h1
+  simp only [implies_true, ite_true] at h0 h1
+  simp only [heq] at h0
+  have hp : phase w = phase w' := h0.trans h1.symm
+  have hw : phase w = 1 := by simp [phase, w, sign_one]
+  have hw' : phase w' = -1 := by
+    rcases fin3_cases x with rfl | rfl | rfl <;>
+      simp only [phase, w', Function.update_apply, Sum.inl.injEq,
+        Prod.mk.injEq, f01, f02, f10, f12, f20, f21,
+        and_true, ite_true, ite_false,
+        w, sign_a, sign_one, mul_one, one_mul]
+  rw [hw, hw'] at hp
+  norm_num at hp
+
+lemma weight_lower (S : Finset E) (hs : supported S Z) : 3 ≤ S.card := by
+  rw [← top_card]
+  exact Finset.card_le_card (top_subset S hs)
+
+
+-- Independent consequence of the full reviewed support predicate.
+lemma supported_diagonal_restriction (S : Finset E)
+    (O : Module.End Complex (Finsupp C Complex)) (hs : supported S O)
+    (w v : C)
+    (heq : (fun e : {e : E // e ∈ S} => w e.val) =
+      (fun e : {e : E // e ∈ S} => v e.val)) :
+    O (Finsupp.single w 1) w = O (Finsupp.single v 1) v := by
+  obtain ⟨A, hA⟩ := hs
+  have hw := hA w w
+  have hv := hA v v
+  simp only [implies_true, ite_true] at hw hv
+  rw [heq] at hw
+  exact hw.trans hv.symm
+
+-- The first three conjuncts of the assigned endpoint.
+theorem checked_exact_support :
+    top.card = 3 ∧ supported top Z ∧
+      (∀ S : Finset E, supported S Z → 3 ≤ S.card) :=
+  ⟨top_card, support_top, weight_lower⟩
+
+-- Exact let-bound data and predicate from context.translation.type;
+-- retain only this worker's three support conjuncts.
+theorem reviewed_exact_support :
+letI : (p : Prop) → Decidable p := Classical.propDecidable
+let G := Equiv.Perm (Fin 3)
+let a : G := Equiv.swap 0 1
+let H : Finset G := {1, a}
+let M := {h : G // h ∈ H}
+let Q := Fin 2 × Fin 3 → G
+let E := Sum (Fin 3 × Fin 3) (Fin 2 × Fin 2)
+let C := E → G
+let z : G → Q → C := fun g q e =>
+  match e with
+  | Sum.inl (x, y) =>
+    if x = 0 then g * (q (0, y))⁻¹
+    else if x = 1 then q (0, y) * (q (1, y))⁻¹
+    else q (1, y)
+  | Sum.inr (x, y) =>
+    q (x, Fin.castSucc y) * (q (x, Fin.succ y))⁻¹
+let mixedTuples : Finset Q :=
+  Finset.filter (fun q => ∀ x : Fin 2, q (x, 2) ∈ H) Finset.univ
+let VG : G → Finsupp C Complex := fun g =>
+  (1 / 216 : Complex) •
+    Finset.sum Finset.univ (fun q : Q => Finsupp.single (z g q) (1 : Complex))
+let VM : M → Finsupp C Complex := fun h =>
+  (1 / 72 : Complex) •
+    Finset.sum mixedTuples (fun q => Finsupp.single (z (Subtype.val h) q) (1 : Complex))
+let sign : G → Complex := fun g => ((Equiv.Perm.sign g : Int) : Complex)
+let edgeZ : E → Module.End Complex (Finsupp C Complex) := fun f =>
+  Finsupp.linearCombination Complex
+    (fun w : C => sign (w f) • Finsupp.single w (1 : Complex))
+let top : Finset E :=
+  Finset.image (fun x : Fin 3 => (Sum.inl (x, 2) : E)) Finset.univ
+let Z : Module.End Complex (Finsupp C Complex) :=
+  LinearMap.comp (edgeZ (Sum.inl (0, 2)))
+    (LinearMap.comp (edgeZ (Sum.inl (1, 2))) (edgeZ (Sum.inl (2, 2))))
+let supported : Finset E → Module.End Complex (Finsupp C Complex) → Prop :=
+  fun S O =>
+    ∃ A : ({f : E // f ∈ S} → G) → ({f : E // f ∈ S} → G) → Complex,
+      ∀ w w' : C,
+        O (Finsupp.single w' (1 : Complex)) w =
+          if ∀ f : E, f ∉ S → w f = w' f
+          then A (fun f => w (Subtype.val f)) (fun f => w' (Subtype.val f))
+          else 0
+Finset.card top = 3 ∧
+supported top Z ∧
+(∀ S : Finset E, supported S Z → 3 ≤ Finset.card S) := by
+  change WeightThreeSign13.top.card = 3 ∧
+    WeightThreeSign13.supported WeightThreeSign13.top WeightThreeSign13.Z ∧
+    (∀ S : Finset WeightThreeSign13.E,
+      WeightThreeSign13.supported S WeightThreeSign13.Z → 3 ≤ S.card)
+  exact checked_exact_support
+
+#print axioms reviewed_exact_support
+
+#print axioms top_card
+#print axioms top_mem
+#print axioms support_top
+#print axioms top_subset
+#print axioms weight_lower
+#print axioms supported_diagonal_restriction
+#print axioms checked_exact_support
+end WeightThreeSign13
+end

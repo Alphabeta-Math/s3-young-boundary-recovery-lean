@@ -1,0 +1,11 @@
+SupplierConnection.lean:102:8: error: maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+SupplierConnection.lean:108:8: error: maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+'SignWitness.orbit_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignWitness.VG_matrix_connection' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'SignWitness.VM_matrix_connection' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'SignWitness.VG_supplier_column' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'SignWitness.VM_supplier_column' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

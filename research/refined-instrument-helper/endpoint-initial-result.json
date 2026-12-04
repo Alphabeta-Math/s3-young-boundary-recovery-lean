@@ -1,0 +1,6 @@
+{
+  "exit_code": 1,
+  "source_sha256": "c142a96a0ce5f42985a4aac302c1c0b2baa28ea589c5986631f5fdc4037d9637",
+  "log_sha256": "1827a239cde1c7abc1e28d23feedb2d5b17eddedb493aff0d2030671edf6a288",
+  "status": "unsuccessful development; instance/conditional normalization and missing selector result type, not a mathematical counterexample"
+}

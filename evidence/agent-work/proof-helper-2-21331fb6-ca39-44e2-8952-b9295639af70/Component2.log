@@ -1,0 +1,70 @@
+Component2.lean:177:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Component2.lean:178:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Component2.lean:179:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Component2.lean:180:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Component2.lean:181:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Component2.lean:182:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Component2.lean:183:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Component2.lean:167:4: warning: Variable name `U` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _U
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'BalancedHilbert.mixed_fiber_iff' depends on axioms: [propext, Quot.sound]
+'BalancedHilbert.inclusion_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BalancedHilbert.projection_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BalancedHilbert.euclidean_adjoint_of_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'component2_exact_projection_adjoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Matrix.toEuclideanLin_conjTranspose_eq_adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MackeyDiagrams.Biset.Hom.transfer_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MackeyDiagrams.Biset.Hom.transferBasis_apply' depends on axioms: [propext, Classical.choice, Quot.sound]

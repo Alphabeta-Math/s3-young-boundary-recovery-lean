@@ -1,0 +1,26 @@
+SupportCheck.lean:148:27: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [← h]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+SupportCheck.lean:212:4: warning: Variable name `VG` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _VG
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+SupportCheck.lean:215:4: warning: Variable name `VM` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _VM
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'WeightThreeSign13.reviewed_exact_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightThreeSign13.top_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightThreeSign13.top_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightThreeSign13.support_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightThreeSign13.top_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightThreeSign13.weight_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightThreeSign13.supported_diagonal_restriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightThreeSign13.checked_exact_support' depends on axioms: [propext, Classical.choice, Quot.sound]

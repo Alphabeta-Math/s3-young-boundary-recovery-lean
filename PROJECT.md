@@ -425,7 +425,7 @@ Files: [reviewed translation](translations/EvaluatedMackeyInclusionAndProjection
 
 ## FullSixVectorMackeyEvaluation: Example 2.6: The full six-vector evaluation
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -608,7 +608,7 @@ Immediate internal dependencies: EvaluatedMackeyInclusionAndProjectionMaps, Righ
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: MathlibEuclideanMatrixAdjoint, MathlibIndependentSpanDimension, MathlibIndependentDisjointSlices (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
 Files: [reviewed translation](translations/FullSixVectorMackeyEvaluation.json), [proof](Proofs/FullSixVectorMackeyEvaluation.lean), [compilation evidence](evidence/FullSixVectorMackeyEvaluation-compile.json).
 
@@ -717,7 +717,7 @@ Files: [reviewed translation](translations/IdentitySectorOrbitNormalization.json
 
 ## BalancedSummandHilbertIsometries: Balanced-summand inclusion isometries and unitary Mackey decomposition
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -877,13 +877,13 @@ Immediate internal dependencies: EvaluatedMackeyInclusionAndProjectionMaps, Iden
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: MathlibMatrixAdjointProduct (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: MathlibMatrixAdjointProduct, OwnerMixedMultiplication, OwnerMixedProjection, OwnerMixedInjectivity, OwnerMixedSupport, OwnerAmbientMixedEquiv, MathlibEuclideanMatrixAdjoint (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
 Files: [reviewed translation](translations/BalancedSummandHilbertIsometries.json), [proof](Proofs/BalancedSummandHilbertIsometries.lean), [compilation evidence](evidence/BalancedSummandHilbertIsometries-compile.json).
 
 ## RefinementToTheDesiredInstrument: Theorem 2.9: Refinement to the desired instrument
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -3575,7 +3575,7 @@ Files: [reviewed translation](translations/TwoEdgeErasureGraphProperties.json), 
 
 ## WeightThreeLogicalSignOperator: A non-scalar weight-three logical sign operator on both endpoint codes
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -7278,7 +7278,7 @@ Files: [reviewed translation](translations/CompleteInstrumentRecordTree.json), [
 
 ## DedicatedAncillaFaultAndExcludedCommonControl: Example 5.2: Covered dedicated-ancilla faults and excluded noncanonical fanout faults
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -7549,7 +7549,7 @@ Files: [reviewed translation](translations/DedicatedAncillaFaultAndExcludedCommo
 
 ## OffDiagonalFaultTermsAreRejected: Lemma 5.3: Off-diagonal fault terms are rejected
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -7841,7 +7841,7 @@ Immediate internal dependencies: TwoEdgeErasureGraphProperties, LocalChecksSpeci
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: MathlibMatrixUnitBasis (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: MathlibMatrixUnitBasis, MathlibPermutedTupleOrder (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
 Files: [reviewed translation](translations/OffDiagonalFaultTermsAreRejected.json), [proof](Proofs/OffDiagonalFaultTermsAreRejected.lean), [compilation evidence](evidence/OffDiagonalFaultTermsAreRejected-compile.json).
 

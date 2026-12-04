@@ -1,0 +1,6 @@
+'SharedControl13.boundary_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharedControl13.boundary_z' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharedControl13.boundary_rightmost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharedControl13.boundary_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharedControl13.boundary_middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharedControl13.boundary_vertical' depends on axioms: [propext, Classical.choice, Quot.sound]

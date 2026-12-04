@@ -1,0 +1,6 @@
+{
+  "exit_code": 1,
+  "source_sha256": "c522eaae9d01b9fdf6e3a28b109843eb8c03cc8137267d14fe783addea70de81",
+  "log_sha256": "1711428ccf9df7741932226125618025b1a5ff5786b9a66a34ac3a84d8c9d593",
+  "status": "unsuccessful; two remaining coordinate simplifications (identity subgroup label and beta reduction)"
+}

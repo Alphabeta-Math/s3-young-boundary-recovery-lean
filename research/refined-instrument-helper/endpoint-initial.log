@@ -1,0 +1,331 @@
+research/refined-instrument-helper/EndpointCheck.lean:56:30: warning: This simp argument is unused:
+  eq_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.one_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/refined-instrument-helper/EndpointCheck.lean:58:0: warning: automatically included section variable(s) unused in theorem `RefinedInstrument.W_row_unitary`:
+  [Fintype R]
+  [Fintype H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype R] [Fintype H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+research/refined-instrument-helper/EndpointCheck.lean:65:0: warning: automatically included section variable(s) unused in theorem `RefinedInstrument.row_gram`:
+  [Fintype R]
+  [Fintype G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype R] [Fintype G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+research/refined-instrument-helper/EndpointCheck.lean:82:0: warning: automatically included section variable(s) unused in theorem `RefinedInstrument.Q_adjoint`:
+  [Fintype R]
+  [Fintype H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype R] [Fintype H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+research/refined-instrument-helper/EndpointCheck.lean:103:0: warning: automatically included section variable(s) unused in theorem `RefinedInstrument.discard_W`:
+  [Fintype G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'RefinedInstrument.W_col_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RefinedInstrument.W_row_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RefinedInstrument.row_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RefinedInstrument.rows_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RefinedInstrument.Q_adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RefinedInstrument.discard_Q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RefinedInstrument.discard_W' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RefinedInstrument.recorded_density_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualCosetCoordinates.product_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualCosetCoordinates.product_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualCosetCoordinates.equivalence_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+research/refined-instrument-helper/EndpointCheck.lean:243:2: error: Type mismatch: After simplification, term
+  EvaluatedMackeyLocal.evaluated_projection_coefficient H inc ordinary (ConjEmbedding.id H) (ConjEmbedding.id H)
+    (Dot.id (inc.comp (ConjEmbedding.id H))) finite g h 1
+ has type
+  @Eq ℂ
+    ((((Diagram.mixedProjection inc inc (ConjEmbedding.id H) (ConjEmbedding.id H) { element := 1, intertwines := ⋯ }
+                ⋯).eval.toLinearMap ∘ₗ
+          Finsupp.lmapDomain ℂ ℂ fun g => Generator.mixedPair inc inc ⟨g, ⋯⟩)
+        fun₀ | g => 1)
+      ((Biset.induction (ConjEmbedding.id H)).pair (Biset.restriction (ConjEmbedding.id H)) h 1))
+    (if ↑h = g then 1 else 0)
+but is expected to have type
+  @Eq ℂ
+    (((EvaluatedMackeyLocal.evaluatedP H inc (ConjEmbedding.id H) (ConjEmbedding.id H)
+          { element := 1, intertwines := ⋯ } ⋯)
+        fun₀ | g => 1)
+      ((Biset.induction (ConjEmbedding.id H)).pair (Biset.restriction (ConjEmbedding.id H)) h 1))
+    (if ↑h = g then 1 else 0)
+research/refined-instrument-helper/EndpointCheck.lean:264:4: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  HMul (A → B → ℂ) (Matrix B C ℂ) ?m.28
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+'RefinedMackeyCoordinates.identity_coefficient' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'RefinedMackeyCoordinates.nonidentity_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RefinedMackeyCoordinates.selector_mul' does not depend on any axioms
+research/refined-instrument-helper/EndpointCheck.lean:397:4: error: Type mismatch
+  RefinedMackeyCoordinates.identity_coefficient H inc (fun x => rfl) finite0 g h
+has type
+  ((EvaluatedMackeyLocal.balancedIdentityLinearEquiv H)
+        ((EvaluatedMackeyLocal.evaluatedP H inc (MackeyDiagrams.ConjEmbedding.id H) (MackeyDiagrams.ConjEmbedding.id H)
+            (MackeyDiagrams.Dot.id (inc.comp (MackeyDiagrams.ConjEmbedding.id H))) finite0)
+          fun₀ | g => 1))
+      h =
+    @ite ℂ (↑h = g) (Classical.propDecidable (↑h = g)) 1 0
+but is expected to have type
+  (E0 (p0 (ketG g))) h = @ite ℂ (↑h = g) (Fintype.decidableEqEquivFintype (↑h) g) 1 0
+research/refined-instrument-helper/EndpointCheck.lean:400:4: error: Type mismatch
+  RefinedMackeyCoordinates.nonidentity_coefficient H inc (fun x => rfl) tr d1 finite1 g z
+has type
+  ((EvaluatedMackeyLocal.balancedTrivialLinearEquiv tr)
+        ((EvaluatedMackeyLocal.evaluatedP H inc tr tr d1 finite1) fun₀ | g => 1))
+      z =
+    @ite ℂ (↑z.1 * ↑d1.element * ↑z.2 = g) (Classical.propDecidable (↑z.1 * ↑d1.element * ↑z.2 = g)) 1 0
+but is expected to have type
+  (E1 (p1 (ketG g))) z = @ite ℂ (↑z.1 * b * ↑z.2 = g) (Fintype.decidableEqEquivFintype (↑z.1 * b * ↑z.2) g) 1 0
+research/refined-instrument-helper/EndpointCheck.lean:402:42: error: unsolved goals
+case pos
+G : Type := Equiv.Perm (Fin 3)
+a : G := Equiv.swap 0 1
+b : G := Equiv.swap 1 2
+c : G := Equiv.swap 0 2
+H : Subgroup G := Subgroup.zpowers a
+T : Subgroup G := ⊤
+inc : MackeyDiagrams.ConjEmbedding H T :=
+  { toHom := { toFun := fun h => ⟨↑h, ⋯⟩, map_one' := ⋯, map_mul' := ⋯ }, hasRepresentative := ⋯ }
+idH : MackeyDiagrams.ConjEmbedding H H := MackeyDiagrams.ConjEmbedding.id H
+tr : MackeyDiagrams.ConjEmbedding ⊥ H := { toHom := 1, hasRepresentative := ⋯ }
+d0 : MackeyDiagrams.Dot (inc.comp idH) (inc.comp idH) := MackeyDiagrams.Dot.id (inc.comp idH)
+d1 : MackeyDiagrams.Dot (inc.comp tr) (inc.comp tr) := { element := ⟨b, ⋯⟩, intertwines := ⋯ }
+X : MackeyDiagrams.Biset ↥H ↥H := (MackeyDiagrams.Biset.restriction inc).tensor (MackeyDiagrams.Biset.induction inc)
+B0 : MackeyDiagrams.Biset ↥H ↥H := (MackeyDiagrams.Biset.induction idH).tensor (MackeyDiagrams.Biset.restriction idH)
+B1 : MackeyDiagrams.Biset ↥H ↥H := (MackeyDiagrams.Biset.induction tr).tensor (MackeyDiagrams.Biset.restriction tr)
+M : Type := G →₀ ℂ
+M0 : Type := B0.carrier →₀ ℂ
+M1 : Type := B1.carrier →₀ ℂ
+fromG : (G →₀ ℂ) →ₗ[ℂ]
+  ((MackeyDiagrams.Biset.restriction inc).tensor (MackeyDiagrams.Biset.induction inc)).carrier →₀ ℂ :=
+  Finsupp.lmapDomain ℂ ℂ fun g => MackeyDiagrams.Generator.mixedPair inc inc ⟨g, ⋯⟩
+finite0 : ∀ (z : X.carrier), {w | MackeyDiagrams.Generator.mixedMultiplicationBasis inc inc idH idH d0 w = z}.Finite :=
+  fun x => Set.toFinite {w | MackeyDiagrams.Generator.mixedMultiplicationBasis inc inc idH idH d0 w = x}
+finite1 : ∀ (z : X.carrier), {w | MackeyDiagrams.Generator.mixedMultiplicationBasis inc inc tr tr d1 w = z}.Finite :=
+  fun x => Set.toFinite {w | MackeyDiagrams.Generator.mixedMultiplicationBasis inc inc tr tr d1 w = x}
+p0 : M →ₗ[ℂ] M0 := (MackeyDiagrams.Diagram.mixedProjection inc inc idH idH d0 finite0).eval.toLinearMap ∘ₗ fromG
+p1 : M →ₗ[ℂ] M1 := (MackeyDiagrams.Diagram.mixedProjection inc inc tr tr d1 finite1).eval.toLinearMap ∘ₗ fromG
+ketG : G → M := fun g => fun₀ | g => 1
+ket0 : ↥H → ↥H → M0 :=
+  fun k h => fun₀ | (MackeyDiagrams.Biset.induction idH).pair (MackeyDiagrams.Biset.restriction idH) k h => 1
+ket1 : ↥H → ↥H → M1 :=
+  fun k h => fun₀ | (MackeyDiagrams.Biset.induction tr).pair (MackeyDiagrams.Biset.restriction tr) k h => 1
+eH : ↥H := 1
+aH : ↥H := ⟨a, ⋯⟩
+Rset : Finset G := {1, b, c}
+R : Type := ↥Rset
+J : G → Matrix G ↥H ℂ := fun r g h => if g = ↑h * r then 1 else 0
+K : G → Matrix (↥H) G ℂ := fun r => (J r)ᴴ
+Ra : Matrix ↥H ↥H ℂ := fun h k => if h = k * aH then 1 else 0
+slice : ↥H → Matrix (↥H) (↥H × ↥H) ℂ := fun u h z => if z = (h, u) then 1 else 0
+P : G → Matrix G G ℂ := fun r x y => ∑ h, if x = ↑h * r ∧ y = ↑h * r then 1 else 0
+W : Matrix (R × ↥H) G ℂ := fun z g => K (↑z.1) z.2 g
+Q : R → Matrix (R × ↥H) (R × ↥H) ℂ := fun r x y => if x = y ∧ x.1 = r then 1 else 0
+discard : R → Matrix (↥H) (R × ↥H) ℂ := fun r h z => if z = (r, h) then 1 else 0
+E0 : M0 ≃ₗ[ℂ] ↥H →₀ ℂ := EvaluatedMackeyLocal.balancedIdentityLinearEquiv H
+E1 : M1 ≃ₗ[ℂ] ↥H × ↥H →₀ ℂ := EvaluatedMackeyLocal.balancedTrivialLinearEquiv tr
+he0 : ∀ (k h : ↥H), E0 (ket0 k h) = fun₀ | k * h => 1
+he1 : ∀ (k h : ↥H), E1 (ket1 k h) = fun₀ | (k, h) => 1
+hp0 : ∀ (g : G) (h : ↥H), (E0 (p0 (ketG g))) h = if ↑h = g then 1 else 0
+hp1 : ∀ (g : G) (z : ↥H × ↥H), (E1 (p1 (ketG g))) z = if ↑z.1 * b * ↑z.2 = g then 1 else 0
+r g : G
+h : ↥H
+he : g = ↑h * r
+⊢ (fun g h => if g = ↑h * r then 1 else 0)ᴴ h (↑h * r) = 1
+
+case neg
+G : Type := Equiv.Perm (Fin 3)
+a : G := Equiv.swap 0 1
+b : G := Equiv.swap 1 2
+c : G := Equiv.swap 0 2
+H : Subgroup G := Subgroup.zpowers a
+T : Subgroup G := ⊤
+inc : MackeyDiagrams.ConjEmbedding H T :=
+  { toHom := { toFun := fun h => ⟨↑h, ⋯⟩, map_one' := ⋯, map_mul' := ⋯ }, hasRepresentative := ⋯ }
+idH : MackeyDiagrams.ConjEmbedding H H := MackeyDiagrams.ConjEmbedding.id H
+tr : MackeyDiagrams.ConjEmbedding ⊥ H := { toHom := 1, hasRepresentative := ⋯ }
+d0 : MackeyDiagrams.Dot (inc.comp idH) (inc.comp idH) := MackeyDiagrams.Dot.id (inc.comp idH)
+d1 : MackeyDiagrams.Dot (inc.comp tr) (inc.comp tr) := { element := ⟨b, ⋯⟩, intertwines := ⋯ }
+X : MackeyDiagrams.Biset ↥H ↥H := (MackeyDiagrams.Biset.restriction inc).tensor (MackeyDiagrams.Biset.induction inc)
+B0 : MackeyDiagrams.Biset ↥H ↥H := (MackeyDiagrams.Biset.induction idH).tensor (MackeyDiagrams.Biset.restriction idH)
+B1 : MackeyDiagrams.Biset ↥H ↥H := (MackeyDiagrams.Biset.induction tr).tensor (MackeyDiagrams.Biset.restriction tr)
+M : Type := G →₀ ℂ
+M0 : Type := B0.carrier →₀ ℂ
+M1 : Type := B1.carrier →₀ ℂ
+fromG : (G →₀ ℂ) →ₗ[ℂ]
+  ((MackeyDiagrams.Biset.restriction inc).tensor (MackeyDiagrams.Biset.induction inc)).carrier →₀ ℂ :=
+  Finsupp.lmapDomain ℂ ℂ fun g => MackeyDiagrams.Generator.mixedPair inc inc ⟨g, ⋯⟩
+finite0 : ∀ (z : X.carrier), {w | MackeyDiagrams.Generator.mixedMultiplicationBasis inc inc idH idH d0 w = z}.Finite :=
+  fun x => Set.toFinite {w | MackeyDiagrams.Generator.mixedMultiplicationBasis inc inc idH idH d0 w = x}
+finite1 : ∀ (z : X.carrier), {w | MackeyDiagrams.Generator.mixedMultiplicationBasis inc inc tr tr d1 w = z}.Finite :=
+  fun x => Set.toFinite {w | MackeyDiagrams.Generator.mixedMultiplicationBasis inc inc tr tr d1 w = x}
+p0 : M →ₗ[ℂ] M0 := (MackeyDiagrams.Diagram.mixedProjection inc inc idH idH d0 finite0).eval.toLinearMap ∘ₗ fromG
+p1 : M →ₗ[ℂ] M1 := (MackeyDiagrams.Diagram.mixedProjection inc inc tr tr d1 finite1).eval.toLinearMap ∘ₗ fromG
+ketG : G → M := fun g => fun₀ | g => 1
+ket0 : ↥H → ↥H → M0 :=
+  fun k h => fun₀ | (MackeyDiagrams.Biset.induction idH).pair (MackeyDiagrams.Biset.restriction idH) k h => 1
+ket1 : ↥H → ↥H → M1 :=
+  fun k h => fun₀ | (MackeyDiagrams.Biset.induction tr).pair (MackeyDiagrams.Biset.restriction tr) k h => 1
+eH : ↥H := 1
+aH : ↥H := ⟨a, ⋯⟩
+Rset : Finset G := {1, b, c}
+R : Type := ↥Rset
+J : G → Matrix G ↥H ℂ := fun r g h => if g = ↑h * r then 1 else 0
+K : G → Matrix (↥H) G ℂ := fun r => (J r)ᴴ
+Ra : Matrix ↥H ↥H ℂ := fun h k => if h = k * aH then 1 else 0
+slice : ↥H → Matrix (↥H) (↥H × ↥H) ℂ := fun u h z => if z = (h, u) then 1 else 0
+P : G → Matrix G G ℂ := fun r x y => ∑ h, if x = ↑h * r ∧ y = ↑h * r then 1 else 0
+W : Matrix (R × ↥H) G ℂ := fun z g => K (↑z.1) z.2 g
+Q : R → Matrix (R × ↥H) (R × ↥H) ℂ := fun r x y => if x = y ∧ x.1 = r then 1 else 0
+discard : R → Matrix (↥H) (R × ↥H) ℂ := fun r h z => if z = (r, h) then 1 else 0
+E0 : M0 ≃ₗ[ℂ] ↥H →₀ ℂ := EvaluatedMackeyLocal.balancedIdentityLinearEquiv H
+E1 : M1 ≃ₗ[ℂ] ↥H × ↥H →₀ ℂ := EvaluatedMackeyLocal.balancedTrivialLinearEquiv tr
+he0 : ∀ (k h : ↥H), E0 (ket0 k h) = fun₀ | k * h => 1
+he1 : ∀ (k h : ↥H), E1 (ket1 k h) = fun₀ | (k, h) => 1
+hp0 : ∀ (g : G) (h : ↥H), (E0 (p0 (ketG g))) h = if ↑h = g then 1 else 0
+hp1 : ∀ (g : G) (z : ↥H × ↥H), (E1 (p1 (ketG g))) z = if ↑z.1 * b * ↑z.2 = g then 1 else 0
+r g : G
+h : ↥H
+he : ¬g = ↑h * r
+⊢ (fun g h => if g = ↑h * r then 1 else 0)ᴴ h g = 0
+research/refined-instrument-helper/EndpointCheck.lean:416:6: error: Tactic `simp` failed with a nested error:
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+research/refined-instrument-helper/EndpointCheck.lean:430:66: error: unsolved goals
+G : Type := Equiv.Perm (Fin 3)
+a : G := Equiv.swap 0 1
+b : G := Equiv.swap 1 2
+c : G := Equiv.swap 0 2
+H : Subgroup G := Subgroup.zpowers a
+T : Subgroup G := ⊤
+inc : MackeyDiagrams.ConjEmbedding H T :=
+  { toHom := { toFun := fun h => ⟨↑h, ⋯⟩, map_one' := ⋯, map_mul' := ⋯ }, hasRepresentative := ⋯ }
+idH : MackeyDiagrams.ConjEmbedding H H := MackeyDiagrams.ConjEmbedding.id H
+tr : MackeyDiagrams.ConjEmbedding ⊥ H := { toHom := 1, hasRepresentative := ⋯ }
+d0 : MackeyDiagrams.Dot (inc.comp idH) (inc.comp idH) := MackeyDiagrams.Dot.id (inc.comp idH)
+d1 : MackeyDiagrams.Dot (inc.comp tr) (inc.comp tr) := { element := ⟨b, ⋯⟩, intertwines := ⋯ }
+X : MackeyDiagrams.Biset ↥H ↥H := (MackeyDiagrams.Biset.restriction inc).tensor (MackeyDiagrams.Biset.induction inc)
+B0 : MackeyDiagrams.Biset ↥H ↥H := (MackeyDiagrams.Biset.induction idH).tensor (MackeyDiagrams.Biset.restriction idH)
+B1 : MackeyDiagrams.Biset ↥H ↥H := (MackeyDiagrams.Biset.induction tr).tensor (MackeyDiagrams.Biset.restriction tr)
+M : Type := G →₀ ℂ
+M0 : Type := B0.carrier →₀ ℂ
+M1 : Type := B1.carrier →₀ ℂ
+fromG : (G →₀ ℂ) →ₗ[ℂ]
+  ((MackeyDiagrams.Biset.restriction inc).tensor (MackeyDiagrams.Biset.induction inc)).carrier →₀ ℂ :=
+  Finsupp.lmapDomain ℂ ℂ fun g => MackeyDiagrams.Generator.mixedPair inc inc ⟨g, ⋯⟩
+finite0 : ∀ (z : X.carrier), {w | MackeyDiagrams.Generator.mixedMultiplicationBasis inc inc idH idH d0 w = z}.Finite :=
+  fun x => Set.toFinite {w | MackeyDiagrams.Generator.mixedMultiplicationBasis inc inc idH idH d0 w = x}
+finite1 : ∀ (z : X.carrier), {w | MackeyDiagrams.Generator.mixedMultiplicationBasis inc inc tr tr d1 w = z}.Finite :=
+  fun x => Set.toFinite {w | MackeyDiagrams.Generator.mixedMultiplicationBasis inc inc tr tr d1 w = x}
+p0 : M →ₗ[ℂ] M0 := (MackeyDiagrams.Diagram.mixedProjection inc inc idH idH d0 finite0).eval.toLinearMap ∘ₗ fromG
+p1 : M →ₗ[ℂ] M1 := (MackeyDiagrams.Diagram.mixedProjection inc inc tr tr d1 finite1).eval.toLinearMap ∘ₗ fromG
+ketG : G → M := fun g => fun₀ | g => 1
+ket0 : ↥H → ↥H → M0 :=
+  fun k h => fun₀ | (MackeyDiagrams.Biset.induction idH).pair (MackeyDiagrams.Biset.restriction idH) k h => 1
+ket1 : ↥H → ↥H → M1 :=
+  fun k h => fun₀ | (MackeyDiagrams.Biset.induction tr).pair (MackeyDiagrams.Biset.restriction tr) k h => 1
+eH : ↥H := 1
+aH : ↥H := ⟨a, ⋯⟩
+Rset : Finset G := {1, b, c}
+R : Type := ↥Rset
+J : G → Matrix G ↥H ℂ := fun r g h => if g = ↑h * r then 1 else 0
+K : G → Matrix (↥H) G ℂ := fun r => (J r)ᴴ
+Ra : Matrix ↥H ↥H ℂ := fun h k => if h = k * aH then 1 else 0
+slice : ↥H → Matrix (↥H) (↥H × ↥H) ℂ := fun u h z => if z = (h, u) then 1 else 0
+P : G → Matrix G G ℂ := fun r x y => ∑ h, if x = ↑h * r ∧ y = ↑h * r then 1 else 0
+W : Matrix (R × ↥H) G ℂ := fun z g => K (↑z.1) z.2 g
+Q : R → Matrix (R × ↥H) (R × ↥H) ℂ := fun r x y => if x = y ∧ x.1 = r then 1 else 0
+discard : R → Matrix (↥H) (R × ↥H) ℂ := fun r h z => if z = (r, h) then 1 else 0
+E0 : M0 ≃ₗ[ℂ] ↥H →₀ ℂ := EvaluatedMackeyLocal.balancedIdentityLinearEquiv H
+E1 : M1 ≃ₗ[ℂ] ↥H × ↥H →₀ ℂ := EvaluatedMackeyLocal.balancedTrivialLinearEquiv tr
+he0 : ∀ (k h : ↥H), E0 (ket0 k h) = fun₀ | k * h => 1
+he1 : ∀ (k h : ↥H), E1 (ket1 k h) = fun₀ | (k, h) => 1
+hp0 : ∀ (g : G) (h : ↥H), (E0 (p0 (ketG g))) h = if ↑h = g then 1 else 0
+hp1 : ∀ (g : G) (z : ↥H × ↥H), (E1 (p1 (ketG g))) z = if ↑z.1 * b * ↑z.2 = g then 1 else 0
+hentry : ∀ (r g : G) (h : ↥H), K r h g = if g = ↑h * r then 1 else 0
+haa : aH * aH = 1
+hc : c = a * b * a
+hRa : Ra = fun h k => if k = h * aH then 1 else 0
+f : R × ↥H ≃ G := ActualCosetCoordinates.equivalence
+hf : ∀ (r : R) (h : ↥H), f (r, h) = ↑h * ↑r
+hK : ∀ (r : R), K ↑r = RefinedInstrument.row f r
+hW : W = RefinedInstrument.W f
+r : R
+x y : G
+h : ↥H
+a✝ : h ∈ Finset.univ
+⊢ (if x = ↑h * ↑r ∧ y = ↑h * ↑r then 1 else 0) = if x = ↑h * ↑r ∧ y = ↑h * ↑r then 1 else 0
+research/refined-instrument-helper/EndpointCheck.lean:454:8: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  HMul (↥H → ↥H × ↥H → ℂ) (↥H × ↥H → G → ℂ) ?m.1499
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+research/refined-instrument-helper/EndpointCheck.lean:462:9: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  HMul (↥H → ↥H × ↥H → ℂ) (↥H × ↥H → G → ℂ) ?m.1520
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+research/refined-instrument-helper/EndpointCheck.lean:479:4: error: Type mismatch
+  RefinedInstrument.rows_complete f
+has type
+  ∑ r ∈ @Finset.univ R (Finset.Subtype.fintype Rset), (RefinedInstrument.row f r)ᴴ * RefinedInstrument.row f r = 1
+but is expected to have type
+  ∑ x ∈ @Finset.univ R (Fintype.ofFinite R), (RefinedInstrument.row f x)ᴴ * RefinedInstrument.row f x = 1
+research/refined-instrument-helper/EndpointCheck.lean:481:4: error: Type mismatch
+  RefinedInstrument.W_col_unitary f
+has type
+  @HMul.hMul (Matrix G (R × ↥H) ℂ) (Matrix (R × ↥H) G ℂ) (Matrix G G ℂ)
+      (@Matrix.instHMulOfFintypeOfMulOfAddCommMonoid G (R × ↥H) G ℂ
+        (@instFintypeProd R (↥H) (Finset.Subtype.fintype Rset) ActualCosetCoordinates.instFintypeSubtypeGMemSubgroupH)
+        Complex.instMul Complex.instAddCommMonoid)
+      (RefinedInstrument.W f)ᴴ (RefinedInstrument.W f) =
+    1
+but is expected to have type
+  @HMul.hMul (Matrix G (R × ↥H) ℂ) (Matrix (R × ↥H) G ℂ) (Matrix G G ℂ)
+      (@Matrix.instHMulOfFintypeOfMulOfAddCommMonoid G (R × ↥H) G ℂ
+        (@instFintypeProd R (↥H) (Fintype.ofFinite R) (Fintype.ofFinite ↥H)) Complex.instMul Complex.instAddCommMonoid)
+      (RefinedInstrument.W f)ᴴ (RefinedInstrument.W f) =
+    1
+research/refined-instrument-helper/EndpointCheck.lean:483:4: error: Type mismatch
+  RefinedInstrument.W_row_unitary f
+has type
+  @HMul.hMul (Matrix (R × ↥H) G ℂ) (Matrix G (R × ↥H) ℂ) (Matrix (R × ↥H) (R × ↥H) ℂ)
+      (@Matrix.instHMulOfFintypeOfMulOfAddCommMonoid (R × ↥H) G (R × ↥H) ℂ Equiv.instFintype Complex.instMul
+        Complex.instAddCommMonoid)
+      (RefinedInstrument.W f) (RefinedInstrument.W f)ᴴ =
+    1
+but is expected to have type
+  @HMul.hMul (Matrix (R × ↥H) G ℂ) (Matrix G (R × ↥H) ℂ) (Matrix (R × ↥H) (R × ↥H) ℂ)
+      (@Matrix.instHMulOfFintypeOfMulOfAddCommMonoid (R × ↥H) G (R × ↥H) ℂ (Fintype.ofFinite G) Complex.instMul
+        Complex.instAddCommMonoid)
+      (RefinedInstrument.W f) (RefinedInstrument.W f)ᴴ =
+    1
+research/refined-instrument-helper/EndpointCheck.lean:486:10: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (200000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+research/refined-instrument-helper/EndpointCheck.lean:278:0: error: (deterministic) timeout at `isDefEq`, maximum number of heartbeats (200000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+research/refined-instrument-helper/EndpointCheck.lean:404:18: warning: This simp argument is unused:
+  Matrix.conjTranspose_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [K, J, he]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'RootRefinementCandidate' does not depend on any axioms

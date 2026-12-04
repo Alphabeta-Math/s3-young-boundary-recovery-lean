@@ -1,0 +1,31 @@
+GatesCheck.lean:549:14: warning: This simp argument is unused:
+  Function.update_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hb, he, mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+GatesCheck.lean:549:37: warning: This simp argument is unused:
+  hb
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Function.update_apply, he, mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+GatesCheck.lean:555:14: warning: This simp argument is unused:
+  Function.update_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hb, he, mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+GatesCheck.lean:555:37: warning: This simp argument is unused:
+  hb
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Function.update_apply, he, mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'LCE63.gates_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LCE63.gates_unitary_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangleFlux.graph_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]

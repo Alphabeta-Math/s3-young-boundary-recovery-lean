@@ -1,0 +1,6 @@
+{
+  "exit_code": 1,
+  "source_sha256": "a3075d3ef0bf0fa292d860cea5330f3b59043e773c4a140d140f1fdf35f19b2c",
+  "log_sha256": "9ca7511a1c0499f01a8c9952c8e7ff4d5e4a84e6aa83da261077720b93d606dd",
+  "status": "all declaration axiom lines are standard, but positive branch has an invalid unused Ne.symm argument; entire command unsuccessful"
+}

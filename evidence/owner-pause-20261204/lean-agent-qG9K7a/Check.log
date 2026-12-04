@@ -1,0 +1,13 @@
+Check.lean:235:27: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [← h]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+Check.lean:267:2: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [aug, map_sum, map_smul, hr, hc] at hh
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'WeightThreeLogicalSignOperator' depends on axioms: [propext, Classical.choice, Quot.sound]

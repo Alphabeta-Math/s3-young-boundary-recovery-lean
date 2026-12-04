@@ -1,0 +1,2 @@
+import Proofs.FullSixVectorMackeyEvaluation
+#print axioms FullSixVectorMackeyEvaluation

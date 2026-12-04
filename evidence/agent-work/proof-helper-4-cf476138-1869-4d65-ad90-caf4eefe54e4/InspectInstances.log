@@ -1,0 +1,195 @@
+def SignWitness.VG : SignWitness.G → @Finsupp.{0, 0} SignWitness.C Complex Complex.instZero :=
+fun (g : SignWitness.G) =>
+  @HSMul.hSMul.{0, 0, 0} Complex (@Finsupp.{0, 0} SignWitness.C Complex Complex.instZero)
+    (@Finsupp.{0, 0} SignWitness.C Complex Complex.instZero)
+    (@instHSMul.{0, 0} Complex (@Finsupp.{0, 0} SignWitness.C Complex Complex.instZero)
+      (@SMulZeroClass.toSMul.{0, 0} Complex (@Finsupp.{0, 0} SignWitness.C Complex Complex.instZero)
+        (@Finsupp.instZero.{0, 0} SignWitness.C Complex Complex.instZero)
+        (@Finsupp.smulZeroClass.{0, 0, 0} SignWitness.C Complex Complex Complex.instZero
+          (@DistribSMul.toSMulZeroClass.{0, 0} Complex Complex
+            (@AddMonoid.toAddZeroClass.{0} Complex
+              (@AddMonoidWithOne.toAddMonoid.{0} Complex
+                (@AddGroupWithOne.toAddMonoidWithOne.{0} Complex Complex.addGroupWithOne)))
+            (@instDistribSMul.{0} Complex
+              (@NonUnitalNonAssocRing.toNonUnitalNonAssocSemiring.{0} Complex
+                (@NonUnitalNonAssocCommRing.toNonUnitalNonAssocRing.{0} Complex
+                  (@NonUnitalCommRing.toNonUnitalNonAssocCommRing.{0} Complex Complex.instNonUnitalCommRing))))))))
+    (@HDiv.hDiv.{0, 0, 0} Complex Complex Complex
+      (@instHDiv.{0} Complex (@DivInvMonoid.toDiv.{0} Complex Complex.instDivInvMonoid))
+      (@OfNat.ofNat.{0} Complex (nat_lit 1) (@One.toOfNat1.{0} Complex Complex.instOne))
+      (@OfNat.ofNat.{0} Complex (nat_lit 216)
+        (@instOfNatAtLeastTwo.{0} Complex (nat_lit 216) Complex.instNatCast SignWitness.VG._proof_1)))
+    (@Finset.sum.{0, 0} SignWitness.Q (@Finsupp.{0, 0} SignWitness.C Complex Complex.instZero)
+      (@Finsupp.instAddCommMonoid.{0, 0} SignWitness.C Complex Complex.instAddCommMonoid)
+      (@Finset.univ.{0} SignWitness.Q
+        (@Pi.instFintype.{0, 0}
+          (Prod.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+            (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+          (fun
+              (a :
+                Prod.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                  (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))) =>
+            SignWitness.G)
+          (fun
+              (a b :
+                Prod.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                  (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))) =>
+            @instDecidableEqProd.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+              (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+              (instDecidableEqFin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+              (instDecidableEqFin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) a b)
+          (@instFintypeProd.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+            (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+            (Fin.fintype (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+            (Fin.fintype (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+          fun
+            (a :
+              Prod.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))) =>
+          @Equiv.instFintype.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+            (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+            (instDecidableEqFin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+            (instDecidableEqFin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+            (Fin.fintype (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+            (Fin.fintype (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))))
+      fun (q : SignWitness.Q) =>
+      @Finsupp.single.{0, 0} SignWitness.C Complex Complex.instZero (SignWitness.z g q)
+        (@OfNat.ofNat.{0} Complex (nat_lit 1) (@One.toOfNat1.{0} Complex Complex.instOne)))
+def LocalChecks13.VG : Matrix.{0, 0, 0} VertexOrbits13.C VertexOrbits13.G Complex :=
+fun (c : VertexOrbits13.C) (g : VertexOrbits13.G) =>
+  @HMul.hMul.{0, 0, 0} Complex Complex Complex (@instHMul.{0} Complex Complex.instMul)
+    (@HDiv.hDiv.{0, 0, 0} Complex Complex Complex
+      (@instHDiv.{0} Complex (@DivInvMonoid.toDiv.{0} Complex Complex.instDivInvMonoid))
+      (@OfNat.ofNat.{0} Complex (nat_lit 1) (@One.toOfNat1.{0} Complex Complex.instOne))
+      (@OfNat.ofNat.{0} Complex (nat_lit 216)
+        (@instOfNatAtLeastTwo.{0} Complex (nat_lit 216) Complex.instNatCast LocalChecks13.VG._proof_1)))
+    (@Finset.sum.{0, 0} VertexOrbits13.Q Complex Complex.instAddCommMonoid
+      (@Finset.univ.{0} VertexOrbits13.Q
+        (@Pi.instFintype.{0, 0} VertexOrbits13.V (fun (a : VertexOrbits13.V) => VertexOrbits13.G)
+          (fun (a b : VertexOrbits13.V) =>
+            @instDecidableEqProd.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+              (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+              (instDecidableEqFin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+              (instDecidableEqFin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) a b)
+          (@instFintypeProd.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+            (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+            (Fin.fintype (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+            (Fin.fintype (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+          fun (a : VertexOrbits13.V) =>
+          @Equiv.instFintype.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+            (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+            (instDecidableEqFin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+            (instDecidableEqFin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+            (Fin.fintype (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+            (Fin.fintype (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))))
+      fun (q : VertexOrbits13.Q) =>
+      @ite.{1} Complex (@Eq.{1} VertexOrbits13.C c (VertexOrbits13.z g q))
+        (@Fintype.decidablePiFintype.{0, 0} VertexOrbits13.E (fun (a : VertexOrbits13.E) => VertexOrbits13.G)
+          (fun (a : VertexOrbits13.E) (a_1 b : VertexOrbits13.G) =>
+            @Fintype.decidableEqEquivFintype.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+              (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+              (instDecidableEqFin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+              (Fin.fintype (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) a_1 b)
+          (@instFintypeSum.{0, 0}
+            (Prod.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+              (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+            (Prod.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+              (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))
+            (@instFintypeProd.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+              (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+              (Fin.fintype (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+              (Fin.fintype (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+            (@instFintypeProd.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+              (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+              (Fin.fintype (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+              (Fin.fintype (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))))
+          c (VertexOrbits13.z g q))
+        (@OfNat.ofNat.{0} Complex (nat_lit 1) (@One.toOfNat1.{0} Complex Complex.instOne))
+        (@OfNat.ofNat.{0} Complex (nat_lit 0) (@Zero.toOfNat0.{0} Complex Complex.instZero)))
+def SignWitness.VM : SignWitness.M → @Finsupp.{0, 0} SignWitness.C Complex Complex.instZero :=
+fun (h : SignWitness.M) =>
+  @HSMul.hSMul.{0, 0, 0} Complex (@Finsupp.{0, 0} SignWitness.C Complex Complex.instZero)
+    (@Finsupp.{0, 0} SignWitness.C Complex Complex.instZero)
+    (@instHSMul.{0, 0} Complex (@Finsupp.{0, 0} SignWitness.C Complex Complex.instZero)
+      (@SMulZeroClass.toSMul.{0, 0} Complex (@Finsupp.{0, 0} SignWitness.C Complex Complex.instZero)
+        (@Finsupp.instZero.{0, 0} SignWitness.C Complex Complex.instZero)
+        (@Finsupp.smulZeroClass.{0, 0, 0} SignWitness.C Complex Complex Complex.instZero
+          (@DistribSMul.toSMulZeroClass.{0, 0} Complex Complex
+            (@AddMonoid.toAddZeroClass.{0} Complex
+              (@AddMonoidWithOne.toAddMonoid.{0} Complex
+                (@AddGroupWithOne.toAddMonoidWithOne.{0} Complex Complex.addGroupWithOne)))
+            (@instDistribSMul.{0} Complex
+              (@NonUnitalNonAssocRing.toNonUnitalNonAssocSemiring.{0} Complex
+                (@NonUnitalNonAssocCommRing.toNonUnitalNonAssocRing.{0} Complex
+                  (@NonUnitalCommRing.toNonUnitalNonAssocCommRing.{0} Complex Complex.instNonUnitalCommRing))))))))
+    (@HDiv.hDiv.{0, 0, 0} Complex Complex Complex
+      (@instHDiv.{0} Complex (@DivInvMonoid.toDiv.{0} Complex Complex.instDivInvMonoid))
+      (@OfNat.ofNat.{0} Complex (nat_lit 1) (@One.toOfNat1.{0} Complex Complex.instOne))
+      (@OfNat.ofNat.{0} Complex (nat_lit 72)
+        (@instOfNatAtLeastTwo.{0} Complex (nat_lit 72) Complex.instNatCast SignWitness.VM._proof_1)))
+    (@Finset.sum.{0, 0} SignWitness.Q (@Finsupp.{0, 0} SignWitness.C Complex Complex.instZero)
+      (@Finsupp.instAddCommMonoid.{0, 0} SignWitness.C Complex Complex.instAddCommMonoid) SignWitness.mixedTuples
+      fun (q : SignWitness.Q) =>
+      @Finsupp.single.{0, 0} SignWitness.C Complex Complex.instZero
+        (SignWitness.z
+          (@Subtype.val.{1} SignWitness.G
+            (fun (h : SignWitness.G) =>
+              @Membership.mem.{0, 0} SignWitness.G (Finset.{0} SignWitness.G)
+                (@SetLike.instMembership.{0, 0} (Finset.{0} SignWitness.G) SignWitness.G
+                  (@Finset.instSetLike.{0} SignWitness.G))
+                SignWitness.H h)
+            h)
+          q)
+        (@OfNat.ofNat.{0} Complex (nat_lit 1) (@One.toOfNat1.{0} Complex Complex.instOne)))
+def LocalChecks13.VM : Matrix.{0, 0, 0} VertexOrbits13.C VertexOrbits13.M Complex :=
+fun (c : VertexOrbits13.C) (h : VertexOrbits13.M) =>
+  @HMul.hMul.{0, 0, 0} Complex Complex Complex (@instHMul.{0} Complex Complex.instMul)
+    (@HDiv.hDiv.{0, 0, 0} Complex Complex Complex
+      (@instHDiv.{0} Complex (@DivInvMonoid.toDiv.{0} Complex Complex.instDivInvMonoid))
+      (@OfNat.ofNat.{0} Complex (nat_lit 1) (@One.toOfNat1.{0} Complex Complex.instOne))
+      (@OfNat.ofNat.{0} Complex (nat_lit 72)
+        (@instOfNatAtLeastTwo.{0} Complex (nat_lit 72) Complex.instNatCast LocalChecks13.VM._proof_1)))
+    (@Finset.sum.{0, 0} VertexOrbits13.Q Complex Complex.instAddCommMonoid LocalChecks13.mixedTuples
+      fun (q : VertexOrbits13.Q) =>
+      @ite.{1} Complex
+        (@Eq.{1} VertexOrbits13.C c
+          (VertexOrbits13.z
+            (@Subtype.val.{1} VertexOrbits13.G
+              (fun (h : VertexOrbits13.G) =>
+                @Membership.mem.{0, 0} VertexOrbits13.G (Finset.{0} VertexOrbits13.G)
+                  (@SetLike.instMembership.{0, 0} (Finset.{0} VertexOrbits13.G) VertexOrbits13.G
+                    (@Finset.instSetLike.{0} VertexOrbits13.G))
+                  VertexOrbits13.H h)
+              h)
+            q))
+        (@Fintype.decidablePiFintype.{0, 0} VertexOrbits13.E (fun (a : VertexOrbits13.E) => VertexOrbits13.G)
+          (fun (a : VertexOrbits13.E) (a_1 b : VertexOrbits13.G) =>
+            @Fintype.decidableEqEquivFintype.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+              (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+              (instDecidableEqFin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+              (Fin.fintype (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) a_1 b)
+          (@instFintypeSum.{0, 0}
+            (Prod.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+              (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+            (Prod.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+              (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))
+            (@instFintypeProd.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+              (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+              (Fin.fintype (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+              (Fin.fintype (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+            (@instFintypeProd.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+              (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+              (Fin.fintype (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+              (Fin.fintype (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))))
+          c
+          (VertexOrbits13.z
+            (@Subtype.val.{1} VertexOrbits13.G
+              (fun (h : VertexOrbits13.G) =>
+                @Membership.mem.{0, 0} VertexOrbits13.G (Finset.{0} VertexOrbits13.G)
+                  (@SetLike.instMembership.{0, 0} (Finset.{0} VertexOrbits13.G) VertexOrbits13.G
+                    (@Finset.instSetLike.{0} VertexOrbits13.G))
+                  VertexOrbits13.H h)
+              h)
+            q))
+        (@OfNat.ofNat.{0} Complex (nat_lit 1) (@One.toOfNat1.{0} Complex Complex.instOne))
+        (@OfNat.ofNat.{0} Complex (nat_lit 0) (@Zero.toOfNat0.{0} Complex Complex.instZero)))

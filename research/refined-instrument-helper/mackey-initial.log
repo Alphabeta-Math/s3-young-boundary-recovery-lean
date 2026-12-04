@@ -1,0 +1,9 @@
+research/refined-instrument-helper/MackeyCoordinates.lean:32:64: error(lean.unknownIdentifier): Unknown identifier `ordinary`
+research/refined-instrument-helper/MackeyCoordinates.lean:46:68: error(lean.unknownIdentifier): Unknown identifier `ordinary`
+research/refined-instrument-helper/MackeyCoordinates.lean:51:4: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  HMul (A → B → ℂ) (Matrix B C ℂ) ?m.28
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+'RefinedMackeyCoordinates.identity_coefficient' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'RefinedMackeyCoordinates.nonidentity_coefficient' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'RefinedMackeyCoordinates.selector_mul' does not depend on any axioms

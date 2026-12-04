@@ -1,0 +1,84 @@
+FinalCheck.lean:174:27: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp only [Sum.elim_inl, Function.comp_apply, ha, Equiv.apply_symm_apply]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+FinalCheck.lean:176:27: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp only [Sum.elim_inr, Function.comp_apply, hb, Equiv.apply_symm_apply]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+FinalCheck.lean:269:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+FinalCheck.lean:270:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+FinalCheck.lean:271:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+FinalCheck.lean:272:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+FinalCheck.lean:273:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+FinalCheck.lean:274:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+FinalCheck.lean:275:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'BalancedSummandHilbertIsometries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvaluatedMackeyRanges.f0_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvaluatedMackeyRanges.f1_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvaluatedMackeyRanges.ranges_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvaluatedMackeyRanges.range_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IdentitySectorOrbitNormalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Matrix.toEuclideanLin_conjTranspose_eq_adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+EvaluatedMackeyRanges.f0_injective : Function.Injective EvaluatedMackeyRanges.f0
+EvaluatedMackeyRanges.f1_injective : Function.Injective EvaluatedMackeyRanges.f1
+EvaluatedMackeyRanges.ranges_disjoint :
+  Disjoint (Set.range EvaluatedMackeyRanges.f0) (Set.range EvaluatedMackeyRanges.f1)
+EvaluatedMackeyRanges.range_cover (z : EvaluatedMackeyRanges.X.carrier) :
+  z ∈ Set.range EvaluatedMackeyRanges.f0 ∨ z ∈ Set.range EvaluatedMackeyRanges.f1
+Matrix.toEuclideanLin_conjTranspose_eq_adjoint.{u_1, u_5, u_6} {𝕜 : Type u_1} [RCLike 𝕜] {m : Type u_5} {n : Type u_6}
+  [Fintype m] [DecidableEq m] [Fintype n] [DecidableEq n] (A : Matrix m n 𝕜) :
+  Matrix.toEuclideanLin A.conjTranspose = LinearMap.adjoint (Matrix.toEuclideanLin A)

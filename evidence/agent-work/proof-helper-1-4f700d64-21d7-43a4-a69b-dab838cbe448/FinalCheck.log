@@ -1,0 +1,19 @@
+Orthonormal.exists_orthonormalBasis_extension_of_card_eq.{u_3, u_4, u_7} {𝕜 : Type u_3} [RCLike 𝕜] {E : Type u_4}
+  [NormedAddCommGroup E] [InnerProductSpace 𝕜 E] [FiniteDimensional 𝕜 E] {ι : Type u_7} [Fintype ι]
+  (card_ι : Module.finrank 𝕜 E = Fintype.card ι) {v : ι → E} {s : Set ι} (hv : Orthonormal 𝕜 (s.domRestrict v)) :
+  ∃ b, ∀ i ∈ s, b i = v i
+OrthonormalBasis.toMatrix_orthonormalBasis_conjTranspose_mul_self.{u_1, u_2, u_3, u_4} {ι : Type u_1} {ι' : Type u_2}
+  {𝕜 : Type u_3} [RCLike 𝕜] {E : Type u_4} [NormedAddCommGroup E] [InnerProductSpace 𝕜 E] [Fintype ι] [DecidableEq ι]
+  [Fintype ι'] (a : OrthonormalBasis ι' 𝕜 E) (b : OrthonormalBasis ι 𝕜 E) :
+  (a.toBasis.toMatrix ⇑b).conjTranspose * a.toBasis.toMatrix ⇑b = 1
+OrthonormalBasis.toMatrix_orthonormalBasis_self_mul_conjTranspose.{u_1, u_2, u_3, u_4} {ι : Type u_1} {ι' : Type u_2}
+  {𝕜 : Type u_3} [RCLike 𝕜] {E : Type u_4} [NormedAddCommGroup E] [InnerProductSpace 𝕜 E] [Fintype ι] [DecidableEq ι]
+  [Fintype ι'] (a : OrthonormalBasis ι 𝕜 E) (b : OrthonormalBasis ι' 𝕜 E) :
+  a.toBasis.toMatrix ⇑b * (a.toBasis.toMatrix ⇑b).conjTranspose = 1
+'LCE63Basis.uniform_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LCE63Basis.matrix_with_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LCE63.vertex_alphabet_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LCE63.vertex_basis_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LCE63.basis_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LCE63.assemble_with_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiler exit status: 0

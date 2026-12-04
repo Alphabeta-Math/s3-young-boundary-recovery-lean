@@ -1,0 +1,107 @@
+research/refined-instrument-helper/Permutation.lean:43:48: error(lean.unknownIdentifier): Unknown identifier `star_ite`
+research/refined-instrument-helper/Permutation.lean:40:39: error: unsolved goals
+R : Type u_1
+H : Type u_2
+G : Type u_3
+inst✝² : Fintype R
+inst✝¹ : Fintype H
+inst✝ : Fintype G
+f : R × H ≃ G
+g g' : G
+z : R × H
+⊢ (star (if g = f z then 1 else 0) * if g' = f z then 1 else 0) = (if g = f z then 1 else 0) * if g' = f z then 1 else 0
+research/refined-instrument-helper/Permutation.lean:43:58: warning: This simp argument is unused:
+  star_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [W, Matrix.conjTranspose_apply, star_ite, star_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/refined-instrument-helper/Permutation.lean:43:68: warning: This simp argument is unused:
+  star_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [W, Matrix.conjTranspose_apply, star_ite, star_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/refined-instrument-helper/Permutation.lean:45:30: warning: This simp argument is unused:
+  eq_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.one_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/refined-instrument-helper/Permutation.lean:47:0: warning: automatically included section variable(s) unused in theorem `RefinedInstrument.W_row_unitary`:
+  [Fintype R]
+  [Fintype H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype R] [Fintype H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+research/refined-instrument-helper/Permutation.lean:54:0: warning: automatically included section variable(s) unused in theorem `RefinedInstrument.row_gram`:
+  [Fintype R]
+  [Fintype G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype R] [Fintype G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+research/refined-instrument-helper/Permutation.lean:71:0: warning: automatically included section variable(s) unused in theorem `RefinedInstrument.Q_adjoint`:
+  [Fintype R]
+  [Fintype H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype R] [Fintype H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+research/refined-instrument-helper/Permutation.lean:79:68: error: unsolved goals
+R : Type u_1
+H : Type u_2
+inst✝¹ : Fintype R
+inst✝ : Fintype H
+r : R
+h : H
+z : R × H
+⊢ (if z = (r, h) then 1 else 0) = ∑ x, if z = x ∧ r = x.1 then if x = (r, h) then 1 else 0 else 0
+research/refined-instrument-helper/Permutation.lean:82:38: warning: This simp argument is unused:
+  ite_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.mul_apply, discard, Q, eq_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/refined-instrument-helper/Permutation.lean:84:0: warning: automatically included section variable(s) unused in theorem `RefinedInstrument.discard_W`:
+  [Fintype G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+research/refined-instrument-helper/Permutation.lean:92:4: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  HMul (CStarMatrix H (R × H) ℂ) (Matrix (R × ?m.19) ?m.19 ℂ) (Matrix H H ℂ)
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+research/refined-instrument-helper/Permutation.lean:98:8: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  HMul (Matrix G G ℂ) (CStarMatrix G H ℂ) ?m.151
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+research/refined-instrument-helper/Permutation.lean:96:6: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  HMul (CStarMatrix H (R × H) ℂ) (Matrix (R × ?m.98) ?m.98 ℂ) ?m.151
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+research/refined-instrument-helper/Permutation.lean:94:47: error: unsolved goals
+R : Type u_1
+H : Type u_2
+G : Type u_3
+inst✝² : Fintype R
+inst✝¹ : Fintype H
+inst✝ : Fintype G
+f : R × H ≃ G
+r : R
+ρ : Matrix G G ℂ
+⊢ discard r * (Q r * (W f * ρ * (W f)ᴴ) * Q r) * (discard r)ᴴ = row f r * ρ * (row f r)ᴴ
+'RefinedInstrument.W_col_unitary' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'RefinedInstrument.W_row_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RefinedInstrument.row_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RefinedInstrument.rows_complete' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'RefinedInstrument.Q_adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RefinedInstrument.discard_Q' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'RefinedInstrument.discard_W' depends on axioms: [propext, Classical.choice, Quot.sound]
+research/refined-instrument-helper/Permutation.lean:109:14: error(lean.unknownIdentifier): Unknown constant `recorded_density_branch`

@@ -1,0 +1,8 @@
+'SixVectorLocal.adjoint_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixVectorLocal.adjoint_applications' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixVectorLocal.metric_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixVectorLocal.coordinate_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixVectorLocal.Actual.six_kept' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixVectorLocal.Actual.zero_application' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixVectorLocal.Actual.subgroup_right_mul_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixVectorLocal.Actual.six_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

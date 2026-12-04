@@ -1,0 +1,15 @@
+{
+  "checked_at": "2026-12-04T08:34:32.568731+00:00",
+  "exit_code": 0,
+  "actual_exec_session": 72415,
+  "source_sha256": "a655126d8a6f4e9275e7e6fa0c8155f4c0476df481c9f45642fba8d7a0be5527",
+  "log_sha256": "fd125635838339ffa04091ad980e043bf02eaea7748a3a3ad50c8ecb71cb6648",
+  "reviewed_type_sha256": "6baed8603f5f30f3c687c495e57753c6e016acc60b89a7093a749f2c49c34537",
+  "closed_type_check": "RootRefinementClosed := @RootRefinementCandidate",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "status": "Complete original endpoint compiled; native registration and final graph audit still required"
+}

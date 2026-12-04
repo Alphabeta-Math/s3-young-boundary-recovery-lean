@@ -1,0 +1,8 @@
+{
+  "source_snapshot": "evidence/owner-pause-20261204/lean-agent-IfcXZ1/FinalCheck.lean",
+  "snapshot_sha256": "157cb76100ed7ed626c720d1566549e6ad83692e287cf39dd697ab3c5b17edf4",
+  "check_sha256": "6de0ed16dddd3ef10a5556cbf9547f7762928d5b7820fe81fddc9e42d3a06573",
+  "native_helper_round_complete": true,
+  "exact_reviewed_type_bytes_match": true,
+  "status": "prepared only; not proof credit"
+}

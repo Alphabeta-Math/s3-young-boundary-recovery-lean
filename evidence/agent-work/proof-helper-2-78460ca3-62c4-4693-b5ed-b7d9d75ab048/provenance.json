@@ -1,0 +1,27 @@
+{
+  "endpoint": "WeightThreeLogicalSignOperator",
+  "subtask": "exact-support argument only",
+  "lean": "leanprover/lean4:v4.36.0-rc2",
+  "mathlib": "048fffa1dbcd080d3058fab41d8c188168595c22",
+  "projectHEAD": "16da6a5f9965562cf29190a83d140d24373ffde4",
+  "files": {
+    "/tmp/lean-agent-3G5nhN/SupportCheck.lean": "4d902e8ac89af2d8c9f89af5bb3068d7228369877b9b6d95ac6d430b876a37fe",
+    "/tmp/lean-agent-3G5nhN/SupportCheck.log": "3725f46af97700db90d3eca4fdfe4473b60a0d76528729b0bc733f6356d97455",
+    "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/evidence/agent-work/proof-main-bc6ae3fb-715f-4379-95d5-fc29ba387a9d/Final.lean": "4cd421ec9202f226e123c813ea4c4f5261d703bc9c595f08ff8645c01fd87b04",
+    "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/english/physical-construction.tex": "4f8073dfba3f9512165e78ea31a04db1f4204bfa4f0cec31f5bdbf8aefbb9280",
+    "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/source/status-and-corrections.md": "bd93356970630b9cdaf79589bf81fdd67cc8d288f8ac258170ef26cd00df7c9d"
+  },
+  "command": "bash \"/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh\" \"/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock\" timeout --kill-after=8s 180s \"/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lean\" -j1 SupportCheck.lean",
+  "exitCode": 0,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "notes": [
+    "Only existing Mathlib compiled modules imported; no missing project compiled closure to archive.",
+    "Two Lean checks, both exit 0. Final log includes one unnecessarySimpa and two unusedVariables style warnings.",
+    "No compiler timeout, memory failure, separate slot-wait expiry, or upstream rebuild.",
+    "No agents, remote writes, new prerequisite IDs, sorry, new axioms, or native_decide."
+  ]
+}

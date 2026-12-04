@@ -1,0 +1,2 @@
+import Proofs.WeightThreeLogicalSignOperator
+#print axioms WeightThreeLogicalSignOperator

@@ -1,0 +1,14 @@
+'OffDiagonal13.acts_commute_of_edge_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffDiagonal13.evolve_gauge_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffDiagonal13.evolve_gauge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffDiagonal13.evolve_correction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffDiagonal13.flat_gauge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffDiagonal13.boundary_z' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffDiagonal13.richSchedule_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffDiagonal13.richSchedule_measurement_id' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffDiagonal13.evolve_remove_measurement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VertexOrbits13.vertex_update' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RightBoundaryTranslationOfPotentials' depends on axioms: [propext, Classical.choice, Quot.sound]
+Equiv.Perm.ofFn_comp_perm.{u} {n : ℕ} {α : Type u} (σ : Equiv.Perm (Fin n)) (f : Fin n → α) :
+  (List.ofFn (f ∘ ⇑σ)).Perm (List.ofFn f)
+'Equiv.Perm.ofFn_comp_perm' depends on axioms: [propext, Classical.choice, Quot.sound]

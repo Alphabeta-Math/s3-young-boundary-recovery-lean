@@ -1,0 +1,217 @@
+research/refined-instrument-helper/EndpointCheck.lean:60:30: warning: This simp argument is unused:
+  eq_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.one_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/refined-instrument-helper/EndpointCheck.lean:62:0: warning: automatically included section variable(s) unused in theorem `RefinedInstrument.W_row_unitary`:
+  [Fintype R]
+  [Fintype H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype R] [Fintype H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+research/refined-instrument-helper/EndpointCheck.lean:69:0: warning: automatically included section variable(s) unused in theorem `RefinedInstrument.row_gram`:
+  [Fintype R]
+  [Fintype G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype R] [Fintype G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+research/refined-instrument-helper/EndpointCheck.lean:86:0: warning: automatically included section variable(s) unused in theorem `RefinedInstrument.Q_adjoint`:
+  [Fintype R]
+  [Fintype H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype R] [Fintype H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+research/refined-instrument-helper/EndpointCheck.lean:107:0: warning: automatically included section variable(s) unused in theorem `RefinedInstrument.discard_W`:
+  [Fintype G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'RefinedInstrument.W_col_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RefinedInstrument.W_row_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RefinedInstrument.row_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RefinedInstrument.rows_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RefinedInstrument.Q_adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RefinedInstrument.discard_Q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RefinedInstrument.discard_W' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RefinedInstrument.recorded_density_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualCosetCoordinates.product_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualCosetCoordinates.product_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualCosetCoordinates.equivalence_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RefinedMackeyCoordinates.identity_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RefinedMackeyCoordinates.nonidentity_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RefinedMackeyCoordinates.selector_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+research/refined-instrument-helper/EndpointCheck.lean:398:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+research/refined-instrument-helper/EndpointCheck.lean:399:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+research/refined-instrument-helper/EndpointCheck.lean:400:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+research/refined-instrument-helper/EndpointCheck.lean:478:4: error: unsolved goals
+case refine_1.refine_2
+G : Type := Equiv.Perm (Fin 3)
+a : G := Equiv.swap 0 1
+b : G := Equiv.swap 1 2
+c : G := Equiv.swap 0 2
+H : Subgroup G := Subgroup.zpowers a
+T : Subgroup G := ⊤
+inc : MackeyDiagrams.ConjEmbedding H T :=
+  { toHom := { toFun := fun h => ⟨↑h, ⋯⟩, map_one' := ⋯, map_mul' := ⋯ }, hasRepresentative := ⋯ }
+idH : MackeyDiagrams.ConjEmbedding H H := MackeyDiagrams.ConjEmbedding.id H
+tr : MackeyDiagrams.ConjEmbedding ⊥ H := { toHom := 1, hasRepresentative := ⋯ }
+d0 : MackeyDiagrams.Dot (inc.comp idH) (inc.comp idH) := MackeyDiagrams.Dot.id (inc.comp idH)
+d1 : MackeyDiagrams.Dot (inc.comp tr) (inc.comp tr) := { element := ⟨b, ⋯⟩, intertwines := ⋯ }
+X : MackeyDiagrams.Biset ↥H ↥H := (MackeyDiagrams.Biset.restriction inc).tensor (MackeyDiagrams.Biset.induction inc)
+B0 : MackeyDiagrams.Biset ↥H ↥H := (MackeyDiagrams.Biset.induction idH).tensor (MackeyDiagrams.Biset.restriction idH)
+B1 : MackeyDiagrams.Biset ↥H ↥H := (MackeyDiagrams.Biset.induction tr).tensor (MackeyDiagrams.Biset.restriction tr)
+M : Type := G →₀ ℂ
+M0 : Type := B0.carrier →₀ ℂ
+M1 : Type := B1.carrier →₀ ℂ
+fromG : (G →₀ ℂ) →ₗ[ℂ]
+  ((MackeyDiagrams.Biset.restriction inc).tensor (MackeyDiagrams.Biset.induction inc)).carrier →₀ ℂ :=
+  Finsupp.lmapDomain ℂ ℂ fun g => MackeyDiagrams.Generator.mixedPair inc inc ⟨g, ⋯⟩
+finite0 : ∀ (z : X.carrier), {w | MackeyDiagrams.Generator.mixedMultiplicationBasis inc inc idH idH d0 w = z}.Finite :=
+  fun x => Set.toFinite {w | MackeyDiagrams.Generator.mixedMultiplicationBasis inc inc idH idH d0 w = x}
+finite1 : ∀ (z : X.carrier), {w | MackeyDiagrams.Generator.mixedMultiplicationBasis inc inc tr tr d1 w = z}.Finite :=
+  fun x => Set.toFinite {w | MackeyDiagrams.Generator.mixedMultiplicationBasis inc inc tr tr d1 w = x}
+p0 : M →ₗ[ℂ] M0 := (MackeyDiagrams.Diagram.mixedProjection inc inc idH idH d0 finite0).eval.toLinearMap ∘ₗ fromG
+p1 : M →ₗ[ℂ] M1 := (MackeyDiagrams.Diagram.mixedProjection inc inc tr tr d1 finite1).eval.toLinearMap ∘ₗ fromG
+ketG : G → M := fun g => fun₀ | g => 1
+ket0 : ↥H → ↥H → M0 :=
+  fun k h => fun₀ | (MackeyDiagrams.Biset.induction idH).pair (MackeyDiagrams.Biset.restriction idH) k h => 1
+ket1 : ↥H → ↥H → M1 :=
+  fun k h => fun₀ | (MackeyDiagrams.Biset.induction tr).pair (MackeyDiagrams.Biset.restriction tr) k h => 1
+eH : ↥H := 1
+aH : ↥H := ⟨a, ⋯⟩
+Rset : Finset G := {1, b, c}
+R : Type := ↥Rset
+J : G → Matrix G ↥H ℂ := fun r g h => if g = ↑h * r then 1 else 0
+K : G → Matrix (↥H) G ℂ := fun r => (J r)ᴴ
+Ra : Matrix ↥H ↥H ℂ := fun h k => if h = k * aH then 1 else 0
+slice : ↥H → Matrix (↥H) (↥H × ↥H) ℂ := fun u h z => if z = (h, u) then 1 else 0
+P : G → Matrix G G ℂ := fun r x y => ∑ h, if x = ↑h * r ∧ y = ↑h * r then 1 else 0
+W : Matrix (R × ↥H) G ℂ := fun z g => K (↑z.1) z.2 g
+Q : R → Matrix (R × ↥H) (R × ↥H) ℂ := fun r x y => if x = y ∧ x.1 = r then 1 else 0
+discard : R → Matrix (↥H) (R × ↥H) ℂ := fun r h z => if z = (r, h) then 1 else 0
+this✝¹ : Fintype G := Fintype.ofFinite G
+this✝ : Fintype ↥H := Fintype.ofFinite ↥H
+this : Fintype R := Fintype.ofFinite R
+E0 : M0 ≃ₗ[ℂ] ↥H →₀ ℂ := EvaluatedMackeyLocal.balancedIdentityLinearEquiv H
+E1 : M1 ≃ₗ[ℂ] ↥H × ↥H →₀ ℂ := EvaluatedMackeyLocal.balancedTrivialLinearEquiv tr
+he0 : ∀ (k h : ↥H), E0 (ket0 k h) = fun₀ | k * h => 1
+he1 : ∀ (k h : ↥H), E1 (ket1 k h) = fun₀ | (k, h) => 1
+hp0 : ∀ (g : G) (h : ↥H), (E0 (p0 (ketG g))) h = if ↑h = g then 1 else 0
+hp1 : ∀ (g : G) (z : ↥H × ↥H), (E1 (p1 (ketG g))) z = if ↑z.1 * b * ↑z.2 = g then 1 else 0
+hentry : ∀ (r g : G) (h : ↥H), K r h g = if g = ↑h * r then 1 else 0
+haa : aH * aH = 1
+hc : c = a * b * a
+hRa : Ra = RefinedMackeyCoordinates.selector fun h => h * aH
+hslice : ∀ (u : ↥H), slice u = RefinedMackeyCoordinates.selector fun h => (h, u)
+f : R × ↥H ≃ G := ActualCosetCoordinates.equivalence
+hf : ∀ (r : R) (h : ↥H), f (r, h) = ↑h * ↑r
+hK : ∀ (r : R), K ↑r = RefinedInstrument.row f r
+hW : W = RefinedInstrument.W f
+hP : ∀ (r : R), P ↑r = RefinedInstrument.projection f r
+hQ : ∀ (r : R), Q r = RefinedInstrument.Q r
+hD : ∀ (r : R), discard r = RefinedInstrument.discard r
+h : ↥H
+g : G
+⊢ (if g = ↑h * b then 1 else 0) = if g = ↑h * b * ↑eH then 1 else 0
+research/refined-instrument-helper/EndpointCheck.lean:487:18: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  (E1 (p1 (ketG ?g))) ?z
+in the target expression
+  (if g = ↑h * c then 1 else 0) = (fun a c => (E1 (p1 (ketG c))) (a, aH)) (h * aH) g
+
+case refine_1.refine_3
+G : Type := Equiv.Perm (Fin 3)
+a : G := Equiv.swap 0 1
+b : G := Equiv.swap 1 2
+c : G := Equiv.swap 0 2
+H : Subgroup G := Subgroup.zpowers a
+T : Subgroup G := ⊤
+inc : MackeyDiagrams.ConjEmbedding H T :=
+  { toHom := { toFun := fun h => ⟨↑h, ⋯⟩, map_one' := ⋯, map_mul' := ⋯ }, hasRepresentative := ⋯ }
+idH : MackeyDiagrams.ConjEmbedding H H := MackeyDiagrams.ConjEmbedding.id H
+tr : MackeyDiagrams.ConjEmbedding ⊥ H := { toHom := 1, hasRepresentative := ⋯ }
+d0 : MackeyDiagrams.Dot (inc.comp idH) (inc.comp idH) := MackeyDiagrams.Dot.id (inc.comp idH)
+d1 : MackeyDiagrams.Dot (inc.comp tr) (inc.comp tr) := { element := ⟨b, ⋯⟩, intertwines := ⋯ }
+X : MackeyDiagrams.Biset ↥H ↥H := (MackeyDiagrams.Biset.restriction inc).tensor (MackeyDiagrams.Biset.induction inc)
+B0 : MackeyDiagrams.Biset ↥H ↥H := (MackeyDiagrams.Biset.induction idH).tensor (MackeyDiagrams.Biset.restriction idH)
+B1 : MackeyDiagrams.Biset ↥H ↥H := (MackeyDiagrams.Biset.induction tr).tensor (MackeyDiagrams.Biset.restriction tr)
+M : Type := G →₀ ℂ
+M0 : Type := B0.carrier →₀ ℂ
+M1 : Type := B1.carrier →₀ ℂ
+fromG : (G →₀ ℂ) →ₗ[ℂ]
+  ((MackeyDiagrams.Biset.restriction inc).tensor (MackeyDiagrams.Biset.induction inc)).carrier →₀ ℂ :=
+  Finsupp.lmapDomain ℂ ℂ fun g => MackeyDiagrams.Generator.mixedPair inc inc ⟨g, ⋯⟩
+finite0 : ∀ (z : X.carrier), {w | MackeyDiagrams.Generator.mixedMultiplicationBasis inc inc idH idH d0 w = z}.Finite :=
+  fun x => Set.toFinite {w | MackeyDiagrams.Generator.mixedMultiplicationBasis inc inc idH idH d0 w = x}
+finite1 : ∀ (z : X.carrier), {w | MackeyDiagrams.Generator.mixedMultiplicationBasis inc inc tr tr d1 w = z}.Finite :=
+  fun x => Set.toFinite {w | MackeyDiagrams.Generator.mixedMultiplicationBasis inc inc tr tr d1 w = x}
+p0 : M →ₗ[ℂ] M0 := (MackeyDiagrams.Diagram.mixedProjection inc inc idH idH d0 finite0).eval.toLinearMap ∘ₗ fromG
+p1 : M →ₗ[ℂ] M1 := (MackeyDiagrams.Diagram.mixedProjection inc inc tr tr d1 finite1).eval.toLinearMap ∘ₗ fromG
+ketG : G → M := fun g => fun₀ | g => 1
+ket0 : ↥H → ↥H → M0 :=
+  fun k h => fun₀ | (MackeyDiagrams.Biset.induction idH).pair (MackeyDiagrams.Biset.restriction idH) k h => 1
+ket1 : ↥H → ↥H → M1 :=
+  fun k h => fun₀ | (MackeyDiagrams.Biset.induction tr).pair (MackeyDiagrams.Biset.restriction tr) k h => 1
+eH : ↥H := 1
+aH : ↥H := ⟨a, ⋯⟩
+Rset : Finset G := {1, b, c}
+R : Type := ↥Rset
+J : G → Matrix G ↥H ℂ := fun r g h => if g = ↑h * r then 1 else 0
+K : G → Matrix (↥H) G ℂ := fun r => (J r)ᴴ
+Ra : Matrix ↥H ↥H ℂ := fun h k => if h = k * aH then 1 else 0
+slice : ↥H → Matrix (↥H) (↥H × ↥H) ℂ := fun u h z => if z = (h, u) then 1 else 0
+P : G → Matrix G G ℂ := fun r x y => ∑ h, if x = ↑h * r ∧ y = ↑h * r then 1 else 0
+W : Matrix (R × ↥H) G ℂ := fun z g => K (↑z.1) z.2 g
+Q : R → Matrix (R × ↥H) (R × ↥H) ℂ := fun r x y => if x = y ∧ x.1 = r then 1 else 0
+discard : R → Matrix (↥H) (R × ↥H) ℂ := fun r h z => if z = (r, h) then 1 else 0
+this✝¹ : Fintype G := Fintype.ofFinite G
+this✝ : Fintype ↥H := Fintype.ofFinite ↥H
+this : Fintype R := Fintype.ofFinite R
+E0 : M0 ≃ₗ[ℂ] ↥H →₀ ℂ := EvaluatedMackeyLocal.balancedIdentityLinearEquiv H
+E1 : M1 ≃ₗ[ℂ] ↥H × ↥H →₀ ℂ := EvaluatedMackeyLocal.balancedTrivialLinearEquiv tr
+he0 : ∀ (k h : ↥H), E0 (ket0 k h) = fun₀ | k * h => 1
+he1 : ∀ (k h : ↥H), E1 (ket1 k h) = fun₀ | (k, h) => 1
+hp0 : ∀ (g : G) (h : ↥H), (E0 (p0 (ketG g))) h = if ↑h = g then 1 else 0
+hp1 : ∀ (g : G) (z : ↥H × ↥H), (E1 (p1 (ketG g))) z = if ↑z.1 * b * ↑z.2 = g then 1 else 0
+hentry : ∀ (r g : G) (h : ↥H), K r h g = if g = ↑h * r then 1 else 0
+haa : aH * aH = 1
+hc : c = a * b * a
+hRa : Ra = RefinedMackeyCoordinates.selector fun h => h * aH
+hslice : ∀ (u : ↥H), slice u = RefinedMackeyCoordinates.selector fun h => (h, u)
+f : R × ↥H ≃ G := ActualCosetCoordinates.equivalence
+hf : ∀ (r : R) (h : ↥H), f (r, h) = ↑h * ↑r
+hK : ∀ (r : R), K ↑r = RefinedInstrument.row f r
+hW : W = RefinedInstrument.W f
+hP : ∀ (r : R), P ↑r = RefinedInstrument.projection f r
+hQ : ∀ (r : R), Q r = RefinedInstrument.Q r
+hD : ∀ (r : R), discard r = RefinedInstrument.discard r
+h : ↥H
+g : G
+⊢ (if g = ↑h * c then 1 else 0) = (fun a c => (E1 (p1 (ketG c))) (a, aH)) (h * aH) g
+'RootRefinementCandidate' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

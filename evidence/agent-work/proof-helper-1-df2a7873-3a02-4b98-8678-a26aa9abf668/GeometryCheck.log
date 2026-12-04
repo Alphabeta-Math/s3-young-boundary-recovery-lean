@@ -1,0 +1,22 @@
+'OffDiagonal13.potentialAt' depends on axioms: [propext]
+'OffDiagonal13.z_incidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffDiagonal13.relative_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffDiagonal13.graph_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffDiagonal13.flat_eq_of_agree_off' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffDiagonal13.changed_edge_nonflat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffDiagonal13.project' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffDiagonal13.project_zero_of_flat_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffDiagonal13.VG_nonflat' depends on axioms: [propext, Classical.choice, Quot.sound]
+Erasure13.complement_connected (S : Finset Erasure13.Edge) (hs : S.card ≤ 2) :
+  (Erasure13.graph (Finset.univ \ S)).Connected
+'Erasure13.complement_connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+VertexOrbits13.reconstruct (c : VertexOrbits13.C) (hc : VertexOrbits13.flat c) : ∃! p, VertexOrbits13.z p.1 p.2 = c
+'VertexOrbits13.reconstruct' depends on axioms: [propext, Classical.choice, Quot.sound]
+VertexOrbits13.flat_z (g : VertexOrbits13.G) (q : VertexOrbits13.Q) : VertexOrbits13.flat (VertexOrbits13.z g q)
+'VertexOrbits13.flat_z' depends on axioms: [propext, Classical.choice, Quot.sound]
+VertexOrbits13.bM_nonflat (h : VertexOrbits13.M) (c : VertexOrbits13.C) (hc : ¬VertexOrbits13.flat c) :
+  VertexOrbits13.bM h c = 0
+'VertexOrbits13.bM_nonflat' depends on axioms: [propext, Classical.choice, Quot.sound]
+VertexOrbits13.bG_nonflat (g : VertexOrbits13.G) (c : VertexOrbits13.C) (hc : ¬VertexOrbits13.flat c) :
+  VertexOrbits13.bG g c = 0
+'VertexOrbits13.bG_nonflat' depends on axioms: [propext, Classical.choice, Quot.sound]

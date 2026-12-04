@@ -1,0 +1,76 @@
+Component1.lean:166:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Component1.lean:167:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Component1.lean:168:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Component1.lean:169:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Component1.lean:170:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Component1.lean:171:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Component1.lean:172:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Component1.lean:146:4: warning: Variable name `p0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _p0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Component1.lean:148:4: warning: Variable name `p1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _p1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'BalancedHilbert.inclusion_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BalancedHilbert.gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BalancedHilbert.matrix_isometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'component1_exact_columns_and_isometries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'component1_full_intersection_connection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvaluatedMackeyRanges.f0_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvaluatedMackeyRanges.f1_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvaluatedMackeyLocal.s3_intersection' depends on axioms: [propext, Classical.choice, Quot.sound]

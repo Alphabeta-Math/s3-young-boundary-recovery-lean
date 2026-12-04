@@ -1,0 +1,5 @@
+'FullSixVectorMackeyEvaluation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixVectorLocal.adjoint_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixVectorLocal.slices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvaluatedMackeyInclusionAndProjectionMaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvaluatedMackeyLocal.evaluatedI' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,14 @@
+{
+  "checked_at": "2026-12-04T07:59:39.551937+00:00",
+  "exit_code": 0,
+  "actual_exec_session": 72496,
+  "source_sha256": "6de0ed16dddd3ef10a5556cbf9547f7762928d5b7820fe81fddc9e42d3a06573",
+  "log_sha256": "6aa446fadd99071f28adaf174bb8f29602c03e99cb0b64ff635a37511058b3ac",
+  "exact_reviewed_type_checked": true,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "disposition": "Native live author independently registered the same endpoint before the intended queued-connection proposal could be formed. Root preflight assertion prevented creating or queuing a stale proposal; attempted CLI then found no request file and changed no state. This source is an independent successful recovery/type check only."
+}

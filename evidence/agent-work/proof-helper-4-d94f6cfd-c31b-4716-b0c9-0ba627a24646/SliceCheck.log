@@ -1,0 +1,32 @@
+SliceCheck.lean:75:4: warning: Variable name `c` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+SliceCheck.lean:123:4: warning: Variable name `p0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _p0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+SliceCheck.lean:125:4: warning: Variable name `p1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _p1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+SliceCheck.lean:127:4: warning: Variable name `ketG` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ketG
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+SliceCheck.lean:128:4: warning: Variable name `ket0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ket0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'SixVectorLocal.slices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualMackeySlices' depends on axioms: [propext, Classical.choice, Quot.sound]

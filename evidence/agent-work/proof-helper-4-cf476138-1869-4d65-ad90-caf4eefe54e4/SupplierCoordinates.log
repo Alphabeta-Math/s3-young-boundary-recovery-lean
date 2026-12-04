@@ -1,0 +1,5 @@
+'LocalChecksSpecifyExactlyTheEndpointCodes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignWitness.z_supplier' depends on axioms: [propext, Quot.sound]
+'SignWitness.H_supplier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignWitness.mixed_supplier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignWitness.orbit_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]

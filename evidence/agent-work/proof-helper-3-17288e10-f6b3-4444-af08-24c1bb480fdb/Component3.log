@@ -1,0 +1,16 @@
+'BalancedComponent3.sum_j_bijective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BalancedComponent3.U_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BalancedComponent3.U_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+Component3.lean:274:4: warning: Variable name `I0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _I0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Component3.lean:276:4: warning: Variable name `I1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _I1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ReviewedUnitaryConnection' depends on axioms: [propext, Classical.choice, Quot.sound]

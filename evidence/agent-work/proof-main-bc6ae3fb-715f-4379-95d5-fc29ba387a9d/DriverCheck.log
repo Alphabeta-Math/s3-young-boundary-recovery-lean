@@ -1,0 +1,20 @@
+DriverCheck.lean:241:27: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [← h]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+DriverCheck.lean:273:2: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [aug, map_sum, map_smul, hr, hc] at hh
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'WeightThreeLogicalSignOperator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalChecksSpecifyExactlyTheEndpointCodes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignWitness.z_supplier' depends on axioms: [propext, Quot.sound]
+'SignWitness.H_supplier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignWitness.mixed_supplier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignWitness.orbit_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+LocalChecks13.VG_column (g : VertexOrbits13.G) (c : VertexOrbits13.C) : LocalChecks13.VG c g = VertexOrbits13.bG g c
+LocalChecks13.VM_column (h : VertexOrbits13.M) (c : VertexOrbits13.C) : LocalChecks13.VM c h = VertexOrbits13.bM h c

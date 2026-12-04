@@ -1,0 +1,2 @@
+import Proofs.DedicatedAncillaFaultAndExcludedCommonControl
+#print axioms DedicatedAncillaFaultAndExcludedCommonControl

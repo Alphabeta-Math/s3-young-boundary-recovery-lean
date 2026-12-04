@@ -1,0 +1,65 @@
+NonScalarCheck.lean:101:2: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [aug, map_sum, map_smul, hr, hc] at hh
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+NonScalarCheck.lean:225:4: warning: Variable name `VM` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _VM
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+NonScalarCheck.lean:232:4: warning: Variable name `top` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _top
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+NonScalarCheck.lean:237:4: warning: Variable name `supported` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _supported
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+NonScalarCheck.lean:269:4: warning: Variable name `VG` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _VG
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+NonScalarCheck.lean:279:4: warning: Variable name `top` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _top
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+NonScalarCheck.lean:284:4: warning: Variable name `supported` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _supported
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'WeightThreeSign13.augmentation_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightThreeSign13.augmentation_scaled_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightThreeSign13.tuple_card_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightThreeSign13.mixedTuples_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightThreeSign13.mixedTuples_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightThreeSign13.mixedTuples_card_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightThreeSign13.univTuples_card_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightThreeSign13.augmentation_VG' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightThreeSign13.augmentation_VM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightThreeSign13.augmentation_VG_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightThreeSign13.augmentation_VM_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightThreeSign13.mixed_logical_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightThreeSign13.sign_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightThreeSign13.sign_a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightThreeSign13.orbit_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightThreeSign13.VG_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightThreeSign13.VM_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightThreeSign13.VG_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightThreeSign13.VM_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightThreeSign13.nonscalarG' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightThreeSign13.nonscalarM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'exact_nonscalarG' depends on axioms: [propext, Classical.choice, Quot.sound]
+'exact_nonscalarM' depends on axioms: [propext, Classical.choice, Quot.sound]

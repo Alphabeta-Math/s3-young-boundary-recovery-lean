@@ -1,0 +1,123 @@
+by
+  classical
+  intro G a b c H T inc idH tr d0 d1 X B0 B1
+    M M0 M1 fromG finite0 finite1 p0 p1 ketG ket0 ket1 eH aH
+    Rset R J K Ra slice P W Q discard
+  letI : Fintype G := Fintype.ofFinite G
+  letI : Fintype H := Fintype.ofFinite H
+  letI : Fintype R := Fintype.ofFinite R
+  let E0 : M0 ≃ₗ[Complex] (H →₀ Complex) :=
+    EvaluatedMackeyLocal.balancedIdentityLinearEquiv H
+  let E1 : M1 ≃ₗ[Complex] ((H × H) →₀ Complex) :=
+    EvaluatedMackeyLocal.balancedTrivialLinearEquiv tr
+  have he0 : ∀ k h : H, E0 (ket0 k h) = Finsupp.single (k * h) (1 : Complex) := by
+    intro k h
+    exact EvaluatedMackeyLocal.balancedIdentityLinearEquiv_single H k h 1
+  have he1 : ∀ k h : H, E1 (ket1 k h) = Finsupp.single (k, h) (1 : Complex) := by
+    intro k h
+    exact EvaluatedMackeyLocal.balancedTrivialLinearEquiv_single tr k h 1
+  have hp0 (g : G) (h : H) : E0 (p0 (ketG g)) h =
+      if (h : G) = g then 1 else 0 := by
+    simpa only [E0, p0, ketG, fromG, EvaluatedMackeyLocal.evaluatedP,
+      RefinedMackeyCoordinates.ite_classical] using
+      RefinedMackeyCoordinates.identity_coefficient H inc (fun _ => rfl) finite0 g h
+  have hp1 (g : G) (z : H × H) : E1 (p1 (ketG g)) z =
+      if (z.1 : G) * b * (z.2 : G) = g then 1 else 0 := by
+    simpa only [E1, p1, ketG, fromG, EvaluatedMackeyLocal.evaluatedP, d1,
+      RefinedMackeyCoordinates.ite_classical] using
+      RefinedMackeyCoordinates.nonidentity_coefficient H inc (fun _ => rfl) tr d1 finite1 g z
+  have hentry (r g : G) (h : H) : K r h g =
+      if g = (h : G) * r then 1 else 0 := by
+    change star (if g = (h : G) * r then (1 : Complex) else 0) = _
+    by_cases he : g = (h : G) * r <;> simp [he]
+  have haa : aH * aH = (1 : H) := by
+    apply Subtype.ext
+    decide
+  have hc : c = a * b * a := by decide
+  have hRa : Ra = RefinedMackeyCoordinates.selector (fun h : H => h * aH) := by
+    apply Matrix.ext
+    intro h k
+    have hi : h = k * aH ↔ k = h * aH := by
+      constructor <;> intro he <;> rw [he, mul_assoc, haa, mul_one]
+    by_cases ht : h = k * aH
+    · have hk := hi.mp ht
+      simp only [Ra, RefinedMackeyCoordinates.selector, ite_eq_left ht, ite_eq_left hk]
+    · have hk : ¬ k = h * aH := fun he => ht (hi.mpr he)
+      simp only [Ra, RefinedMackeyCoordinates.selector, ite_eq_right ht, ite_eq_right hk]
+  have hslice (u : H) : slice u =
+      RefinedMackeyCoordinates.selector (fun h : H => (h, u)) := by
+    apply Matrix.ext
+    intro h z
+    simp only [slice, RefinedMackeyCoordinates.selector, RefinedMackeyCoordinates.ite_classical]
+  let f : (R × H) ≃ G := ActualCosetCoordinates.equivalence
+  have hf (r : R) (h : H) : f (r, h) = (h : G) * r.val := rfl
+  have hK (r : R) : K r.val = RefinedInstrument.row f r := by
+    apply Matrix.ext
+    intro h g
+    rw [hentry]
+    simp only [RefinedInstrument.row, RefinedInstrument.W, hf, RefinedMackeyCoordinates.ite_classical]
+  have hW : W = RefinedInstrument.W f := by
+    apply Matrix.ext
+    intro z g
+    exact congrFun (congrFun (hK z.1) z.2) g
+  have hP (r : R) : P r.val = RefinedInstrument.projection f r := by
+    apply Matrix.ext
+    intro x y
+    dsimp only [P, RefinedInstrument.projection]
+    apply Finset.sum_congr rfl
+    intro h _
+    simp only [hf, RefinedMackeyCoordinates.ite_classical]
+  have hQ (r : R) : Q r = RefinedInstrument.Q (H := H) r := by
+    apply Matrix.ext
+    intro x y
+    by_cases h : x = y ∧ x.1 = r <;> simp [Q, RefinedInstrument.Q, h]
+  have hD (r : R) : discard r = RefinedInstrument.discard (H := H) r := by
+    apply Matrix.ext
+    intro h z
+    by_cases hz : z = (r, h) <;> simp [discard, RefinedInstrument.discard, hz]
+  refine ⟨?_, ?_, ?_, ?_, ?_, ?_⟩
+  · refine ⟨E0, E1, he0, he1, ?_⟩
+    dsimp only
+    refine ⟨?_, ?_, ?_⟩
+    · apply Matrix.ext
+      intro h g
+      rw [hentry, hp0]
+      simp [eq_comm]
+    · rw [hslice, RefinedMackeyCoordinates.selector_mul]
+      apply Matrix.ext
+      intro h g
+      rw [hentry, hp1]
+      simp [eH, eq_comm]
+    · rw [hRa, hslice, RefinedMackeyCoordinates.selector_mul,
+        RefinedMackeyCoordinates.selector_mul]
+      apply Matrix.ext
+      intro h g
+      change K c h g = E1 (p1 (ketG g)) (h * aH, aH)
+      rw [hentry, hp1]
+      have heval : ((h * aH : H) : G) * b * (aH : G) = (h : G) * c := by
+        change (h : G) * a * b * a = (h : G) * c
+        rw [hc]
+        group
+      rw [heval]
+      simp [eq_comm]
+  · intro r
+    rw [hK, hP]
+    exact RefinedInstrument.row_gram f r
+  · simp_rw [hK]
+    apply Matrix.ext
+    intro x y
+    have hu := congrArg (fun A : Matrix G G Complex => A x y) (RefinedInstrument.rows_complete f)
+    simpa only [Matrix.one_apply, RefinedMackeyCoordinates.ite_classical] using hu
+  · rw [hW]
+    apply Matrix.ext
+    intro x y
+    have hu := congrArg (fun A : Matrix G G Complex => A x y) (RefinedInstrument.W_col_unitary f)
+    simpa only [Matrix.one_apply, RefinedMackeyCoordinates.ite_classical] using hu
+  · rw [hW]
+    apply Matrix.ext
+    intro x y
+    have hu := congrArg (fun A : Matrix (R × H) (R × H) Complex => A x y) (RefinedInstrument.W_row_unitary f)
+    simpa only [Matrix.one_apply, RefinedMackeyCoordinates.ite_classical] using hu
+  · intro r ρ
+    rw [hD, hQ, hW, hK]
+    exact RefinedInstrument.recorded_density_branch f r ρ

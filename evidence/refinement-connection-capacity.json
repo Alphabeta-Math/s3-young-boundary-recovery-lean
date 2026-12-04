@@ -1,0 +1,15 @@
+{
+  "time": "2026-12-04T08:38:33.359076+00:00",
+  "action": "Temporarily permit a fourth scheduler work slot solely to drain a fully checked queued connection while three existing teams finish helper rounds",
+  "previous_scheduler_slots": 3,
+  "temporary_scheduler_slots": 4,
+  "actual_codex_process_cap": 3,
+  "enforcement": "Unchanged project tools/codex-worker.py range(3-reserved) flock slots; no assistant reservation",
+  "compiler_jobs": 1,
+  "connection": "RefinementToTheDesiredInstrument",
+  "restore": "Restore scheduler slots to3 after admission/compilation; no new model-concurrency authorization inferred",
+  "restored_at": "2026-12-04T08:40:26.573380+00:00",
+  "restored_scheduler_slots": 3,
+  "connection_native_registered": true,
+  "actual_codex_cap_unchanged": 3
+}

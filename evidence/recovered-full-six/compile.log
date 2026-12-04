@@ -1,0 +1,4 @@
+evidence/recovered-full-six/Check.lean:325:0: warning: Definition `RecoveredFullSixExact` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'RecoveredFullSixExact' depends on axioms: [propext, Classical.choice, Quot.sound]

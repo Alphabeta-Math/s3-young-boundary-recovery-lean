@@ -1,0 +1,9 @@
+ProjectionConnection.lean:15:4: warning: Variable name `c` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'EvaluatedMackeyInclusionAndProjectionMaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvaluatedMackeyLocal.evaluatedI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixVectorProjectionConnection' depends on axioms: [propext, Classical.choice, Quot.sound]

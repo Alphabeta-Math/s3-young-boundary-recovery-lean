@@ -74,3 +74,17 @@ show exit0 and standard axioms for all nine included declarations. The
 reference identities have explicit index types to avoid CStarMatrix inference
 competition under full consumer imports. These generic local helpers still
 require the actual branch identity and grant no credit for a physical endpoint.
+
+
+## Three-edge sign support without a distance cycle
+
+`research/logical-sign-helper/Support.lean` has two checked local lemmas at
+the exact basis-kernel support predicate of the reviewed sign endpoint.
+Diagonal coefficients depend only on labels in the support; a one-edge
+toggle that changes that coefficient therefore forces that edge into every
+support. For Z, toggle one top edge from identity to a transposition:
++1 becomes -1. Thus `top ⊆ S`, so card S≥3, without invoking the later
+code-distance theorem. Both generic lemmas compile under full project
+imports with standard axioms; README, log and source-bound receipt specify
+remaining concrete obligations. This is ordinary local decomposition within
+the unchanged endpoint, not a new plan ID or an assumed code property.
