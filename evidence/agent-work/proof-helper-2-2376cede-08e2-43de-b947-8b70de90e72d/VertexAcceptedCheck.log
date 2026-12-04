@@ -1,0 +1,8 @@
+'EV64.vc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EV64.a_ne_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EV64.H_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EV64.ancilla_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EV64.uniform_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EV64.accepted_avg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EV64.avg_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EV64.accepted_half' depends on axioms: [propext, Classical.choice, Quot.sound]

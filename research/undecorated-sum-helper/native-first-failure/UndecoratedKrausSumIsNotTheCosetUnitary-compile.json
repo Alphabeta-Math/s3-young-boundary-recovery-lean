@@ -1,0 +1,32 @@
+{
+  "source_sha256": "ef56b070255524fe9877b9227fbef285ffd7212c472ec3bd6ee66ddc2bd27087",
+  "commands": [
+    [
+      "bash",
+      "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh",
+      "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock",
+      "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lean",
+      "-j1",
+      "-o",
+      ".lake/build/lib/lean/Proofs/UndecoratedKrausSumIsNotTheCosetUnitary.olean",
+      "Proofs/UndecoratedKrausSumIsNotTheCosetUnitary.lean"
+    ],
+    [
+      "bash",
+      "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh",
+      "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock",
+      "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lean",
+      "-j1",
+      "evidence/UndecoratedKrausSumIsNotTheCosetUnitary-axioms.lean"
+    ]
+  ],
+  "build": {
+    "code": 1,
+    "output": "Proofs/UndecoratedKrausSumIsNotTheCosetUnitary.lean:23:0: warning: automatically included section variable(s) unused in theorem `UndecoratedSum.entry`:\n  [Fintype H]\n  [Fintype G]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [Fintype H] [Fintype G] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`\nProofs/UndecoratedKrausSumIsNotTheCosetUnitary.lean:28:41: warning: This simp argument is unused:\n  eq_comm\n\nHint: Omit it from the simp argument list.\n  [apply] simp [sumRows, Matrix.sum_apply, RefinedInstrument.row, RefinedInstrument.W, f.injective.eq_iff,\n    Prod.mk.injEq]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nProofs/UndecoratedKrausSumIsNotTheCosetUnitary.lean:48:46: warning: This simp argument is unused:\n  Matrix.one_apply\n\nHint: Omit it from the simp argument list.\n  [apply] simp [Fintype.sum_prod_type]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nProofs/UndecoratedKrausSumIsNotTheCosetUnitary.lean:49:37: warning: This simp argument is unused:\n  Matrix.one_apply\n\nHint: Omit it from the simp argument list.\n  [apply] simp [Fintype.sum_prod_type, hk, Ne.symm hk]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nProofs/UndecoratedKrausSumIsNotTheCosetUnitary.lean:49:59: warning: This simp argument is unused:\n  Ne.symm hk\n\nHint: Omit it from the simp argument list.\n  [apply] simp [Fintype.sum_prod_type, Matrix.one_apply, hk]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n'UndecoratedSum.entry' depends on axioms: [propext, Classical.choice, Quot.sound]\n'UndecoratedSum.gram' depends on axioms: [propext, Classical.choice, Quot.sound]\nProofs/UndecoratedKrausSumIsNotTheCosetUnitary.lean:113:2: warning: Try this: \n  letI̵\n\nThe goal is a proposition, so `let` is preferred over `letI`.\nThe difference between `let` and `letI` is that `letI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`\nProofs/UndecoratedKrausSumIsNotTheCosetUnitary.lean:133:60: error: unsolved goals\ncase pos\nG : Type := Equiv.Perm (Fin 3)\na : G := Equiv.swap 0 1\nb : G := Equiv.swap 1 2\nc : G := Equiv.swap 0 2\nH : Type := ↥{1, a}\nR : Finset G := {1, b, c}\nJ : G → Matrix G H ℂ := fun r g h => if g = ↑h * r then 1 else 0\nK : G → Matrix H G ℂ := fun r => (J r)ᴴ\nS : Matrix H G ℂ := R.sum K\nthis : (p : Prop) → Decidable p := Classical.propDecidable\nha : a = ActualCosetCoordinates.a\nhb : b = ActualCosetCoordinates.b\nhc : c = ActualCosetCoordinates.c\nRR : Type := ↥R\nlabel : H ≃ ↥ActualCosetCoordinates.H := PhysicalModelBridges.subgroupLabelEquiv {1, a} ActualCosetCoordinates.H ⋯\nreps : RR ≃ ActualCosetCoordinates.R :=\n  { toFun := fun r => ⟨↑r, ⋯⟩, invFun := fun r => ⟨↑r, ⋯⟩, left_inv := ⋯, right_inv := ⋯ }\nf : RR × H ≃ G := (reps.prodCongr label).trans ActualCosetCoordinates.equivalence\nhf : ∀ (r : RR) (h : H), f (r, h) = ↑h * ↑r\nr : RR\nh : H\ng : G\nhe : g = ↑h * ↑r\n⊢ (fun g h => if g = ↑h * ↑r then 1 else 0)ᴴ h (↑h * ↑r) = 1\n\ncase neg\nG : Type := Equiv.Perm (Fin 3)\na : G := Equiv.swap 0 1\nb : G := Equiv.swap 1 2\nc : G := Equiv.swap 0 2\nH : Type := ↥{1, a}\nR : Finset G := {1, b, c}\nJ : G → Matrix G H ℂ := fun r g h => if g = ↑h * r then 1 else 0\nK : G → Matrix H G ℂ := fun r => (J r)ᴴ\nS : Matrix H G ℂ := R.sum K\nthis : (p : Prop) → Decidable p := Classical.propDecidable\nha : a = ActualCosetCoordinates.a\nhb : b = ActualCosetCoordinates.b\nhc : c = ActualCosetCoordinates.c\nRR : Type := ↥R\nlabel : H ≃ ↥ActualCosetCoordinates.H := PhysicalModelBridges.subgroupLabelEquiv {1, a} ActualCosetCoordinates.H ⋯\nreps : RR ≃ ActualCosetCoordinates.R :=\n  { toFun := fun r => ⟨↑r, ⋯⟩, invFun := fun r => ⟨↑r, ⋯⟩, left_inv := ⋯, right_inv := ⋯ }\nf : RR × H ≃ G := (reps.prodCongr label).trans ActualCosetCoordinates.equivalence\nhf : ∀ (r : RR) (h : H), f (r, h) = ↑h * ↑r\nr : RR\nh : H\ng : G\nhe : ¬g = ↑h * ↑r\n⊢ (fun g h => if g = ↑h * ↑r then 1 else 0)ᴴ h g = 0\nProofs/UndecoratedKrausSumIsNotTheCosetUnitary.lean:153:53: warning: `simp` already closes the goal\n\nHint: Use `simp` instead of `simpa`:\n  [apply] simp at hc\n\nNote: This linter can be disabled with `set_option linter.unnecessarySimpa false`\nProofs/UndecoratedKrausSumIsNotTheCosetUnitary.lean:135:21: warning: This simp argument is unused:\n  Matrix.conjTranspose_apply\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [K, J, RefinedInstrument.row, RefinedInstrument.W, hf, RefinedMackeyCoordinates.ite_classical]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n"
+  },
+  "axioms": {
+    "code": 1,
+    "output": "Compilation failed; no axiom audit."
+  },
+  "ok": false
+}

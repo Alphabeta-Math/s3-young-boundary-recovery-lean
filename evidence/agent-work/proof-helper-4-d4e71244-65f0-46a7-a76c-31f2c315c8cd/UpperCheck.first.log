@@ -1,0 +1,44 @@
+UpperCheck.lean:14:2: error: Type mismatch
+  WeightThreeSign13.Z_coeff out inp
+has type
+  (WeightThreeSign13.Z fun₀ | inp => 1) out =
+    @ite ℂ (out = inp) (WeightThreeSign13.propDec (out = inp)) (WeightThreeSign13.phase out) 0
+but is expected to have type
+  Zm out inp = @ite ℂ (out = inp) (Fintype.decidablePiFintype out inp) (WeightThreeSign13.phase out) 0
+UpperCheck.lean:17:2: error: Type mismatch
+  WeightThreeSign13.support_top
+has type
+  WeightThreeSign13.supported WeightThreeSign13.top WeightThreeSign13.Z
+but is expected to have type
+  supported WeightThreeSign13.top Zm
+UpperCheck.lean:33:2: error: Tactic `apply` failed: could not unify the conclusion of `Finset.sum_congr rfl`
+  Finset.sum ?m.82 ?m.79 = Finset.sum ?m.82 ?m.80
+with the goal
+  ∑ i ∈ s, r * (WeightThreeSign13.phase out * if out = WeightThreeSign13.z g i then 1 else 0) =
+    WeightThreeSign13.sign g * (r * ∑ i ∈ s, if out = WeightThreeSign13.z g i then 1 else 0)
+
+Note: The full type of `Finset.sum_congr rfl` is
+  (∀ x ∈ ?m.82, ?m.79 x = ?m.80 x) → Finset.sum ?m.82 ?m.79 = Finset.sum ?m.82 ?m.80
+
+g : G
+s : Finset WeightThreeSign13.Q
+r : ℂ
+out : C
+⊢ ∑ i ∈ s, r * (WeightThreeSign13.phase out * if out = WeightThreeSign13.z g i then 1 else 0) =
+    WeightThreeSign13.sign g * (r * ∑ i ∈ s, if out = WeightThreeSign13.z g i then 1 else 0)
+UpperCheck.lean:43:8: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (200000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+UpperCheck.lean:98:10: error: synthesized type class instance is not definitionally equal to expression inferred by typing rules, synthesized
+  fun a b => Fintype.decidableEqEquivFintype a b
+inferred
+  fun a b => WeightThreeSign13.propDec (a = b)
+'EndpointDistance13.Zm_supported' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'EndpointDistance13.Zm_compression_G' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'EndpointDistance13.Zm_compression_M' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'EndpointDistance13.Zm_nondetectable_G' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'EndpointDistance13.Zm_nondetectable_M' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'EndpointDistance13.distance_G_three' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'EndpointDistance13.distance_M_three' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

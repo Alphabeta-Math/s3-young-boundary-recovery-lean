@@ -1,0 +1,11 @@
+{
+  "time": "2026-12-04T09:37:00.369595+00:00",
+  "actual_exec_session": 34919,
+  "exit_code": 0,
+  "standard_axioms_only": true,
+  "scope": "Four generic sparse matrix propagation identities only; full physical endpoint is not yet registered.",
+  "inputs": {
+    "research/sparse-branch-helper/Transitions.lean": "1415a156c403fd9b0642e1a5aabc711af0419af3451aade237ae405335c846b3",
+    "research/sparse-branch-helper/compile.log": "0c4502be68dcc499549c679445e150ae60d897618a9019c76ba71c683db54c3d"
+  }
+}

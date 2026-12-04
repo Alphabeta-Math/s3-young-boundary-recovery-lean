@@ -1,0 +1,198 @@
+'PhysicalModelBridges.s3Label_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicalModelBridges.configuration_z' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicalModelBridges.configuration_top_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicalModelBridges.configuration_boundary_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicalModelBridges.configuration_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+research/sparse-branch-helper/EndpointCheck.lean:142:66: warning: This simp argument is unused:
+  eq_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [transition, Matrix.col_apply, ket, Pi.single_apply, hp]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/sparse-branch-helper/EndpointCheck.lean:159:20: warning: This simp argument is unused:
+  transition_ket
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hp, hq, transition, Function.comp_apply, ket, Pi.single_apply, eq_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/sparse-branch-helper/EndpointCheck.lean:159:74: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hp, hq, transition_ket, transition, Function.comp_apply, ket, eq_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/sparse-branch-helper/EndpointCheck.lean:160:8: warning: This simp argument is unused:
+  eq_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hp, hq, transition_ket, transition, Function.comp_apply, ket, Pi.single_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/sparse-branch-helper/EndpointCheck.lean:170:58: warning: This simp argument is unused:
+  eq_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [encoding, ket, Pi.single_apply, Finset.sum_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/sparse-branch-helper/EndpointCheck.lean:172:0: warning: automatically included section variable(s) unused in theorem `SparseBranch.propagate`:
+  [Fintype D]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype D] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+research/sparse-branch-helper/EndpointCheck.lean:185:62: warning: This simp argument is unused:
+  eq_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hp, ket, Pi.single_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'SparseBranch.transition_ket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseBranch.transition_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseBranch.encoding_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseBranch.propagate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualBranchTransport.configuration_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualBranchTransport.indicator_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualBranchTransport.physical_scalar_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualBranchTransport.physical_zero_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+research/sparse-branch-helper/EndpointCheck.lean:278:60: warning: This simp argument is unused:
+  and_left_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [transition, Function.comp_def, and_assoc, and_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'SparseBranch.three_selected_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualBranchTransport.topAction_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+research/sparse-branch-helper/EndpointCheck.lean:380:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+research/sparse-branch-helper/EndpointCheck.lean:392:63: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [K, Matrix.conjTranspose_apply, SparseBranch.ket, h0, he]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/sparse-branch-helper/EndpointCheck.lean:398:63: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [K, Matrix.conjTranspose_apply, SparseBranch.ket, hne, heq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ActualBranchTransport.selection_tuple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualBranchTransport.branch_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualBranchTransport.branch_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+research/sparse-branch-helper/EndpointCheck.lean:563:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+research/sparse-branch-helper/EndpointCheck.lean:644:87: error: unsolved goals
+G : Type := Equiv.Perm (Fin 3)
+a : G := Equiv.swap 0 1
+b : G := Equiv.swap 1 2
+c : G := Equiv.swap 0 2
+H : Finset G := {1, a}
+representatives : Finset G := {1, b, c}
+R : Type := ↥representatives
+M : Type := ↥H
+Edge : Type := Fin 3 × Fin 3 ⊕ Fin 2 × Fin 2
+Configuration : Type := Edge → G
+Potential : Type := Fin 2 × Fin 3 → G
+Operator : Type := Matrix Configuration Configuration ℂ
+rightCoset : G → Finset G := fun r => Finset.image (fun h => h * r) H
+z : G → Potential → Configuration :=
+  fun g q edge =>
+    match edge with
+    | Sum.inl (x, y) => if x = 0 then g * (q (0, y))⁻¹ else if x = 1 then q (0, y) * (q (1, y))⁻¹ else q (1, y)
+    | Sum.inr (x, y) => q (x, y.castSucc) * (q (x, y.succ))⁻¹
+mixedTuples : Finset Potential := {q | ∀ (x : Fin 2), q (x, 2) ∈ H}
+VG : Matrix Configuration G ℂ := fun out g => 1 / 216 * ∑ q, if out = z g q then 1 else 0
+VM : Matrix Configuration M ℂ := fun out h => 1 / 72 * ∑ q ∈ mixedTuples, if out = z (↑h) q then 1 else 0
+J : R → Matrix G M ℂ := fun r g h => if g = ↑h * ↑r then 1 else 0
+K : R → Matrix M G ℂ := fun r => (J r).conjTranspose
+Q : G → Fin 3 → Operator := fun s j out inp => if out = inp ∧ inp (Sum.inl (j, 2)) ∈ rightCoset s then 1 else 0
+vertexAction : Fin 2 → G → Configuration → Configuration :=
+  fun j s cfg edge =>
+    match edge with
+    | Sum.inl (x, y) =>
+      if (x, y) = (j.castSucc, 2) then cfg edge * s⁻¹ else if (x, y) = (j.succ, 2) then s * cfg edge else cfg edge
+    | Sum.inr (x, y) => if (x, y) = (j, 1) then cfg edge * s⁻¹ else cfg edge
+W : Fin 2 → G → Operator := fun j s out inp => if out = vertexAction j s inp then 1 else 0
+boundaryAction : G → Configuration → Configuration :=
+  fun r cfg edge =>
+    match edge with
+    | Sum.inl (x, snd) => if x = 2 then cfg edge * r⁻¹ else cfg edge
+    | Sum.inr val => cfg edge
+T : G → Operator := fun r out inp => if out = boundaryAction r inp then 1 else 0
+B : R → R → R → Operator := fun s₁ s₂ r => T ↑r * Q (↑r) 2 * W 1 ↑s₂ * Q (↑s₂) 1 * W 0 ↑s₁ * Q (↑s₁) 0
+encodedOutcome : R → Matrix G G ℂ → Operator := fun r ρ => VM * (K r * ρ * (K r).conjTranspose) * VM.conjTranspose
+branchOutcome : R → R → R → Matrix G G ℂ → Operator :=
+  fun s₁ s₂ r ρ => B s₁ s₂ r * (VG * ρ * VG.conjTranspose) * Matrix.conjTranspose (B s₁ s₂ r)
+this : (p : Prop) → Decidable p := Classical.propDecidable
+ha : a = ActualCosetCoordinates.a
+hb : b = ActualCosetCoordinates.b
+hc : c = ActualCosetCoordinates.c
+hH : H = FixedTuple13.H
+hcoset : ∀ (r : G), rightCoset r = FixedTuple13.coset r
+hz : ∀ (g : G) (q : Potential), z g q = VertexOrbits13.z g q
+hmixed : mixedTuples = FixedTuple13.output
+label : M ≃ ActualBranchTransport.M :=
+  { toFun := fun h => ⟨↑h, ⋯⟩, invFun := fun h => ⟨↑h, ⋯⟩, left_inv := ⋯, right_inv := ⋯ }
+hVG : VG = ActualBranchTransport.VG
+hVM : ∀ (out : Configuration) (h : M), VM out h = ActualBranchTransport.VM out (label h)
+hK : ∀ (r : R) (h : M) (g : G), K r h g = ActualBranchTransport.K (↑r) (label h) g
+hVMK : ∀ (r : R), VM * K r = ActualBranchTransport.VM * ActualBranchTransport.K ↑r
+hQ : ∀ (s : G) (j : Fin 3), Q s j = ActualBranchTransport.Qop s j
+hvertex : ∀ (j : Fin 2) (s : G) (inp : Configuration), vertexAction j s inp = ActualBranchTransport.topAction j s inp
+hboundary : ∀ (r : G) (inp : Configuration), boundaryAction r inp = PhysicalModelBridges.boundaryAction r inp
+hW : ∀ (j : Fin 2) (s : G), W j s = ActualBranchTransport.Wop j s
+hT : ∀ (r : G), T r = ActualBranchTransport.Top r
+s₁ s₂ r : R
+⊢ ActualBranchTransport.Top ↑r * ActualBranchTransport.Qop (↑r) 2 * ActualBranchTransport.Wop 1 ↑s₂ *
+          ActualBranchTransport.Qop (↑s₂) 1 *
+        ActualBranchTransport.Wop 0 ↑s₁ *
+      ActualBranchTransport.Qop (↑s₁) 0 =
+    FullBranchAdapters.canonicalMul
+      (FullBranchAdapters.canonicalMul
+        (FullBranchAdapters.canonicalMul
+          (FullBranchAdapters.canonicalMul
+            (FullBranchAdapters.canonicalMul (ActualBranchTransport.Top ↑r) (ActualBranchTransport.Qop (↑r) 2))
+            (ActualBranchTransport.Wop 1 ↑s₂))
+          (ActualBranchTransport.Qop (↑s₂) 1))
+        (ActualBranchTransport.Wop 0 ↑s₁))
+      (ActualBranchTransport.Qop (↑s₁) 0)
+research/sparse-branch-helper/EndpointCheck.lean:657:10: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (2000000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+research/sparse-branch-helper/EndpointCheck.lean:486:1: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (2000000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+research/sparse-branch-helper/EndpointCheck.lean:646:49: warning: This simp argument is unused:
+  FullBranchAdapters.square_mul_canonical
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [FullBranchAdapters.mul_canonical, hQ, hW, hT]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'RootFullBranch' does not depend on any axioms
+research/sparse-branch-helper/EndpointCheck.lean:683:8: error: (kernel) unknown constant 'RootFullBranch'
+'RootFullBranchClosed' depends on axioms: [RootFullBranchClosed, propext, Classical.choice, Quot.sound]

@@ -36,7 +36,7 @@ Hint: Omit it from the simp argument list.
 Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
 'UndecoratedSum.entry' depends on axioms: [propext, Classical.choice, Quot.sound]
 'UndecoratedSum.gram' depends on axioms: [propext, Classical.choice, Quot.sound]
-research/undecorated-sum-helper/EndpointCheck.lean:108:2: warning: Try this: 
+research/undecorated-sum-helper/EndpointCheck.lean:112:2: warning: Try this: 
   letI̵
 
 The goal is a proposition, so `let` is preferred over `letI`.
@@ -44,14 +44,14 @@ The difference between `let` and `letI` is that `letI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-research/undecorated-sum-helper/EndpointCheck.lean:148:53: warning: `simp` already closes the goal
+research/undecorated-sum-helper/EndpointCheck.lean:152:53: warning: `simp` already closes the goal
 
 Hint: Use `simp` instead of `simpa`:
   [apply] simp at hc
 
 Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
 'RootUndecorated' depends on axioms: [propext, Classical.choice, Quot.sound]
-research/undecorated-sum-helper/EndpointCheck.lean:152:0: warning: Definition `RootUndecoratedClosed` is a proposition; use `theorem` instead of `def`
+research/undecorated-sum-helper/EndpointCheck.lean:156:0: warning: Definition `RootUndecoratedClosed` is a proposition; use `theorem` instead of `def`
 
 Note: This linter can be disabled with `set_option linter.defProp false`
 'RootUndecoratedClosed' depends on axioms: [propext, Classical.choice, Quot.sound]

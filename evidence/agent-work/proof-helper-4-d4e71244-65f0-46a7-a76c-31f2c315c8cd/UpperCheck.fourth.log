@@ -1,0 +1,14 @@
+UpperCheck.lean:33:51: warning: This simp argument is unused:
+  LocalChecks13.ite_decider
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [WeightThreeSign13.orbit_coefficients]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'EndpointDistance13.Zm_supported' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EndpointDistance13.Zm_compression_G' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EndpointDistance13.Zm_compression_M' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EndpointDistance13.Zm_nondetectable_G' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EndpointDistance13.Zm_nondetectable_M' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EndpointDistance13.distance_G_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EndpointDistance13.distance_M_three' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,75 @@
+Frame.lean:21:0: warning: automatically included section variable(s) unused in theorem `OneEdgeFrame.update_iff`:
+  [Fintype E]
+  [Fintype X]
+  [DecidableEq X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype E] [Fintype X] [DecidableEq X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Frame.lean:75:8: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+Frame.lean:78:38: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [unit, Function.update_idem, Ne.symm h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Frame.lean:128:0: warning: automatically included section variable(s) unused in theorem `OneEdgeFrame.pair_card_le_two`:
+  [Fintype E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Frame.lean:131:0: warning: automatically included section variable(s) unused in theorem `OneEdgeFrame.supported_mono`:
+  [Fintype X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Frame.lean:171:10: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [mul_ite, ite_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Frame.lean:183:0: warning: automatically included section variable(s) unused in theorem `OneEdgeFrame.unit_mem_frameSpan`:
+  [Fintype X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Frame.lean:211:0: warning: automatically included section variable(s) unused in theorem `OneEdgeFrame.unit_diagonal_apply`:
+  [Fintype X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Frame.lean:234:0: warning: automatically included section variable(s) unused in theorem `OneEdgeFrame.supported_smul`:
+  [Fintype X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Frame.lean:242:0: warning: automatically included section variable(s) unused in theorem `OneEdgeFrame.span_scaled_frame`:
+  [Fintype X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Frame.lean:299:2: error: Type mismatch: After simplification, term
+  h
+ has type
+  @Eq (Matrix (OneEdgeFrame.Config Edge G) (OneEdgeFrame.Config Edge G) ℂ)
+    (∑ i, Matrix.conjTranspose (OneEdgeFrame.frame i) * OneEdgeFrame.frame i) (↑78 • 1)
+but is expected to have type
+  @Eq (Matrix C C ℂ) (∑ i, Matrix.conjTranspose (F i) * F i) (78 • 1)
+Frame.lean:358:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  ∑ i, ?g (indexEquiv i)
+in the target expression
+  ∑ i, Matrix.conjTranspose (N (indexEquiv i)) * N (indexEquiv i) = 1
+
+⊢ ∑ i, Matrix.conjTranspose (N (indexEquiv i)) * N (indexEquiv i) = 1

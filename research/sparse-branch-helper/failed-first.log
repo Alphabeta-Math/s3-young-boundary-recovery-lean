@@ -1,0 +1,49 @@
+research/sparse-branch-helper/Transitions.lean:17:0: warning: automatically included section variable(s) unused in theorem `SparseBranch.transition_ket`:
+  [Fintype D]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype D] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+research/sparse-branch-helper/Transitions.lean:23:66: warning: This simp argument is unused:
+  eq_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [transition, Matrix.col_apply, ket, Pi.single_apply, hp]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/sparse-branch-helper/Transitions.lean:31:23: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  Fintype E
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+research/sparse-branch-helper/Transitions.lean:31:78: error: Application type mismatch: The argument
+  ket c
+has type
+  C → ℂ
+but is expected to have type
+  Matrix ?m.33 E (D → ℂ)
+in the application
+  Matrix.mulVec_mulVec (transition g q) ?m.43 (ket c)
+research/sparse-branch-helper/Transitions.lean:47:0: warning: automatically included section variable(s) unused in theorem `SparseBranch.encoding_column`:
+  [Fintype C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+research/sparse-branch-helper/Transitions.lean:50:58: warning: This simp argument is unused:
+  eq_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [encoding, ket, Pi.single_apply, Finset.sum_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/sparse-branch-helper/Transitions.lean:65:62: warning: This simp argument is unused:
+  eq_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hp, ket, Pi.single_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'SparseBranch.transition_ket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseBranch.transition_comp' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'SparseBranch.encoding_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseBranch.propagate' depends on axioms: [propext, Classical.choice, Quot.sound]

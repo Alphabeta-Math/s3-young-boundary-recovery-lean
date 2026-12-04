@@ -1,0 +1,41 @@
+Check.lean:76:7: error: synthesized type class instance is not definitionally equal to expression inferred by typing rules, synthesized
+  fun a => instDecidableAnd
+inferred
+  fun a => Classical.propDecidable (a (0, 2) ∈ H ∧ a (1, 2) ∈ H)
+Check.lean:78:40: error: Application type mismatch: The argument
+  hh
+has type
+  h ∈ H
+but is expected to have type
+  h ∈ VertexOrbits13.H
+in the application
+  And.intro hh
+Check.lean:81:10: error: Type mismatch
+  hq'.left
+has type
+  q (0, 2) ∈ H
+but is expected to have type
+  q ((fun i => i) ⟨0, ⋯⟩, 2) ∈ VertexOrbits13.H
+Check.lean:82:10: error: Type mismatch
+  hq'.right
+has type
+  q (1, 2) ∈ H
+but is expected to have type
+  q ((fun i => i) ⟨1, ⋯⟩, 2) ∈ VertexOrbits13.H
+Check.lean:84:4: error: Type mismatch
+  ht k
+has type
+  VertexOrbits13.z h q (Sum.inl (k, 2)) ∈ VertexOrbits13.H
+but is expected to have type
+  (z h q).1 (k, 2) ∈ H
+Check.lean:92:4: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (1000000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+Check.lean:9:0: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (1000000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+'endpoint' does not depend on any axioms

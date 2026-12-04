@@ -128,3 +128,36 @@ uses actual pinned mathlib results. The endpoints still require their actual
 physical probabilities (including the width-dependent probability in
 KnownInputRetryCostAndWidthDependentYield), with fresh supplied preparations.
 This local algebra does not permit retrying an unknown abort state.
+
+### Checked full microscopic matrix branch, canonical presentation
+
+For ExactFullLatticeBranchIdentity, root has checked the entire canonical
+matrix identity in `research/sparse-branch-helper/MatrixCheck.lean`:
+`ActualBranchTransport.branch_identity` gives the actual thirteen-edge
+`Bop s1 s2 r * VG = (1/3) • (VM * K r)`, for every representative r and
+arbitrary s1,s2. The whole compile exited zero with standard axioms only;
+`matrix-verification.json` binds the source and log. This combines the
+registered selected-tuple bijection and physical configuration actions with
+four generic sparse matrix-column identities, plus the actual top-action
+connection. No assumed decoder, code identity, or Hilbert-norm adapter occurs.
+The selected and mixed tuple sums remain symbolic.
+
+Root is separately working on the exact reviewed-type adapter and density /
+record consequences in EndpointProof.lean.in and EndpointCheck.lean. Those
+candidates are NOT yet certified; do not cite their attempted checks as a
+proof. The canonical MatrixCheck.lean and its receipt are the checked source.
+All helper declarations can be ordinary local support; no new plan item or
+statement change is needed. A concrete source instance mismatch remains in
+the reviewed adapter's VG finite sum. When comparing two universes of the
+same finite type with different Fintype instances, direct Fintype.sum_equiv
+can trigger huge definitional evaluation. Use Finset.sum_nbij with identity
+and symbolic membership proofs instead. The six physical matrices and
+logical subtype equivalence still need their exact statement connections.
+
+Update: the root `research/sparse-branch-helper/EndpointCheck.lean` now compiles
+in its entirety with exit zero and standard axioms, including the fresh exact
+reviewed-type @RootFullBranchClosed check. See endpoint-verification.json.
+The entire reviewed ExactFullLatticeBranchIdentity, with density and nine-record
+sum consequences, is queued through the normal controller connection API.
+Native registration still owns credit. The earlier caveat about the adapter
+being uncertified is historical and superseded by this source-bound receipt.

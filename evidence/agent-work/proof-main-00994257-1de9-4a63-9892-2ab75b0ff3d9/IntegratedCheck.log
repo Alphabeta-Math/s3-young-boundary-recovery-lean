@@ -1,0 +1,5 @@
+'ExactFiniteConfigurationAudit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteAudit13.sequential_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteAudit13.marginal_equality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteAudit13.readout_audit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteAudit13.parallel_counts' depends on axioms: [propext, Classical.choice, Quot.sound]

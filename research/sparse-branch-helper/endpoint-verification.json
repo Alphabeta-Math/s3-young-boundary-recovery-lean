@@ -1,0 +1,17 @@
+{
+  "time": "2026-12-04T10:15:56.503233+00:00",
+  "actual_exec_session": 35691,
+  "exit_code": 0,
+  "standard_axioms_only": true,
+  "exact_reviewed_type_closed_check": true,
+  "reviewed_type_sha256": "2ff38dc775f4c85831fbc818f687dc5d6e387cbe36208664a01b0ad38ad7ea86",
+  "scope": "Entire unchanged reviewed full-lattice branch theorem, including arbitrary density matrices and the sum over all nine internal record pairs. No assumed code identity, new mathematical hypothesis, or new plan item.",
+  "inputs": {
+    "research/sparse-branch-helper/EndpointProof.lean.in": "3b72eb78a2f5d425404b18a04ea7bf506789548781494650066e176a460ef36e",
+    "research/sparse-branch-helper/EndpointAdapters.lean.in": "323cbd48dd129098de6acc1f2790d8a7638a22ff1d3a2321d266c3350b318bc8",
+    "research/sparse-branch-helper/EndpointCheck.lean": "52cd381577248e58397666f17071c28f36bc5ad1945afb24d5203e401e90a6b2",
+    "research/sparse-branch-helper/endpoint-compile.log": "1d454a3ee1882a49b8e0eaa483a1d31a4240c2f144502190b9fb29a674991ccc",
+    "research/sparse-branch-helper/native-connection.json": "7a44a9ca92da796ca2153390082b0e61fe1a7e6f46626c86bd4ac57409019f76",
+    "research/sparse-branch-helper/prepare-endpoint-check.py": "707191ea6f80236b73003566243cd0faa9f434e63d04a987c2197be1ed779826"
+  }
+}

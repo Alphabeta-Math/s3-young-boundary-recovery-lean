@@ -1,0 +1,163 @@
+Frame.lean:19:0: warning: automatically included section variable(s) unused in theorem `OneEdgeFrame.update_iff`:
+  [Fintype E]
+  [Fintype X]
+  [DecidableEq X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype E] [Fintype X] [DecidableEq X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Frame.lean:71:18: error: simp_all made no progress
+
+Note: The target expression is not type-correct under the `implicit` transparency level, which may have triggered the failure. This is usually caused by unfolding of semireducible definitions in prior tactic steps. Use `set_option linter.tacticCheckInstances true` to investigate the source of the issue.
+Full error:
+  function expected
+    unit e a d out
+Frame.lean:71:18: error: simp_all made no progress
+
+Note: The target expression is not type-correct under the `implicit` transparency level, which may have triggered the failure. This is usually caused by unfolding of semireducible definitions in prior tactic steps. Use `set_option linter.tacticCheckInstances true` to investigate the source of the issue.
+Full error:
+  function expected
+    unit e a d out
+Frame.lean:122:0: warning: automatically included section variable(s) unused in theorem `OneEdgeFrame.pair_card_le_two`:
+  [Fintype E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Frame.lean:125:0: warning: automatically included section variable(s) unused in theorem `OneEdgeFrame.supported_mono`:
+  [Fintype X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Frame.lean:165:2: error: unsolved goals
+case pos
+E : Type u_1
+X : Type u_2
+inst✝³ : Fintype E
+inst✝² : DecidableEq E
+inst✝¹ : Fintype X
+inst✝ : DecidableEq X
+e : E
+O : Op E X
+A : Matrix (↥{e} → X) (↥{e} → X) ℂ
+hA :
+  ∀ (out inp : Config E X),
+    O out inp = if ∀ e_1 ∉ {e}, out e_1 = inp e_1 then A (fun e_1 => out ↑e_1) fun e_1 => inp ↑e_1 else 0
+out inp : Config E X
+hout : (fun f => out ↑f) = fun x => out e
+hinp : (fun f => inp ↑f) = fun x => inp e
+h : ∀ (f : E), f ≠ e → out f = inp f
+⊢ ∑ x, ∑ x_1, (A (fun x_2 => x) fun x => x_1) * unit e x x_1 out inp =
+    if ∀ (e_1 : E), ¬e = e_1 → out e_1 = inp e_1 then A (fun x => out e) fun x => inp e else 0
+Frame.lean:166:2: error: unsolved goals
+case neg
+E : Type u_1
+X : Type u_2
+inst✝³ : Fintype E
+inst✝² : DecidableEq E
+inst✝¹ : Fintype X
+inst✝ : DecidableEq X
+e : E
+O : Op E X
+A : Matrix (↥{e} → X) (↥{e} → X) ℂ
+hA :
+  ∀ (out inp : Config E X),
+    O out inp = if ∀ e_1 ∉ {e}, out e_1 = inp e_1 then A (fun e_1 => out ↑e_1) fun e_1 => inp ↑e_1 else 0
+out inp : Config E X
+hout : (fun f => out ↑f) = fun x => out e
+hinp : (fun f => inp ↑f) = fun x => inp e
+h : ¬∀ (f : E), f ≠ e → out f = inp f
+⊢ 0 = ∑ x, ∑ x_1, (A (fun x_2 => x) fun x => x_1) * unit e x x_1 out inp
+Frame.lean:162:13: warning: This simp argument is unused:
+  Finset.sum_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.smul_apply, smul_eq_mul, unit_apply, Finset.mem_singleton, hout, hinp]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Frame.lean:162:31: warning: This simp argument is unused:
+  Matrix.smul_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Finset.sum_apply, smul_eq_mul, unit_apply, Finset.mem_singleton, hout, hinp]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Frame.lean:162:50: warning: This simp argument is unused:
+  smul_eq_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Finset.sum_apply, Matrix.smul_apply, unit_apply, Finset.mem_singleton, hout, hinp]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Frame.lean:162:63: warning: This simp argument is unused:
+  unit_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Finset.sum_apply, Matrix.smul_apply, smul_eq_mul, Finset.mem_singleton, hout, hinp]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Frame.lean:165:10: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [mul_ite, eq_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Frame.lean:165:13: warning: This simp argument is unused:
+  mul_ite
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h, eq_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Frame.lean:177:0: warning: automatically included section variable(s) unused in theorem `OneEdgeFrame.unit_mem_frameSpan`:
+  [Fintype X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Frame.lean:203:8: error(lean.unknownIdentifier): Unknown constant `Submodule.mem_span_range_iff_exists_fun.mp`
+Frame.lean:210:4: error: `simp` made no progress
+Frame.lean:225:2: error: unsolved goals
+case neg
+E : Type u_1
+X : Type u_2
+inst✝³ : Fintype E
+inst✝² : DecidableEq E
+inst✝¹ : Fintype X
+inst✝ : DecidableEq X
+e : E
+out inp : Config E X
+h : ¬∀ (f : E), f ≠ e → out f = inp f
+ho : out ≠ inp
+⊢ ∑ c, unit e c c out inp = 0
+Frame.lean:208:13: warning: This simp argument is unused:
+  Finset.sum_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [unit_apply, Matrix.one_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Frame.lean:208:31: warning: This simp argument is unused:
+  unit_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Finset.sum_apply, Matrix.one_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Frame.lean:226:10: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ho]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Frame.lean:233:66: error: unsolved goals
+E : Type u_1
+X : Type u_2
+inst✝³ : Fintype E
+inst✝² : DecidableEq E
+inst✝¹ : Fintype X
+inst✝ : DecidableEq X
+⊢ ↑(Fintype.card E) * ↑(Fintype.card X) = ↑(Fintype.card E) • ↑(Fintype.card X) • 1

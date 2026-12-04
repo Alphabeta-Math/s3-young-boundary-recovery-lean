@@ -8,6 +8,7 @@ b=(root/'research/physical-model-bridges/Bridges.lean').read_text()
 # Only the generic label adapter, not unrelated physical adapters.
 b=b[b.index('namespace PhysicalModelBridges'):b.index('def s3LabelEquiv')]+ '\nend\nend PhysicalModelBridges\n'
 support=re.sub(r'^import .*\n','',a,flags=re.M)+'\n'+b
+support+='\nset_option maxHeartbeats 2000000\nset_option backward.isDefEq.respectTransparency false\nset_option backward.isDefEq.respectTransparency.types false\n'
 proof=(p/'EndpointProof.lean.in').read_text();t=s['translations'][name]['type']
 imports=['Mathlib','Proofs.RefinementToTheDesiredInstrument']
 source='\n'.join('import '+x for x in imports)+'\n'+support

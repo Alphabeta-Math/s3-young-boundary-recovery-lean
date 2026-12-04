@@ -1,0 +1,2 @@
+import Proofs.BothEndpointCodesHaveQuantumDistanceThree
+#print axioms BothEndpointCodesHaveQuantumDistanceThree

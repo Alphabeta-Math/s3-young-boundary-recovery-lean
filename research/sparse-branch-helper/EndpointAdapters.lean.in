@@ -1,0 +1,63 @@
+/- Decidable-instance adapters copied from the already checked finite coset
+connection; these preserve labels and the exact reviewed statement. -/
+namespace FullBranchAdapters
+theorem swap_eq {α : Type*} (i j : DecidableEq α) (x y : α) :
+    @Equiv.swap α i x y = @Equiv.swap α j x y := by
+  have hij : i = j := Subsingleton.elim _ _
+  cases hij
+  rfl
+
+theorem representative_card :
+    Fintype.card {r : ActualCosetCoordinates.G // r ∈ ActualCosetCoordinates.Rset} = 3 := by
+  rw [Fintype.card_coe]
+  decide
+
+noncomputable def canonicalMul {C D E : Type*} [Finite D]
+    (A : Matrix C D Complex) (B : Matrix D E Complex) : Matrix C E Complex :=
+  letI : Fintype D := Fintype.ofFinite D
+  A * B
+
+theorem mul_canonical {C D E : Type*} [i : Fintype D]
+    (A : Matrix C D Complex) (B : Matrix D E Complex) :
+    A * B = canonicalMul A B := by
+  let f : Fintype D → Matrix C E Complex := fun inst =>
+    letI : Fintype D := inst
+    A * B
+  exact congrArg f (Subsingleton.elim i (Fintype.ofFinite D))
+
+theorem square_mul_canonical {C : Type*} [i : Fintype C]
+    (A B : Matrix C C Complex) : A * B = canonicalMul A B := by
+  let f : Fintype C → Matrix C C Complex := fun inst =>
+    letI : Fintype C := inst
+    A * B
+  exact congrArg f (Subsingleton.elim i (Fintype.ofFinite C))
+
+/- The enumeration is an explicit argument so rewriting does not synthesize
+one fixed instance before it has matched the matrix product. -/
+theorem mul_fintype {C D E : Type*} [Finite D]
+    (A : Matrix C D Complex) (B : Matrix D E Complex) (d : Fintype D) :
+    (letI : Fintype D := d; (A * B : Matrix C E Complex)) =
+      (letI : Fintype D := Fintype.ofFinite D; (A * B : Matrix C E Complex)) := by
+  cases Subsingleton.elim d (Fintype.ofFinite D)
+  rfl
+
+/- The same checked algebra as PhysicalDensityBridge.encoded_branch, isolated
+here to avoid importing unrelated density/normalization prerequisites. -/
+theorem encoded_branch {C G M : Type*} [Fintype C] [Fintype G] [Fintype M]
+    (D : Matrix C C Complex) (VG : Matrix C G Complex)
+    (VM : Matrix C M Complex) (K : Matrix M G Complex)
+    (hbranch : D * VG = (1 / 3 : Complex) • (VM * K))
+    (ρ : Matrix G G Complex) :
+    D * (VG * ρ * VG.conjTranspose) * D.conjTranspose =
+      (1 / 9 : Complex) •
+        (VM * (K * ρ * K.conjTranspose) * VM.conjTranspose) := by
+  have regroup : D * (VG * ρ * VG.conjTranspose) * D.conjTranspose =
+      (D * VG) * ρ * (D * VG).conjTranspose := by
+    simp only [Matrix.conjTranspose_mul, Matrix.mul_assoc]
+  rw [regroup, hbranch]
+  simp only [Matrix.conjTranspose_smul, Matrix.conjTranspose_mul,
+    Matrix.smul_mul, Matrix.mul_smul, smul_smul, Matrix.mul_assoc]
+  norm_num
+end FullBranchAdapters
+
+attribute [irreducible] FullBranchAdapters.canonicalMul

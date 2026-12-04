@@ -1,0 +1,16 @@
+Frame.lean:33:0: warning: automatically included section variable(s) unused in theorem `OneEdgeFrame.unit_apply`:
+  [Fintype X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'OneEdgeFrame.unit_supported' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneEdgeFrame.unit_adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneEdgeFrame.adjoint_product_supported' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneEdgeFrame.errors_eq_frameSpan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneEdgeFrame.errors_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneEdgeFrame.frame_normalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EndpointFrame13.finite_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EndpointFrame13.errors_E468_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EndpointFrame13.empty_supported_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EndpointFrame13.E468_product_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1253,7 +1253,7 @@ Files: [reviewed translation](translations/NecessaryCosetFrameCorrection.json), 
 
 ## UndecoratedKrausSumIsNotTheCosetUnitary: The undecorated sum of Kraus maps is not the coset unitary
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -3041,7 +3041,7 @@ Files: [reviewed translation](translations/TopEdgeProjectorScalarCompression.jso
 
 ## BothEndpointCodesHaveQuantumDistanceThree: Theorem 3.9: Both endpoint codes have quantum distance three
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -7847,7 +7847,7 @@ Files: [reviewed translation](translations/OffDiagonalFaultTermsAreRejected.json
 
 ## OneRightmostEdgeChangeIsRejected: Example 5.4: A one-edge right-boundary change is rejected
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -9873,7 +9873,7 @@ Files: [reviewed translation](translations/SharedClassicalControlCanInvalidateTh
 
 ## CommonControllerUndetectedBellStateFlip: Example 5.10: An accepted orthogonal Bell-state flip caused by common control
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -10720,7 +10720,7 @@ Files: [reviewed translation](translations/LocalCheckExtractionAndResourceCount.
 
 ## ExplicitVertexAndFluxAcceptedExtraction: Example 6.4: Explicit H-vertex accepted operator and nontrivial-flux rejection
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -11946,7 +11946,7 @@ Files: [reviewed translation](translations/CompletelyEvaluatedNonstabilizerOutpu
 
 ## ExactFiniteConfigurationAudit: Exact finite configuration counts supporting the microscopic construction
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 

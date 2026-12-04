@@ -1,0 +1,14 @@
+{
+  "time": "2026-12-04T09:40:40.866327+00:00",
+  "actual_exec_session": 26940,
+  "exit_code": 0,
+  "standard_axioms_only": true,
+  "scope": "Actual thirteen-edge branch configurations and scalar amplitude reindexing; the matrix-product and complete reviewed article endpoint are still required.",
+  "inputs": {
+    "research/physical-model-bridges/Bridges.lean": "4cf7d4dbdd47bd65aff5cb72761fcfc78bd4d994f72c056d3a7a5f5317d1ae76",
+    "research/sparse-branch-helper/Transitions.lean": "1415a156c403fd9b0642e1a5aabc711af0419af3451aade237ae405335c846b3",
+    "research/sparse-branch-helper/ActualBranch.lean.in": "940daf47a887893e482bc592917ab3192f4cfc8e847e5e05b806879d0789ec48",
+    "research/sparse-branch-helper/ActualCheck.lean": "e81010d16390bf1772139aef22970a006dfc9f9028b1c86e4850f7b1f3e5e119",
+    "research/sparse-branch-helper/actual-compile.log": "66abc32511eeaa65471b65137ed03943ad4a54e1a2acb26a82904e1e39e08775"
+  }
+}

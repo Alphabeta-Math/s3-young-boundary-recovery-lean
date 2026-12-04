@@ -1,0 +1,8 @@
+'FiniteAudit13.inputConfigurations_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteAudit13.sequential_column_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteAudit13.mixedConfigurations_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteAudit13.support_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteAudit13.parallel_column_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteAudit13.orbit_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteAudit13.supports_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteAudit13.assemble' depends on axioms: [propext, Classical.choice, Quot.sound]

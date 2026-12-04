@@ -1,0 +1,11 @@
+import Mathlib.LinearAlgebra.Finsupp.LinearCombination
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+#check Submodule.mem_span_range_iff_exists_fun
+#check mem_span_range_iff_exists_fun
+#check Nat.cast_smul_eq_nsmul
+#check Finset.sum_ite_eq
+#check Equiv.sum_comp
+#check Fintype.sum_equiv
+#check Matrix.conjTranspose_smul
+#check Matrix.smul_mul
+#check Matrix.mul_smul

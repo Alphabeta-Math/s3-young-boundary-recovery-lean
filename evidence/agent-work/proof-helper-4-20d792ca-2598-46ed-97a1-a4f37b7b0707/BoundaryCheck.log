@@ -1,0 +1,3 @@
+'RightEdge13.boundary_changes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RightEdge13.changed_ne_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RightEdge13.single_cannot_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]

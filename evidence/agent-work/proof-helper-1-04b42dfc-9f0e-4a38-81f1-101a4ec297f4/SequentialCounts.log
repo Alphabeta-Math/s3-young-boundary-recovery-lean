@@ -1,0 +1,3 @@
+'FiniteAudit13.representative_exists_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteAudit13.compatible_records_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteAudit13.sequential_counts' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,44 @@
+namespace SparseBranch
+noncomputable section
+local instance : ∀ p : Prop, Decidable p := Classical.propDecidable
+variable {C : Type*} [Fintype C]
+
+theorem three_selected_steps (u v w : C → C) (p q r : C → Prop) :
+    transition w (fun _ => True) * transition id r *
+      transition v (fun _ => True) * transition id q *
+      transition u (fun _ => True) * transition id p =
+    transition (fun c => w (v (u c)))
+      (fun c => p c ∧ q (u c) ∧ r (v (u c))) := by
+  simp only [transition_comp]
+  apply Matrix.ext
+  intro out inp
+  simp [transition, Function.comp_def, and_assoc, and_comm, and_left_comm]
+
+#print axioms three_selected_steps
+end
+end SparseBranch
+
+namespace ActualBranchTransport
+noncomputable section
+local instance : ∀ p : Prop, Decidable p := Classical.propDecidable
+
+def topAction (j : Fin 2) (s : G) (cfg : C) : C := fun edge =>
+  match edge with
+  | Sum.inl (x,y) =>
+    if (x,y) = (Fin.castSucc j,2) then cfg edge * s⁻¹
+    else if (x,y) = (Fin.succ j,2) then s * cfg edge else cfg edge
+  | Sum.inr (x,y) =>
+    if (x,y) = (j,1) then cfg edge * s⁻¹ else cfg edge
+
+theorem topAction_eq (j : Fin 2) (s : G) (cfg : C) :
+    topAction j s cfg = VertexOrbits13.A (j,2) s cfg := by
+  funext edge
+  rcases edge with ⟨x,y⟩ | ⟨x,y⟩
+  · fin_cases j <;> fin_cases x <;> fin_cases y <;>
+      simp [topAction, VertexOrbits13.A, VertexOrbits13.src, VertexOrbits13.tgt]
+  · fin_cases j <;> fin_cases x <;> fin_cases y <;>
+      simp [topAction, VertexOrbits13.A, VertexOrbits13.src, VertexOrbits13.tgt]
+
+#print axioms topAction_eq
+end
+end ActualBranchTransport

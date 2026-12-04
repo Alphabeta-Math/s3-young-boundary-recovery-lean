@@ -1,0 +1,190 @@
+Endpoint.lean:322:4: warning: Unused tactic linter: there are no goals left for `all_goals
+  repeat'
+    first
+    | exact Subsingleton.elim _ _
+    | rfl
+    |
+      fail_if_no_progress
+        congr! (config := { closePre := false, closePost := false, transparency := .default, typeEqs := true }) 1
+    | split`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Endpoint.lean:335:4: warning: Unused tactic linter: there are no goals left for `all_goals
+  repeat'
+    first
+    | exact Subsingleton.elim _ _
+    | rfl
+    |
+      fail_if_no_progress
+        congr! (config := { closePre := false, closePost := false, transparency := .default, typeEqs := true }) 1
+    | split`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Endpoint.lean:351:4: warning: Unused tactic linter: there are no goals left for `all_goals
+  repeat'
+    first
+    | exact Subsingleton.elim _ _
+    | rfl
+    |
+      fail_if_no_progress
+        congr! (config := { closePre := false, closePost := false, transparency := .default, typeEqs := true }) 1
+    | split`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Endpoint.lean:364:4: warning: Unused tactic linter: `all_goals` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Endpoint.lean:377:4: warning: Unused tactic linter: `all_goals` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Endpoint.lean:390:4: warning: Unused tactic linter: `all_goals` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Endpoint.lean:403:4: warning: Unused tactic linter: `all_goals` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Endpoint.lean:416:4: warning: Unused tactic linter: there are no goals left for `all_goals
+  repeat'
+    first
+    | exact Subsingleton.elim _ _
+    | rfl
+    |
+      fail_if_no_progress
+        congr! (config := { closePre := false, closePost := false, transparency := .default, typeEqs := true }) 1
+    | split`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Endpoint.lean:429:4: warning: Unused tactic linter: `all_goals` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Endpoint.lean:442:4: warning: Unused tactic linter: there are no goals left for `all_goals
+  repeat'
+    first
+    | exact Subsingleton.elim _ _
+    | rfl
+    |
+      fail_if_no_progress
+        congr! (config := { closePre := false, closePost := false, transparency := .default, typeEqs := true }) 1
+    | split`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Endpoint.lean:456:4: warning: Unused tactic linter: `all_goals` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Endpoint.lean:469:4: warning: Unused tactic linter: `all_goals` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Endpoint.lean:482:4: warning: Unused tactic linter: `all_goals` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Endpoint.lean:495:4: warning: Unused tactic linter: `all_goals` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Endpoint.lean:508:4: warning: Unused tactic linter: `all_goals` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Endpoint.lean:521:4: warning: Unused tactic linter: `all_goals` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Endpoint.lean:534:4: warning: Unused tactic linter: `all_goals` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Endpoint.lean:314:2: warning: Try this: intro G a
+
+Note: This linter can be disabled with `set_option linter.tacticAnalysis.introMerge false`
+Endpoint.lean:322:14: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Endpoint.lean:335:14: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Endpoint.lean:351:14: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Endpoint.lean:367:8: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Endpoint.lean:368:8: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Endpoint.lean:380:8: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Endpoint.lean:381:8: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Endpoint.lean:393:8: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Endpoint.lean:394:8: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Endpoint.lean:407:8: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Endpoint.lean:416:14: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Endpoint.lean:432:8: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Endpoint.lean:433:8: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Endpoint.lean:442:14: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Endpoint.lean:459:8: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Endpoint.lean:460:8: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Endpoint.lean:472:8: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Endpoint.lean:473:8: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Endpoint.lean:485:8: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Endpoint.lean:486:8: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Endpoint.lean:498:8: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Endpoint.lean:499:8: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Endpoint.lean:511:8: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Endpoint.lean:512:8: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Endpoint.lean:524:8: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Endpoint.lean:525:8: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Endpoint.lean:537:8: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Endpoint.lean:538:8: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'ExplicitVertexAndFluxAcceptedExtraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EV64.proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EV64.deterministic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EV64.outcome' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EV64.accumulated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EV64.accepted_avg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EV64.avg_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LCE63.controlled_sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LCE63.uniform_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LCE63.fold_mul_prepare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LCE63.fold_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangleFlux.diag_mulVec' depends on axioms: [propext, Classical.choice, Quot.sound]

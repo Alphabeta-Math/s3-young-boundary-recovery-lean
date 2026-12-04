@@ -1,0 +1,67 @@
+namespace ActualBranchTransport
+noncomputable section
+local instance : ∀ p : Prop, Decidable p := Classical.propDecidable
+set_option maxHeartbeats 2000000
+set_option backward.isDefEq.respectTransparency false
+set_option backward.isDefEq.respectTransparency.types false
+
+abbrev G := VertexOrbits13.G
+abbrev C := VertexOrbits13.C
+abbrev Q := VertexOrbits13.Q
+
+def branch (s₁ s₂ r g : G) (q : Q) : C :=
+  PhysicalModelBridges.boundaryAction r
+    (VertexOrbits13.A (1,2) s₂ (VertexOrbits13.A (0,2) s₁ (VertexOrbits13.z g q)))
+
+theorem configuration_branch (s₁ s₂ r g : G) (q : Q) :
+    PhysicalModelBridges.configurationEquiv (branch s₁ s₂ r g q) =
+      FixedTuple13.branchConfiguration s₁ s₂ r g q := by
+  rw [branch, PhysicalModelBridges.configuration_boundary_action,
+    PhysicalModelBridges.configuration_top_action,
+    PhysicalModelBridges.configuration_top_action, PhysicalModelBridges.configuration_z]
+  rfl
+
+theorem indicator_transport {A B : Type*} (f : A ≃ B) (out inp : A) :
+    (if out = inp then (1 : Complex) else 0) =
+      if f out = f inp then 1 else 0 := by
+  by_cases h : out = inp
+  · simp [h]
+  · simp [h, f.injective.ne h]
+
+theorem physical_scalar_branch (s₁ s₂ r g : G)
+    (hr : r ∈ ({1, Equiv.swap 1 2, Equiv.swap 0 2} : Finset G))
+    (hg : g ∈ FixedTuple13.coset r) (out : C) :
+    (1/216 : Complex) * ∑ q ∈ FixedTuple13.selected s₁ s₂ r g,
+      (if out = branch s₁ s₂ r g q then 1 else 0) =
+    (1/3 : Complex) * ((1/72 : Complex) * ∑ p ∈ FixedTuple13.output,
+      if out = VertexOrbits13.z (g*r⁻¹) p then 1 else 0) := by
+  have hb := FixedTuple13.bijOn s₁ s₂ r g hg
+  have hs : (∑ q ∈ FixedTuple13.selected s₁ s₂ r g,
+        (if out = branch s₁ s₂ r g q then (1 : Complex) else 0)) =
+      ∑ p ∈ FixedTuple13.output,
+        if out = VertexOrbits13.z (g*r⁻¹) p then 1 else 0 := by
+    apply Finset.sum_nbij (FixedTuple13.forward s₁ s₂ r) hb.1 hb.2.1 hb.2.2
+    intro q _
+    have he : branch s₁ s₂ r g q =
+        VertexOrbits13.z (g*r⁻¹) (FixedTuple13.forward s₁ s₂ r q) := by
+      apply PhysicalModelBridges.configurationEquiv.injective
+      rw [configuration_branch, PhysicalModelBridges.configuration_z]
+      exact FixedTuple13.configuration_eq s₁ s₂ r g hr q
+    rw [he]
+
+  rw [hs]
+  ring
+
+theorem physical_zero_branch (s₁ s₂ r g : G)
+    (hg : g ∉ FixedTuple13.coset r) (out : C) :
+    (1/216 : Complex) * ∑ q ∈ FixedTuple13.selected s₁ s₂ r g,
+      (if out = branch s₁ s₂ r g q then 1 else 0) = 0 := by
+  rw [FixedTuple13.selected_empty s₁ s₂ r g hg]
+  simp
+
+#print axioms configuration_branch
+#print axioms indicator_transport
+#print axioms physical_scalar_branch
+#print axioms physical_zero_branch
+end
+end ActualBranchTransport

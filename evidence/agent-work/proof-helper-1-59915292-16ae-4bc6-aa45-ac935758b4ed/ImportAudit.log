@@ -1,0 +1,18 @@
+"4.36.0-rc2"
+EndpointFrame13.F_normalization : ∑ i, Matrix.conjTranspose (EndpointFrame13.F i) * EndpointFrame13.F i = 78 • 1
+EndpointFrame13.errors_eq_span_F : EndpointFrame13.oneEdgeErrors = Submodule.span ℂ (Set.range EndpointFrame13.F)
+EndpointFrame13.E468_normalization : ∑ i, Matrix.conjTranspose (EndpointFrame13.E468 i) * EndpointFrame13.E468 i = 1
+EndpointFrame13.errors_eq_span_E468 : EndpointFrame13.oneEdgeErrors = Submodule.span ℂ (Set.range EndpointFrame13.E468)
+EndpointFrame13.errors_E468_coefficients (O : EndpointFrame13.Operator) (hO : O ∈ EndpointFrame13.oneEdgeErrors) :
+  ∃ coeff, ∑ i, coeff i • EndpointFrame13.E468 i = O
+EndpointFrame13.E468_product_scalar (i j : Fin 468) :
+  ∃ c d,
+    LocalChecks13.VG.conjTranspose * (Matrix.conjTranspose (EndpointFrame13.E468 i) * EndpointFrame13.E468 j) *
+          LocalChecks13.VG =
+        c • 1 ∧
+      LocalChecks13.VM.conjTranspose * (Matrix.conjTranspose (EndpointFrame13.E468 i) * EndpointFrame13.E468 j) *
+          LocalChecks13.VM =
+        d • 1
+'EndpointFrame13.finite_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EndpointFrame13.errors_E468_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EndpointFrame13.E468_product_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]

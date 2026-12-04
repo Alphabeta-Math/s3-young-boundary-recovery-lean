@@ -1,0 +1,3 @@
+'EV64.vg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EV64.vc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangleFlux.graph_comp' depends on axioms: [propext, Classical.choice, Quot.sound]

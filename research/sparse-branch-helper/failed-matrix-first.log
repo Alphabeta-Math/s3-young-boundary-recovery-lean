@@ -1,0 +1,91 @@
+'PhysicalModelBridges.s3Label_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicalModelBridges.configuration_z' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicalModelBridges.configuration_top_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicalModelBridges.configuration_boundary_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicalModelBridges.configuration_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+research/sparse-branch-helper/MatrixCheck.lean:134:66: warning: This simp argument is unused:
+  eq_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [transition, Matrix.col_apply, ket, Pi.single_apply, hp]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/sparse-branch-helper/MatrixCheck.lean:151:20: warning: This simp argument is unused:
+  transition_ket
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hp, hq, transition, Function.comp_apply, ket, Pi.single_apply, eq_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/sparse-branch-helper/MatrixCheck.lean:151:74: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hp, hq, transition_ket, transition, Function.comp_apply, ket, eq_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/sparse-branch-helper/MatrixCheck.lean:152:8: warning: This simp argument is unused:
+  eq_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hp, hq, transition_ket, transition, Function.comp_apply, ket, Pi.single_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/sparse-branch-helper/MatrixCheck.lean:162:58: warning: This simp argument is unused:
+  eq_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [encoding, ket, Pi.single_apply, Finset.sum_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/sparse-branch-helper/MatrixCheck.lean:164:0: warning: automatically included section variable(s) unused in theorem `SparseBranch.propagate`:
+  [Fintype D]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype D] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+research/sparse-branch-helper/MatrixCheck.lean:177:62: warning: This simp argument is unused:
+  eq_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hp, ket, Pi.single_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'SparseBranch.transition_ket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseBranch.transition_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseBranch.encoding_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseBranch.propagate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualBranchTransport.configuration_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualBranchTransport.indicator_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualBranchTransport.physical_scalar_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualBranchTransport.physical_zero_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+research/sparse-branch-helper/MatrixCheck.lean:268:60: warning: This simp argument is unused:
+  and_left_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [transition, Function.comp_def, and_assoc, and_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'SparseBranch.three_selected_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualBranchTransport.topAction_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+research/sparse-branch-helper/MatrixCheck.lean:387:30: error: synthesized type class instance is not definitionally equal to expression inferred by typing rules, synthesized
+  fun a b => Subtype.instDecidableEq a b
+inferred
+  fun a b => SparseBranch.instDecidable_research (a = b)
+research/sparse-branch-helper/MatrixCheck.lean:380:63: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [K, Matrix.conjTranspose_apply, SparseBranch.ket, h0, he]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/sparse-branch-helper/MatrixCheck.lean:386:63: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [K, Matrix.conjTranspose_apply, SparseBranch.ket, hne, heq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ActualBranchTransport.selection_tuple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualBranchTransport.branch_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualBranchTransport.branch_identity' depends on axioms: [propext, Classical.choice, Quot.sound]

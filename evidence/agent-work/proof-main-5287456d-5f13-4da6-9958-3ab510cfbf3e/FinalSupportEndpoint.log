@@ -1,0 +1,2 @@
+'TerminalMembershipInsertion_internal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalMembershipRestoresMissingSelections' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,5 +1,5 @@
 {
-  "inputHash": "db65ae82751682048b45819af243b8a893f463082155b646bd0aa4b886ace13d",
+  "inputHash": "1936b84b263a363abe3934bcf43c084fe14ecc9059b0530469f179f1a2e62167",
   "routingHash": "f8e032ba2c176ea3aadbbc21e67d2deab0d5613561beec9379ed3a3d935fab1a",
   "routeInputs": {
     "YoungSubgroupHasNoSubnormalChain": "a8ba20ad853518a58a9fcb674041eef5c4d34ee9cd3fa498effca30266b34876",
@@ -75,6 +75,64 @@
   "verified": false,
   "graph": {
     "routes": [
+      {
+        "id": "UndecoratedKrausSumIsNotTheCosetUnitary",
+        "deps": [
+          "RefinementToTheDesiredInstrument"
+        ],
+        "available": [
+          {
+            "module": "Proofs.UndecoratedKrausSumIsNotTheCosetUnitary",
+            "declaration": "UndecoratedSum.entry",
+            "revision": "source sha256:ef56b070255524fe9877b9227fbef285ffd7212c472ec3bd6ee66ddc2bd27087",
+            "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/UndecoratedKrausSumIsNotTheCosetUnitary.lean",
+            "use": "Carry forward this retained local lemma: for an equivalence f:R×H≃G, sumRows f h (f(s,k)) equals the Kronecker delta of h,k. The failed endpoint receipt separately printed its standard-axiom closure. Reuse within the same proof file; this is checked partial work, not an assertion that the failed endpoint module is importable."
+          },
+          {
+            "module": "Proofs.UndecoratedKrausSumIsNotTheCosetUnitary",
+            "declaration": "UndecoratedSum.gram",
+            "revision": "source sha256:ef56b070255524fe9877b9227fbef285ffd7212c472ec3bd6ee66ddc2bd27087",
+            "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/UndecoratedKrausSumIsNotTheCosetUnitary.lean",
+            "use": "Carry forward this retained local lemma: for finite R,H,G and f:R×H≃G, sumRows f times its conjugate transpose equals (card R:Complex) times I_H. Its separately printed axiom closure contains only standard axioms. It already closes the finite-sum algebra once the concrete K-to-row coefficient connection is proved; do not re-author it or import the failed whole module."
+          },
+          {
+            "module": "Proofs.RefinementToTheDesiredInstrument",
+            "declaration": "ActualCosetCoordinates.equivalence",
+            "revision": "source sha256:471c3f76bdbc32a9f31b23d100b607ad7b94a0dd0d64dc84026f483e3d27ac24",
+            "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/RefinementToTheDesiredInstrument.lean",
+            "use": "Registered supplier gives the actual S3 coset-coordinate equivalence R×H≃G for its subgroup and representative subtypes. Reuse the retained label and reps equivalences to transport this to RR×the endpoint Finset subtype. Its coefficient formula is h*r, with right cosets and right-to-left permutation composition. Native source hash matches context.proved; the minimal current import/declaration check passed with standard axioms."
+          },
+          {
+            "module": "Proofs.RefinementToTheDesiredInstrument",
+            "declaration": "ActualCosetCoordinates.equivalence_apply",
+            "revision": "source sha256:471c3f76bdbc32a9f31b23d100b607ad7b94a0dd0d64dc84026f483e3d27ac24",
+            "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/RefinementToTheDesiredInstrument.lean",
+            "use": "Exact formula equivalence(r,h)=h.val*r.val. After the retained subtype transports this is the existing local hf; do not replace the physical basis maps by unrelated matrices."
+          },
+          {
+            "module": "Proofs.RefinementToTheDesiredInstrument",
+            "declaration": "RefinedInstrument.row",
+            "revision": "source sha256:471c3f76bdbc32a9f31b23d100b607ad7b94a0dd0d64dc84026f483e3d27ac24",
+            "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/RefinementToTheDesiredInstrument.lean",
+            "use": "Exact definition row f r h g = W f (r,h) g = if g=f(r,h) then 1 else 0. This is the right-hand side of the remaining hK connection, using the same f and representative r as the retained sumRows lemmas."
+          },
+          {
+            "module": "Proofs.RefinementToTheDesiredInstrument",
+            "declaration": "RefinedMackeyCoordinates.ite_classical",
+            "revision": "source sha256:471c3f76bdbc32a9f31b23d100b607ad7b94a0dd0d64dc84026f483e3d27ac24",
+            "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/RefinementToTheDesiredInstrument.lean",
+            "use": "For any proposition P, branch values and d:Decidable P, identifies @ite using d with the classical @ite. Use only if the exposed scalar coefficient expressions carry different decidability instances. This adapter aligns instances; it does not itself evaluate an adjoint or prove hK. Its actual declaration and standard axiom closure were checked through the shared slot."
+          },
+          {
+            "module": "Mathlib.LinearAlgebra.Matrix.ConjTranspose",
+            "declaration": "Matrix.conjTranspose_apply",
+            "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+            "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/LinearAlgebra/Matrix/ConjTranspose.lean#L139",
+            "use": "Exact orientation: for M:Matrix m n alpha, i:m and j:n, M.conjTranspose j i=star(M i j). Instantiate M=J r.val, i=g and j=h to expose the concrete K coefficient. Only Star alpha is required; here star on Complex fixes 0 and 1. This definition-level coefficient equality avoids the failed broad simp matching."
+          }
+        ],
+        "approach": "Affected owner hold despite changedRoutes=[]: inspected the retained Proofs/UndecoratedKrausSumIsNotTheCosetUnitary.lean at source SHA256 ef56b070255524fe9877b9227fbef285ffd7212c472ec3bd6ee66ddc2bd27087 and its failing compile receipt. No blockerArtifacts were supplied, but the actual retained source is available and was read. The failure is localized to hK at the concrete matrix coefficient: both branches still contain the unevaluated conjugate transpose of J, and Matrix.conjTranspose_apply was reported unused in the broad simp. There is no missing mathematical supplier or unavailable external theorem. Preserve deps=[RefinementToTheDesiredInstrument], every retained subtype transport (label,reps,f,hf), and the checked local UndecoratedSum.entry and UndecoratedSum.gram; their axiom prints contain only propext, Classical.choice and Quot.sound. Do not recompile the failed source unchanged or re-author the Gram calculation. Concrete revised connection: split hK into a small named scalar-coefficient lemma with symbolic r:RR, h:H and g:G. First expose K(r.val)(h,g) as star((J(r.val))(g,h)) using the explicitly instantiated Matrix.conjTranspose_apply, with original row index g and original column index h. Use a definitional change or an explicit coefficient equality before simplifying; do not rely on the previous simp-only list to discover this reduction through the local lets. Separately unfold only row/W and use hf to expose its indicator g=h.val*r.val. Align any remaining decidability instances with ite_classical, then split on that equality and reduce the scalar branches using star(1)=1 and star(0)=0. The next compiler check should be this isolated coefficient lemma plus the imported supplier, with the subtype equivalences kept symbolic. Its conclusion then gives hK by matrix extensionality. This is the sole unproved connection identified by the receipt; the checked imported adapter is not a proof of it. After that connection passes, retain the existing hS reindexing of the Finset sum as the RR subtype sum, apply the already checked gram lemma and the retained card RR=3 argument, and compare the identity basis diagonal entry of 3 I_H=I_H to contradict simultaneous unitarity. Check the complete endpoint and its axiom closure only after changing this coefficient connection. This replicates the English calculation in english/diagram-maps.tex, Section 2.2 after Theorem 2.9: a bare sum of Kraus rows has Gram 3 I, whereas the coherent outcome-register map is unitary. Record the explicit coefficient/decidability elaboration departure in proof comments or provenance without changing the endpoint. A minimal NeededSupplierTypes.lean import/declaration check against the registered refinement module passed through the mandated shared slot and post-slot 180s compiler timeout; it checked only the exact coordinate equivalence, row/W definitions, adjoint coefficient rule and instance adapter, with no upstream rebuild. No endpoint proof was authored or credited here. The endpoint is inactive and not currently queued; the engine retains its existing compile-failure hold and decides dispatch or hold resolution. This proposal requests no hold release, no new external/decision hold and no verify-only repairs. Other routes, especially active endpoints, are unaffected."
+      },
       {
         "id": "UniqueFlatPotentialReconstruction",
         "deps": [],
@@ -874,22 +932,6 @@
         "approach": "Specialize the existing p1 table and E1 from FullSixVectorMackeyEvaluation at c. Its selected a-column is ket(a); right multiplication Ra sends that to ket(e), which equals Kc ket(c). Evaluate at eH or aH to refute selected=output. Reuse the refinement's exact frame identification. This is a counterexample to omitting the frame correction, not to the supplier's Mackey maps. Source/method: english/diagram-maps.tex. Keep the reviewed endpoint unchanged; record any necessary coordinate, finite-specialization or elaboration departure in proof comments/provenance. Use only specific imports and already compiled prerequisites, small symbolic helper lemmas and the shared-slot compiler; do not rebuild upstream. This routing proposal grants no additional proof credit beyond context.proved; compilation and final graph verification remain with the engine."
       },
       {
-        "id": "UndecoratedKrausSumIsNotTheCosetUnitary",
-        "deps": [
-          "RefinementToTheDesiredInstrument"
-        ],
-        "available": [
-          {
-            "module": "Mathlib.LinearAlgebra.Matrix.ConjTranspose",
-            "declaration": "Matrix.conjTranspose_mul",
-            "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/LinearAlgebra/Matrix/ConjTranspose.lean#L348",
-            "use": "Directly usable for finite data/Kraus matrices, code-projector algebra and branch adjoints. The multiplication index must be Fintype."
-          }
-        ],
-        "approach": "From RefinementToTheDesiredInstrument obtain K_r K_s*=0 for distinct cosets and K_r K_r*=I_H; bridge zpowers H to the reviewed Finset subtype before using it. Expand only the three-record sum symbolically to deduce S S*=3 I_H. If both unitary identities held, compare the (eH,eH) entry of 3 I_H=I_H. Do not call this undecorated rectangular sum the coherent outcome-register unitary W. Source/method: english/diagram-maps.tex. Keep the reviewed endpoint unchanged; record any necessary coordinate, finite-specialization or elaboration departure in proof comments/provenance. Use only specific imports and already compiled prerequisites, small symbolic helper lemmas and the shared-slot compiler; do not rebuild upstream. This routing proposal grants no additional proof credit beyond context.proved; compilation and final graph verification remain with the engine."
-      },
-      {
         "id": "CoarseCosetReadoutPreservesPhase",
         "deps": [
           "QutritCosetReadoutIsUnitary",
@@ -1449,13 +1491,6 @@
         "proofHash": "09ff69481144d84a0353d21760faf047244d0568724c7cbcd2db8dcc2cf824fa"
       }
     ],
-    "repairs": [],
-    "holds": [],
-    "artifacts": [
-      "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/evidence/agent-work/proof-coordinator-1659a9ca-5f75-4ae6-9f47-6c318e4149fb/RegisteredSuppliers.lean",
-      "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/evidence/agent-work/proof-coordinator-1659a9ca-5f75-4ae6-9f47-6c318e4149fb/RegisteredSuppliers.log",
-      "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/evidence/agent-work/proof-coordinator-1659a9ca-5f75-4ae6-9f47-6c318e4149fb/previous.json",
-      "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/evidence/agent-work/proof-coordinator-1659a9ca-5f75-4ae6-9f47-6c318e4149fb/proposal.json"
-    ]
+    "repairs": []
   }
 }

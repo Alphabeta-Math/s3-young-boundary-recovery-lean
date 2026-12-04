@@ -1,0 +1,34 @@
+{
+  "source_sha256": "fae26122a263241a1333a412292e44f52617e1f594fca0437c667789de8bebf2",
+  "commands": [
+    [
+      "bash",
+      "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh",
+      "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock",
+      "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lean",
+      "-j1",
+      "-o",
+      ".lake/build/lib/lean/Proofs/UndecoratedKrausSumIsNotTheCosetUnitary.olean",
+      "Proofs/UndecoratedKrausSumIsNotTheCosetUnitary.lean"
+    ],
+    [
+      "bash",
+      "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh",
+      "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock",
+      "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lean",
+      "-j1",
+      "evidence/UndecoratedKrausSumIsNotTheCosetUnitary-axioms.lean"
+    ]
+  ],
+  "build": {
+    "code": 0,
+    "output": "Proofs/UndecoratedKrausSumIsNotTheCosetUnitary.lean:23:0: warning: automatically included section variable(s) unused in theorem `UndecoratedSum.entry`:\n  [Fintype H]\n  [Fintype G]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [Fintype H] [Fintype G] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`\nProofs/UndecoratedKrausSumIsNotTheCosetUnitary.lean:28:41: warning: This simp argument is unused:\n  eq_comm\n\nHint: Omit it from the simp argument list.\n  [apply] simp [sumRows, Matrix.sum_apply, RefinedInstrument.row, RefinedInstrument.W, f.injective.eq_iff,\n    Prod.mk.injEq]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nProofs/UndecoratedKrausSumIsNotTheCosetUnitary.lean:48:46: warning: This simp argument is unused:\n  Matrix.one_apply\n\nHint: Omit it from the simp argument list.\n  [apply] simp [Fintype.sum_prod_type]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nProofs/UndecoratedKrausSumIsNotTheCosetUnitary.lean:49:37: warning: This simp argument is unused:\n  Matrix.one_apply\n\nHint: Omit it from the simp argument list.\n  [apply] simp [Fintype.sum_prod_type, hk, Ne.symm hk]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nProofs/UndecoratedKrausSumIsNotTheCosetUnitary.lean:49:59: warning: This simp argument is unused:\n  Ne.symm hk\n\nHint: Omit it from the simp argument list.\n  [apply] simp [Fintype.sum_prod_type, Matrix.one_apply, hk]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n'UndecoratedSum.entry' depends on axioms: [propext, Classical.choice, Quot.sound]\n'UndecoratedSum.gram' depends on axioms: [propext, Classical.choice, Quot.sound]\nProofs/UndecoratedKrausSumIsNotTheCosetUnitary.lean:117:2: warning: Try this: \n  letI̵\n\nThe goal is a proposition, so `let` is preferred over `letI`.\nThe difference between `let` and `letI` is that `letI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`\nProofs/UndecoratedKrausSumIsNotTheCosetUnitary.lean:157:53: warning: `simp` already closes the goal\n\nHint: Use `simp` instead of `simpa`:\n  [apply] simp at hc\n\nNote: This linter can be disabled with `set_option linter.unnecessarySimpa false`\n"
+  },
+  "axioms": {
+    "code": 0,
+    "output": "'UndecoratedKrausSumIsNotTheCosetUnitary' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "ok": true,
+  "workspace_sha256": "006357c750d5a338f14c5dfe5c74e34912d6181a8e0f2b4d8f1dbb2740dcf22a",
+  "olean_sha256": "fbf2729ec69fc122efaeaf78a15416826f8c84c349ed55cf197a856cfa6efa68"
+}

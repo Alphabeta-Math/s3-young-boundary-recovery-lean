@@ -1,0 +1,68 @@
+Frame.lean:20:0: warning: automatically included section variable(s) unused in theorem `OneEdgeFrame.update_iff`:
+  [Fintype E]
+  [Fintype X]
+  [DecidableEq X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype E] [Fintype X] [DecidableEq X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Frame.lean:74:8: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+Frame.lean:77:38: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [unit, Function.update_idem, Ne.symm h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Frame.lean:127:0: warning: automatically included section variable(s) unused in theorem `OneEdgeFrame.pair_card_le_two`:
+  [Fintype E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Frame.lean:130:0: warning: automatically included section variable(s) unused in theorem `OneEdgeFrame.supported_mono`:
+  [Fintype X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Frame.lean:170:2: error: unsolved goals
+case pos
+E : Type u_1
+X : Type u_2
+inst✝³ : Fintype E
+inst✝² : DecidableEq E
+inst✝¹ : Fintype X
+inst✝ : DecidableEq X
+e : E
+O : Op E X
+A : Matrix (↥{e} → X) (↥{e} → X) ℂ
+hA :
+  ∀ (out inp : Config E X),
+    O out inp = if ∀ e_1 ∉ {e}, out e_1 = inp e_1 then A (fun e_1 => out ↑e_1) fun e_1 => inp ↑e_1 else 0
+out inp : Config E X
+hout : (fun f => out ↑f) = fun x => out e
+hinp : (fun f => inp ↑f) = fun x => inp e
+h : ∀ (f : E), f ≠ e → out f = inp f
+⊢ (if ∀ (e_1 : E), ¬e_1 = e → out e_1 = inp e_1 then A (fun x => out e) fun x => inp e else 0) =
+    if ∀ (e_1 : E), ¬e_1 = e → out e_1 = inp e_1 then
+      ∑ x, ∑ x_1, if out e = x ∧ inp e = x_1 then A (fun x_2 => x) fun x => x_1 else 0
+    else 0
+Frame.lean:170:10: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [mul_ite]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Frame.lean:182:0: warning: automatically included section variable(s) unused in theorem `OneEdgeFrame.unit_mem_frameSpan`:
+  [Fintype X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Frame.lean:208:8: error(lean.unknownIdentifier): Unknown constant `Submodule.mem_span_range_iff_exists_fun.mp`
+Frame.lean:215:4: error: `simp` made no progress

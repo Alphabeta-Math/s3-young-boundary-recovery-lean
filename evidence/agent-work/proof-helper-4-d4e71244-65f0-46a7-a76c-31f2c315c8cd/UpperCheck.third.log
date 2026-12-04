@@ -1,0 +1,34 @@
+UpperCheck.lean:36:83: error: typeclass instance problem is stuck
+  CommSemigroup ?m.139
+
+Note: Lean will not try to resolve this typeclass instance problem because the type argument to `CommSemigroup` is a metavariable. This argument must be fully determined before Lean will try to resolve the typeclass.
+
+Hint: Adding type annotations and supplying implicit arguments to functions can give Lean more information for typeclass resolution. For example, if you have a variable `x` that you intend to be a `Nat`, but Lean reports it as having an unresolved type like `?m`, replacing `x` with `(x : Nat)` can get typeclass resolution un-stuck.
+UpperCheck.lean:47:39: error: Type mismatch
+  mul_left_comm ?m.199 ?m.200 ?m.201
+has type
+  ?m.199 * (?m.200 * ?m.201) = ?m.200 * (?m.199 * ?m.201)
+but is expected to have type
+  r * (WeightThreeSign13.sign g * ∑ i ∈ s, if out = WeightThreeSign13.z g i then 1 else 0) =
+    WeightThreeSign13.sign g * (r * ∑ i ∈ s, if out = WeightThreeSign13.z g i then 1 else 0)
+UpperCheck.lean:45:19: warning: This simp argument is unused:
+  ite_eq_left h
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mul_one, h, WeightThreeSign13.phase_z]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+UpperCheck.lean:45:34: warning: This simp argument is unused:
+  mul_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [ite_eq_left h, h, WeightThreeSign13.phase_z]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'EndpointDistance13.Zm_supported' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EndpointDistance13.Zm_compression_G' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'EndpointDistance13.Zm_compression_M' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'EndpointDistance13.Zm_nondetectable_G' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'EndpointDistance13.Zm_nondetectable_M' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'EndpointDistance13.distance_G_three' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'EndpointDistance13.distance_M_three' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

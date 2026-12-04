@@ -1,0 +1,240 @@
+Check.lean:219:27: warning: This simp argument is unused:
+  forall_const
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [implies_true, ite_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Check.lean:283:0: warning: automatically included section variable(s) unused in theorem `EndpointCompression13.star_indicator`:
+  [Fintype C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Check.lean:287:0: warning: automatically included section variable(s) unused in theorem `EndpointCompression13.orbit_left`:
+  [Fintype Q]
+  [Fintype J]
+  [DecidableEq J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Q] [Fintype J] [DecidableEq J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Check.lean:294:8: warning: This simp argument is unused:
+  mul_ite
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Check.lean:296:0: warning: automatically included section variable(s) unused in theorem `EndpointCompression13.orbit_right`:
+  [Fintype Q]
+  [Fintype J]
+  [DecidableEq J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Q] [Fintype J] [DecidableEq J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Check.lean:301:18: warning: This simp argument is unused:
+  mul_left_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [mul_comm, mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Check.lean:301:33: warning: This simp argument is unused:
+  mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [mul_comm, mul_left_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Check.lean:451:4: warning: Variable name `distance` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _distance
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Check.lean:455:4: warning: Variable name `correctsOneEdge` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _correctsOneEdge
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Check.lean:491:6: warning: Unused tactic linter: `exact Subsingleton.elim _ _` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Check.lean:494:6: warning: Unused tactic linter: `split` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Check.lean:496:6: warning: Unused tactic linter: `assumption` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Check.lean:498:6: warning: Unused tactic linter: `(funext motive i hp hv; cases i <;> rfl)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Check.lean:498:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Check.lean:559:0: warning: automatically included section variable(s) unused in theorem `OneEdgeFrame.unit_supported`:
+  [Fintype X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Check.lean:564:0: warning: automatically included section variable(s) unused in theorem `OneEdgeFrame.unit_adjoint`:
+  [Fintype X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Check.lean:1282:0: warning: automatically included section variable(s) unused in theorem `EndpointFixedDecoder.encoded_frame_coefficients`:
+  [Fintype L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Check.lean:1515:4: warning: Variable name `correctsOneEdge` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _correctsOneEdge
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Check.lean:1552:6: warning: Unused tactic linter: `exact Subsingleton.elim _ _` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Check.lean:1555:6: warning: Unused tactic linter: `split` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Check.lean:1557:6: warning: Unused tactic linter: `assumption` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Check.lean:1559:6: warning: Unused tactic linter: `(funext motive i hp hv; cases i <;> rfl)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Check.lean:1559:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Check.lean:1597:69: error: Application type mismatch: The argument
+  hV
+has type
+  V.conjTranspose * V =
+    @OfNat.ofNat (Matrix L L ℂ) 1
+      (@One.toOfNat1 (Matrix L L ℂ) (@Matrix.one L ℂ inst✝¹ Complex.instZero Complex.instOne))
+but is expected to have type
+  V.conjTranspose * V =
+    @OfNat.ofNat (Matrix L L ℂ) 1
+      (@One.toOfNat1 (Matrix L L ℂ)
+        (@Matrix.one L ℂ (fun a b => EndpointFixedDecoder.instDecidable_check (a = b)) Complex.instZero
+          Complex.instOne))
+in the application
+  EndpointFixedDecoder.physical_recovery_from_spanning_frame V hV
+Check.lean:1597:2: error: Tactic `apply` failed: could not unify the conclusion of `EndpointFixedDecoder.physical_recovery_from_spanning_frame V
+  sorry EndpointFrame13.oneEdgeErrors EndpointFrame13.E468 coeff (le_of_eq EndpointFrame13.errors_eq_span_E468)`
+  ∃ k D,
+    ∑ j, (D j).conjTranspose * D j = 1 ∧
+      ∀ (m : ℕ) (E : Fin m → Matrix C C ℂ),
+        (∀ (i : Fin m), E i ∈ EndpointFrame13.oneEdgeErrors) →
+          ∑ i, (E i).conjTranspose * E i = 1 →
+            ∀ (ρ : Matrix L L ℂ),
+              ∑ j, ∑ i, D j * (E i * V) * ρ * (D j * (E i * V)).conjTranspose = V * ρ * V.conjTranspose
+with the goal
+  corrects V
+
+Note: The full type of `EndpointFixedDecoder.physical_recovery_from_spanning_frame V sorry EndpointFrame13.oneEdgeErrors
+  EndpointFrame13.E468 coeff (le_of_eq EndpointFrame13.errors_eq_span_E468)` is
+  (∃ k d,
+      ∑ j, (d j).conjTranspose * d j = 1 ∧
+        ∀ (a b : Fin 468) (ρ : Matrix L L ℂ),
+          ∑ j, d j * (EndpointFrame13.E468 a * V) * ρ * (d j * (EndpointFrame13.E468 b * V)).conjTranspose =
+            coeff b a • ρ) →
+    ∃ k D,
+      ∑ j, (D j).conjTranspose * D j = 1 ∧
+        ∀ (m : ℕ) (E : Fin m → Matrix C C ℂ),
+          (∀ (i : Fin m), E i ∈ EndpointFrame13.oneEdgeErrors) →
+            ∑ i, (E i).conjTranspose * E i = 1 →
+              ∀ (ρ : Matrix L L ℂ),
+                ∑ j, ∑ i, D j * (E i * V) * ρ * (D j * (E i * V)).conjTranspose = V * ρ * V.conjTranspose
+
+L : Type
+inst✝² : Fintype L
+inst✝¹ : DecidableEq L
+inst✝ : Nonempty L
+V : Matrix C L ℂ
+hV : V.conjTranspose * V = 1
+coeff : Fin 468 → Fin 468 → ℂ
+hcoeff :
+  ∀ (i j : Fin 468),
+    V.conjTranspose * (Matrix.conjTranspose (EndpointFrame13.E468 i) * EndpointFrame13.E468 j) * V = coeff i j • 1
+hgram :
+  ∀ (i j : Fin 468),
+    V.conjTranspose * Matrix.conjTranspose (EndpointFrame13.E468 i) * EndpointFrame13.E468 j * V = coeff i j • 1
+k : ℕ
+d : Fin k → Matrix L C ℂ
+hd : ∑ j, (d j).conjTranspose * d j = 1
+hcross :
+  ∀ (a b : Fin 468) (X : Matrix L L ℂ),
+    ∑ j, d j * (EndpointFrame13.E468 a * V * X * (EndpointFrame13.E468 b * V).conjTranspose) * (d j).conjTranspose =
+      coeff b a • X
+right✝ :
+  ∀ (X : Matrix L L ℂ),
+    ∑ j,
+        ∑ a, d j * (EndpointFrame13.E468 a * V * X * (EndpointFrame13.E468 a * V).conjTranspose) * (d j).conjTranspose =
+      X
+⊢ corrects V
+Check.lean:1611:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Check.lean:1680:2: error: Tactic `delta` failed: did not delta reduce [EndpointDistance13.corrects,
+ EndpointFrame13.oneEdgeErrors,
+ EndpointDistance13.supported,
+ LocalChecks13.VG,
+ LocalChecks13.VM,
+ LocalChecks13.mixedTuples,
+ VertexOrbits13.z,
+ VertexOrbits13.H,
+ VertexOrbits13.a,
+ VertexOrbits13.G,
+ VertexOrbits13.M,
+ VertexOrbits13.Q,
+ VertexOrbits13.E,
+ VertexOrbits13.C,
+ Erasure13.Edge] at h
+
+h : corrects LocalChecks13.VG ∧ corrects LocalChecks13.VM
+⊢ let G := Equiv.Perm (Fin 3);
+  let a := Equiv.swap 0 1;
+  let H := {1, a};
+  let M := ↥H;
+  let Potential := Fin 2 × Fin 3 → G;
+  let Edge := Fin 3 × Fin 3 ⊕ Fin 2 × Fin 2;
+  let Configuration := Edge → G;
+  let Operator := Matrix Configuration Configuration ℂ;
+  let z := fun g q edge =>
+    match edge with
+    | Sum.inl (x, y) => if x = 0 then g * (q (0, y))⁻¹ else if x = 1 then q (0, y) * (q (1, y))⁻¹ else q (1, y)
+    | Sum.inr (x, y) => q (x, y.castSucc) * (q (x, y.succ))⁻¹;
+  let mixedTuples := {q | ∀ (x : Fin 2), q (x, 2) ∈ H};
+  let VG := fun out g => 1 / 216 * ∑ q, if out = z g q then 1 else 0;
+  let VM := fun out h => 1 / 72 * ∑ q ∈ mixedTuples, if out = z (↑h) q then 1 else 0;
+  let supported := fun S O =>
+    ∃ A,
+      ∀ (out inp : Configuration),
+        O out inp = if ∀ f ∉ S, out f = inp f then A (fun f => out ↑f) fun f => inp ↑f else 0;
+  let oneEdgeErrors := Submodule.span ℂ {O | ∃ S, S.card ≤ 1 ∧ supported S O};
+  let detectable := fun L [Fintype L] [DecidableEq L] V O => ∃ c, V.conjTranspose * O * V = c • 1;
+  let distance := fun L [Fintype L] [DecidableEq L] V =>
+    sInf {k | ∃ S O, S.card = k ∧ supported S O ∧ ¬detectable L V O};
+  let correctsOneEdge := fun L [Fintype L] [DecidableEq L] V =>
+    ∃ k D,
+      ∑ j, Matrix.conjTranspose (D j) * D j = 1 ∧
+        ∀ (m : ℕ) (E : Fin m → Operator),
+          (∀ (i : Fin m), E i ∈ oneEdgeErrors) →
+            ∑ i, Matrix.conjTranspose (E i) * E i = 1 →
+              ∀ (ρ : Matrix L L ℂ),
+                ∑ j, ∑ i, D j * (E i * V) * ρ * (D j * (E i * V)).conjTranspose = V * ρ * V.conjTranspose;
+  correctsOneEdge G VG ∧ correctsOneEdge M VM

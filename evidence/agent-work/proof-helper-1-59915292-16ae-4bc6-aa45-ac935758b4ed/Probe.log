@@ -1,0 +1,20 @@
+Submodule.mem_span_range_iff_exists_fun.{u_1, u_2, u_3} {α : Type u_1} {M : Type u_2} (R : Type u_3) [Fintype α]
+  [Semiring R] [AddCommMonoid M] [Module R M] {v : α → M} {x : M} :
+  x ∈ Submodule.span R (Set.range v) ↔ ∃ c, ∑ i, c i • v i = x
+Probe.lean:4:7: error(lean.unknownIdentifier): Unknown identifier `mem_span_range_iff_exists_fun`
+Nat.cast_smul_eq_nsmul.{u_1, u_3} (R : Type u_1) {M : Type u_3} [Semiring R] [AddCommMonoid M] [Module R M] (n : ℕ)
+  (b : M) : ↑n • b = n • b
+Finset.sum_ite_eq.{u_1, u_2} {ι : Type u_1} {M : Type u_2} [AddCommMonoid M] [DecidableEq ι] (s : Finset ι) (a : ι)
+  (b : ι → M) : (∑ x ∈ s, if a = x then b x else 0) = if a ∈ s then b a else 0
+Equiv.sum_comp.{u_1, u_2, u_3} {ι : Type u_1} {κ : Type u_2} {M : Type u_3} [Fintype ι] [Fintype κ] [AddCommMonoid M]
+  (e : ι ≃ κ) (g : κ → M) : ∑ i, g (e i) = ∑ i, g i
+Fintype.sum_equiv.{u_1, u_2, u_3} {ι : Type u_1} {κ : Type u_2} {M : Type u_3} [Fintype ι] [Fintype κ] [AddCommMonoid M]
+  (e : ι ≃ κ) (f : ι → M) (g : κ → M) (h : ∀ (x : ι), f x = g (e x)) : ∑ x, f x = ∑ x, g x
+Matrix.conjTranspose_smul.{v, u_2, u_3, u_5} {m : Type u_2} {n : Type u_3} {R : Type u_5} {α : Type v} [Star R] [Star α]
+  [SMul R α] [StarModule R α] (c : R) (M : Matrix m n α) : (c • M).conjTranspose = star c • M.conjTranspose
+Matrix.smul_mul.{v, u_1, u_2, u_3, u_5} {l : Type u_1} {m : Type u_2} {n : Type u_3} {R : Type u_5} {α : Type v}
+  [AddCommMonoid α] [Mul α] [Fintype n] [Monoid R] [DistribMulAction R α] [IsScalarTower R α α] (a : R)
+  (M : Matrix m n α) (N : Matrix n l α) : a • M * N = a • (M * N)
+Matrix.mul_smul.{v, u_1, u_2, u_3, u_5} {l : Type u_1} {m : Type u_2} {n : Type u_3} {R : Type u_5} {α : Type v}
+  [AddCommMonoid α] [Mul α] [Fintype n] [Monoid R] [DistribMulAction R α] [SMulCommClass R α α] (M : Matrix m n α)
+  (a : R) (N : Matrix n l α) : M * a • N = a • (M * N)

@@ -1,0 +1,173 @@
+Frame.lean:23:11: error(lean.unknownIdentifier): Unknown identifier `Function.update_same`
+Frame.lean:23:50: error(lean.unknownIdentifier): Unknown identifier `Function.update_noteq`
+Frame.lean:28:13: error(lean.unknownIdentifier): Unknown identifier `Function.update_noteq`
+Frame.lean:28:6: error: Type mismatch: After simplification, term
+  h f hf
+ has type
+  out f = inp f
+but is expected to have type
+  out f = Function.update inp e a f
+Frame.lean:47:6: error: Tactic `rewrite` failed: motive is not type correct:
+  fun _a =>
+    star (if _a then if inp e = a ∧ out e = b then 1 else 0 else 0) =
+      if ∀ (f : E), f ≠ e → out f = inp f then if out e = b ∧ inp e = a then 1 else 0 else 0
+Error: Application type mismatch: The argument
+  Fintype.decidableForallFintype
+has type
+  Decidable (∀ (a : E), a ≠ e → inp a = out a)
+but is expected to have type
+  Decidable _a
+in the application
+  @ite ℂ _a Fintype.decidableForallFintype
+
+Explanation: The rewrite tactic rewrites an expression 'e' using an equality 'a = b' by the following process. First, it looks for all 'a' in 'e'. Second, it tries to abstract these occurrences of 'a' to create a function 'm := fun _a => ...', called the *motive*, with the property that 'm a' is definitionally equal to 'e'. Third, we observe that 'congrArg' implies that 'm a = m b', which can be used with lemmas such as 'Eq.mpr' to change the goal. However, if 'e' depends on specific properties of 'a', then the motive 'm' might not typecheck.
+
+Possible solutions: use rewrite's 'occs' configuration option to limit which occurrences are rewritten, or use 'simp' or 'conv' mode, which have strategies for certain kinds of dependencies (these tactics can handle proofs and 'Decidable' instances whose types depend on the rewritten term, and 'simp' can apply user-defined '@[congr]' theorems as well).
+
+E : Type u_1
+X : Type u_2
+inst✝³ : Fintype E
+inst✝² : DecidableEq E
+inst✝¹ : Fintype X
+inst✝ : DecidableEq X
+e : E
+a b : X
+out inp : Config E X
+h : (∀ (f : E), f ≠ e → inp f = out f) ↔ ∀ (f : E), f ≠ e → out f = inp f
+⊢ star (if ∀ (f : E), f ≠ e → inp f = out f then if inp e = a ∧ out e = b then 1 else 0 else 0) =
+    if ∀ (f : E), f ≠ e → out f = inp f then if out e = b ∧ inp e = a then 1 else 0 else 0
+Frame.lean:59:4: error: unsolved goals
+case pos.h₀
+E : Type u_1
+X : Type u_2
+inst✝³ : Fintype E
+inst✝² : DecidableEq E
+inst✝¹ : Fintype X
+inst✝ : DecidableEq X
+e f : E
+a b c d : X
+out inp : Config E X
+h : inp f = d
+k : E → X
+a✝ : k ∈ Finset.univ
+hk : k ≠ Function.update inp f c
+⊢ k = Function.update inp f c → k e = b → ¬out = Function.update k e a
+Frame.lean:60:12: warning: This simp argument is unused:
+  Ne.symm hk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Frame.lean:70:10: error(lean.unknownIdentifier): Unknown identifier `h`
+Frame.lean:70:19: error(lean.unknownIdentifier): Unknown identifier `Function.update_update`
+Frame.lean:69:2: error: unsolved goals
+case pos
+E : Type u_1
+X : Type u_2
+inst✝³ : Fintype E
+inst✝² : DecidableEq E
+inst✝¹ : Fintype X
+inst✝ : DecidableEq X
+e : E
+a b d : X
+out inp : Config E X
+⊢ (if inp e = d then if out = Function.update inp e a then 1 else 0 else 0) =
+    if inp e = d ∧ out = Function.update inp e a then 1 else 0
+Frame.lean:71:16: error(lean.unknownIdentifier): Unknown identifier `Function.update_update`
+Frame.lean:80:19: error(lean.unknownIdentifier): Unknown identifier `Function.update_noteq`
+Frame.lean:86:15: error(lean.unknownIdentifier): Unknown identifier `Function.update_noteq`
+Frame.lean:86:8: error: Type mismatch: After simplification, term
+  h k hke
+ has type
+  out k = Function.update inp f c k
+but is expected to have type
+  out k = inp k
+Frame.lean:91:15: error(lean.unknownIdentifier): Unknown identifier `Function.update_noteq`
+Frame.lean:91:8: error: Type mismatch: After simplification, term
+  h k hke hkf
+ has type
+  out k = inp k
+but is expected to have type
+  out k = Function.update inp f c k
+Frame.lean:92:6: error: Tactic `rewrite` failed: motive is not type correct:
+  fun _a =>
+    (if inp f = d then if Function.update inp f c e = b ∧ _a then 1 else 0 else 0) =
+      if ∀ (k : E), k ≠ e → k ≠ f → out k = inp k then if out e = a ∧ inp e = b ∧ out f = c ∧ inp f = d then 1 else 0
+      else 0
+Error: Application type mismatch: The argument
+  instDecidableAnd
+has type
+  Decidable (out e = a ∧ ∀ (f_1 : E), f_1 ≠ e → out f_1 = Function.update inp f c f_1)
+but is expected to have type
+  Decidable _a
+in the application
+  @instDecidableAnd (Function.update inp f c e = b) _a (inst✝ (Function.update inp f c e) b) instDecidableAnd
+
+Explanation: The rewrite tactic rewrites an expression 'e' using an equality 'a = b' by the following process. First, it looks for all 'a' in 'e'. Second, it tries to abstract these occurrences of 'a' to create a function 'm := fun _a => ...', called the *motive*, with the property that 'm a' is definitionally equal to 'e'. Third, we observe that 'congrArg' implies that 'm a = m b', which can be used with lemmas such as 'Eq.mpr' to change the goal. However, if 'e' depends on specific properties of 'a', then the motive 'm' might not typecheck.
+
+Possible solutions: use rewrite's 'occs' configuration option to limit which occurrences are rewritten, or use 'simp' or 'conv' mode, which have strategies for certain kinds of dependencies (these tactics can handle proofs and 'Decidable' instances whose types depend on the rewritten term, and 'simp' can apply user-defined '@[congr]' theorems as well).
+
+E : Type u_1
+X : Type u_2
+inst✝³ : Fintype E
+inst✝² : DecidableEq E
+inst✝¹ : Fintype X
+inst✝ : DecidableEq X
+e f : E
+hef : e ≠ f
+a b c d : X
+out inp : Config E X
+hh :
+  (out e = a ∧ ∀ (k : E), k ≠ e → out k = Function.update inp f c k) ↔
+    out e = a ∧ out f = c ∧ ∀ (k : E), k ≠ e → k ≠ f → out k = inp k
+⊢ (if inp f = d then
+      if Function.update inp f c e = b ∧ out e = a ∧ ∀ (f_1 : E), f_1 ≠ e → out f_1 = Function.update inp f c f_1 then 1
+      else 0
+    else 0) =
+    if ∀ (k : E), k ≠ e → k ≠ f → out k = inp k then if out e = a ∧ inp e = b ∧ out f = c ∧ inp f = d then 1 else 0
+    else 0
+Frame.lean:114:8: error: Tactic `rewrite` failed: motive is not type correct:
+  fun _a =>
+    (if _a then if out e = a ∧ inp e = b ∧ out f = c ∧ inp f = d then 1 else 0 else 0) =
+      if ∀ e_1 ∉ {e, f}, out e_1 = inp e_1 then
+        (fun out inp => if out ⟨e, ⋯⟩ = a ∧ inp ⟨e, ⋯⟩ = b ∧ out ⟨f, ⋯⟩ = c ∧ inp ⟨f, ⋯⟩ = d then 1 else 0)
+          (fun e_1 => out ↑e_1) fun e_1 => inp ↑e_1
+      else 0
+Error: Application type mismatch: The argument
+  Fintype.decidableForallFintype
+has type
+  Decidable (∀ (a : E), a ≠ e → a ≠ f → out a = inp a)
+but is expected to have type
+  Decidable _a
+in the application
+  @ite ℂ _a Fintype.decidableForallFintype
+
+Explanation: The rewrite tactic rewrites an expression 'e' using an equality 'a = b' by the following process. First, it looks for all 'a' in 'e'. Second, it tries to abstract these occurrences of 'a' to create a function 'm := fun _a => ...', called the *motive*, with the property that 'm a' is definitionally equal to 'e'. Third, we observe that 'congrArg' implies that 'm a = m b', which can be used with lemmas such as 'Eq.mpr' to change the goal. However, if 'e' depends on specific properties of 'a', then the motive 'm' might not typecheck.
+
+Possible solutions: use rewrite's 'occs' configuration option to limit which occurrences are rewritten, or use 'simp' or 'conv' mode, which have strategies for certain kinds of dependencies (these tactics can handle proofs and 'Decidable' instances whose types depend on the rewritten term, and 'simp' can apply user-defined '@[congr]' theorems as well).
+
+case neg
+E : Type u_1
+X : Type u_2
+inst✝³ : Fintype E
+inst✝² : DecidableEq E
+inst✝¹ : Fintype X
+inst✝ : DecidableEq X
+e f : E
+a b c d : X
+hef : ¬e = f
+out inp : Config E X
+hh : (∀ (k : E), k ≠ e → k ≠ f → out k = inp k) ↔ ∀ k ∉ {e, f}, out k = inp k
+⊢ (if ∀ (k : E), k ≠ e → k ≠ f → out k = inp k then if out e = a ∧ inp e = b ∧ out f = c ∧ inp f = d then 1 else 0
+    else 0) =
+    if ∀ e_1 ∉ {e, f}, out e_1 = inp e_1 then
+      (fun out inp => if out ⟨e, ⋯⟩ = a ∧ inp ⟨e, ⋯⟩ = b ∧ out ⟨f, ⋯⟩ = c ∧ inp ⟨f, ⋯⟩ = d then 1 else 0)
+        (fun e_1 => out ↑e_1) fun e_1 => inp ↑e_1
+    else 0
+Frame.lean:121:0: warning: automatically included section variable(s) unused in theorem `OneEdgeFrame.pair_card_le_two`:
+  [Fintype E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`

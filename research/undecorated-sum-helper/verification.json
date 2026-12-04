@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-04T09:28:24.421249+00:00",
+  "time": "2026-12-04T09:41:18.821335+00:00",
   "exit_code": 0,
   "standard_axioms_only": true,
   "fresh_closed_exact_reviewed_type_check": true,
@@ -7,8 +7,13 @@
   "inputs": {
     "research/undecorated-sum-helper/Sum.lean": "13a1810faed328accb320a637771fefed7d1e3310be4a05bdc1d635b2dd7448c",
     "research/undecorated-sum-helper/EndpointProof.lean.in": "24f269cd4ba1ba09d87ba0237093e5ef19a64cac9c13882f3926992bca40ecb9",
-    "research/undecorated-sum-helper/EndpointCheck.lean": "39e57a963cdd2959e0f9929f5a1d06fe2b5b1a11ed4d8c3ee9400fb36c33303e",
-    "research/undecorated-sum-helper/endpoint-compile.log": "2f22cb4fcec44a4da42bac92516324c8d0340c022456d4ca6e46213ef7144d99",
-    "research/undecorated-sum-helper/native-connection.json": "9572204aa4d3091dbe57e36b6f67035ff29077731b895152a21eed9bcbbb4375"
-  }
+    "research/undecorated-sum-helper/EndpointCheck.lean": "68785a3158d233201c3d3dca0aeb267897cf3b47810e3d188fbb92c37fa0a6fb",
+    "research/undecorated-sum-helper/endpoint-compile.log": "8d7caac81b57983e929cdd7e224c7dddc4af0b613b42dbf2a53cec1dfa6be1c2",
+    "research/undecorated-sum-helper/native-connection.json": "cf5afc0b5f890b4709f5560a503a1bf3f627078422edd7f252b4ff14b6d2cc63",
+    "research/undecorated-sum-helper/NativeCheck.lean": "22e1503be928fe212505b126d6651c80f34e9a0bfdbaf56252fa9e489c905ffe",
+    "research/undecorated-sum-helper/native-context-compile.log": "b01783a4d7941628bff3801acf9830a38e72c377ea03d22c566dbefa5ea306ac"
+  },
+  "native_context_exec_session": 84423,
+  "native_context_exit_code": 0,
+  "native_import_order_and_closed_check": true
 }

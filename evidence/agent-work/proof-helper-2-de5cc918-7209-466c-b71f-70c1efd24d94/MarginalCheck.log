@@ -1,0 +1,2 @@
+'FiniteAudit13.marginal_equality' depends on axioms: [propext, Classical.choice, Quot.sound]
+FiniteAudit13.marginal_equality : FiniteAudit13.MarginalEquality

@@ -1,0 +1,9 @@
+'EV64.vg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EV64.vc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangleFlux.graph_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+ConnectionCheck.lean:58:0: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (2000000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+'reviewed_vertexCircuit' does not depend on any axioms

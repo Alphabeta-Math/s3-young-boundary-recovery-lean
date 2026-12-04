@@ -86,6 +86,10 @@ set_option maxHeartbeats 2000000
 set_option backward.isDefEq.respectTransparency false
 set_option backward.isDefEq.respectTransparency.types false
 
+set_option maxHeartbeats 2000000
+set_option backward.isDefEq.respectTransparency false
+set_option backward.isDefEq.respectTransparency.types false
+
 theorem RootUndecorated : (
 letI : (p : Prop) → Decidable p := Classical.propDecidable
 let G := Equiv.Perm (Fin 3)

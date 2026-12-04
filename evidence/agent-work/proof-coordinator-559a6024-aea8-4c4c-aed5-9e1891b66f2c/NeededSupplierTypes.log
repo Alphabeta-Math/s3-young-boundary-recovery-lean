@@ -1,0 +1,12 @@
+@Matrix.conjTranspose_apply : ∀ {m : Type u_2} {n : Type u_3} {α : Type u_1} [inst : Star α] (M : Matrix m n α) (i : m)
+  (j : n), M.conjTranspose j i = star (M i j)
+RefinedInstrument.row.{u_1, u_2, u_3} {R : Type u_1} {H : Type u_2} {G : Type u_3} (f : R × H ≃ G) (r : R) :
+  Matrix H G ℂ
+RefinedInstrument.W.{u_1, u_2, u_3} {R : Type u_1} {H : Type u_2} {G : Type u_3} (f : R × H ≃ G) : Matrix (R × H) G ℂ
+ActualCosetCoordinates.equivalence : ActualCosetCoordinates.R × ↥ActualCosetCoordinates.H ≃ ActualCosetCoordinates.G
+ActualCosetCoordinates.equivalence_apply (z : ActualCosetCoordinates.R × ↥ActualCosetCoordinates.H) :
+  ActualCosetCoordinates.equivalence z = ↑z.2 * ↑z.1
+RefinedMackeyCoordinates.ite_classical.{u_1} {A : Sort u_1} (P : Prop) (x y : A) (d : Decidable P) :
+  (if P then x else y) = if P then x else y
+'ActualCosetCoordinates.equivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RefinedMackeyCoordinates.ite_classical' depends on axioms: [propext, Classical.choice, Quot.sound]

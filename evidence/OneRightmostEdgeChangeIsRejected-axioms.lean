@@ -1,0 +1,2 @@
+import Proofs.OneRightmostEdgeChangeIsRejected
+#print axioms OneRightmostEdgeChangeIsRejected

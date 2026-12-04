@@ -1,0 +1,2 @@
+'RightEdge13.damaged_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RightEdge13.damaged_nonflat' depends on axioms: [propext, Classical.choice, Quot.sound]

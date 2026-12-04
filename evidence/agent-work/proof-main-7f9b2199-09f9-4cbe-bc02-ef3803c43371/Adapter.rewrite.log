@@ -1,0 +1,19 @@
+Adapter.lean:66:4: error: Tactic `delta` failed: did not delta reduce [VertexOrbits13.G]
+
+⊢ {1, Equiv.swap 0 1} = VertexOrbits13.H
+Adapter.lean:79:58: warning: This simp argument is unused:
+  LocalChecks13.swap_decider
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [LocalChecks13.univ_fintype, LocalChecks13.mul_fintype, LocalChecks13.one_decider,
+    LocalChecks13.ite_decider, LocalChecks13.insert_decider, VertexOrbits13.filter_decider] at h ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Adapter.lean:80:4: warning: This simp argument is unused:
+  LocalChecks13.insert_decider
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [LocalChecks13.univ_fintype, LocalChecks13.mul_fintype, LocalChecks13.one_decider,
+    LocalChecks13.ite_decider, LocalChecks13.swap_decider, VertexOrbits13.filter_decider] at h ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

@@ -1,0 +1,175 @@
+FinalCheck.lean:306:27: warning: This simp argument is unused:
+  forall_const
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [implies_true, ite_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FinalCheck.lean:370:0: warning: automatically included section variable(s) unused in theorem `EndpointCompression13.star_indicator`:
+  [Fintype C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+FinalCheck.lean:374:0: warning: automatically included section variable(s) unused in theorem `EndpointCompression13.orbit_left`:
+  [Fintype Q]
+  [Fintype J]
+  [DecidableEq J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Q] [Fintype J] [DecidableEq J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+FinalCheck.lean:381:8: warning: This simp argument is unused:
+  mul_ite
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FinalCheck.lean:383:0: warning: automatically included section variable(s) unused in theorem `EndpointCompression13.orbit_right`:
+  [Fintype Q]
+  [Fintype J]
+  [DecidableEq J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Q] [Fintype J] [DecidableEq J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+FinalCheck.lean:388:18: warning: This simp argument is unused:
+  mul_left_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [mul_comm, mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FinalCheck.lean:388:33: warning: This simp argument is unused:
+  mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [mul_comm, mul_left_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FinalCheck.lean:538:4: warning: Variable name `distance` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _distance
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+FinalCheck.lean:542:4: warning: Variable name `correctsOneEdge` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _correctsOneEdge
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+FinalCheck.lean:578:6: warning: Unused tactic linter: `exact Subsingleton.elim _ _` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+FinalCheck.lean:581:6: warning: Unused tactic linter: `split` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+FinalCheck.lean:583:6: warning: Unused tactic linter: `assumption` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+FinalCheck.lean:585:6: warning: Unused tactic linter: `(funext motive i hp hv; cases i <;> rfl)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+FinalCheck.lean:585:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+FinalCheck.lean:646:0: warning: automatically included section variable(s) unused in theorem `OneEdgeFrame.unit_supported`:
+  [Fintype X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+FinalCheck.lean:651:0: warning: automatically included section variable(s) unused in theorem `OneEdgeFrame.unit_adjoint`:
+  [Fintype X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+FinalCheck.lean:1369:0: warning: automatically included section variable(s) unused in theorem `EndpointFixedDecoder.encoded_frame_coefficients`:
+  [Fintype L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+FinalCheck.lean:1602:4: warning: Variable name `correctsOneEdge` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _correctsOneEdge
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+FinalCheck.lean:1639:6: warning: Unused tactic linter: `exact Subsingleton.elim _ _` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+FinalCheck.lean:1642:6: warning: Unused tactic linter: `split` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+FinalCheck.lean:1644:6: warning: Unused tactic linter: `assumption` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+FinalCheck.lean:1646:6: warning: Unused tactic linter: `(funext motive i hp hv; cases i <;> rfl)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+FinalCheck.lean:1646:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+FinalCheck.lean:1700:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+FinalCheck.lean:1748:4: warning: Variable name `distance` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _distance
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+FinalCheck.lean:1786:58: warning: This simp argument is unused:
+  LocalChecks13.swap_decider
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [LocalChecks13.univ_fintype, LocalChecks13.mul_fintype, LocalChecks13.one_decider,
+    LocalChecks13.ite_decider, LocalChecks13.insert_decider, VertexOrbits13.filter_decider] at h ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FinalCheck.lean:1787:4: warning: This simp argument is unused:
+  LocalChecks13.insert_decider
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [LocalChecks13.univ_fintype, LocalChecks13.mul_fintype, LocalChecks13.one_decider,
+    LocalChecks13.ite_decider, LocalChecks13.swap_decider, VertexOrbits13.filter_decider] at h ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FinalCheck.lean:1790:6: warning: Unused tactic linter: `exact Subsingleton.elim _ _` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+FinalCheck.lean:1791:6: warning: Unused tactic linter: `assumption` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+FinalCheck.lean:1793:6: warning: Unused tactic linter: `(apply forall_congr'; intro)` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+FinalCheck.lean:1794:6: warning: Unused tactic linter: `split` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+FinalCheck.lean:1796:6: warning: Unused tactic linter: `assumption` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+FinalCheck.lean:1798:6: warning: Unused tactic linter: `(funext motive i hp hv; cases i <;> rfl)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+FinalCheck.lean:1793:28: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+FinalCheck.lean:1798:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'checkedEndpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EndpointDistance13.VG_corrects' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EndpointDistance13.VM_corrects' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EndpointDistance13.distance_G_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EndpointDistance13.distance_M_three' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,15 @@
+{
+  "time": "2026-12-04T09:46:00.072580+00:00",
+  "exit_code": 0,
+  "actual_exec_session": 97897,
+  "standard_axioms_only": true,
+  "scope": "Full actual matrix branch identity in the explicit canonical lattice presentation; reviewed endpoint coordinate identification and density/record consequences are still needed.",
+  "inputs": {
+    "research/sparse-branch-helper/Composite.lean.in": "997848d766e292f8a55b2201d632cf63042cbada98b9655854722be7a30ec8fb",
+    "research/sparse-branch-helper/CompositeCheck.lean": "9c81f1d6300342427b0fe2cd7d51872b0a68744f906b80f9e0ae5354e2beadae",
+    "research/sparse-branch-helper/composite-compile.log": "b9a5f0e7d061f551c5416b4ea2c66053e701d302133167b4c683fdafcb2de237",
+    "research/sparse-branch-helper/MatrixBranch.lean.in": "0016be986ba9b91be20e40f31411da84e0a92d4e5c5a03b55a5fc149e9484774",
+    "research/sparse-branch-helper/MatrixCheck.lean": "bb9d78378597d80124be7685224b0138b10440f62131842f180a8984a5297537",
+    "research/sparse-branch-helper/matrix-compile.log": "750624823063ed7ca8e2a9c971b6e9a298427ddd910861d51ccf2ff7fe3ea18d"
+  }
+}

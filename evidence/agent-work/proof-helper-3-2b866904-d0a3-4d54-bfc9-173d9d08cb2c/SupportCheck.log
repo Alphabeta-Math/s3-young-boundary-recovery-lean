@@ -1,0 +1,6 @@
+'RightEdge13.reject_flat_supported' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffDiagonal13.unit_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VertexOrbits13.flat_z' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffDiagonal13.flat_eq_of_agree_off' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffDiagonal13.project_zero_of_flat_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffDiagonal13.rawProject_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
