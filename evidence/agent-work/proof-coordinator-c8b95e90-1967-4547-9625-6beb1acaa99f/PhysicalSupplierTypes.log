@@ -1,0 +1,114 @@
+CompletePhysicalQuantumInstrument :
+  let G := Equiv.Perm (Fin 3);
+  have a := Equiv.swap 0 1;
+  have H := {1, a};
+  let M := ↥H;
+  let V := Fin 2 × Fin 3;
+  let Q := V → G;
+  let E := Fin 3 × Fin 3 ⊕ Fin 2 × Fin 2;
+  let C := E → G;
+  let F := Fin 3 × Fin 2;
+  let I := F ⊕ V;
+  let O := I ⊕ Fin 3;
+  have z := fun g q e =>
+    match e with
+    | Sum.inl (x, y) => if x = 0 then g * (q (0, y))⁻¹ else if x = 1 then q (0, y) * (q (1, y))⁻¹ else q (1, y)
+    | Sum.inr (x, y) => q (x, y.castSucc) * (q (x, y.succ))⁻¹;
+  have src := fun e =>
+    match e with
+    | Sum.inl (x, y) => if x = 0 then none else if x = 1 then some (0, y) else some (1, y)
+    | Sum.inr (x, y) => some (x, y.castSucc);
+  have tgt := fun e =>
+    match e with
+    | Sum.inl (x, y) => if x = 0 then some (0, y) else if x = 1 then some (1, y) else none
+    | Sum.inr (x, y) => some (x, y.succ);
+  have action := fun v s c e => (if src e = some v then s else 1) * c e * if tgt e = some v then s⁻¹ else 1;
+  have word := fun p c =>
+    have y := p.2;
+    if p.1 = 0 then c (Sum.inl (0, y.castSucc)) * c (Sum.inr (0, y)) * (c (Sum.inl (0, y.succ)))⁻¹
+    else
+      if p.1 = 1 then
+        c (Sum.inl (1, y.castSucc)) * c (Sum.inr (1, y)) * (c (Sum.inl (1, y.succ)))⁻¹ * (c (Sum.inr (0, y)))⁻¹
+      else c (Sum.inl (2, y.castSucc)) * (c (Sum.inl (2, y.succ)))⁻¹ * (c (Sum.inr (1, y)))⁻¹;
+  have B := fun p c d => if c = d ∧ word p c = 1 then 1 else 0;
+  have avg := fun v J c d => (↑J.card)⁻¹ * ∑ s ∈ J, if c = action v s d then 1 else 0;
+  have membership := fun x c d => if c = d ∧ c (Sum.inl (x, 2)) ∈ H then 1 else 0;
+  have outputChecks := fun i =>
+    match i with
+    | Sum.inl (Sum.inl p) => B p
+    | Sum.inl (Sum.inr v) => avg v (if v.2 = 2 then H else Finset.univ)
+    | Sum.inr x => membership x;
+  have mixedTuples := {q | ∀ (x : Fin 2), q (x, 2) ∈ H};
+  have VG := fun c g => 1 / 216 * ∑ q, if c = z g q then 1 else 0;
+  have VM := fun c h => 1 / 72 * ∑ q ∈ mixedTuples, if c = z (↑h) q then 1 else 0;
+  have b := Equiv.swap 1 2;
+  have c := Equiv.swap 0 2;
+  have representatives := {1, b, c};
+  let R := ↥representatives;
+  let Operator := Matrix C C ℂ;
+  have J := fun r g h => if g = ↑h * ↑r then 1 else 0;
+  have K := fun r => (J r).conjTranspose;
+  have rightCoset := fun r => Finset.image (fun h => h * r) H;
+  have cosetProjector := fun r out inp => if out = inp ∧ inp (Sum.inl (2, 2)) ∈ rightCoset ↑r then 1 else 0;
+  have binary := fun i x => if i = 0 then membership x else 1 - membership x;
+  have preverification := fun ij r => binary ij.1 0 * binary ij.2 1 * cosetProjector r;
+  have boundaryAction := fun r cfg edge =>
+    match edge with
+    | Sum.inl (x, snd) => if x = 2 then cfg edge * r⁻¹ else cfg edge
+    | Sum.inr val => cfg edge;
+  have T := fun r out inp => if out = boundaryAction r inp then 1 else 0;
+  have D := fun r => T ↑r * cosetProjector r * membership 1 * membership 0;
+  have checkOrder :=
+    (List.ofFn fun x => List.ofFn fun y => Sum.inl (Sum.inl (x, y))).flatten ++
+        (List.ofFn fun x => List.ofFn fun y => Sum.inl (Sum.inr (x, y))).flatten ++
+      List.ofFn fun x => Sum.inr x;
+  let TerminalRecord := O → Fin 2;
+  have terminal := fun κ =>
+    (List.map (fun i => if κ i = 0 then outputChecks i else 1 - outputChecks i) checkOrder).prod;
+  have abortPairs := {ij | ij ≠ (0, 0)};
+  ∑ ij ∈ abortPairs, ∑ r, Matrix.conjTranspose (preverification ij r) * preverification ij r +
+        ∑ r, ∑ κ, (terminal κ * D r).conjTranspose * (terminal κ * D r) =
+      1 ∧
+    ∀ (r : R), (terminal fun x => 0) * D r * VG = (1 / 3) • (VM * K r)
+LocalChecks13.VG_gram : LocalChecks13.VG.conjTranspose * LocalChecks13.VG = 1
+LocalChecks13.VM_gram : LocalChecks13.VM.conjTranspose * LocalChecks13.VM = 1
+CoarseCosetReadoutPreservesPhase :
+  let G := Equiv.Perm (Fin 3);
+  have a := Equiv.swap 0 1;
+  have b := Equiv.swap 1 2;
+  have c := Equiv.swap 0 2;
+  have H := {1, a};
+  have R := {1, b, c};
+  let M := ↥H;
+  have rightCoset := fun r => Finset.image (fun h => h * r) H;
+  have J := fun r g h => if g = ↑h * r then 1 else 0;
+  have K := fun r => (J r).conjTranspose;
+  have ket := fun g x => if x = g then 1 else 0;
+  have jointKet := fun p q => if q = p then 1 else 0;
+  have prepare := fun v p => v p.1 * if p.2 = 0 then 1 else 0;
+  have labelsCosets := fun f => ∀ (x y : G), f x = f y ↔ rightCoset x = rightCoset y;
+  have U := fun f p q => if p = (q.1, q.2 + f q.1) then 1 else 0;
+  have Q := fun r x y => if x = y ∧ x ∈ rightCoset r then 1 else 0;
+  have D := fun t x y => if x = t ∧ y = t then 1 else 0;
+  have density := fun v x y => v x * star (v y);
+  have fineReadout := fun ρ => ∑ t, D t * ρ * (D t).conjTranspose;
+  R.biUnion rightCoset = Finset.univ ∧
+    (∀ r ∈ R, ∀ s ∈ R, r ≠ s → Disjoint (rightCoset r) (rightCoset s)) ∧
+      b ≠ a * b ∧
+        (∀ (f : G → ZMod 3),
+            labelsCosets f →
+              f b = f (a * b) ∧
+                ∀ (α β : ℂ),
+                  have ψ := α • ket b + β • ket (a * b);
+                  (U f).mulVec (prepare ψ) = α • jointKet (b, f b) + β • jointKet (a * b, f b)) ∧
+          (∀ (α β : ℂ),
+              have ψ := α • ket b + β • ket (a * b);
+              (∀ r ∈ R, (Q r).mulVec ψ = if r = b then ψ else 0) ∧
+                fineReadout (density ψ) = (α * star α) • density (ket b) + (β * star β) • density (ket (a * b)) ∧
+                  (α ≠ 0 → β ≠ 0 → fineReadout (density ψ) ≠ density ψ)) ∧
+            ∑ r ∈ R, (K r).conjTranspose * K r = 1 ∧ ∀ r ∈ R, K r * (K r).conjTranspose = 1
+S3PhysicslibCompat.ofKraus_isCompletelyPositive.{u_1, u_2, u_3} {A : Type u_1} {B : Type u_2} {I : Type u_3} [Fintype A]
+  [Fintype B] [Fintype I] [DecidableEq A] (M : I → Matrix B A ℂ) :
+  S3PhysicslibCompat.IsCompletelyPositive (S3PhysicslibCompat.ofKraus M M)
+'CompletePhysicalQuantumInstrument' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoarseCosetReadoutPreservesPhase' depends on axioms: [propext, Classical.choice, Quot.sound]

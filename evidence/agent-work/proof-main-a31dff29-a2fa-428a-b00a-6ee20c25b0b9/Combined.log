@@ -1,0 +1,122 @@
+Combined.lean:127:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  Matrix.mulVec (onEdge ?e (Matrix.diagonal ?d)) ?ψ
+in the target expression
+  HeraldedConnections13.runVector (List.map Step.forget ss)
+      (HeraldedConnections13.localAct e (Matrix.diagonal d) (HeraldedConnections13.runVector before ψ)) =
+    HeraldedConnections13.diagonal e (HeraldedConnections13.suffixWeight ss e d)
+      (HeraldedConnections13.runVector (List.map Step.forget ss) (HeraldedConnections13.runVector before ψ))
+
+ss : List Step
+before : List Operation
+e : E
+d : G → ℂ
+ψ : HeraldedConnections13.Config → ℂ
+⊢ HeraldedConnections13.runVector (List.map Step.forget ss)
+      (HeraldedConnections13.localAct e (Matrix.diagonal d) (HeraldedConnections13.runVector before ψ)) =
+    HeraldedConnections13.diagonal e (HeraldedConnections13.suffixWeight ss e d)
+      (HeraldedConnections13.runVector (List.map Step.forget ss) (HeraldedConnections13.runVector before ψ))
+Combined.lean:136:69: error: unsolved goals
+e : E
+d : G → ℂ
+⊢ HeraldedConnections13.stepWeight
+      { edge := Sum.inl (2, 2), tag := false, perm := 1, mat := OffDiagonal13.right 1, along := ⋯ } e
+      (HeraldedConnections13.stepWeight
+        { edge := Sum.inl (2, 1), tag := false, perm := 1, mat := OffDiagonal13.right 1, along := ⋯ } e
+        (HeraldedConnections13.stepWeight
+          { edge := Sum.inl (2, 0), tag := false, perm := 1, mat := OffDiagonal13.right 1, along := ⋯ } e
+          (HeraldedConnections13.stepWeight
+            { edge := Sum.inl (2, 2), tag := true, perm := Equiv.refl G, mat := OffDiagonal13.selector 1, along := ⋯ } e
+            (HeraldedConnections13.stepWeight
+              { edge := Sum.inr (1, 1), tag := false, perm := 1, mat := OffDiagonal13.right 1, along := ⋯ } e
+              (HeraldedConnections13.stepWeight
+                { edge := topEdge 2, tag := false, perm := 1, mat := OffDiagonal13.left 1, along := ⋯ } e
+                (HeraldedConnections13.stepWeight
+                  { edge := topEdge 1, tag := false, perm := 1, mat := OffDiagonal13.right 1, along := ⋯ } e
+                  (HeraldedConnections13.stepWeight
+                    { edge := Sum.inl (1, 2), tag := true, perm := Equiv.refl G, mat := OffDiagonal13.selector 1,
+                      along := ⋯ }
+                    e
+                    (HeraldedConnections13.stepWeight
+                      { edge := Sum.inr (0, 1), tag := false, perm := 1, mat := OffDiagonal13.right 1, along := ⋯ } e
+                      (HeraldedConnections13.stepWeight
+                        { edge := topEdge 1, tag := false, perm := 1, mat := OffDiagonal13.left 1, along := ⋯ } e
+                        (HeraldedConnections13.stepWeight
+                          { edge := topEdge 0, tag := false, perm := 1, mat := OffDiagonal13.right 1, along := ⋯ } e
+                          (HeraldedConnections13.stepWeight
+                            { edge := Sum.inl (0, 2), tag := true, perm := Equiv.refl G,
+                              mat := OffDiagonal13.selector 1, along := ⋯ }
+                            e d))))))))))) =
+    d
+Combined.lean:139:29: warning: This simp argument is unused:
+  HeraldedConnections13.stepWeight
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [HeraldedConnections13.suffixWeight, OffDiagonal13.richSchedule, r₀, OffDiagonal13.gaugeSteps,
+    OffDiagonal13.correctionSteps, List.ofFn_succ, OffDiagonal13.gaugeStep, OffDiagonal13.measureStep,
+    OffDiagonal13.leftStep, OffDiagonal13.rightStep]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Combined.lean:156:20: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+Combined.lean:156:32: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+Combined.lean:157:8: error(lean.unknownIdentifier): Unknown constant `Complex.I_ne_one`
+Combined.lean:156:20: warning: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [phase, if_neg ha]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Combined.lean:166:29: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.diagonal, TopCompression13.P, LocalChecks13.diag, phase, topEdge, ht]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Combined.lean:168:27: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.diagonal, TopCompression13.P, LocalChecks13.diag, he]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Combined.lean:167:48: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Combined.lean:167:52: warning: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Combined.lean:167:52: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Combined.lean:179:31: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h, smul_smul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Combined.lean:179:63: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Combined.lean:179:63: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Combined.lean:210:54: error: unsolved goals
+hz : LocalChecks13.VM * K r₀ = 0
+hk : K r₀ = 0
+hentry : Matrix.conjTranspose (fun g h => if g = ↑h then 1 else 0) ⟨1, one_mem_H⟩ 1 = 0
+⊢ False
+Combined.lean:217:43: warning: This simp argument is unused:
+  Matrix.conjTranspose_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [K, HeraldedConnections13.Kraw, r₀] at hentry
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

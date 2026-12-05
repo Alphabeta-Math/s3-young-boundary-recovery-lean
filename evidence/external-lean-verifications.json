@@ -1,0 +1,97 @@
+{
+  "PhysicalInstrumentQuantumMechanicsConnection": {
+    "status": "Six generic local density/weight lemmas checked in this exact Lean environment; this is not the article endpoint or native proof credit.",
+    "localIntegration": "Read and embed the import-free namespace from research/physical-density-bridge/Bridge.lean, retaining provenance. It is a source helper, not an installed import. Discharge every branch, isometry, logical completeness and total-weight hypothesis with the actual registered suppliers. The now-registered CompletePhysicalQuantumInstrument supplies the exact reviewed whole-family completeness and accepted physical branch identity; use those actual Fin 2/O-record definitions rather than translating the different Bool-based exploratory family. No new prerequisite ID or upstream rebuild is required for ordinary local assembly.",
+    "authorization": "Owner requested use of mathlib/Physicslib, actual quantum-mechanical connection, and completion of the native proof workflow. Root-owned local helper evidence grants routing information only.",
+    "sources": [
+      {
+        "declaration": "PhysicalDensityBridge.encoded_branch; isometry_trace; isometry_density; encoded_branch_weight; total_accepted_weight; rejected_weight",
+        "lean": "leanprover/lean4:v4.36.0-rc2",
+        "revision": "source sha256:30931f1e7af4feee87f537730eb3f8e97afd29e0e2f33bc225584b5faf5f1f08",
+        "sourceUrl": "https://github.com/Alphabeta-Math/s3-young-boundary-recovery-lean/blob/d89719e/research/physical-density-bridge/Bridge.lean",
+        "verificationUrl": "https://github.com/Alphabeta-Math/s3-young-boundary-recovery-lean/blob/d89719e/research/physical-density-bridge/verification.json"
+      }
+    ],
+    "mathlib": "048fffa1dbcd080d3058fab41d8c188168595c22",
+    "verifiedLog": "research/physical-density-bridge/verified-compile.log",
+    "logSha256": "b094d9f519c69d8a0c2190434a91ca913953096896843471dfadd7676c457996",
+    "scope": "The six generic lemmas use only propext, Classical.choice and Quot.sound. total_accepted_weight actually invokes the ported S3PhysicslibCompat.kraus_outcome_law. rejected_weight needs an injectively labeled accepted family and full total weight one; it does not assume those facts about the physical record type. Preserve all reviewed positivity and trace-one hypotheses. This is local generated proof support, not an external literature theorem or assumption that the physical protocol is correct."
+  },
+  "BinaryLudersVerifierAndCompletionDistinction": {
+    "status": "Twenty-six checked local support lemmas: actual subgroup coherent blocks and binary flags, plus full computational-readout and dependent-outcome chronological Kraus normalization. Full reviewed endpoint remains unproved.",
+    "localIntegration": "Embed the namespace from research/binary-luders-helper/ProjectionBlock.lean as ordinary local support. It proves fixes_projected_input, zero_block and binary_blocks under explicit U-adjoint U=I, E-adjoint E=I, E-adjoint U E=A, A-adjoint=A and A squared=A. The actual arbitrary-subgroup coherent circuit, uniform preparation witness, explicit projector P0=E E-adjoint and the flag-read identity must all be supplied; no physical correctness premise may be appended to the endpoint. The corrected English-faithful statement includes the forward * U in U-adjoint P-b U E. Root queued that precise translation correction for two native independent endpoint reviews in research/binary-luders-translation-correction/request.json. Also embed the namespace from research/binary-luders-helper/Flag.lean.in (checked together with the preceding source in FlagCheck.lean). FlagUncompute.flag_kraus connects the actual explicit read, lifted operator, reversible indicator copy and zero-flag initialization to U-adjoint P-b U E for arbitrary finite data and ancilla coordinates. Identify D with C\u00d7L, p with ancillary identity, E with subgroupInitialize, and the diagonal projector with the actual P0/I-P0 before applying ProjectionBlock.binary_blocks. All six coefficient lemmas are generic and proved; no physical circuit premise is hidden. Actual arbitrary-subgroup support is now fully checked in research/binary-luders-helper/Subgroup.lean and Coherent.lean.in, combined as CoherentCheck.lean. It reuses registered LCE63Basis.uniform_norm/matrix_with_column, LCE63.controlled_sandwich/uniform_weight, TriangleFlux.graph_unitary and LocalChecks13.avg_selfAdjoint/avg_idempotent, with all subgroup closure/inverse hypotheses supplied. SubgroupLuders.uniform_basis_exists proves the required preparation exists for EVERY subgroup L; coherent_unitary, coherent_compression and binary_no_leakage establish the actual gauge-block properties under exactly the reviewed B-unitary/uniform-first-column conditions. The physical configuration space remains symbolic. Connect its Kronecker lift and graph/initial definitions to the reviewed coefficient formulas, and its E E-adjoint to subgroupZeroProjector. Combine the independently checked FlagUncompute.flag_kraus for the explicit flag readout. The complete fine-record-family normalization and counted/joint all-pass connection remain native obligations; these local sources must not be treated as proving that first conjunct. The remaining first-conjunct normalization now has checked LOCAL support in Fine.lean (FineReadout.complete_frame and FineReadout.complete) and Sequential.lean (SequentialInstrument.complete for arbitrary Fin n-indexed dependent finite outcome types, plus foldl_reverse_prod for chronological multiplication). They are not an assumed correctness result: supply actual unitary circuit/initial isometry to FineReadout.complete, reindex the actual fifteen-check order and full FineRecord dependent Pi type, and supply every local normalization to SequentialInstrument.complete. No commutation is required for full-record completeness. The actual counted/joint all-pass operator identities and all finite-coordinate transports remain native proof obligations. Read the directory README and the exact checked sources/receipts; embed ordinary local proof code rather than introduce new prerequisite IDs or add circuit-correctness assumptions.",
+    "sources": [
+      {
+        "declaration": "ProjectionBlock.fixes_projected_input; ProjectionBlock.zero_block; ProjectionBlock.binary_blocks",
+        "lean": "leanprover/lean4:v4.36.0-rc2",
+        "revision": "source sha256:ea355728d794b6203c64263d09a152345d52dc76e690d12e75ef642ee662a98e",
+        "sourceUrl": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/research/binary-luders-helper/ProjectionBlock.lean",
+        "verificationUrl": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/research/binary-luders-helper/verification.json"
+      },
+      {
+        "declaration": "FlagUncompute.read_mul; lift_adjoint; lift_initial; read_lift; read_copy_initial; flag_kraus",
+        "lean": "leanprover/lean4:v4.36.0-rc2",
+        "revision": "source sha256:5eef567a0185cfebdeb9103d970b5ff4aaaf2a14e50ef48d23fdb04195223476",
+        "sourceUrl": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/research/binary-luders-helper/FlagCheck.lean",
+        "verificationUrl": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/research/binary-luders-helper/flag-verification.json"
+      },
+      {
+        "declaration": "SubgroupLuders.average_eq; average_selfAdjoint; average_idempotent; uniform_basis_exists; controlled_unitary; initial_isometry; lift_unitary; coherent_unitary; lift_initial; coherent_compression; binary_no_leakage",
+        "lean": "leanprover/lean4:v4.36.0-rc2",
+        "revision": "source sha256:bbfd540e323f89724a5fe159242abfba130ec9c7e7f9b720044de1c1cb36154d",
+        "sourceUrl": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/research/binary-luders-helper/CoherentCheck.lean",
+        "verificationUrl": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/research/binary-luders-helper/coherent-verification.json"
+      },
+      {
+        "declaration": "FineReadout.complete_frame; FineReadout.complete",
+        "lean": "leanprover/lean4:v4.36.0-rc2",
+        "revision": "source sha256:329985bd17eceedd1b7f474463b04c75e7baf50065bc491c39cfd59499b218d0",
+        "sourceUrl": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/research/binary-luders-helper/Fine.lean",
+        "verificationUrl": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/research/binary-luders-helper/fine-verification.json"
+      },
+      {
+        "declaration": "SequentialInstrument.compose; ordered_cons; complete; foldl_reverse_prod",
+        "lean": "leanprover/lean4:v4.36.0-rc2",
+        "revision": "source sha256:e5e36975476f748e9429166b8d6a7a908025f7de57e6621bf6280f72c9144a82",
+        "sourceUrl": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/research/binary-luders-helper/Sequential.lean",
+        "verificationUrl": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/research/binary-luders-helper/sequential-verification.json"
+      }
+    ],
+    "scope": "Generic local proof support only, using Matrix.conjTranspose_mul_self_eq_zero in the ComplexOrder scope and exact matrix identities; hypotheses are explicit. No new prerequisite ID, assumed gadget correctness, new axiom or upstream rebuild. Native theorem compilation and axiom checking remain required."
+  },
+  "CompletelyEvaluatedNonstabilizerOutput": {
+    "status": "Checked generic coordinate-norm and independent-trial mean helpers only; no article endpoint credit.",
+    "localIntegration": "Read and embed the source namespaces of the two linked checked local helpers when useful. PureStateGram.normSq_mulVec converts a supplied actual encoding Gram identity to the coordinate sum of Complex.normSq, avoiding any identification of the default Finsupp norm with the Hilbert norm. FreshInputRetry.expected_attempts_five_over_fiftyfour proves the exact infinite independent-trial mean 54/5 under the success-event law 5/54 and the full measurable/iIndepFun hypotheses. The actual six S3 amplitudes, normalized branches, Bloch/octahedron calculation, physical encoding Gram identity and physical useful-event probability must still be proved. Do not assume them or add them as endpoint hypotheses. These are ordinary local support, not installed imports or new prerequisite IDs.",
+    "sources": [
+      {
+        "declaration": "PureStateGram.normSq_mulVec",
+        "lean": "leanprover/lean4:v4.36.0-rc2",
+        "revision": "source sha256:193bce6fbad720bf8df259e9b4fd942be2958a56681d9c1c185edc9a180a9056",
+        "sourceUrl": "https://github.com/Alphabeta-Math/s3-young-boundary-recovery-lean/blob/d89719e/research/pure-state-gram-helper/Norm.lean",
+        "verificationUrl": "https://github.com/Alphabeta-Math/s3-young-boundary-recovery-lean/blob/d89719e/research/pure-state-gram-helper/verification.json"
+      },
+      {
+        "declaration": "FreshInputRetry.expected_attempts_from_success_probability; FreshInputRetry.expected_attempts_five_over_fiftyfour",
+        "lean": "leanprover/lean4:v4.36.0-rc2",
+        "revision": "source sha256:dde0222253e68a84692e661da637af4c3700363fd75297a461077616247fe52f",
+        "sourceUrl": "https://github.com/Alphabeta-Math/s3-young-boundary-recovery-lean/blob/d89719e/research/fresh-input-retry-helper/Retry.lean",
+        "verificationUrl": "https://github.com/Alphabeta-Math/s3-young-boundary-recovery-lean/blob/d89719e/research/fresh-input-retry-helper/verification.json"
+      }
+    ],
+    "scope": "Both whole source checks exited zero and audited only propext, Classical.choice and Quot.sound. Same toolchain/mathlib pin as the native project; no upstream rebuild or other-version artifact is needed."
+  },
+  "ReferenceEntangledParallelBranch": {
+    "status": "Checked generic coordinate-norm helper only; no reference-state endpoint credit.",
+    "localIntegration": "The checked PureStateGram.normSq_mulVec is available for the existing Bell/reference example and its pure-vector normalization. Supply the actual proved physical encoding Gram identity and any required identity-reference Kronecker Gram connection. Preserve the actual reference correlations and coordinate squared-norm convention; default Finsupp norms are not Hilbert norms. Embed its source namespace as local support if helpful. No claim that this generic conditional lemma establishes the physical endpoint or the needed Gram premise.",
+    "sources": [
+      {
+        "declaration": "PureStateGram.normSq_mulVec",
+        "lean": "leanprover/lean4:v4.36.0-rc2",
+        "revision": "source sha256:193bce6fbad720bf8df259e9b4fd942be2958a56681d9c1c185edc9a180a9056",
+        "sourceUrl": "https://github.com/Alphabeta-Math/s3-young-boundary-recovery-lean/blob/d89719e/research/pure-state-gram-helper/Norm.lean",
+        "verificationUrl": "https://github.com/Alphabeta-Math/s3-young-boundary-recovery-lean/blob/d89719e/research/pure-state-gram-helper/verification.json"
+      }
+    ],
+    "scope": "Local generated proof support with exact source/log receipt and only the three standard axioms; not external literature, a new axiom, an installed import or native proof credit."
+  }
+}

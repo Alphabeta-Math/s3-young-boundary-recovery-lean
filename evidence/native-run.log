@@ -6690,3 +6690,645 @@ lean-workflow: 2026-12-04T23:06:24.507Z running proof-helper-3 KnownInputRetryCo
 lean-workflow: 2026-12-04T23:06:24.514Z running proof-helper-4 KnownInputRetryCostAndWidthDependentYield
 lean-workflow: 2026-12-04T23:06:40.975Z running proof-main WrongReadoutRejectionAndScalarAcceptedPhase
 lean-workflow: 2026-12-04T23:06:51.666Z running proof-main ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:06:54.507Z running proof-helper-1 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:06:54.507Z running proof-helper-2 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:06:54.507Z running proof-helper-3 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:06:54.514Z running proof-helper-4 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:07:10.976Z running proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:07:21.666Z running proof-main ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:07:24.508Z running proof-helper-1 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:07:24.508Z running proof-helper-2 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:07:24.508Z running proof-helper-3 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:07:24.515Z running proof-helper-4 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:07:40.976Z running proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:07:51.667Z running proof-main ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:07:54.509Z running proof-helper-1 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:07:54.509Z running proof-helper-2 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:07:54.509Z running proof-helper-3 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:07:54.515Z running proof-helper-4 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:08:10.976Z running proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:08:21.668Z running proof-main ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:08:24.511Z running proof-helper-1 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:08:24.511Z running proof-helper-2 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:08:24.511Z running proof-helper-3 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:08:24.515Z running proof-helper-4 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:08:40.977Z running proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:08:51.670Z running proof-main ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:08:54.511Z running proof-helper-1 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:08:54.511Z running proof-helper-2 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:08:54.511Z running proof-helper-3 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:08:54.514Z running proof-helper-4 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:09:10.977Z running proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:09:21.671Z running proof-main ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:09:24.512Z running proof-helper-1 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:09:24.512Z running proof-helper-2 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:09:24.512Z running proof-helper-3 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:09:24.515Z running proof-helper-4 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:09:40.976Z running proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:09:51.671Z running proof-main ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:09:54.512Z running proof-helper-1 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:09:54.512Z running proof-helper-2 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:09:54.512Z running proof-helper-3 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:09:54.514Z running proof-helper-4 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:10:10.976Z running proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:10:21.673Z running proof-main ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:10:24.512Z running proof-helper-1 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:10:24.512Z running proof-helper-2 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:10:24.512Z running proof-helper-3 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:10:24.514Z running proof-helper-4 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:10:40.976Z running proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:10:51.674Z running proof-main ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:10:54.513Z running proof-helper-1 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:10:54.513Z running proof-helper-2 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:10:54.513Z running proof-helper-3 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:10:54.514Z running proof-helper-4 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:11:10.978Z running proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:11:21.674Z running proof-main ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:11:24.514Z running proof-helper-1 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:11:24.514Z running proof-helper-2 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:11:24.514Z running proof-helper-3 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:11:24.514Z running proof-helper-4 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:11:40.979Z running proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:11:43.515Z retaining 8 files for proof-helper-3 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:11:43.542Z finish proof-helper-3 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:11:51.675Z running proof-main ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:11:54.515Z running proof-helper-1 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:11:54.515Z running proof-helper-2 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:11:54.515Z running proof-helper-4 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:12:10.980Z running proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:12:21.676Z running proof-main ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:12:24.516Z running proof-helper-1 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:12:24.516Z running proof-helper-2 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:12:24.516Z running proof-helper-4 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:12:40.981Z running proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:12:51.676Z running proof-main ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:12:54.517Z running proof-helper-1 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:12:54.517Z running proof-helper-2 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:12:54.517Z running proof-helper-4 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:13:10.982Z running proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:13:21.677Z running proof-main ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:13:24.479Z ALERT proof-helper-1 KnownInputRetryCostAndWidthDependentYield has run for 30 minutes
+lean-workflow: 2026-12-04T23:13:24.490Z ALERT proof-helper-2 KnownInputRetryCostAndWidthDependentYield has run for 30 minutes
+lean-workflow: 2026-12-04T23:13:24.510Z ALERT proof-helper-4 KnownInputRetryCostAndWidthDependentYield has run for 30 minutes
+lean-workflow: 2026-12-04T23:13:24.517Z running proof-helper-1 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:13:24.517Z running proof-helper-2 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:13:24.517Z running proof-helper-4 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:13:40.983Z running proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:13:51.677Z running proof-main ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:13:54.517Z running proof-helper-1 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:13:54.517Z running proof-helper-2 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:13:54.517Z running proof-helper-4 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:14:10.984Z running proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:14:21.678Z running proof-main ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:14:24.517Z running proof-helper-1 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:14:24.517Z running proof-helper-2 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:14:24.517Z running proof-helper-4 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:14:40.984Z running proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:14:51.679Z running proof-main ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:14:54.517Z running proof-helper-1 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:14:54.518Z running proof-helper-2 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:14:54.518Z running proof-helper-4 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:15:10.985Z running proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:15:21.679Z running proof-main ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:15:24.517Z running proof-helper-1 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:15:24.518Z running proof-helper-2 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:15:24.518Z running proof-helper-4 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:15:40.986Z running proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:15:51.680Z running proof-main ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:15:54.517Z running proof-helper-1 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:15:54.519Z running proof-helper-2 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:15:54.519Z running proof-helper-4 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:16:10.988Z running proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:16:21.680Z running proof-main ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:16:24.518Z running proof-helper-1 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:16:24.519Z running proof-helper-2 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:16:24.519Z running proof-helper-4 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:16:40.988Z running proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:16:51.681Z running proof-main ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:16:54.519Z running proof-helper-1 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:16:54.519Z running proof-helper-2 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:16:54.519Z running proof-helper-4 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:17:01.641Z retaining 5 files for proof-helper-4 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:17:01.657Z finish proof-helper-4 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:17:10.988Z running proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:17:20.093Z retaining 3 files for proof-helper-1 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:17:20.106Z finish proof-helper-1 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:17:21.682Z running proof-main ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:17:24.520Z running proof-helper-2 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:17:40.990Z running proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:17:51.682Z running proof-main ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:17:54.521Z running proof-helper-2 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:18:10.990Z running proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:18:21.683Z running proof-main ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:18:24.522Z running proof-helper-2 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:18:40.991Z running proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:18:51.684Z running proof-main ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:18:54.522Z running proof-helper-2 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:19:10.991Z running proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:19:21.684Z running proof-main ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:19:24.523Z running proof-helper-2 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:19:40.992Z running proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:19:44.448Z retaining 18 files for proof-helper-2 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:19:44.475Z finish proof-helper-2 KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:19:44.569Z start proof-main KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:19:51.684Z running proof-main ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:20:10.992Z running proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:20:14.570Z running proof-main KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:20:21.685Z running proof-main ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:20:40.992Z running proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:20:44.570Z running proof-main KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:20:47.540Z start proof-coordinator
+lean-workflow: 2026-12-04T23:20:51.684Z running proof-main ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:21:10.992Z running proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:21:14.570Z running proof-main KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:21:17.541Z running proof-coordinator
+lean-workflow: 2026-12-04T23:21:21.684Z running proof-main ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:21:40.992Z running proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:21:44.571Z running proof-main KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:21:47.542Z running proof-coordinator
+lean-workflow: 2026-12-04T23:21:51.652Z ALERT proof-main ReferenceEntangledParallelBranch has run for 30 minutes
+lean-workflow: 2026-12-04T23:21:51.685Z running proof-main ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:22:10.993Z running proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:22:14.572Z running proof-main KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:22:17.542Z running proof-coordinator
+lean-workflow: 2026-12-04T23:22:21.685Z running proof-main ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:22:40.994Z running proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:22:44.573Z running proof-main KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:22:47.544Z running proof-coordinator
+lean-workflow: 2026-12-04T23:22:51.685Z running proof-main ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:23:10.994Z running proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:23:14.574Z running proof-main KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:23:17.544Z running proof-coordinator
+lean-workflow: 2026-12-04T23:23:21.685Z running proof-main ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:23:40.994Z running proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:23:42.920Z retaining 9 files for proof-main ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:23:42.940Z finish proof-main ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:23:43.002Z start proof-main ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:23:44.575Z running proof-main KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:23:47.545Z running proof-coordinator
+lean-workflow: queued connection for CompleteInstrumentRecordTree
+lean-workflow: 2026-12-04T23:24:10.995Z running proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:24:13.002Z running proof-main ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:24:14.576Z running proof-main KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:24:17.545Z running proof-coordinator
+lean-workflow: 2026-12-04T23:24:40.995Z running proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:24:43.003Z running proof-main ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:24:44.576Z running proof-main KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:24:47.546Z running proof-coordinator
+lean-workflow: 2026-12-04T23:25:10.996Z running proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:25:13.003Z running proof-main ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:25:14.576Z running proof-main KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:25:17.547Z running proof-coordinator
+lean-workflow: 2026-12-04T23:25:40.997Z running proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:25:43.003Z running proof-main ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:25:44.578Z running proof-main KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:25:47.548Z running proof-coordinator
+lean-workflow: 2026-12-04T23:26:10.998Z running proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:26:13.003Z running proof-main ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:26:14.579Z running proof-main KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:26:17.549Z running proof-coordinator
+lean-workflow: queued translation review for BinaryLudersVerifierAndCompletionDistinction
+lean-workflow: 2026-12-04T23:26:40.998Z running proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:26:43.003Z running proof-main ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:26:44.579Z running proof-main KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:26:47.550Z running proof-coordinator
+lean-workflow: 2026-12-04T23:27:10.999Z running proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:27:13.004Z running proof-main ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:27:14.580Z running proof-main KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:27:17.551Z running proof-coordinator
+lean-workflow: 2026-12-04T23:27:40.999Z running proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:27:43.003Z running proof-main ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:27:44.581Z running proof-main KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:27:47.551Z running proof-coordinator
+lean-workflow: 2026-12-04T23:27:51.955Z retaining 3 files for proof-coordinator
+lean-workflow: 2026-12-04T23:27:51.971Z finish proof-coordinator
+lean-workflow: 2026-12-04T23:27:57.942Z retaining 12 files for proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:27:57.960Z finish proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:28:13.004Z running proof-main ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:28:14.583Z running proof-main KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:28:43.004Z running proof-main ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:28:44.584Z running proof-main KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:29:13.004Z running proof-main ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:29:14.584Z running proof-main KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:29:43.004Z running proof-main ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:29:44.263Z retaining 2 files for proof-main ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:29:44.272Z finish proof-main ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:29:44.327Z start reviewer-1 BinaryLudersVerifierAndCompletionDistinction
+lean-workflow: 2026-12-04T23:29:44.338Z start reviewer-2 BinaryLudersVerifierAndCompletionDistinction
+lean-workflow: 2026-12-04T23:29:44.584Z running proof-main KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:30:14.328Z running reviewer-1 BinaryLudersVerifierAndCompletionDistinction
+lean-workflow: 2026-12-04T23:30:14.337Z running reviewer-2 BinaryLudersVerifierAndCompletionDistinction
+lean-workflow: 2026-12-04T23:30:14.584Z running proof-main KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:30:41.663Z retaining 35 files for proof-main KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:30:41.689Z finish proof-main KnownInputRetryCostAndWidthDependentYield
+lean-workflow: 2026-12-04T23:30:41.747Z start proof-main FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:30:44.329Z running reviewer-1 BinaryLudersVerifierAndCompletionDistinction
+lean-workflow: 2026-12-04T23:30:44.337Z running reviewer-2 BinaryLudersVerifierAndCompletionDistinction
+lean-workflow: 2026-12-04T23:30:55.441Z finish reviewer-1 BinaryLudersVerifierAndCompletionDistinction
+lean-workflow: 2026-12-04T23:31:11.748Z running proof-main FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:31:13.732Z retaining 1 files for reviewer-2 BinaryLudersVerifierAndCompletionDistinction
+lean-workflow: 2026-12-04T23:31:13.756Z finish reviewer-2 BinaryLudersVerifierAndCompletionDistinction
+lean-workflow: 2026-12-04T23:31:14.027Z start proof-helper-1 ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:31:14.037Z start proof-helper-2 ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:31:14.047Z start proof-helper-3 ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:31:14.056Z start proof-helper-4 ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:31:14.101Z start proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:31:14.122Z start proof-coordinator
+lean-workflow: 2026-12-04T23:31:41.748Z running proof-main FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:31:44.028Z running proof-helper-1 ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:31:44.037Z running proof-helper-2 ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:31:44.046Z running proof-helper-3 ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:31:44.056Z running proof-helper-4 ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:31:44.101Z running proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:31:44.122Z running proof-coordinator
+lean-workflow: 2026-12-04T23:32:11.749Z running proof-main FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:32:14.029Z running proof-helper-1 ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:32:14.038Z running proof-helper-2 ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:32:14.047Z running proof-helper-3 ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:32:14.056Z running proof-helper-4 ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:32:14.100Z running proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:32:14.121Z running proof-coordinator
+lean-workflow: 2026-12-04T23:32:41.749Z running proof-main FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:32:44.030Z running proof-helper-1 ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:32:44.037Z running proof-helper-2 ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:32:44.047Z running proof-helper-3 ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:32:44.057Z running proof-helper-4 ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:32:44.101Z running proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:32:44.122Z running proof-coordinator
+lean-workflow: 2026-12-04T23:33:11.751Z running proof-main FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:33:14.031Z running proof-helper-1 ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:33:14.038Z running proof-helper-2 ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:33:14.047Z running proof-helper-3 ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:33:14.057Z running proof-helper-4 ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:33:14.101Z running proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:33:14.122Z running proof-coordinator
+lean-workflow: 2026-12-04T23:33:41.751Z running proof-main FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:33:44.032Z running proof-helper-1 ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:33:44.037Z running proof-helper-2 ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:33:44.046Z running proof-helper-3 ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:33:44.056Z running proof-helper-4 ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:33:44.101Z running proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:33:44.123Z running proof-coordinator
+lean-workflow: 2026-12-04T23:34:11.752Z running proof-main FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:34:14.033Z running proof-helper-1 ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:34:14.038Z running proof-helper-2 ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:34:14.047Z running proof-helper-3 ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:34:14.057Z running proof-helper-4 ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:34:14.100Z running proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:34:14.122Z running proof-coordinator
+lean-workflow: 2026-12-04T23:34:41.753Z running proof-main FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:34:44.034Z running proof-helper-1 ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:34:44.037Z running proof-helper-2 ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:34:44.046Z running proof-helper-3 ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:34:44.056Z running proof-helper-4 ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:34:44.101Z running proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:34:44.123Z running proof-coordinator
+lean-workflow: 2026-12-04T23:35:11.753Z running proof-main FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:35:14.034Z running proof-helper-1 ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:35:14.038Z running proof-helper-2 ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:35:14.047Z running proof-helper-3 ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:35:14.057Z running proof-helper-4 ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:35:14.100Z running proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:35:14.122Z running proof-coordinator
+lean-workflow: 2026-12-04T23:35:17.866Z retaining 5 files for proof-helper-2 ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:35:17.914Z finish proof-helper-2 ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:35:41.753Z running proof-main FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:35:44.036Z running proof-helper-1 ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:35:44.047Z running proof-helper-3 ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:35:44.056Z running proof-helper-4 ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:35:44.100Z running proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:35:44.122Z running proof-coordinator
+lean-workflow: 2026-12-04T23:36:11.755Z running proof-main FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:36:14.037Z running proof-helper-1 ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:36:14.047Z running proof-helper-3 ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:36:14.057Z running proof-helper-4 ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:36:14.100Z running proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:36:14.122Z running proof-coordinator
+lean-workflow: 2026-12-04T23:36:41.755Z running proof-main FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:36:44.038Z running proof-helper-1 ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:36:44.047Z running proof-helper-3 ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:36:44.057Z running proof-helper-4 ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:36:44.100Z running proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:36:44.122Z running proof-coordinator
+lean-workflow: 2026-12-04T23:37:11.755Z running proof-main FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:37:14.038Z running proof-helper-1 ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:37:14.046Z running proof-helper-3 ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:37:14.057Z running proof-helper-4 ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:37:14.101Z running proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:37:14.123Z running proof-coordinator
+lean-workflow: 2026-12-04T23:37:14.879Z retaining 8 files for proof-helper-1 ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:37:14.897Z finish proof-helper-1 ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:37:41.755Z running proof-main FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:37:44.048Z running proof-helper-3 ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:37:44.058Z running proof-helper-4 ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:37:44.101Z running proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:37:44.122Z running proof-coordinator
+lean-workflow: 2026-12-04T23:38:11.754Z running proof-main FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:38:14.048Z running proof-helper-3 ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:38:14.057Z running proof-helper-4 ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:38:14.102Z running proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:38:14.123Z running proof-coordinator
+lean-workflow: 2026-12-04T23:38:41.755Z running proof-main FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:38:44.049Z running proof-helper-3 ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:38:44.057Z running proof-helper-4 ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:38:44.101Z running proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:38:44.122Z running proof-coordinator
+lean-workflow: 2026-12-04T23:39:11.756Z running proof-main FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:39:14.049Z running proof-helper-3 ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:39:14.057Z running proof-helper-4 ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:39:14.101Z running proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:39:14.123Z running proof-coordinator
+lean-workflow: 2026-12-04T23:39:41.756Z running proof-main FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:39:44.049Z running proof-helper-3 ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:39:44.058Z running proof-helper-4 ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:39:44.102Z running proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:39:44.122Z running proof-coordinator
+lean-workflow: 2026-12-04T23:40:11.756Z running proof-main FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:40:14.049Z running proof-helper-3 ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:40:14.058Z running proof-helper-4 ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:40:14.102Z running proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:40:14.122Z running proof-coordinator
+lean-workflow: 2026-12-04T23:40:23.344Z retaining 4 files for proof-helper-4 ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:40:23.356Z finish proof-helper-4 ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:40:41.756Z running proof-main FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:40:44.049Z running proof-helper-3 ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:40:44.103Z running proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:40:44.122Z running proof-coordinator
+lean-workflow: 2026-12-04T23:41:11.755Z running proof-main FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:41:14.049Z running proof-helper-3 ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:41:14.104Z running proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:41:14.123Z running proof-coordinator
+lean-workflow: 2026-12-04T23:41:41.756Z running proof-main FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:41:44.049Z running proof-helper-3 ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:41:44.103Z running proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:41:44.124Z running proof-coordinator
+lean-workflow: 2026-12-04T23:42:11.755Z running proof-main FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:42:14.050Z running proof-helper-3 ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:42:14.103Z running proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:42:14.124Z running proof-coordinator
+lean-workflow: 2026-12-04T23:42:35.061Z retaining 4 files for proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:42:35.073Z finish proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:42:35.162Z start proof-helper-1 WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:42:35.172Z start proof-helper-2 WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:42:35.182Z start proof-helper-3 WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:42:35.193Z start proof-helper-4 WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:42:41.755Z running proof-main FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:42:44.051Z running proof-helper-3 ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:42:44.124Z running proof-coordinator
+lean-workflow: 2026-12-04T23:42:52.144Z retaining 17 files for proof-main FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:42:52.160Z finish proof-main FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:42:52.216Z start proof-main FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:43:05.163Z running proof-helper-1 WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:43:05.173Z running proof-helper-2 WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:43:05.183Z running proof-helper-3 WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:43:05.193Z running proof-helper-4 WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:43:14.051Z running proof-helper-3 ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:43:14.124Z running proof-coordinator
+lean-workflow: 2026-12-04T23:43:22.216Z running proof-main FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:43:35.164Z running proof-helper-1 WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:43:35.172Z running proof-helper-2 WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:43:35.182Z running proof-helper-3 WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:43:35.193Z running proof-helper-4 WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:43:44.051Z running proof-helper-3 ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:43:44.123Z running proof-coordinator
+lean-workflow: 2026-12-04T23:43:52.216Z running proof-main FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:44:05.165Z running proof-helper-1 WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:44:05.173Z running proof-helper-2 WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:44:05.183Z running proof-helper-3 WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:44:05.192Z running proof-helper-4 WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:44:14.051Z running proof-helper-3 ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:44:14.124Z running proof-coordinator
+lean-workflow: 2026-12-04T23:44:22.217Z running proof-main FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:44:35.165Z running proof-helper-1 WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:44:35.172Z running proof-helper-2 WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:44:35.183Z running proof-helper-3 WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:44:35.193Z running proof-helper-4 WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:44:44.051Z running proof-helper-3 ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:44:44.123Z running proof-coordinator
+lean-workflow: 2026-12-04T23:44:52.218Z running proof-main FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:45:05.165Z running proof-helper-1 WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:45:05.173Z running proof-helper-2 WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:45:05.184Z running proof-helper-3 WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:45:05.193Z running proof-helper-4 WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:45:14.052Z running proof-helper-3 ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:45:14.123Z running proof-coordinator
+lean-workflow: 2026-12-04T23:45:22.218Z running proof-main FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:45:35.165Z running proof-helper-1 WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:45:35.173Z running proof-helper-2 WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:45:35.184Z running proof-helper-3 WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:45:35.194Z running proof-helper-4 WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:45:44.053Z running proof-helper-3 ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:45:44.123Z running proof-coordinator
+lean-workflow: 2026-12-04T23:45:52.218Z running proof-main FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:46:05.165Z running proof-helper-1 WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:46:05.173Z running proof-helper-2 WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:46:05.184Z running proof-helper-3 WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:46:05.194Z running proof-helper-4 WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:46:14.054Z running proof-helper-3 ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:46:14.124Z running proof-coordinator
+lean-workflow: 2026-12-04T23:46:22.218Z running proof-main FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:46:35.166Z running proof-helper-1 WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:46:35.173Z running proof-helper-2 WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:46:35.184Z running proof-helper-3 WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:46:35.193Z running proof-helper-4 WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:46:43.020Z retaining 4 files for proof-helper-1 WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:46:43.043Z finish proof-helper-1 WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:46:44.054Z running proof-helper-3 ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:46:44.123Z running proof-coordinator
+lean-workflow: 2026-12-04T23:46:52.219Z running proof-main FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:47:05.173Z running proof-helper-2 WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:47:05.185Z running proof-helper-3 WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:47:05.193Z running proof-helper-4 WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:47:05.781Z retaining 4 files for proof-helper-3 ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:47:05.794Z finish proof-helper-3 ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:47:05.884Z start proof-main ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:47:14.124Z running proof-coordinator
+lean-workflow: 2026-12-04T23:47:22.219Z running proof-main FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:47:22.997Z retaining 4 files for proof-coordinator
+lean-workflow: 2026-12-04T23:47:23.013Z finish proof-coordinator
+lean-workflow: 2026-12-04T23:47:23.062Z start proof-coordinator
+lean-workflow: 2026-12-04T23:47:35.173Z running proof-helper-2 WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:47:35.185Z running proof-helper-3 WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:47:35.193Z running proof-helper-4 WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:47:35.884Z running proof-main ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:47:52.219Z running proof-main FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:47:53.061Z running proof-coordinator
+lean-workflow: 2026-12-04T23:48:05.174Z running proof-helper-2 WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:48:05.185Z running proof-helper-3 WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:48:05.194Z running proof-helper-4 WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:48:05.884Z running proof-main ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:48:22.219Z running proof-main FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:48:23.062Z running proof-coordinator
+lean-workflow: 2026-12-04T23:48:35.175Z running proof-helper-2 WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:48:35.186Z running proof-helper-3 WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:48:35.193Z running proof-helper-4 WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:48:35.885Z running proof-main ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:48:52.220Z running proof-main FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:48:53.062Z running proof-coordinator
+lean-workflow: 2026-12-04T23:49:05.175Z running proof-helper-2 WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:49:05.185Z running proof-helper-3 WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:49:05.193Z running proof-helper-4 WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:49:05.886Z running proof-main ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:49:22.219Z running proof-main FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:49:23.063Z running proof-coordinator
+lean-workflow: 2026-12-04T23:49:28.041Z retaining 3 files for proof-helper-2 WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:49:28.061Z finish proof-helper-2 WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:49:35.186Z running proof-helper-3 WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:49:35.193Z running proof-helper-4 WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:49:35.887Z running proof-main ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:49:52.219Z running proof-main FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:49:53.063Z running proof-coordinator
+lean-workflow: 2026-12-04T23:50:05.187Z running proof-helper-3 WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:50:05.194Z running proof-helper-4 WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:50:05.888Z running proof-main ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:50:22.219Z running proof-main FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:50:23.064Z running proof-coordinator
+lean-workflow: 2026-12-04T23:50:23.587Z retaining 2 files for proof-helper-4 WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:50:23.602Z finish proof-helper-4 WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:50:35.186Z running proof-helper-3 WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:50:35.889Z running proof-main ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:50:52.223Z running proof-main FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:50:53.066Z running proof-coordinator
+lean-workflow: 2026-12-04T23:51:05.187Z running proof-helper-3 WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:51:05.890Z running proof-main ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:51:22.222Z running proof-main FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:51:23.066Z running proof-coordinator
+lean-workflow: 2026-12-04T23:51:25.936Z retaining 3 files for proof-main FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:51:25.950Z finish proof-main FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:51:26.041Z start proof-helper-1 FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:51:26.051Z start proof-helper-2 FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:51:26.061Z start proof-helper-3 FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:51:26.071Z start proof-helper-4 FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:51:33.507Z retaining 2 files for proof-helper-3 WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:51:33.517Z finish proof-helper-3 WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:51:33.604Z start proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:51:35.891Z running proof-main ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:51:53.068Z running proof-coordinator
+lean-workflow: 2026-12-04T23:51:56.042Z running proof-helper-1 FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:51:56.052Z running proof-helper-2 FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:51:56.061Z running proof-helper-3 FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:51:56.071Z running proof-helper-4 FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:52:03.605Z running proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:52:05.891Z running proof-main ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:52:23.068Z running proof-coordinator
+lean-workflow: 2026-12-04T23:52:26.043Z running proof-helper-1 FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:52:26.052Z running proof-helper-2 FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:52:26.061Z running proof-helper-3 FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:52:26.071Z running proof-helper-4 FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:52:33.606Z running proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:52:35.892Z running proof-main ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:52:44.267Z retaining 2 files for proof-main ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:52:44.283Z finish proof-main ReferenceEntangledParallelBranch
+lean-workflow: 2026-12-04T23:52:53.069Z running proof-coordinator
+lean-workflow: 2026-12-04T23:52:56.044Z running proof-helper-1 FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:52:56.051Z running proof-helper-2 FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:52:56.060Z running proof-helper-3 FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:52:56.071Z running proof-helper-4 FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:53:03.606Z running proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:53:23.071Z running proof-coordinator
+lean-workflow: 2026-12-04T23:53:26.046Z running proof-helper-1 FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:53:26.052Z running proof-helper-2 FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:53:26.061Z running proof-helper-3 FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:53:26.070Z running proof-helper-4 FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:53:33.607Z running proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:53:44.463Z retaining 2 files for proof-helper-1 FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:53:44.474Z finish proof-helper-1 FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:53:53.072Z running proof-coordinator
+lean-workflow: 2026-12-04T23:53:56.052Z running proof-helper-2 FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:53:56.062Z running proof-helper-3 FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:53:56.071Z running proof-helper-4 FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:54:03.606Z running proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:54:23.072Z running proof-coordinator
+lean-workflow: 2026-12-04T23:54:26.053Z running proof-helper-2 FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:54:26.062Z running proof-helper-3 FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:54:26.071Z running proof-helper-4 FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:54:33.607Z running proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:54:53.073Z running proof-coordinator
+lean-workflow: 2026-12-04T23:54:56.053Z running proof-helper-2 FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:54:56.062Z running proof-helper-3 FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:54:56.072Z running proof-helper-4 FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:55:03.607Z running proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:55:23.073Z running proof-coordinator
+lean-workflow: 2026-12-04T23:55:26.053Z running proof-helper-2 FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:55:26.062Z running proof-helper-3 FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:55:26.072Z running proof-helper-4 FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:55:33.608Z running proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:55:53.074Z running proof-coordinator
+lean-workflow: 2026-12-04T23:55:56.054Z running proof-helper-2 FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:55:56.063Z running proof-helper-3 FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:55:56.072Z running proof-helper-4 FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:56:03.609Z running proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:56:05.977Z retaining 2 files for proof-helper-3 FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:56:05.990Z finish proof-helper-3 FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:56:11.154Z retaining 4 files for proof-helper-2 FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:56:11.166Z finish proof-helper-2 FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:56:23.075Z running proof-coordinator
+lean-workflow: 2026-12-04T23:56:26.072Z running proof-helper-4 FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:56:33.609Z running proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:56:53.075Z running proof-coordinator
+lean-workflow: 2026-12-04T23:56:56.073Z running proof-helper-4 FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:57:03.608Z running proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:57:12.228Z retaining 2 files for proof-coordinator
+lean-workflow: 2026-12-04T23:57:12.244Z finish proof-coordinator
+lean-workflow: 2026-12-04T23:57:12.333Z start proof-coordinator
+lean-workflow: 2026-12-04T23:57:26.073Z running proof-helper-4 FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:57:33.608Z running proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:57:42.333Z running proof-coordinator
+lean-workflow: 2026-12-04T23:57:56.074Z running proof-helper-4 FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:58:03.609Z running proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:58:12.334Z running proof-coordinator
+lean-workflow: 2026-12-04T23:58:26.074Z running proof-helper-4 FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:58:29.449Z retaining 3 files for proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:58:29.463Z finish proof-main WrongReadoutRejectionAndScalarAcceptedPhase
+lean-workflow: 2026-12-04T23:58:34.609Z retaining 2 files for proof-helper-4 FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:58:34.621Z finish proof-helper-4 FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:58:34.716Z start proof-main FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:58:42.333Z running proof-coordinator
+lean-workflow: 2026-12-04T23:59:04.717Z running proof-main FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:59:12.334Z running proof-coordinator
+lean-workflow: 2026-12-04T23:59:34.717Z running proof-main FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-04T23:59:42.336Z running proof-coordinator
+lean-workflow: 2026-12-05T00:00:04.717Z running proof-main FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-05T00:00:12.337Z running proof-coordinator
+lean-workflow: 2026-12-05T00:00:34.718Z running proof-main FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-05T00:00:42.337Z running proof-coordinator
+lean-workflow: 2026-12-05T00:01:04.717Z running proof-main FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-05T00:01:12.337Z running proof-coordinator
+lean-workflow: 2026-12-05T00:01:21.627Z retaining 3 files for proof-main FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-05T00:01:21.636Z finish proof-main FaultyBinaryAcceptReportIsFilteredByTerminalChecks
+lean-workflow: 2026-12-05T00:01:42.337Z running proof-coordinator
+lean-workflow: 2026-12-05T00:02:12.337Z running proof-coordinator
+lean-workflow: 2026-12-05T00:02:17.871Z retaining 2 files for proof-coordinator
+lean-workflow: 2026-12-05T00:02:17.885Z finish proof-coordinator
+lean-workflow: 2026-12-05T00:02:17.979Z start proof-main PhysicalInstrumentQuantumMechanicsConnection
+lean-workflow: 2026-12-05T00:02:17.992Z start proof-main CompletelyEvaluatedNonstabilizerOutput
+lean-workflow: 2026-12-05T00:02:18.004Z start proof-main BinaryLudersVerifierAndCompletionDistinction
+lean-workflow: 2026-12-05T00:02:47.979Z running proof-main PhysicalInstrumentQuantumMechanicsConnection
+lean-workflow: 2026-12-05T00:02:47.992Z running proof-main CompletelyEvaluatedNonstabilizerOutput
+lean-workflow: 2026-12-05T00:02:48.005Z running proof-main BinaryLudersVerifierAndCompletionDistinction
+lean-workflow: 2026-12-05T00:03:17.979Z running proof-main PhysicalInstrumentQuantumMechanicsConnection
+lean-workflow: 2026-12-05T00:03:17.992Z running proof-main CompletelyEvaluatedNonstabilizerOutput
+lean-workflow: 2026-12-05T00:03:18.005Z running proof-main BinaryLudersVerifierAndCompletionDistinction
+lean-workflow: 2026-12-05T00:03:47.980Z running proof-main PhysicalInstrumentQuantumMechanicsConnection
+lean-workflow: 2026-12-05T00:03:47.993Z running proof-main CompletelyEvaluatedNonstabilizerOutput
+lean-workflow: 2026-12-05T00:03:48.005Z running proof-main BinaryLudersVerifierAndCompletionDistinction
+lean-workflow: 2026-12-05T00:04:17.979Z running proof-main PhysicalInstrumentQuantumMechanicsConnection
+lean-workflow: 2026-12-05T00:04:17.993Z running proof-main CompletelyEvaluatedNonstabilizerOutput
+lean-workflow: 2026-12-05T00:04:18.005Z running proof-main BinaryLudersVerifierAndCompletionDistinction
+lean-workflow: 2026-12-05T00:04:47.980Z running proof-main PhysicalInstrumentQuantumMechanicsConnection
+lean-workflow: 2026-12-05T00:04:47.993Z running proof-main CompletelyEvaluatedNonstabilizerOutput
+lean-workflow: 2026-12-05T00:04:48.005Z running proof-main BinaryLudersVerifierAndCompletionDistinction
+lean-workflow: 2026-12-05T00:05:17.979Z running proof-main PhysicalInstrumentQuantumMechanicsConnection
+lean-workflow: 2026-12-05T00:05:17.993Z running proof-main CompletelyEvaluatedNonstabilizerOutput
+lean-workflow: 2026-12-05T00:05:18.005Z running proof-main BinaryLudersVerifierAndCompletionDistinction
+lean-workflow: 2026-12-05T00:05:47.979Z running proof-main PhysicalInstrumentQuantumMechanicsConnection
+lean-workflow: 2026-12-05T00:05:47.993Z running proof-main CompletelyEvaluatedNonstabilizerOutput
+lean-workflow: 2026-12-05T00:05:48.005Z running proof-main BinaryLudersVerifierAndCompletionDistinction
+lean-workflow: 2026-12-05T00:06:17.980Z running proof-main PhysicalInstrumentQuantumMechanicsConnection
+lean-workflow: 2026-12-05T00:06:17.993Z running proof-main CompletelyEvaluatedNonstabilizerOutput
+lean-workflow: 2026-12-05T00:06:18.005Z running proof-main BinaryLudersVerifierAndCompletionDistinction
+lean-workflow: 2026-12-05T00:06:21.031Z start proof-coordinator
+lean-workflow: 2026-12-05T00:06:47.981Z running proof-main PhysicalInstrumentQuantumMechanicsConnection
+lean-workflow: 2026-12-05T00:06:47.992Z running proof-main CompletelyEvaluatedNonstabilizerOutput
+lean-workflow: 2026-12-05T00:06:48.005Z running proof-main BinaryLudersVerifierAndCompletionDistinction
+lean-workflow: 2026-12-05T00:06:51.032Z running proof-coordinator

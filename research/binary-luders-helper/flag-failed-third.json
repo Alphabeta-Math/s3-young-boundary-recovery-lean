@@ -1,0 +1,6 @@
+{
+  "time": "2026-12-04T23:39:46.331383+00:00",
+  "actual_exec_session": 33156,
+  "exit_code": 1,
+  "scope": "Unsuccessful generic flag export: one reassociation/rewrite matcher remains; no flag-family completion claim."
+}

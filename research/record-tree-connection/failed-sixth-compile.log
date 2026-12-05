@@ -1,0 +1,118 @@
+research/record-tree-connection/Check.lean:173:2: error: unsolved goals
+case refine_2
+G : Type := Equiv.Perm (Fin 3)
+a : G := Equiv.swap 0 1
+H : Finset G := {1, a}
+V : Type := Fin 2 × Fin 3
+E : Type := Fin 3 × Fin 3 ⊕ Fin 2 × Fin 2
+C : Type := E → G
+F : Type := Fin 3 × Fin 2
+I : Type := F ⊕ V
+O : Type := I ⊕ Fin 3
+src : E → Option V :=
+  fun e =>
+    match e with
+    | Sum.inl (x, y) => if x = 0 then none else if x = 1 then some (0, y) else some (1, y)
+    | Sum.inr (x, y) => some (x, y.castSucc)
+tgt : E → Option V :=
+  fun e =>
+    match e with
+    | Sum.inl (x, y) => if x = 0 then some (0, y) else if x = 1 then some (1, y) else none
+    | Sum.inr (x, y) => some (x, y.succ)
+action : V → G → C → C := fun v s c e => (if src e = some v then s else 1) * c e * if tgt e = some v then s⁻¹ else 1
+word : F → C → G :=
+  fun p c =>
+    let y := p.2;
+    if p.1 = 0 then c (Sum.inl (0, y.castSucc)) * c (Sum.inr (0, y)) * (c (Sum.inl (0, y.succ)))⁻¹
+    else
+      if p.1 = 1 then
+        c (Sum.inl (1, y.castSucc)) * c (Sum.inr (1, y)) * (c (Sum.inl (1, y.succ)))⁻¹ * (c (Sum.inr (0, y)))⁻¹
+      else c (Sum.inl (2, y.castSucc)) * (c (Sum.inl (2, y.succ)))⁻¹ * (c (Sum.inr (1, y)))⁻¹
+B : F → Matrix C C ℂ := fun p c d => if c = d ∧ word p c = 1 then 1 else 0
+avg : V → Finset G → Matrix C C ℂ := fun v J c d => (↑J.card)⁻¹ * ∑ s ∈ J, if c = action v s d then 1 else 0
+membership : Fin 3 → Matrix C C ℂ := fun x c d => if c = d ∧ c (Sum.inl (x, 2)) ∈ H then 1 else 0
+outputChecks : O → Matrix C C ℂ :=
+  fun i =>
+    match i with
+    | Sum.inl (Sum.inl p) => B p
+    | Sum.inl (Sum.inr v) => avg v (if v.2 = 2 then H else Finset.univ)
+    | Sum.inr x => membership x
+b : G := Equiv.swap 1 2
+c : G := Equiv.swap 0 2
+representatives : Finset G := {1, b, c}
+R : Type := ↥representatives
+Operator : Type := Matrix C C ℂ
+rightCoset : G → Finset G := fun r => Finset.image (fun h => h * r) H
+cosetProjector : R → Operator := fun r out inp => if out = inp ∧ inp (Sum.inl (2, 2)) ∈ rightCoset ↑r then 1 else 0
+binary : Fin 2 → Fin 3 → Operator := fun i x => if i = 0 then membership x else 1 - membership x
+preverification : Fin 2 × Fin 2 → R → Operator := fun ij r => binary ij.1 0 * binary ij.2 1 * cosetProjector r
+boundaryAction : G → C → C :=
+  fun r cfg edge =>
+    match edge with
+    | Sum.inl (x, snd) => if x = 2 then cfg edge * r⁻¹ else cfg edge
+    | Sum.inr val => cfg edge
+T : G → Operator := fun r out inp => if out = boundaryAction r inp then 1 else 0
+D : R → Operator := fun r => T ↑r * cosetProjector r * membership 1 * membership 0
+checkOrder : List O :=
+  (List.ofFn fun x => List.ofFn fun y => Sum.inl (Sum.inl (x, y))).flatten ++
+      (List.ofFn fun x => List.ofFn fun y => Sum.inl (Sum.inr (x, y))).flatten ++
+    List.ofFn fun x => Sum.inr x
+TerminalRecord : Type := O → Fin 2
+terminal : TerminalRecord → Operator :=
+  fun κ => (List.map (fun i => if κ i = 0 then outputChecks i else 1 - outputChecks i) checkOrder).prod
+AbortPair : Type := { ij // ij ≠ (0, 0) }
+Leaf : Type := AbortPair × R ⊕ R × TerminalRecord
+accepted : Leaf → Prop :=
+  fun leaf =>
+    match leaf with
+    | Sum.inl val => False
+    | Sum.inr (fst, κ) => κ = fun x => 0
+kraus : Leaf → Operator :=
+  fun leaf =>
+    match leaf with
+    | Sum.inl (ij, r) => preverification (↑ij) r
+    | Sum.inr (r, κ) => terminal κ * D r
+hA : Fintype.card AbortPair = 3
+hO : Fintype.card O = 15
+hacc :
+  accepted = fun l =>
+    match l with
+    | Sum.inl val => False
+    | Sum.inr p => p.2 = fun x => 0
+hc :
+  {l |
+        match l with
+        | Sum.inl val => False
+        | Sum.inr p => p.2 = fun x => 0}.card =
+    Fintype.card R
+hR : Fintype.card R = 3
+x✝ : AbortPair × R ⊕ R × TerminalRecord
+a✝ : x✝ ∈ Finset.univ
+⊢ RootRecordTree.accepted_card.match_1 = RootRecordTreeEndpoint.match_1_1 R TerminalRecord AbortPair
+research/record-tree-connection/Check.lean:190:4: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+research/record-tree-connection/Check.lean:191:4: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+research/record-tree-connection/Check.lean:192:4: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+research/record-tree-connection/Check.lean:197:6: error: `simp` made no progress
+'RootRecordTreeEndpoint' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'RootRecordTreeClosed' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

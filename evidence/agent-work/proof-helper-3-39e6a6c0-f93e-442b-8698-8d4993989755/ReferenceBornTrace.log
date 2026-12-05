@@ -1,0 +1,12 @@
+'WidthRetryReference.amplify_effect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidthRetryReference.trace_accepted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidthRetryReference.finite_reference_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidthRetryReference.finite_reference_born' depends on axioms: [propext, Classical.choice, Quot.sound]
+ReferenceBornTrace.lean:129:0: warning: automatically included section variable(s) unused in theorem `WidthRetryReference.empty_reference_not_trace_one`:
+  [DecidableEq L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'WidthRetryReference.reviewed_reference_formulas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidthRetryReference.empty_reference_not_trace_one' depends on axioms: [propext, Classical.choice, Quot.sound]

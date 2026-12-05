@@ -1,0 +1,48 @@
+FlatnessCheck.lean:200:4: warning: Variable name `VM` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _VM
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+FlatnessCheck.lean:202:4: warning: Variable name `K` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _K
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+FlatnessCheck.lean:204:4: warning: Variable name `P` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _P
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+FlatnessCheck.lean:217:4: warning: Variable name `terminalMembership` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _terminalMembership
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+FlatnessCheck.lean:236:4: warning: Variable name `diagonalOutsideH` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _diagonalOutsideH
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+FlatnessCheck.lean:262:4: warning: This simp argument is unused:
+  VertexOrbits13.filter_decider
+
+Hint: Omit it from the simp argument list.
+  [apply] simp (config := { maxSteps := 500000 }) only [LocalChecks13.univ_fintype, LocalChecks13.ite_decider,
+    LocalChecks13.swap_decider, LocalChecks13.insert_decider] at h ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FlatnessCheck.lean:266:2: warning: Unused tactic linter: `all_goals` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'FaultyBinary13.branch_execute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FaultyBinary13.suffix_evolve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FaultyBinary13.suffix_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FaultyBinary13.offdiagonal_rejected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactSecond' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffDiagonal13.flat_eq_of_agree_off' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffDiagonal13.flat_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]

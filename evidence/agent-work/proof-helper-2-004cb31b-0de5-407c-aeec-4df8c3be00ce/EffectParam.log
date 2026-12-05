@@ -1,0 +1,24 @@
+EffectParam.lean:63:0: warning: automatically included section variable(s) unused in theorem `WidthEffect.swap_classical`:
+  propDec
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit propDec in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'WidthEffect.cosetEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidthEffect.mem_rightCoset_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidthEffect.boundaryAction_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidthEffect.T_col_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidthEffect.T_row_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidthEffect.preliminaryPass_commutes_Q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidthEffect.Q_orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidthEffect.Q_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidthEffect.D_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidthEffect.total_accepted_effect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidthEffect.total_accepted_effect_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+EffectParam.lean:333:4: warning: Variable name `VG` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _VG
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'WidthEffect.reviewed_total_accepted_effect' depends on axioms: [propext, Classical.choice, Quot.sound]

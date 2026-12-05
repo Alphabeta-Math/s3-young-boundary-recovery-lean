@@ -1,0 +1,1392 @@
+def WidthEffect.VG : [propDec : (p : Prop) → Decidable p] →
+  (n : Nat) → Matrix (WidthEffect.Configuration n) WidthEffect.G Complex :=
+fun [propDec : (p : Prop) → Decidable p] n out g =>
+  @HMul.hMul Complex Complex Complex (@instHMul Complex Complex.instMul)
+    (↑(@Inv.inv Real Real.instInv
+        (@HPow.hPow Real Nat Real (@instHPow Real Nat (@NPow.toPow Real (@Monoid.toNPow Real Real.instMonoid)))
+            (@OfNat.ofNat Real (nat_lit 6)
+              (@instOfNatAtLeastTwo Real (nat_lit 6) Real.instNatCast WidthRetry.widthVG._proof_1))
+            (@HMul.hMul Nat Nat Nat (@instHMul Nat instMulNat) (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))
+              n)).sqrt))
+    (∑ q,
+      @ite Complex (@Eq (WidthEffect.Configuration n) out (WidthEffect.z n g q))
+        (propDec (@Eq (WidthEffect.Configuration n) out (WidthEffect.z n g q)))
+        (@OfNat.ofNat Complex (nat_lit 1) (@One.toOfNat1 Complex Complex.instOne))
+        (@OfNat.ofNat Complex (nat_lit 0) (@Zero.toOfNat0 Complex Complex.instZero)))
+def WidthRetry.widthVG : (n : Nat) →
+  [Fintype (WidthRetry.WidthPotential n)] →
+    Matrix (WidthRetry.WidthConfiguration n)
+      (Equiv.Perm (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))) Complex :=
+fun n [Fintype (WidthRetry.WidthPotential n)] =>
+  @DFunLike.coe
+    (Equiv
+      (WidthRetry.WidthConfiguration n →
+        Equiv.Perm (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) → Complex)
+      (Matrix (WidthRetry.WidthConfiguration n)
+        (Equiv.Perm (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))) Complex))
+    (WidthRetry.WidthConfiguration n →
+      Equiv.Perm (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) → Complex)
+    (fun x =>
+      Matrix (WidthRetry.WidthConfiguration n)
+        (Equiv.Perm (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))) Complex)
+    (@EquivLike.toFunLike
+      (Equiv
+        (WidthRetry.WidthConfiguration n →
+          Equiv.Perm (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) → Complex)
+        (Matrix (WidthRetry.WidthConfiguration n)
+          (Equiv.Perm (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))) Complex))
+      (WidthRetry.WidthConfiguration n →
+        Equiv.Perm (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) → Complex)
+      (Matrix (WidthRetry.WidthConfiguration n)
+        (Equiv.Perm (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))) Complex)
+      (@Equiv.instEquivLike
+        (WidthRetry.WidthConfiguration n →
+          Equiv.Perm (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) → Complex)
+        (Matrix (WidthRetry.WidthConfiguration n)
+          (Equiv.Perm (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))) Complex)))
+    (@Matrix.of (WidthRetry.WidthConfiguration n)
+      (Equiv.Perm (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))) Complex)
+    fun out g =>
+    @HMul.hMul Complex Complex Complex (@instHMul Complex Complex.instMul)
+      (↑(@Inv.inv Real Real.instInv
+          (@HPow.hPow Real Nat Real (@instHPow Real Nat (@NPow.toPow Real (@Monoid.toNPow Real Real.instMonoid)))
+              (@OfNat.ofNat Real (nat_lit 6)
+                (@instOfNatAtLeastTwo Real (nat_lit 6) Real.instNatCast WidthRetry.widthVG._proof_1))
+              (@HMul.hMul Nat Nat Nat (@instHMul Nat instMulNat)
+                (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) n)).sqrt))
+      (∑ q,
+        @ite Complex
+          (@Eq (WidthRetry.WidthConfiguration n) out
+            (@WidthRetry.configuration (Equiv.Perm (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+              (@Equiv.Perm.permGroup (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))) n g q))
+          (@Fintype.decidablePiFintype (WidthRetry.WidthEdge n)
+            (fun a => Equiv.Perm (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+            (fun a a_1 b =>
+              @Fintype.decidableEqEquivFintype (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                (instDecidableEqFin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) a_1 b)
+            (@instFintypeSum
+              (Prod
+                (Fin
+                  (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                    (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+              (Prod (Fin n) (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))
+              (@instFintypeProd
+                (Fin
+                  (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                    (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                (Fin.fintype
+                  (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                    (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+              (@instFintypeProd (Fin n) (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) (Fin.fintype n)
+                (Fin.fintype (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))))
+            out
+            (@WidthRetry.configuration (Equiv.Perm (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+              (@Equiv.Perm.permGroup (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))) n g q))
+          (@OfNat.ofNat Complex (nat_lit 1) (@One.toOfNat1 Complex Complex.instOne))
+          (@OfNat.ofNat Complex (nat_lit 0) (@Zero.toOfNat0 Complex Complex.instZero)))
+theorem WidthEffect.total_accepted_effect : ∀ [propDec : (p : Prop) → Decidable p] (n : Nat),
+  @Eq (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+    (∑ r,
+      @HMul.hMul (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+        (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+        (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+        (@Matrix.instHMulOfFintypeOfMulOfAddCommMonoid (WidthEffect.Configuration n) (WidthEffect.Configuration n)
+          (WidthEffect.Configuration n) Complex
+          (@Pi.instFintype (WidthEffect.Edge n) (fun a => WidthEffect.G)
+            (fun a b => propDec (@Eq (WidthEffect.Edge n) a b))
+            (@instFintypeSum
+              (Prod
+                (Fin
+                  (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                    (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+              (Prod (Fin n) (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))
+              (@instFintypeProd
+                (Fin
+                  (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                    (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                (Fin.fintype
+                  (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                    (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+              (@instFintypeProd (Fin n) (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) (Fin.fintype n)
+                (Fin.fintype (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))))
+            fun a =>
+            @Equiv.instFintype (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+              (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+              (fun a b => propDec (@Eq (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) a b))
+              (fun a b => propDec (@Eq (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) a b))
+              (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+              (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+          Complex.instMul Complex.instAddCommMonoid)
+        (@Matrix.conjTranspose (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex
+          (@InvolutiveStar.toStar Complex
+            (@StarAddMonoid.toInvolutiveStar Complex
+              (@AddCommMonoid.toAddMonoid Complex
+                (@NonUnitalNonAssocSemiring.toAddCommMonoid Complex
+                  (@NonUnitalNonAssocRing.toNonUnitalNonAssocSemiring Complex
+                    (@NonUnitalNonAssocCommRing.toNonUnitalNonAssocRing Complex
+                      (@NonUnitalCommRing.toNonUnitalNonAssocCommRing Complex Complex.instNonUnitalCommRing)))))
+              (@StarRing.toStarAddMonoid Complex
+                (@NonUnitalNonAssocRing.toNonUnitalNonAssocSemiring Complex
+                  (@NonUnitalNonAssocCommRing.toNonUnitalNonAssocRing Complex
+                    (@NonUnitalCommRing.toNonUnitalNonAssocCommRing Complex Complex.instNonUnitalCommRing)))
+                Complex.instStarRing)))
+          (@WidthEffect.D propDec n r))
+        (@WidthEffect.D propDec n r))
+    (@WidthEffect.preliminaryPass propDec n) :=
+fun [propDec : ⋯] n =>
+  @Eq.mpr
+    (@Eq (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+      (∑ r,
+        @HMul.hMul (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+          (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+          (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+          (@Matrix.instHMulOfFintypeOfMulOfAddCommMonoid (WidthEffect.Configuration n) (WidthEffect.Configuration n)
+            (WidthEffect.Configuration n) Complex
+            (@Pi.instFintype (WidthEffect.Edge n) (fun a => WidthEffect.G)
+              (fun a b => propDec (@Eq (WidthEffect.Edge n) a b))
+              (@instFintypeSum
+                (Prod
+                  (Fin
+                    (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                      (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                  (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+                (Prod (Fin n) (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))
+                (@instFintypeProd
+                  (Fin
+                    (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                      (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                  (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                  (Fin.fintype
+                    (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                      (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                  (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+                (@instFintypeProd (Fin n) (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                  (Fin.fintype n) (Fin.fintype (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))))
+              fun a =>
+              @Equiv.instFintype (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                (fun a b => propDec (@Eq (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) a b))
+                (fun a b => propDec (@Eq (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) a b))
+                (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+            Complex.instMul Complex.instAddCommMonoid)
+          (@Matrix.conjTranspose (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex
+            (@InvolutiveStar.toStar Complex
+              (@StarAddMonoid.toInvolutiveStar Complex
+                (@AddCommMonoid.toAddMonoid Complex
+                  (@NonUnitalNonAssocSemiring.toAddCommMonoid Complex
+                    (@NonUnitalNonAssocRing.toNonUnitalNonAssocSemiring Complex
+                      (@NonUnitalNonAssocCommRing.toNonUnitalNonAssocRing Complex
+                        (@NonUnitalCommRing.toNonUnitalNonAssocCommRing Complex Complex.instNonUnitalCommRing)))))
+                (@StarRing.toStarAddMonoid Complex
+                  (@NonUnitalNonAssocRing.toNonUnitalNonAssocSemiring Complex
+                    (@NonUnitalNonAssocCommRing.toNonUnitalNonAssocRing Complex
+                      (@NonUnitalCommRing.toNonUnitalNonAssocCommRing Complex Complex.instNonUnitalCommRing)))
+                  Complex.instStarRing)))
+            (@WidthEffect.D propDec n r))
+          (@WidthEffect.D propDec n r))
+      (@WidthEffect.preliminaryPass propDec n))
+    (@Eq (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+      (∑ x,
+        @HMul.hMul (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+          (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+          (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+          (@Matrix.instHMulOfFintypeOfMulOfAddCommMonoid (WidthEffect.Configuration n) (WidthEffect.Configuration n)
+            (WidthEffect.Configuration n) Complex
+            (@Pi.instFintype (WidthEffect.Edge n) (fun a => WidthEffect.G)
+              (fun a b => propDec (@Eq (WidthEffect.Edge n) a b))
+              (@instFintypeSum
+                (Prod
+                  (Fin
+                    (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                      (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                  (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+                (Prod (Fin n) (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))
+                (@instFintypeProd
+                  (Fin
+                    (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                      (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                  (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                  (Fin.fintype
+                    (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                      (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                  (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+                (@instFintypeProd (Fin n) (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                  (Fin.fintype n) (Fin.fintype (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))))
+              fun a =>
+              @Equiv.instFintype (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                (fun a b => propDec (@Eq (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) a b))
+                (fun a b => propDec (@Eq (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) a b))
+                (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+            Complex.instMul Complex.instAddCommMonoid)
+          (@HMul.hMul (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+            (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+            (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+            (@Matrix.instHMulOfFintypeOfMulOfAddCommMonoid (WidthEffect.Configuration n) (WidthEffect.Configuration n)
+              (WidthEffect.Configuration n) Complex
+              (@Pi.instFintype (WidthEffect.Edge n) (fun a => WidthEffect.G)
+                (fun a b => propDec (@Eq (WidthEffect.Edge n) a b))
+                (@instFintypeSum
+                  (Prod
+                    (Fin
+                      (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                        (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                    (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+                  (Prod (Fin n) (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))
+                  (@instFintypeProd
+                    (Fin
+                      (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                        (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                    (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                    (Fin.fintype
+                      (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                        (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                    (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+                  (@instFintypeProd (Fin n) (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                    (Fin.fintype n) (Fin.fintype (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))))
+                fun a =>
+                @Equiv.instFintype (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                  (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                  (fun a b => propDec (@Eq (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) a b))
+                  (fun a b => propDec (@Eq (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) a b))
+                  (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                  (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+              Complex.instMul Complex.instAddCommMonoid)
+            (@WidthEffect.preliminaryPass propDec n) (@WidthEffect.Q propDec n x))
+          (@WidthEffect.preliminaryPass propDec n))
+      (@WidthEffect.preliminaryPass propDec n))
+    (@id
+      (@Eq Prop
+        (@Eq (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+          (∑ r,
+            @HMul.hMul (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+              (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+              (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+              (@Matrix.instHMulOfFintypeOfMulOfAddCommMonoid (WidthEffect.Configuration n) (WidthEffect.Configuration n)
+                (WidthEffect.Configuration n) Complex
+                (@Pi.instFintype (WidthEffect.Edge n) (fun a => WidthEffect.G)
+                  (fun a b => propDec (@Eq (WidthEffect.Edge n) a b))
+                  (@instFintypeSum
+                    (Prod
+                      (Fin
+                        (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                          (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                      (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+                    (Prod (Fin n) (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))
+                    (@instFintypeProd
+                      (Fin
+                        (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                          (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                      (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                      (Fin.fintype
+                        (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                          (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                      (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+                    (@instFintypeProd (Fin n) (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                      (Fin.fintype n) (Fin.fintype (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))))
+                  fun a =>
+                  @Equiv.instFintype (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                    (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                    (fun a b => propDec (@Eq (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) a b))
+                    (fun a b => propDec (@Eq (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) a b))
+                    (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                    (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+                Complex.instMul Complex.instAddCommMonoid)
+              (@Matrix.conjTranspose (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex
+                (@InvolutiveStar.toStar Complex
+                  (@StarAddMonoid.toInvolutiveStar Complex
+                    (@AddCommMonoid.toAddMonoid Complex
+                      (@NonUnitalNonAssocSemiring.toAddCommMonoid Complex
+                        (@NonUnitalNonAssocRing.toNonUnitalNonAssocSemiring Complex
+                          (@NonUnitalNonAssocCommRing.toNonUnitalNonAssocRing Complex
+                            (@NonUnitalCommRing.toNonUnitalNonAssocCommRing Complex Complex.instNonUnitalCommRing)))))
+                    (@StarRing.toStarAddMonoid Complex
+                      (@NonUnitalNonAssocRing.toNonUnitalNonAssocSemiring Complex
+                        (@NonUnitalNonAssocCommRing.toNonUnitalNonAssocRing Complex
+                          (@NonUnitalCommRing.toNonUnitalNonAssocCommRing Complex Complex.instNonUnitalCommRing)))
+                      Complex.instStarRing)))
+                (@WidthEffect.D propDec n r))
+              (@WidthEffect.D propDec n r))
+          (@WidthEffect.preliminaryPass propDec n))
+        (@Eq (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+          (∑ x,
+            @HMul.hMul (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+              (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+              (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+              (@Matrix.instHMulOfFintypeOfMulOfAddCommMonoid (WidthEffect.Configuration n) (WidthEffect.Configuration n)
+                (WidthEffect.Configuration n) Complex
+                (@Pi.instFintype (WidthEffect.Edge n) (fun a => WidthEffect.G)
+                  (fun a b => propDec (@Eq (WidthEffect.Edge n) a b))
+                  (@instFintypeSum
+                    (Prod
+                      (Fin
+                        (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                          (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                      (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+                    (Prod (Fin n) (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))
+                    (@instFintypeProd
+                      (Fin
+                        (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                          (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                      (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                      (Fin.fintype
+                        (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                          (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                      (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+                    (@instFintypeProd (Fin n) (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                      (Fin.fintype n) (Fin.fintype (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))))
+                  fun a =>
+                  @Equiv.instFintype (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                    (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                    (fun a b => propDec (@Eq (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) a b))
+                    (fun a b => propDec (@Eq (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) a b))
+                    (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                    (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+                Complex.instMul Complex.instAddCommMonoid)
+              (@HMul.hMul (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+                (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+                (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+                (@Matrix.instHMulOfFintypeOfMulOfAddCommMonoid (WidthEffect.Configuration n)
+                  (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex
+                  (@Pi.instFintype (WidthEffect.Edge n) (fun a => WidthEffect.G)
+                    (fun a b => propDec (@Eq (WidthEffect.Edge n) a b))
+                    (@instFintypeSum
+                      (Prod
+                        (Fin
+                          (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                            (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                        (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+                      (Prod (Fin n) (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))
+                      (@instFintypeProd
+                        (Fin
+                          (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                            (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                        (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                        (Fin.fintype
+                          (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                            (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                        (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+                      (@instFintypeProd (Fin n) (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                        (Fin.fintype n) (Fin.fintype (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))))
+                    fun a =>
+                    @Equiv.instFintype (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                      (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                      (fun a b => propDec (@Eq (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) a b))
+                      (fun a b => propDec (@Eq (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) a b))
+                      (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                      (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+                  Complex.instMul Complex.instAddCommMonoid)
+                (@WidthEffect.preliminaryPass propDec n) (@WidthEffect.Q propDec n x))
+              (@WidthEffect.preliminaryPass propDec n))
+          (@WidthEffect.preliminaryPass propDec n)))
+      (@congrFun' (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex) Prop
+        (@Eq (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+          (∑ r,
+            @HMul.hMul (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+              (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+              (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+              (@Matrix.instHMulOfFintypeOfMulOfAddCommMonoid (WidthEffect.Configuration n) (WidthEffect.Configuration n)
+                (WidthEffect.Configuration n) Complex
+                (@Pi.instFintype (WidthEffect.Edge n) (fun a => WidthEffect.G)
+                  (fun a b => propDec (@Eq (WidthEffect.Edge n) a b))
+                  (@instFintypeSum
+                    (Prod
+                      (Fin
+                        (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                          (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                      (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+                    (Prod (Fin n) (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))
+                    (@instFintypeProd
+                      (Fin
+                        (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                          (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                      (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                      (Fin.fintype
+                        (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                          (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                      (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+                    (@instFintypeProd (Fin n) (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                      (Fin.fintype n) (Fin.fintype (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))))
+                  fun a =>
+                  @Equiv.instFintype (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                    (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                    (fun a b => propDec (@Eq (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) a b))
+                    (fun a b => propDec (@Eq (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) a b))
+                    (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                    (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+                Complex.instMul Complex.instAddCommMonoid)
+              (@Matrix.conjTranspose (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex
+                (@InvolutiveStar.toStar Complex
+                  (@StarAddMonoid.toInvolutiveStar Complex
+                    (@AddCommMonoid.toAddMonoid Complex
+                      (@NonUnitalNonAssocSemiring.toAddCommMonoid Complex
+                        (@NonUnitalNonAssocRing.toNonUnitalNonAssocSemiring Complex
+                          (@NonUnitalNonAssocCommRing.toNonUnitalNonAssocRing Complex
+                            (@NonUnitalCommRing.toNonUnitalNonAssocCommRing Complex Complex.instNonUnitalCommRing)))))
+                    (@StarRing.toStarAddMonoid Complex
+                      (@NonUnitalNonAssocRing.toNonUnitalNonAssocSemiring Complex
+                        (@NonUnitalNonAssocCommRing.toNonUnitalNonAssocRing Complex
+                          (@NonUnitalCommRing.toNonUnitalNonAssocCommRing Complex Complex.instNonUnitalCommRing)))
+                      Complex.instStarRing)))
+                (@WidthEffect.D propDec n r))
+              (@WidthEffect.D propDec n r)))
+        (@Eq (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+          (∑ x,
+            @HMul.hMul (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+              (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+              (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+              (@Matrix.instHMulOfFintypeOfMulOfAddCommMonoid (WidthEffect.Configuration n) (WidthEffect.Configuration n)
+                (WidthEffect.Configuration n) Complex
+                (@Pi.instFintype (WidthEffect.Edge n) (fun a => WidthEffect.G)
+                  (fun a b => propDec (@Eq (WidthEffect.Edge n) a b))
+                  (@instFintypeSum
+                    (Prod
+                      (Fin
+                        (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                          (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                      (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+                    (Prod (Fin n) (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))
+                    (@instFintypeProd
+                      (Fin
+                        (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                          (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                      (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                      (Fin.fintype
+                        (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                          (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                      (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+                    (@instFintypeProd (Fin n) (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                      (Fin.fintype n) (Fin.fintype (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))))
+                  fun a =>
+                  @Equiv.instFintype (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                    (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                    (fun a b => propDec (@Eq (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) a b))
+                    (fun a b => propDec (@Eq (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) a b))
+                    (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                    (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+                Complex.instMul Complex.instAddCommMonoid)
+              (@HMul.hMul (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+                (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+                (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+                (@Matrix.instHMulOfFintypeOfMulOfAddCommMonoid (WidthEffect.Configuration n)
+                  (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex
+                  (@Pi.instFintype (WidthEffect.Edge n) (fun a => WidthEffect.G)
+                    (fun a b => propDec (@Eq (WidthEffect.Edge n) a b))
+                    (@instFintypeSum
+                      (Prod
+                        (Fin
+                          (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                            (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                        (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+                      (Prod (Fin n) (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))
+                      (@instFintypeProd
+                        (Fin
+                          (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                            (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                        (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                        (Fin.fintype
+                          (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                            (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                        (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+                      (@instFintypeProd (Fin n) (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                        (Fin.fintype n) (Fin.fintype (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))))
+                    fun a =>
+                    @Equiv.instFintype (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                      (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                      (fun a b => propDec (@Eq (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) a b))
+                      (fun a b => propDec (@Eq (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) a b))
+                      (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                      (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+                  Complex.instMul Complex.instAddCommMonoid)
+                (@WidthEffect.preliminaryPass propDec n) (@WidthEffect.Q propDec n x))
+              (@WidthEffect.preliminaryPass propDec n)))
+        (@congrArg (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+          (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex → Prop)
+          (∑ r,
+            @HMul.hMul (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+              (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+              (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+              (@Matrix.instHMulOfFintypeOfMulOfAddCommMonoid (WidthEffect.Configuration n) (WidthEffect.Configuration n)
+                (WidthEffect.Configuration n) Complex
+                (@Pi.instFintype (WidthEffect.Edge n) (fun a => WidthEffect.G)
+                  (fun a b => propDec (@Eq (WidthEffect.Edge n) a b))
+                  (@instFintypeSum
+                    (Prod
+                      (Fin
+                        (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                          (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                      (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+                    (Prod (Fin n) (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))
+                    (@instFintypeProd
+                      (Fin
+                        (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                          (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                      (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                      (Fin.fintype
+                        (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                          (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                      (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+                    (@instFintypeProd (Fin n) (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                      (Fin.fintype n) (Fin.fintype (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))))
+                  fun a =>
+                  @Equiv.instFintype (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                    (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                    (fun a b => propDec (@Eq (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) a b))
+                    (fun a b => propDec (@Eq (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) a b))
+                    (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                    (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+                Complex.instMul Complex.instAddCommMonoid)
+              (@Matrix.conjTranspose (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex
+                (@InvolutiveStar.toStar Complex
+                  (@StarAddMonoid.toInvolutiveStar Complex
+                    (@AddCommMonoid.toAddMonoid Complex
+                      (@NonUnitalNonAssocSemiring.toAddCommMonoid Complex
+                        (@NonUnitalNonAssocRing.toNonUnitalNonAssocSemiring Complex
+                          (@NonUnitalNonAssocCommRing.toNonUnitalNonAssocRing Complex
+                            (@NonUnitalCommRing.toNonUnitalNonAssocCommRing Complex Complex.instNonUnitalCommRing)))))
+                    (@StarRing.toStarAddMonoid Complex
+                      (@NonUnitalNonAssocRing.toNonUnitalNonAssocSemiring Complex
+                        (@NonUnitalNonAssocCommRing.toNonUnitalNonAssocRing Complex
+                          (@NonUnitalCommRing.toNonUnitalNonAssocCommRing Complex Complex.instNonUnitalCommRing)))
+                      Complex.instStarRing)))
+                (@WidthEffect.D propDec n r))
+              (@WidthEffect.D propDec n r))
+          (∑ x,
+            @HMul.hMul (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+              (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+              (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+              (@Matrix.instHMulOfFintypeOfMulOfAddCommMonoid (WidthEffect.Configuration n) (WidthEffect.Configuration n)
+                (WidthEffect.Configuration n) Complex
+                (@Pi.instFintype (WidthEffect.Edge n) (fun a => WidthEffect.G)
+                  (fun a b => propDec (@Eq (WidthEffect.Edge n) a b))
+                  (@instFintypeSum
+                    (Prod
+                      (Fin
+                        (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                          (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                      (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+                    (Prod (Fin n) (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))
+                    (@instFintypeProd
+                      (Fin
+                        (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                          (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                      (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                      (Fin.fintype
+                        (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                          (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                      (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+                    (@instFintypeProd (Fin n) (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                      (Fin.fintype n) (Fin.fintype (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))))
+                  fun a =>
+                  @Equiv.instFintype (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                    (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                    (fun a b => propDec (@Eq (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) a b))
+                    (fun a b => propDec (@Eq (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) a b))
+                    (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                    (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+                Complex.instMul Complex.instAddCommMonoid)
+              (@HMul.hMul (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+                (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+                (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+                (@Matrix.instHMulOfFintypeOfMulOfAddCommMonoid (WidthEffect.Configuration n)
+                  (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex
+                  (@Pi.instFintype (WidthEffect.Edge n) (fun a => WidthEffect.G)
+                    (fun a b => propDec (@Eq (WidthEffect.Edge n) a b))
+                    (@instFintypeSum
+                      (Prod
+                        (Fin
+                          (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                            (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                        (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+                      (Prod (Fin n) (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))
+                      (@instFintypeProd
+                        (Fin
+                          (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                            (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                        (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                        (Fin.fintype
+                          (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                            (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                        (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+                      (@instFintypeProd (Fin n) (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                        (Fin.fintype n) (Fin.fintype (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))))
+                    fun a =>
+                    @Equiv.instFintype (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                      (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                      (fun a b => propDec (@Eq (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) a b))
+                      (fun a b => propDec (@Eq (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) a b))
+                      (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                      (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+                  Complex.instMul Complex.instAddCommMonoid)
+                (@WidthEffect.preliminaryPass propDec n) (@WidthEffect.Q propDec n x))
+              (@WidthEffect.preliminaryPass propDec n))
+          (@Eq (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex))
+          (@Finset.sum_congr (@WidthEffect.R propDec)
+            (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+            (@Finset.univ (@WidthEffect.R propDec)
+              (@Finset.Subtype.fintype WidthEffect.G (@WidthEffect.representatives propDec)))
+            (@Finset.univ (@WidthEffect.R propDec)
+              (@Finset.Subtype.fintype WidthEffect.G (@WidthEffect.representatives propDec)))
+            (@Matrix.addCommMonoid (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex
+              Complex.instAddCommMonoid)
+            (fun r =>
+              @HMul.hMul (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+                (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+                (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+                (@Matrix.instHMulOfFintypeOfMulOfAddCommMonoid (WidthEffect.Configuration n)
+                  (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex
+                  (@Pi.instFintype (WidthEffect.Edge n) (fun a => WidthEffect.G)
+                    (fun a b => propDec (@Eq (WidthEffect.Edge n) a b))
+                    (@instFintypeSum
+                      (Prod
+                        (Fin
+                          (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                            (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                        (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+                      (Prod (Fin n) (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))
+                      (@instFintypeProd
+                        (Fin
+                          (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                            (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                        (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                        (Fin.fintype
+                          (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                            (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                        (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+                      (@instFintypeProd (Fin n) (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                        (Fin.fintype n) (Fin.fintype (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))))
+                    fun a =>
+                    @Equiv.instFintype (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                      (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                      (fun a b => propDec (@Eq (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) a b))
+                      (fun a b => propDec (@Eq (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) a b))
+                      (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                      (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+                  Complex.instMul Complex.instAddCommMonoid)
+                (@Matrix.conjTranspose (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex
+                  (@InvolutiveStar.toStar Complex
+                    (@StarAddMonoid.toInvolutiveStar Complex
+                      (@AddCommMonoid.toAddMonoid Complex
+                        (@NonUnitalNonAssocSemiring.toAddCommMonoid Complex
+                          (@NonUnitalNonAssocRing.toNonUnitalNonAssocSemiring Complex
+                            (@NonUnitalNonAssocCommRing.toNonUnitalNonAssocRing Complex
+                              (@NonUnitalCommRing.toNonUnitalNonAssocCommRing Complex Complex.instNonUnitalCommRing)))))
+                      (@StarRing.toStarAddMonoid Complex
+                        (@NonUnitalNonAssocRing.toNonUnitalNonAssocSemiring Complex
+                          (@NonUnitalNonAssocCommRing.toNonUnitalNonAssocRing Complex
+                            (@NonUnitalCommRing.toNonUnitalNonAssocCommRing Complex Complex.instNonUnitalCommRing)))
+                        Complex.instStarRing)))
+                  (@WidthEffect.D propDec n r))
+                (@WidthEffect.D propDec n r))
+            (fun x =>
+              @HMul.hMul (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+                (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+                (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+                (@Matrix.instHMulOfFintypeOfMulOfAddCommMonoid (WidthEffect.Configuration n)
+                  (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex
+                  (@Pi.instFintype (WidthEffect.Edge n) (fun a => WidthEffect.G)
+                    (fun a b => propDec (@Eq (WidthEffect.Edge n) a b))
+                    (@instFintypeSum
+                      (Prod
+                        (Fin
+                          (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                            (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                        (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+                      (Prod (Fin n) (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))
+                      (@instFintypeProd
+                        (Fin
+                          (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                            (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                        (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                        (Fin.fintype
+                          (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                            (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                        (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+                      (@instFintypeProd (Fin n) (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                        (Fin.fintype n) (Fin.fintype (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))))
+                    fun a =>
+                    @Equiv.instFintype (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                      (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                      (fun a b => propDec (@Eq (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) a b))
+                      (fun a b => propDec (@Eq (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) a b))
+                      (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                      (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+                  Complex.instMul Complex.instAddCommMonoid)
+                (@HMul.hMul (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+                  (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+                  (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+                  (@Matrix.instHMulOfFintypeOfMulOfAddCommMonoid (WidthEffect.Configuration n)
+                    (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex
+                    (@Pi.instFintype (WidthEffect.Edge n) (fun a => WidthEffect.G)
+                      (fun a b => propDec (@Eq (WidthEffect.Edge n) a b))
+                      (@instFintypeSum
+                        (Prod
+                          (Fin
+                            (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                              (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                          (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+                        (Prod (Fin n) (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))
+                        (@instFintypeProd
+                          (Fin
+                            (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                              (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                          (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                          (Fin.fintype
+                            (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                              (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                          (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+                        (@instFintypeProd (Fin n) (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                          (Fin.fintype n) (Fin.fintype (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))))
+                      fun a =>
+                      @Equiv.instFintype (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                        (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                        (fun a b => propDec (@Eq (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) a b))
+                        (fun a b => propDec (@Eq (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) a b))
+                        (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                        (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+                    Complex.instMul Complex.instAddCommMonoid)
+                  (@WidthEffect.preliminaryPass propDec n) (@WidthEffect.Q propDec n x))
+                (@WidthEffect.preliminaryPass propDec n))
+            (@Eq.refl (Finset (@WidthEffect.R propDec))
+              (@Finset.univ (@WidthEffect.R propDec)
+                (@Finset.Subtype.fintype WidthEffect.G (@WidthEffect.representatives propDec))))
+            fun x a => @WidthEffect.D_gram propDec n x))
+        (@WidthEffect.preliminaryPass propDec n)))
+    (@Eq.mpr
+      (@Eq (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+        (∑ x,
+          @HMul.hMul (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+            (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+            (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+            (@Matrix.instHMulOfFintypeOfMulOfAddCommMonoid (WidthEffect.Configuration n) (WidthEffect.Configuration n)
+              (WidthEffect.Configuration n) Complex
+              (@Pi.instFintype (WidthEffect.Edge n) (fun a => WidthEffect.G)
+                (fun a b => propDec (@Eq (WidthEffect.Edge n) a b))
+                (@instFintypeSum
+                  (Prod
+                    (Fin
+                      (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                        (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                    (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+                  (Prod (Fin n) (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))
+                  (@instFintypeProd
+                    (Fin
+                      (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                        (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                    (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                    (Fin.fintype
+                      (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                        (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                    (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+                  (@instFintypeProd (Fin n) (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                    (Fin.fintype n) (Fin.fintype (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))))
+                fun a =>
+                @Equiv.instFintype (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                  (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                  (fun a b => propDec (@Eq (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) a b))
+                  (fun a b => propDec (@Eq (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) a b))
+                  (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                  (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+              Complex.instMul Complex.instAddCommMonoid)
+            (@HMul.hMul (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+              (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+              (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+              (@Matrix.instHMulOfFintypeOfMulOfAddCommMonoid (WidthEffect.Configuration n) (WidthEffect.Configuration n)
+                (WidthEffect.Configuration n) Complex
+                (@Pi.instFintype (WidthEffect.Edge n) (fun a => WidthEffect.G)
+                  (fun a b => propDec (@Eq (WidthEffect.Edge n) a b))
+                  (@instFintypeSum
+                    (Prod
+                      (Fin
+                        (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                          (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                      (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+                    (Prod (Fin n) (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))
+                    (@instFintypeProd
+                      (Fin
+                        (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                          (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                      (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                      (Fin.fintype
+                        (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                          (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                      (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+                    (@instFintypeProd (Fin n) (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                      (Fin.fintype n) (Fin.fintype (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))))
+                  fun a =>
+                  @Equiv.instFintype (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                    (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                    (fun a b => propDec (@Eq (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) a b))
+                    (fun a b => propDec (@Eq (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) a b))
+                    (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                    (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+                Complex.instMul Complex.instAddCommMonoid)
+              (@WidthEffect.preliminaryPass propDec n) (@WidthEffect.Q propDec n x))
+            (@WidthEffect.preliminaryPass propDec n))
+        (@WidthEffect.preliminaryPass propDec n))
+      (@Eq (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+        (@HMul.hMul (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+          (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+          (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+          (@instHMul (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+            (@Distrib.toMul (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+              (@NonUnitalNonAssocSemiring.toDistrib
+                (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+                (@Matrix.nonUnitalNonAssocSemiring (WidthEffect.Configuration n) Complex
+                  (@NonUnitalNonAssocRing.toNonUnitalNonAssocSemiring Complex
+                    (@NonUnitalNonAssocCommRing.toNonUnitalNonAssocRing Complex
+                      (@NonUnitalCommRing.toNonUnitalNonAssocCommRing Complex Complex.instNonUnitalCommRing)))
+                  (@Pi.instFintype (WidthEffect.Edge n) (fun a => WidthEffect.G)
+                    (fun a b => propDec (@Eq (WidthEffect.Edge n) a b))
+                    (@instFintypeSum
+                      (Prod
+                        (Fin
+                          (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                            (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                        (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+                      (Prod (Fin n) (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))
+                      (@instFintypeProd
+                        (Fin
+                          (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                            (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                        (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                        (Fin.fintype
+                          (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                            (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                        (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+                      (@instFintypeProd (Fin n) (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                        (Fin.fintype n) (Fin.fintype (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))))
+                    fun a =>
+                    @Equiv.instFintype (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                      (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                      (fun a b => propDec (@Eq (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) a b))
+                      (fun a b => propDec (@Eq (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) a b))
+                      (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                      (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))))))
+          (∑ i,
+            @HMul.hMul (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+              (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+              (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+              (@Matrix.instHMulOfFintypeOfMulOfAddCommMonoid (WidthEffect.Configuration n) (WidthEffect.Configuration n)
+                (WidthEffect.Configuration n) Complex
+                (@Pi.instFintype (WidthEffect.Edge n) (fun a => WidthEffect.G)
+                  (fun a b => propDec (@Eq (WidthEffect.Edge n) a b))
+                  (@instFintypeSum
+                    (Prod
+                      (Fin
+                        (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                          (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                      (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+                    (Prod (Fin n) (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))
+                    (@instFintypeProd
+                      (Fin
+                        (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                          (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                      (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                      (Fin.fintype
+                        (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                          (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                      (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+                    (@instFintypeProd (Fin n) (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                      (Fin.fintype n) (Fin.fintype (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))))
+                  fun a =>
+                  @Equiv.instFintype (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                    (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                    (fun a b => propDec (@Eq (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) a b))
+                    (fun a b => propDec (@Eq (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) a b))
+                    (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                    (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+                Complex.instMul Complex.instAddCommMonoid)
+              (@WidthEffect.preliminaryPass propDec n) (@WidthEffect.Q propDec n i))
+          (@WidthEffect.preliminaryPass propDec n))
+        (@WidthEffect.preliminaryPass propDec n))
+      (@id
+        (@Eq Prop
+          (@Eq (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+            (∑ x,
+              @HMul.hMul (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+                (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+                (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+                (@Matrix.instHMulOfFintypeOfMulOfAddCommMonoid (WidthEffect.Configuration n)
+                  (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex
+                  (@Pi.instFintype (WidthEffect.Edge n) (fun a => WidthEffect.G)
+                    (fun a b => propDec (@Eq (WidthEffect.Edge n) a b))
+                    (@instFintypeSum
+                      (Prod
+                        (Fin
+                          (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                            (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                        (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+                      (Prod (Fin n) (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))
+                      (@instFintypeProd
+                        (Fin
+                          (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                            (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                        (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                        (Fin.fintype
+                          (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                            (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                        (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+                      (@instFintypeProd (Fin n) (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                        (Fin.fintype n) (Fin.fintype (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))))
+                    fun a =>
+                    @Equiv.instFintype (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                      (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                      (fun a b => propDec (@Eq (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) a b))
+                      (fun a b => propDec (@Eq (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) a b))
+                      (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                      (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+                  Complex.instMul Complex.instAddCommMonoid)
+                (@HMul.hMul (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+                  (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+                  (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+                  (@Matrix.instHMulOfFintypeOfMulOfAddCommMonoid (WidthEffect.Configuration n)
+                    (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex
+                    (@Pi.instFintype (WidthEffect.Edge n) (fun a => WidthEffect.G)
+                      (fun a b => propDec (@Eq (WidthEffect.Edge n) a b))
+                      (@instFintypeSum
+                        (Prod
+                          (Fin
+                            (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                              (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                          (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+                        (Prod (Fin n) (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))
+                        (@instFintypeProd
+                          (Fin
+                            (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                              (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                          (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                          (Fin.fintype
+                            (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                              (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                          (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+                        (@instFintypeProd (Fin n) (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                          (Fin.fintype n) (Fin.fintype (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))))
+                      fun a =>
+                      @Equiv.instFintype (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                        (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                        (fun a b => propDec (@Eq (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) a b))
+                        (fun a b => propDec (@Eq (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) a b))
+                        (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                        (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+                    Complex.instMul Complex.instAddCommMonoid)
+                  (@WidthEffect.preliminaryPass propDec n) (@WidthEffect.Q propDec n x))
+                (@WidthEffect.preliminaryPass propDec n))
+            (@WidthEffect.preliminaryPass propDec n))
+          (@Eq (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+            (@HMul.hMul (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+              (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+              (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+              (@instHMul (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+                (@Distrib.toMul (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+                  (@NonUnitalNonAssocSemiring.toDistrib
+                    (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+                    (@Matrix.nonUnitalNonAssocSemiring (WidthEffect.Configuration n) Complex
+                      (@NonUnitalNonAssocRing.toNonUnitalNonAssocSemiring Complex
+                        (@NonUnitalNonAssocCommRing.toNonUnitalNonAssocRing Complex
+                          (@NonUnitalCommRing.toNonUnitalNonAssocCommRing Complex Complex.instNonUnitalCommRing)))
+                      (@Pi.instFintype (WidthEffect.Edge n) (fun a => WidthEffect.G)
+                        (fun a b => propDec (@Eq (WidthEffect.Edge n) a b))
+                        (@instFintypeSum
+                          (Prod
+                            (Fin
+                              (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                                (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                            (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+                          (Prod (Fin n) (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))
+                          (@instFintypeProd
+                            (Fin
+                              (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                                (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                            (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                            (Fin.fintype
+                              (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                                (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                            (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+                          (@instFintypeProd (Fin n) (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                            (Fin.fintype n) (Fin.fintype (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))))
+                        fun a =>
+                        @Equiv.instFintype (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                          (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                          (fun a b => propDec (@Eq (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) a b))
+                          (fun a b => propDec (@Eq (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) a b))
+                          (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                          (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))))))
+              (∑ i,
+                @HMul.hMul (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+                  (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+                  (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+                  (@Matrix.instHMulOfFintypeOfMulOfAddCommMonoid (WidthEffect.Configuration n)
+                    (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex
+                    (@Pi.instFintype (WidthEffect.Edge n) (fun a => WidthEffect.G)
+                      (fun a b => propDec (@Eq (WidthEffect.Edge n) a b))
+                      (@instFintypeSum
+                        (Prod
+                          (Fin
+                            (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                              (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                          (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+                        (Prod (Fin n) (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))
+                        (@instFintypeProd
+                          (Fin
+                            (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                              (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                          (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                          (Fin.fintype
+                            (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                              (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                          (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+                        (@instFintypeProd (Fin n) (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                          (Fin.fintype n) (Fin.fintype (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))))
+                      fun a =>
+                      @Equiv.instFintype (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                        (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                        (fun a b => propDec (@Eq (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) a b))
+                        (fun a b => propDec (@Eq (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) a b))
+                        (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                        (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+                    Complex.instMul Complex.instAddCommMonoid)
+                  (@WidthEffect.preliminaryPass propDec n) (@WidthEffect.Q propDec n i))
+              (@WidthEffect.preliminaryPass propDec n))
+            (@WidthEffect.preliminaryPass propDec n)))
+        (@congrArg (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex) Prop
+          (∑ i,
+            @HMul.hMul (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+              (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+              (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+              (@instHMul (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+                (@Distrib.toMul (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+                  (@NonUnitalNonAssocSemiring.toDistrib
+                    (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+                    (@Matrix.nonUnitalNonAssocSemiring (WidthEffect.Configuration n) Complex
+                      (@NonUnitalNonAssocRing.toNonUnitalNonAssocSemiring Complex
+                        (@NonUnitalNonAssocCommRing.toNonUnitalNonAssocRing Complex
+                          (@NonUnitalCommRing.toNonUnitalNonAssocCommRing Complex Complex.instNonUnitalCommRing)))
+                      (@Pi.instFintype (WidthEffect.Edge n) (fun a => WidthEffect.G)
+                        (fun a b => propDec (@Eq (WidthEffect.Edge n) a b))
+                        (@instFintypeSum
+                          (Prod
+                            (Fin
+                              (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                                (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                            (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+                          (Prod (Fin n) (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))
+                          (@instFintypeProd
+                            (Fin
+                              (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                                (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                            (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                            (Fin.fintype
+                              (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                                (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                            (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+                          (@instFintypeProd (Fin n) (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                            (Fin.fintype n) (Fin.fintype (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))))
+                        fun a =>
+                        @Equiv.instFintype (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                          (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                          (fun a b => propDec (@Eq (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) a b))
+                          (fun a b => propDec (@Eq (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) a b))
+                          (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                          (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))))))
+              (@HMul.hMul (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+                (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+                (Matrix (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex)
+                (@Matrix.instHMulOfFintypeOfMulOfAddCommMonoid (WidthEffect.Configuration n)
+                  (WidthEffect.Configuration n) (WidthEffect.Configuration n) Complex
+                  (@Pi.instFintype (WidthEffect.Edge n) (fun a => WidthEffect.G)
+                    (fun a b => propDec (@Eq (WidthEffect.Edge n) a b))
+                    (@instFintypeSum
+                      (Prod
+                        (Fin
+                          (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                            (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                        (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+                      (Prod (Fin n) (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))
+                      (@instFintypeProd
+                        (Fin
+                          (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                            (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                        (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                        (Fin.fintype (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) ⋯ ⋯)) ⋯)
+                      ⋯)
+                    ⋯)
+                  ⋯ ⋯)
+                ⋯ ⋯)
+              ⋯)
+          ⋯ ⋯ ⋯))
+      ⋯)
+theorem WidthRetry.preliminary_compression : ∀ (n : Nat),
+  @Eq
+    (Matrix (Equiv.Perm (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+      (Equiv.Perm (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))) Complex)
+    (@HMul.hMul
+      (Matrix (Equiv.Perm (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+        (WidthRetry.WidthConfiguration n) Complex)
+      (Matrix (WidthRetry.WidthConfiguration n)
+        (Equiv.Perm (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))) Complex)
+      (Matrix (Equiv.Perm (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+        (Equiv.Perm (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))) Complex)
+      (@Matrix.instHMulOfFintypeOfMulOfAddCommMonoid
+        (Equiv.Perm (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))) (WidthRetry.WidthConfiguration n)
+        (Equiv.Perm (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))) Complex
+        (@Pi.instFintype (WidthRetry.WidthEdge n)
+          (fun a => Equiv.Perm (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+          (fun a b =>
+            @instDecidableEqSum
+              (Prod
+                (Fin
+                  (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                    (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+              (Prod (Fin n) (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))
+              (fun a b =>
+                @instDecidableEqProd
+                  (Fin
+                    (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                      (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                  (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                  (instDecidableEqFin
+                    (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                      (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                  (instDecidableEqFin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) a b)
+              (fun a b =>
+                @instDecidableEqProd (Fin n) (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                  (instDecidableEqFin n) (instDecidableEqFin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                  a b)
+              a b)
+          (@instFintypeSum
+            (Prod
+              (Fin
+                (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                  (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+              (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+            (Prod (Fin n) (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))
+            (@instFintypeProd
+              (Fin
+                (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                  (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+              (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+              (Fin.fintype
+                (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                  (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+              (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+            (@instFintypeProd (Fin n) (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) (Fin.fintype n)
+              (Fin.fintype (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))))
+          fun a =>
+          @Equiv.instFintype (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+            (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+            (instDecidableEqFin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+            (instDecidableEqFin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+            (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+            (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+        Complex.instMul Complex.instAddCommMonoid)
+      (@HMul.hMul
+        (Matrix (Equiv.Perm (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+          (WidthRetry.WidthConfiguration n) Complex)
+        (Matrix (WidthRetry.WidthConfiguration n) (WidthRetry.WidthConfiguration n) Complex)
+        (Matrix (Equiv.Perm (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+          (WidthRetry.WidthConfiguration n) Complex)
+        (@Matrix.instHMulOfFintypeOfMulOfAddCommMonoid
+          (Equiv.Perm (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))) (WidthRetry.WidthConfiguration n)
+          (WidthRetry.WidthConfiguration n) Complex
+          (@Pi.instFintype (WidthRetry.WidthEdge n)
+            (fun a => Equiv.Perm (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+            (fun a b =>
+              @instDecidableEqSum
+                (Prod
+                  (Fin
+                    (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                      (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                  (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+                (Prod (Fin n) (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))
+                (fun a b =>
+                  @instDecidableEqProd
+                    (Fin
+                      (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                        (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                    (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                    (instDecidableEqFin
+                      (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                        (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                    (instDecidableEqFin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) a b)
+                (fun a b =>
+                  @instDecidableEqProd (Fin n) (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                    (instDecidableEqFin n)
+                    (instDecidableEqFin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) a b)
+                a b)
+            (@instFintypeSum
+              (Prod
+                (Fin
+                  (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                    (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+              (Prod (Fin n) (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))
+              (@instFintypeProd
+                (Fin
+                  (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                    (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                (Fin.fintype
+                  (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                    (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+              (@instFintypeProd (Fin n) (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) (Fin.fintype n)
+                (Fin.fintype (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))))
+            fun a =>
+            @Equiv.instFintype (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+              (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+              (instDecidableEqFin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+              (instDecidableEqFin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+              (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+              (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+          Complex.instMul Complex.instAddCommMonoid)
+        (@Matrix.conjTranspose (WidthRetry.WidthConfiguration n)
+          (Equiv.Perm (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))) Complex
+          (@InvolutiveStar.toStar Complex
+            (@StarAddMonoid.toInvolutiveStar Complex
+              (@AddCommMonoid.toAddMonoid Complex
+                (@NonUnitalNonAssocSemiring.toAddCommMonoid Complex
+                  (@NonUnitalNonAssocRing.toNonUnitalNonAssocSemiring Complex
+                    (@NonUnitalNonAssocCommRing.toNonUnitalNonAssocRing Complex
+                      (@NonUnitalCommRing.toNonUnitalNonAssocCommRing Complex Complex.instNonUnitalCommRing)))))
+              (@StarRing.toStarAddMonoid Complex
+                (@NonUnitalNonAssocRing.toNonUnitalNonAssocSemiring Complex
+                  (@NonUnitalNonAssocCommRing.toNonUnitalNonAssocRing Complex
+                    (@NonUnitalCommRing.toNonUnitalNonAssocCommRing Complex Complex.instNonUnitalCommRing)))
+                Complex.instStarRing)))
+          (@WidthRetry.widthVG n
+            (@Pi.instFintype (Prod (Fin n) (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+              (fun a => Equiv.Perm (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+              (fun a b =>
+                @instDecidableEqProd (Fin n) (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                  (instDecidableEqFin n) (instDecidableEqFin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                  a b)
+              (@instFintypeProd (Fin n) (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) (Fin.fintype n)
+                (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+              fun a =>
+              @Equiv.instFintype (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                (instDecidableEqFin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                (instDecidableEqFin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))))
+        (WidthRetry.widthPreliminaryPass n))
+      (@WidthRetry.widthVG n
+        (@Pi.instFintype (Prod (Fin n) (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+          (fun a => Equiv.Perm (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+          (fun a b =>
+            @instDecidableEqProd (Fin n) (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+              (instDecidableEqFin n) (instDecidableEqFin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) a b)
+          (@instFintypeProd (Fin n) (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) (Fin.fintype n)
+            (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+          fun a =>
+          @Equiv.instFintype (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+            (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+            (instDecidableEqFin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+            (instDecidableEqFin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+            (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+            (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))))
+    (@HSMul.hSMul Complex
+      (Matrix (Equiv.Perm (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+        (Equiv.Perm (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))) Complex)
+      (Matrix (Equiv.Perm (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+        (Equiv.Perm (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))) Complex)
+      (@instHSMul Complex
+        (Matrix (Equiv.Perm (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+          (Equiv.Perm (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))) Complex)
+        (@Matrix.smul (Equiv.Perm (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+          (Equiv.Perm (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))) Complex Complex
+          (@instSMulOfMul Complex Complex.instMul)))
+      (↑(@Inv.inv Real Real.instInv
+          (@HPow.hPow Real Nat Real (@instHPow Real Nat (@NPow.toPow Real (@Monoid.toNPow Real Real.instMonoid)))
+            (@OfNat.ofNat Real (nat_lit 3) (@instOfNatAtLeastTwo Real (nat_lit 3) Real.instNatCast ⋯)) n)))
+      (@OfNat.ofNat
+        (Matrix (Equiv.Perm (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+          (Equiv.Perm (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))) Complex)
+        (nat_lit 1)
+        (@One.toOfNat1
+          (Matrix (Equiv.Perm (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+            (Equiv.Perm (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))) Complex)
+          (@Matrix.one (Equiv.Perm (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))) Complex
+            (fun a b =>
+              @Fintype.decidableEqEquivFintype (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                (instDecidableEqFin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) a b)
+            Complex.instZero Complex.instOne)))) :=
+fun n =>
+  @WidthRetry.preliminary_compression_with_fintypes n
+    (@Pi.instFintype (Prod (Fin n) (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+      (fun a => Equiv.Perm (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+      (fun a b =>
+        @instDecidableEqProd (Fin n) (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+          (instDecidableEqFin n) (instDecidableEqFin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) a b)
+      (@instFintypeProd (Fin n) (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) (Fin.fintype n)
+        (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+      fun a =>
+      @Equiv.instFintype (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+        (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+        (instDecidableEqFin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+        (instDecidableEqFin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+        (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+        (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+    (@Pi.instFintype (WidthRetry.WidthEdge n)
+      (fun a => Equiv.Perm (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+      (fun a b =>
+        @instDecidableEqSum
+          (Prod
+            (Fin
+              (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+            (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+          (Prod (Fin n) (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))
+          (fun a b =>
+            @instDecidableEqProd
+              (Fin
+                (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                  (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+              (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+              (instDecidableEqFin
+                (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+                  (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+              (instDecidableEqFin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) a b)
+          (fun a b =>
+            @instDecidableEqProd (Fin n) (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+              (instDecidableEqFin n) (instDecidableEqFin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) a b)
+          a b)
+      (@instFintypeSum
+        (Prod
+          (Fin
+            (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+              (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+          (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+        (Prod (Fin n) (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))
+        (@instFintypeProd
+          (Fin
+            (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+              (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+          (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+          (Fin.fintype
+            (@HAdd.hAdd Nat Nat Nat (@instHAdd Nat instAddNat) n
+              (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+          (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+        (@instFintypeProd (Fin n) (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) (Fin.fintype n)
+          (Fin.fintype (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))))
+      fun a =>
+      @Equiv.instFintype (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+        (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+        (instDecidableEqFin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+        (instDecidableEqFin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+        (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+        (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))

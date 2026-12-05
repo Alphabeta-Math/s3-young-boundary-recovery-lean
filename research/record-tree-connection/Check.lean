@@ -3,8 +3,6 @@ import Proofs.CompletePhysicalQuantumInstrument
 
 set_option maxHeartbeats 2000000
 set_option maxRecDepth 8192
-set_option backward.isDefEq.respectTransparency false
-set_option backward.isDefEq.respectTransparency.types false
 /- Local symbolic assembly of the existing Example 4.4 endpoint.
    Uses the registered full-instrument normalization; does not enumerate
    configurations or terminal records and assumes no code membership. -/
@@ -13,6 +11,18 @@ noncomputable section
 open scoped BigOperators
 variable {C L A R T : Type} [Fintype C] [DecidableEq C]
   [Fintype L] [Fintype A] [Fintype R] [Fintype T]
+
+lemma card_fintype {α : Type*} [Finite α] (d : Fintype α) :
+    @Fintype.card α d = @Fintype.card α (Fintype.ofFinite α) := by
+  cases Subsingleton.elim d (Fintype.ofFinite α)
+  rfl
+
+lemma filter_decider {α : Type*} (p : α → Prop) (s : Finset α)
+    (d : DecidablePred p) :
+    @Finset.filter α p d s =
+      @Finset.filter α p (fun x => Classical.propDecidable (p x)) s := by
+  cases Subsingleton.elim d (fun x => Classical.propDecidable (p x))
+  rfl
 
 lemma trace_preserving (K : L → Matrix C C ℂ)
     (hK : ∑ l, (K l).conjTranspose * K l = 1)
@@ -156,20 +166,64 @@ by
     dsimp only [O, I, F, V]
     norm_num
   refine ⟨?_, ?_, ?_⟩
-  · change Fintype.card (Sum (AbortPair × R) (R × (O → Fin 2))) = _
-    simp only [Fintype.card_sum, Fintype.card_prod, Fintype.card_fun,
-      hA, hR, hO, Fintype.card_fin]
-  · change (Finset.univ.filter (fun l : Sum (AbortPair × R) (R × TerminalRecord) =>
-      match l with | .inl _ => False | .inr p => p.2 = (fun _ => 0))).card = 3
-    rw [RootRecordTree.accepted_card, hR]
+  · simp only [Leaf, TerminalRecord, Fintype.card_sum, Fintype.card_prod, Fintype.card_fun,
+      hR, hO, Fintype.card_fin]
+    simp only [RootRecordTree.card_fintype] at hA ⊢
+    rw [hA]
+  · have hacc : accepted = (fun l : Sum (AbortPair × R) (R × TerminalRecord) =>
+        match l with | .inl _ => False | .inr p => p.2 = (fun _ => 0)) := by
+      funext l
+      cases l with
+      | inl p => rfl
+      | inr p => rcases p with ⟨r,κ⟩; rfl
+    rw [hacc]
+    have hc := RootRecordTree.accepted_card (A := AbortPair) (R := R)
+      (T := TerminalRecord) (fun _ => 0)
+    simp only [LocalChecks13.univ_fintype, RootRecordTree.card_fintype,
+      RootRecordTree.filter_decider] at hc hR ⊢
+    refine Eq.mp ?_ (hc.trans hR)
+    repeat' first
+      | exact Subsingleton.elim _ _
+      | with_reducible rfl
+      | fail_if_no_progress congr! (config := {closePre := false, closePost := false, transparency := .reducible, typeEqs := true}) 1
+    all_goals first | rfl | (funext motive i hp hv; cases i <;> rfl)
   · intro X
-    apply RootRecordTree.trace_preserving kraus _ X
-    have h := CompletePhysicalQuantumInstrument.1
-    dsimp only [kraus, Leaf]
-    simp only [Fintype.sum_sum_type, Fintype.sum_prod_type]
-    rw [← Finset.sum_subtype (Finset.univ.filter (fun ij : Fin 2 × Fin 2 => ij ≠ (0,0)))
-      (by intro ij; simp)]
-    exact h
+    letI : Fintype C := Fintype.ofFinite C
+    letI : DecidableEq C := Classical.decEq C
+    have hK : (∑ leaf : Leaf, (kraus leaf).conjTranspose * kraus leaf) =
+        (1 : Matrix C C ℂ) := by
+      have h := CompletePhysicalQuantumInstrument.1
+      dsimp only [kraus, Leaf]
+      simp only [Fintype.sum_sum_type, Fintype.sum_prod_type]
+      rw [← Finset.sum_subtype (p := fun ij : Fin 2 × Fin 2 => ij ≠ (0,0))
+        (Finset.univ.filter (fun ij : Fin 2 × Fin 2 => ij ≠ (0,0)))
+        (by intro ij; simp)
+        (fun ij => ∑ r : R, (preverification ij r).conjTranspose * preverification ij r)]
+      dsimp only [G, a, H, V, E, C, F, I, O, src, tgt, action, word,
+        B, avg, membership, outputChecks, b, c, representatives, R, Operator,
+        rightCoset, cosetProjector, binary, preverification, boundaryAction,
+        T, D, checkOrder, TerminalRecord, terminal] at ⊢
+      simp only [LocalChecks13.univ_fintype, LocalChecks13.mul_fintype,
+        LocalChecks13.one_decider, RootRecordTree.filter_decider,
+        LocalChecks13.ite_decider, LocalChecks13.swap_decider,
+        LocalChecks13.insert_decider] at h ⊢
+      refine Eq.mp ?_ h
+      repeat' first
+        | exact Subsingleton.elim _ _
+        | with_reducible rfl
+        | fail_if_no_progress congr! (config := {closePre := false, closePost := false, transparency := .reducible, typeEqs := true}) 1
+      all_goals first | rfl | (funext motive i hp hv; cases i <;> rfl)
+    letI : Fintype Leaf := Fintype.ofFinite Leaf
+    simp only [LocalChecks13.univ_fintype, LocalChecks13.mul_fintype,
+      LocalChecks13.one_decider] at hK
+    have ht := RootRecordTree.trace_preserving (C := C) (L := Leaf) kraus hK X
+    simp only [LocalChecks13.univ_fintype, LocalChecks13.mul_fintype,
+      ParallelEndpoint13.trace_fintype] at ht ⊢
+    refine Eq.mp ?_ ht
+    repeat' first
+      | exact Subsingleton.elim _ _
+      | with_reducible rfl
+      | fail_if_no_progress congr! (config := {closePre := false, closePost := false, transparency := .reducible, typeEqs := true}) 1
 
 #print axioms RootRecordTreeEndpoint
 

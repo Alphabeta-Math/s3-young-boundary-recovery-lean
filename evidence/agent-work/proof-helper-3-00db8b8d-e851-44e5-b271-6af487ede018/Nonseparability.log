@@ -1,0 +1,4 @@
+'ReferenceBranch13.ent_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReferenceBranch13.ent_not_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReferenceBranch13.coefficient_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReferenceBranch13.swap01_ne' depends on axioms: [propext, Classical.choice, Quot.sound]

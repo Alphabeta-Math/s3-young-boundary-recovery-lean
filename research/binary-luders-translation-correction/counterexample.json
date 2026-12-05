@@ -1,0 +1,53 @@
+{
+  "status": "Exact rational counterexample to the generated Lean formula only; the English paper already contains U* P U.",
+  "actual_S3_orbit_changed_edges": [
+    "('h', 0, 0)",
+    "('h', 1, 0)",
+    "('v', 0, 0)"
+  ],
+  "missing_U_rejected_branch": [
+    [
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0"
+    ]
+  ],
+  "required_rejected_branch": [
+    [
+      "1/2",
+      "-1/2"
+    ],
+    [
+      "-1/2",
+      "1/2"
+    ],
+    [
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0"
+    ]
+  ],
+  "checks": [
+    "U is unitary",
+    "A is an orthogonal projector",
+    "E is an isometry with P E=E",
+    "missing-U b=1 identity is false",
+    "both corrected U-adjoint P-b U E identities hold",
+    "actual thirteen-edge S3 gauge action has the displayed invariant two-configuration orbit"
+  ],
+  "interpretation": "L={e,(01)}, v=(0,0), normalized two-element Hadamard ancilla preparation; U is its prepare-controlled-gauge-unprepare block on that invariant orbit. All remaining physical orbits are unchanged by this restriction argument."
+}

@@ -7,6 +7,18 @@ open scoped BigOperators
 variable {C L A R T : Type} [Fintype C] [DecidableEq C]
   [Fintype L] [Fintype A] [Fintype R] [Fintype T]
 
+lemma card_fintype {α : Type*} [Finite α] (d : Fintype α) :
+    @Fintype.card α d = @Fintype.card α (Fintype.ofFinite α) := by
+  cases Subsingleton.elim d (Fintype.ofFinite α)
+  rfl
+
+lemma filter_decider {α : Type*} (p : α → Prop) (s : Finset α)
+    (d : DecidablePred p) :
+    @Finset.filter α p d s =
+      @Finset.filter α p (fun x => Classical.propDecidable (p x)) s := by
+  cases Subsingleton.elim d (fun x => Classical.propDecidable (p x))
+  rfl
+
 lemma trace_preserving (K : L → Matrix C C ℂ)
     (hK : ∑ l, (K l).conjTranspose * K l = 1)
     (X : Matrix C C ℂ) :

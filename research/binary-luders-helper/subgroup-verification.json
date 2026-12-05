@@ -1,0 +1,11 @@
+{
+  "time": "2026-12-04T23:53:05.145479+00:00",
+  "actual_exec_session": 58129,
+  "exit_code": 0,
+  "standard_axioms_only": true,
+  "scope": "Five actual arbitrary-subgroup support lemmas: exact averaging map, self-adjointness, idempotence, uniform unitary preparation witness and controlled gauge unitarity. Not the full coherent instrument endpoint.",
+  "inputs": {
+    "research/binary-luders-helper/Subgroup.lean": "f5207ef922a7afdf5f0590b2f32bd5000989d3cc19d8acc27cd658eed4e1d38e",
+    "research/binary-luders-helper/subgroup-compile.log": "2a0170170cf4a639e2f0552595bba640663c007b4c957abed71de48690fff968"
+  }
+}

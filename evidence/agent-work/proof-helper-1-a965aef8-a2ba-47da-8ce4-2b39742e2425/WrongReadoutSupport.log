@@ -1,0 +1,6 @@
+'WrongReadoutSupport13.wrong_rejected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WrongReadoutSupport13.encoded_wrong_rejected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeraldedRestoration13.cut_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeraldedRestoration13.suffix_coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffDiagonal13.execute_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeraldedRestoration13.project_congr_top' depends on axioms: [propext, Classical.choice, Quot.sound]

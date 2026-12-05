@@ -1,0 +1,6 @@
+{
+  "time": "2026-12-04T23:13:25.773880+00:00",
+  "actual_exec_session": 99203,
+  "exit_code": 1,
+  "scope": "The full leaf count is proved; remaining filtered predicate and trace finite-instance conversions failed. No completed endpoint or native proof credit."
+}

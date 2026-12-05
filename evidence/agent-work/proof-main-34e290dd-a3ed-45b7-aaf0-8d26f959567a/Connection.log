@@ -1,0 +1,2 @@
+'WidthEffect.VG_compression_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidthEffect.accepted_compression' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2943 @@
+research/record-tree-connection/DiagnosticCheck.lean:191:4: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+research/record-tree-connection/DiagnosticCheck.lean:192:4: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+root-target: (((if _fvar.17381.33830.1 = 0 then fun c d =>
+        if c = d ∧ c (Sum.inl (0, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0
+      else 1 - fun c d => if c = d ∧ c (Sum.inl (0, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) *
+      if _fvar.17381.33830.2 = 0 then fun c d => if c = d ∧ c (Sum.inl (1, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0
+      else 1 - fun c d => if c = d ∧ c (Sum.inl (1, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) *
+    fun out inp =>
+    if out = inp ∧ inp (Sum.inl (2, 2)) ∈ Finset.image (fun h => h * ↑_fvar.17381.35303) {1, Equiv.swap 0 1} then 1
+    else 0) =
+  @_fvar.17381.88 _fvar.17381.33830 _fvar.17381.35303
+root-target: (((if _fvar.17381.33830.1 = 0 then fun c d =>
+        if c = d ∧ c (Sum.inl (0, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0
+      else 1 - fun c d => if c = d ∧ c (Sum.inl (0, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) *
+      if _fvar.17381.33830.2 = 0 then fun c d => if c = d ∧ c (Sum.inl (1, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0
+      else 1 - fun c d => if c = d ∧ c (Sum.inl (1, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) *
+    fun out inp =>
+    if out = inp ∧ inp (Sum.inl (2, 2)) ∈ Finset.image (fun h => h * ↑_fvar.17381.35303) {1, Equiv.swap 0 1} then 1
+    else 0) =
+  @_fvar.17381.88 _fvar.17381.33830 _fvar.17381.35303
+root-target: (match _fvar.17381.54744 with
+  | Sum.inl (Sum.inl p) => fun c d =>
+    if
+        c = d ∧
+          (if p.1 = 0 then c (Sum.inl (0, p.2.castSucc)) * c (Sum.inr (0, p.2)) * (c (Sum.inl (0, p.2.succ)))⁻¹
+            else
+              if p.1 = 1 then
+                c (Sum.inl (1, p.2.castSucc)) * c (Sum.inr (1, p.2)) * (c (Sum.inl (1, p.2.succ)))⁻¹ *
+                  (c (Sum.inr (0, p.2)))⁻¹
+              else c (Sum.inl (2, p.2.castSucc)) * (c (Sum.inl (2, p.2.succ)))⁻¹ * (c (Sum.inr (1, p.2)))⁻¹) =
+            1 then
+      1
+    else 0
+  | Sum.inl (Sum.inr v) => fun c d =>
+    (↑(if v.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ).card)⁻¹ *
+      ∑ x ∈ if v.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ,
+        if
+            c = fun e =>
+              (if
+                      (match e with
+                        | Sum.inl (x, y) => if x = 0 then none else if x = 1 then some (0, y) else some (1, y)
+                        | Sum.inr (x, y) => some (x, y.castSucc)) =
+                        some v then
+                    x
+                  else 1) *
+                  d e *
+                if
+                    (match e with
+                      | Sum.inl (x, y) => if x = 0 then some (0, y) else if x = 1 then some (1, y) else none
+                      | Sum.inr (x, y) => some (x, y.succ)) =
+                      some v then
+                  x⁻¹
+                else 1 then
+          1
+        else 0
+  | Sum.inr x => fun c d => if c = d ∧ c (Sum.inl (x, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) =
+  @_fvar.17381.60 _fvar.17381.54744
+root-target: (match _fvar.17381.54744 with
+  | Sum.inl (Sum.inl p) => fun c d =>
+    if
+        c = d ∧
+          (if p.1 = 0 then c (Sum.inl (0, p.2.castSucc)) * c (Sum.inr (0, p.2)) * (c (Sum.inl (0, p.2.succ)))⁻¹
+            else
+              if p.1 = 1 then
+                c (Sum.inl (1, p.2.castSucc)) * c (Sum.inr (1, p.2)) * (c (Sum.inl (1, p.2.succ)))⁻¹ *
+                  (c (Sum.inr (0, p.2)))⁻¹
+              else c (Sum.inl (2, p.2.castSucc)) * (c (Sum.inl (2, p.2.succ)))⁻¹ * (c (Sum.inr (1, p.2)))⁻¹) =
+            1 then
+      1
+    else 0
+  | Sum.inl (Sum.inr v) => fun c d =>
+    (↑(if v.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ).card)⁻¹ *
+      ∑ x ∈ if v.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ,
+        if
+            c = fun e =>
+              (if
+                      (match e with
+                        | Sum.inl (x, y) => if x = 0 then none else if x = 1 then some (0, y) else some (1, y)
+                        | Sum.inr (x, y) => some (x, y.castSucc)) =
+                        some v then
+                    x
+                  else 1) *
+                  d e *
+                if
+                    (match e with
+                      | Sum.inl (x, y) => if x = 0 then some (0, y) else if x = 1 then some (1, y) else none
+                      | Sum.inr (x, y) => some (x, y.succ)) =
+                      some v then
+                  x⁻¹
+                else 1 then
+          1
+        else 0
+  | Sum.inr x => fun c d => if c = d ∧ c (Sum.inl (x, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) =
+  @_fvar.17381.60 _fvar.17381.54744
+root-target: ((((fun out inp =>
+          if
+              out = fun edge =>
+                match edge with
+                | Sum.inl (x, snd) => if x = 2 then inp edge * (↑_fvar.17381.44108)⁻¹ else inp edge
+                | Sum.inr val => inp edge then
+            1
+          else 0) *
+        fun out inp =>
+        if out = inp ∧ inp (Sum.inl (2, 2)) ∈ Finset.image (fun h => h * ↑_fvar.17381.44108) {1, Equiv.swap 0 1} then 1
+        else 0) *
+      fun c d => if c = d ∧ c (Sum.inl (1, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) *
+    fun c d => if c = d ∧ c (Sum.inl (0, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) =
+  @_fvar.17381.97 _fvar.17381.44108
+root-target: (match _fvar.17381.74730 with
+  | Sum.inl (Sum.inl p) => fun c d =>
+    if
+        c = d ∧
+          (if p.1 = 0 then c (Sum.inl (0, p.2.castSucc)) * c (Sum.inr (0, p.2)) * (c (Sum.inl (0, p.2.succ)))⁻¹
+            else
+              if p.1 = 1 then
+                c (Sum.inl (1, p.2.castSucc)) * c (Sum.inr (1, p.2)) * (c (Sum.inl (1, p.2.succ)))⁻¹ *
+                  (c (Sum.inr (0, p.2)))⁻¹
+              else c (Sum.inl (2, p.2.castSucc)) * (c (Sum.inl (2, p.2.succ)))⁻¹ * (c (Sum.inr (1, p.2)))⁻¹) =
+            1 then
+      1
+    else 0
+  | Sum.inl (Sum.inr v) => fun c d =>
+    (↑(if v.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ).card)⁻¹ *
+      ∑ x ∈ if v.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ,
+        if
+            c = fun e =>
+              (if
+                      (match e with
+                        | Sum.inl (x, y) => if x = 0 then none else if x = 1 then some (0, y) else some (1, y)
+                        | Sum.inr (x, y) => some (x, y.castSucc)) =
+                        some v then
+                    x
+                  else 1) *
+                  d e *
+                if
+                    (match e with
+                      | Sum.inl (x, y) => if x = 0 then some (0, y) else if x = 1 then some (1, y) else none
+                      | Sum.inr (x, y) => some (x, y.succ)) =
+                      some v then
+                  x⁻¹
+                else 1 then
+          1
+        else 0
+  | Sum.inr x => fun c d => if c = d ∧ c (Sum.inl (x, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) =
+  @_fvar.17381.60 _fvar.17381.74730
+root-target: (match _fvar.17381.74730 with
+  | Sum.inl (Sum.inl p) => fun c d =>
+    if
+        c = d ∧
+          (if p.1 = 0 then c (Sum.inl (0, p.2.castSucc)) * c (Sum.inr (0, p.2)) * (c (Sum.inl (0, p.2.succ)))⁻¹
+            else
+              if p.1 = 1 then
+                c (Sum.inl (1, p.2.castSucc)) * c (Sum.inr (1, p.2)) * (c (Sum.inl (1, p.2.succ)))⁻¹ *
+                  (c (Sum.inr (0, p.2)))⁻¹
+              else c (Sum.inl (2, p.2.castSucc)) * (c (Sum.inl (2, p.2.succ)))⁻¹ * (c (Sum.inr (1, p.2)))⁻¹) =
+            1 then
+      1
+    else 0
+  | Sum.inl (Sum.inr v) => fun c d =>
+    (↑(if v.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ).card)⁻¹ *
+      ∑ x ∈ if v.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ,
+        if
+            c = fun e =>
+              (if
+                      (match e with
+                        | Sum.inl (x, y) => if x = 0 then none else if x = 1 then some (0, y) else some (1, y)
+                        | Sum.inr (x, y) => some (x, y.castSucc)) =
+                        some v then
+                    x
+                  else 1) *
+                  d e *
+                if
+                    (match e with
+                      | Sum.inl (x, y) => if x = 0 then some (0, y) else if x = 1 then some (1, y) else none
+                      | Sum.inr (x, y) => some (x, y.succ)) =
+                      some v then
+                  x⁻¹
+                else 1 then
+          1
+        else 0
+  | Sum.inr x => fun c d => if c = d ∧ c (Sum.inl (x, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) =
+  @_fvar.17381.60 _fvar.17381.74730
+root-target: ((((fun out inp =>
+          if
+              out = fun edge =>
+                match edge with
+                | Sum.inl (x, snd) => if x = 2 then inp edge * (↑_fvar.17381.44108)⁻¹ else inp edge
+                | Sum.inr val => inp edge then
+            1
+          else 0) *
+        fun out inp =>
+        if out = inp ∧ inp (Sum.inl (2, 2)) ∈ Finset.image (fun h => h * ↑_fvar.17381.44108) {1, Equiv.swap 0 1} then 1
+        else 0) *
+      fun c d => if c = d ∧ c (Sum.inl (1, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) *
+    fun c d => if c = d ∧ c (Sum.inl (0, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) =
+  @_fvar.17381.97 _fvar.17381.44108
+research/record-tree-connection/DiagnosticCheck.lean:194:30: error: unsolved goals
+case e'_5.a.a.e'_5
+G : Type := Equiv.Perm (Fin 3)
+a : G := Equiv.swap 0 1
+H : Finset G := {1, a}
+V : Type := Fin 2 × Fin 3
+E : Type := Fin 3 × Fin 3 ⊕ Fin 2 × Fin 2
+C : Type := E → G
+F : Type := Fin 3 × Fin 2
+I : Type := F ⊕ V
+O : Type := I ⊕ Fin 3
+src : E → Option V :=
+  fun e =>
+    match e with
+    | Sum.inl (x, y) => if x = 0 then none else if x = 1 then some (0, y) else some (1, y)
+    | Sum.inr (x, y) => some (x, y.castSucc)
+tgt : E → Option V :=
+  fun e =>
+    match e with
+    | Sum.inl (x, y) => if x = 0 then some (0, y) else if x = 1 then some (1, y) else none
+    | Sum.inr (x, y) => some (x, y.succ)
+action : V → G → C → C := fun v s c e => (if src e = some v then s else 1) * c e * if tgt e = some v then s⁻¹ else 1
+word : F → C → G :=
+  fun p c =>
+    let y := p.2;
+    if p.1 = 0 then c (Sum.inl (0, y.castSucc)) * c (Sum.inr (0, y)) * (c (Sum.inl (0, y.succ)))⁻¹
+    else
+      if p.1 = 1 then
+        c (Sum.inl (1, y.castSucc)) * c (Sum.inr (1, y)) * (c (Sum.inl (1, y.succ)))⁻¹ * (c (Sum.inr (0, y)))⁻¹
+      else c (Sum.inl (2, y.castSucc)) * (c (Sum.inl (2, y.succ)))⁻¹ * (c (Sum.inr (1, y)))⁻¹
+B : F → Matrix C C ℂ := fun p c d => if c = d ∧ word p c = 1 then 1 else 0
+avg : V → Finset G → Matrix C C ℂ := fun v J c d => (↑J.card)⁻¹ * ∑ s ∈ J, if c = action v s d then 1 else 0
+membership : Fin 3 → Matrix C C ℂ := fun x c d => if c = d ∧ c (Sum.inl (x, 2)) ∈ H then 1 else 0
+outputChecks : O → Matrix C C ℂ :=
+  fun i =>
+    match i with
+    | Sum.inl (Sum.inl p) => B p
+    | Sum.inl (Sum.inr v) => avg v (if v.2 = 2 then H else Finset.univ)
+    | Sum.inr x => membership x
+b : G := Equiv.swap 1 2
+c : G := Equiv.swap 0 2
+representatives : Finset G := {1, b, c}
+R : Type := ↥representatives
+Operator : Type := Matrix C C ℂ
+rightCoset : G → Finset G := fun r => Finset.image (fun h => h * r) H
+cosetProjector : R → Operator := fun r out inp => if out = inp ∧ inp (Sum.inl (2, 2)) ∈ rightCoset ↑r then 1 else 0
+binary : Fin 2 → Fin 3 → Operator := fun i x => if i = 0 then membership x else 1 - membership x
+preverification : Fin 2 × Fin 2 → R → Operator := fun ij r => binary ij.1 0 * binary ij.2 1 * cosetProjector r
+boundaryAction : G → C → C :=
+  fun r cfg edge =>
+    match edge with
+    | Sum.inl (x, snd) => if x = 2 then cfg edge * r⁻¹ else cfg edge
+    | Sum.inr val => cfg edge
+T : G → Operator := fun r out inp => if out = boundaryAction r inp then 1 else 0
+D : R → Operator := fun r => T ↑r * cosetProjector r * membership 1 * membership 0
+checkOrder : List O :=
+  (List.ofFn fun x => List.ofFn fun y => Sum.inl (Sum.inl (x, y))).flatten ++
+      (List.ofFn fun x => List.ofFn fun y => Sum.inl (Sum.inr (x, y))).flatten ++
+    List.ofFn fun x => Sum.inr x
+TerminalRecord : Type := O → Fin 2
+terminal : TerminalRecord → Operator :=
+  fun κ => (List.map (fun i => if κ i = 0 then outputChecks i else 1 - outputChecks i) checkOrder).prod
+AbortPair : Type := { ij // ij ≠ (0, 0) }
+Leaf : Type := AbortPair × R ⊕ R × TerminalRecord
+accepted : Leaf → Prop :=
+  fun leaf =>
+    match leaf with
+    | Sum.inl val => False
+    | Sum.inr (fst, κ) => κ = fun x => 0
+kraus : Leaf → Operator :=
+  fun leaf =>
+    match leaf with
+    | Sum.inl (ij, r) => preverification (↑ij) r
+    | Sum.inr (r, κ) => terminal κ * D r
+hR : Fintype.card R = 3
+hA : Fintype.card AbortPair = 3
+hO : Fintype.card O = 15
+X : Operator
+this✝ : Fintype C := Fintype.ofFinite C
+this : DecidableEq C := Classical.decEq C
+h :
+  ∑ x with x ≠ (0, 0),
+        ∑ x_1,
+          (((if x.1 = 0 then fun c d => if c = d ∧ c (Sum.inl (0, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0
+                  else 1 - fun c d => if c = d ∧ c (Sum.inl (0, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) *
+                  if x.2 = 0 then fun c d => if c = d ∧ c (Sum.inl (1, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0
+                  else 1 - fun c d => if c = d ∧ c (Sum.inl (1, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) *
+                fun out inp =>
+                if out = inp ∧ inp (Sum.inl (2, 2)) ∈ Finset.image (fun h => h * ↑x_1) {1, Equiv.swap 0 1} then 1
+                else 0).conjTranspose *
+            (((if x.1 = 0 then fun c d => if c = d ∧ c (Sum.inl (0, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0
+                else 1 - fun c d => if c = d ∧ c (Sum.inl (0, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) *
+                if x.2 = 0 then fun c d => if c = d ∧ c (Sum.inl (1, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0
+                else 1 - fun c d => if c = d ∧ c (Sum.inl (1, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) *
+              fun out inp =>
+              if out = inp ∧ inp (Sum.inl (2, 2)) ∈ Finset.image (fun h => h * ↑x_1) {1, Equiv.swap 0 1} then 1
+              else 0) +
+      ∑ x,
+        ∑ x_1,
+          ((List.map
+                    (fun i =>
+                      if x_1 i = 0 then
+                        match i with
+                        | Sum.inl (Sum.inl p) => fun c d =>
+                          if
+                              c = d ∧
+                                (if p.1 = 0 then
+                                    c (Sum.inl (0, p.2.castSucc)) * c (Sum.inr (0, p.2)) * (c (Sum.inl (0, p.2.succ)))⁻¹
+                                  else
+                                    if p.1 = 1 then
+                                      c (Sum.inl (1, p.2.castSucc)) * c (Sum.inr (1, p.2)) *
+                                          (c (Sum.inl (1, p.2.succ)))⁻¹ *
+                                        (c (Sum.inr (0, p.2)))⁻¹
+                                    else
+                                      c (Sum.inl (2, p.2.castSucc)) * (c (Sum.inl (2, p.2.succ)))⁻¹ *
+                                        (c (Sum.inr (1, p.2)))⁻¹) =
+                                  1 then
+                            1
+                          else 0
+                        | Sum.inl (Sum.inr v) => fun c d =>
+                          (↑(if v.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ).card)⁻¹ *
+                            ∑ x ∈ if v.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ,
+                              if
+                                  c = fun e =>
+                                    (if
+                                            (match e with
+                                              | Sum.inl (x, y) =>
+                                                if x = 0 then none else if x = 1 then some (0, y) else some (1, y)
+                                              | Sum.inr (x, y) => some (x, y.castSucc)) =
+                                              some v then
+                                          x
+                                        else 1) *
+                                        d e *
+                                      if
+                                          (match e with
+                                            | Sum.inl (x, y) =>
+                                              if x = 0 then some (0, y) else if x = 1 then some (1, y) else none
+                                            | Sum.inr (x, y) => some (x, y.succ)) =
+                                            some v then
+                                        x⁻¹
+                                      else 1 then
+                                1
+                              else 0
+                        | Sum.inr x => fun c d => if c = d ∧ c (Sum.inl (x, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0
+                      else
+                        1 -
+                          match i with
+                          | Sum.inl (Sum.inl p) => fun c d =>
+                            if
+                                c = d ∧
+                                  (if p.1 = 0 then
+                                      c (Sum.inl (0, p.2.castSucc)) * c (Sum.inr (0, p.2)) *
+                                        (c (Sum.inl (0, p.2.succ)))⁻¹
+                                    else
+                                      if p.1 = 1 then
+                                        c (Sum.inl (1, p.2.castSucc)) * c (Sum.inr (1, p.2)) *
+                                            (c (Sum.inl (1, p.2.succ)))⁻¹ *
+                                          (c (Sum.inr (0, p.2)))⁻¹
+                                      else
+                                        c (Sum.inl (2, p.2.castSucc)) * (c (Sum.inl (2, p.2.succ)))⁻¹ *
+                                          (c (Sum.inr (1, p.2)))⁻¹) =
+                                    1 then
+                              1
+                            else 0
+                          | Sum.inl (Sum.inr v) => fun c d =>
+                            (↑(if v.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ).card)⁻¹ *
+                              ∑ x ∈ if v.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ,
+                                if
+                                    c = fun e =>
+                                      (if
+                                              (match e with
+                                                | Sum.inl (x, y) =>
+                                                  if x = 0 then none else if x = 1 then some (0, y) else some (1, y)
+                                                | Sum.inr (x, y) => some (x, y.castSucc)) =
+                                                some v then
+                                            x
+                                          else 1) *
+                                          d e *
+                                        if
+                                            (match e with
+                                              | Sum.inl (x, y) =>
+                                                if x = 0 then some (0, y) else if x = 1 then some (1, y) else none
+                                              | Sum.inr (x, y) => some (x, y.succ)) =
+                                              some v then
+                                          x⁻¹
+                                        else 1 then
+                                  1
+                                else 0
+                          | Sum.inr x => fun c d => if c = d ∧ c (Sum.inl (x, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0)
+                    ((List.ofFn fun x => List.ofFn fun y => Sum.inl (Sum.inl (x, y))).flatten ++
+                        (List.ofFn fun x => List.ofFn fun y => Sum.inl (Sum.inr (x, y))).flatten ++
+                      List.ofFn fun x => Sum.inr x)).prod *
+                ((((fun out inp =>
+                        if
+                            out = fun edge =>
+                              match edge with
+                              | Sum.inl (x_2, snd) => if x_2 = 2 then inp edge * (↑x)⁻¹ else inp edge
+                              | Sum.inr val => inp edge then
+                          1
+                        else 0) *
+                      fun out inp =>
+                      if out = inp ∧ inp (Sum.inl (2, 2)) ∈ Finset.image (fun h => h * ↑x) {1, Equiv.swap 0 1} then 1
+                      else 0) *
+                    fun c d => if c = d ∧ c (Sum.inl (1, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) *
+                  fun c d => if c = d ∧ c (Sum.inl (0, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0)).conjTranspose *
+            ((List.map
+                  (fun i =>
+                    if x_1 i = 0 then
+                      match i with
+                      | Sum.inl (Sum.inl p) => fun c d =>
+                        if
+                            c = d ∧
+                              (if p.1 = 0 then
+                                  c (Sum.inl (0, p.2.castSucc)) * c (Sum.inr (0, p.2)) * (c (Sum.inl (0, p.2.succ)))⁻¹
+                                else
+                                  if p.1 = 1 then
+                                    c (Sum.inl (1, p.2.castSucc)) * c (Sum.inr (1, p.2)) *
+                                        (c (Sum.inl (1, p.2.succ)))⁻¹ *
+                                      (c (Sum.inr (0, p.2)))⁻¹
+                                  else
+                                    c (Sum.inl (2, p.2.castSucc)) * (c (Sum.inl (2, p.2.succ)))⁻¹ *
+                                      (c (Sum.inr (1, p.2)))⁻¹) =
+                                1 then
+                          1
+                        else 0
+                      | Sum.inl (Sum.inr v) => fun c d =>
+                        (↑(if v.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ).card)⁻¹ *
+                          ∑ x ∈ if v.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ,
+                            if
+                                c = fun e =>
+                                  (if
+                                          (match e with
+                                            | Sum.inl (x, y) =>
+                                              if x = 0 then none else if x = 1 then some (0, y) else some (1, y)
+                                            | Sum.inr (x, y) => some (x, y.castSucc)) =
+                                            some v then
+                                        x
+                                      else 1) *
+                                      d e *
+                                    if
+                                        (match e with
+                                          | Sum.inl (x, y) =>
+                                            if x = 0 then some (0, y) else if x = 1 then some (1, y) else none
+                                          | Sum.inr (x, y) => some (x, y.succ)) =
+                                          some v then
+                                      x⁻¹
+                                    else 1 then
+                              1
+                            else 0
+                      | Sum.inr x => fun c d => if c = d ∧ c (Sum.inl (x, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0
+                    else
+                      1 -
+                        match i with
+                        | Sum.inl (Sum.inl p) => fun c d =>
+                          if
+                              c = d ∧
+                                (if p.1 = 0 then
+                                    c (Sum.inl (0, p.2.castSucc)) * c (Sum.inr (0, p.2)) * (c (Sum.inl (0, p.2.succ)))⁻¹
+                                  else
+                                    if p.1 = 1 then
+                                      c (Sum.inl (1, p.2.castSucc)) * c (Sum.inr (1, p.2)) *
+                                          (c (Sum.inl (1, p.2.succ)))⁻¹ *
+                                        (c (Sum.inr (0, p.2)))⁻¹
+                                    else
+                                      c (Sum.inl (2, p.2.castSucc)) * (c (Sum.inl (2, p.2.succ)))⁻¹ *
+                                        (c (Sum.inr (1, p.2)))⁻¹) =
+                                  1 then
+                            1
+                          else 0
+                        | Sum.inl (Sum.inr v) => fun c d =>
+                          (↑(if v.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ).card)⁻¹ *
+                            ∑ x ∈ if v.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ,
+                              if
+                                  c = fun e =>
+                                    (if
+                                            (match e with
+                                              | Sum.inl (x, y) =>
+                                                if x = 0 then none else if x = 1 then some (0, y) else some (1, y)
+                                              | Sum.inr (x, y) => some (x, y.castSucc)) =
+                                              some v then
+                                          x
+                                        else 1) *
+                                        d e *
+                                      if
+                                          (match e with
+                                            | Sum.inl (x, y) =>
+                                              if x = 0 then some (0, y) else if x = 1 then some (1, y) else none
+                                            | Sum.inr (x, y) => some (x, y.succ)) =
+                                            some v then
+                                        x⁻¹
+                                      else 1 then
+                                1
+                              else 0
+                        | Sum.inr x => fun c d => if c = d ∧ c (Sum.inl (x, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0)
+                  ((List.ofFn fun x => List.ofFn fun y => Sum.inl (Sum.inl (x, y))).flatten ++
+                      (List.ofFn fun x => List.ofFn fun y => Sum.inl (Sum.inr (x, y))).flatten ++
+                    List.ofFn fun x => Sum.inr x)).prod *
+              ((((fun out inp =>
+                      if
+                          out = fun edge =>
+                            match edge with
+                            | Sum.inl (x_2, snd) => if x_2 = 2 then inp edge * (↑x)⁻¹ else inp edge
+                            | Sum.inr val => inp edge then
+                        1
+                      else 0) *
+                    fun out inp =>
+                    if out = inp ∧ inp (Sum.inl (2, 2)) ∈ Finset.image (fun h => h * ↑x) {1, Equiv.swap 0 1} then 1
+                    else 0) *
+                  fun c d => if c = d ∧ c (Sum.inl (1, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) *
+                fun c d => if c = d ∧ c (Sum.inl (0, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0)) =
+    1
+x✝¹ : Fin 2 × Fin 2
+a✝¹ : x✝¹ ∈ {ij | ij ≠ (0, 0)}
+x✝ : ↥{1, Equiv.swap 1 2, Equiv.swap 0 2}
+a✝ : x✝ ∈ Finset.univ
+⊢ (((if x✝¹.1 = 0 then fun c d => if c = d ∧ c (Sum.inl (0, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0
+        else 1 - fun c d => if c = d ∧ c (Sum.inl (0, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) *
+        if x✝¹.2 = 0 then fun c d => if c = d ∧ c (Sum.inl (1, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0
+        else 1 - fun c d => if c = d ∧ c (Sum.inl (1, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) *
+      fun out inp =>
+      if out = inp ∧ inp (Sum.inl (2, 2)) ∈ Finset.image (fun h => h * ↑x✝) {1, Equiv.swap 0 1} then 1 else 0) =
+    preverification x✝¹ x✝
+
+case e'_5.a.a.e'_6
+G : Type := Equiv.Perm (Fin 3)
+a : G := Equiv.swap 0 1
+H : Finset G := {1, a}
+V : Type := Fin 2 × Fin 3
+E : Type := Fin 3 × Fin 3 ⊕ Fin 2 × Fin 2
+C : Type := E → G
+F : Type := Fin 3 × Fin 2
+I : Type := F ⊕ V
+O : Type := I ⊕ Fin 3
+src : E → Option V :=
+  fun e =>
+    match e with
+    | Sum.inl (x, y) => if x = 0 then none else if x = 1 then some (0, y) else some (1, y)
+    | Sum.inr (x, y) => some (x, y.castSucc)
+tgt : E → Option V :=
+  fun e =>
+    match e with
+    | Sum.inl (x, y) => if x = 0 then some (0, y) else if x = 1 then some (1, y) else none
+    | Sum.inr (x, y) => some (x, y.succ)
+action : V → G → C → C := fun v s c e => (if src e = some v then s else 1) * c e * if tgt e = some v then s⁻¹ else 1
+word : F → C → G :=
+  fun p c =>
+    let y := p.2;
+    if p.1 = 0 then c (Sum.inl (0, y.castSucc)) * c (Sum.inr (0, y)) * (c (Sum.inl (0, y.succ)))⁻¹
+    else
+      if p.1 = 1 then
+        c (Sum.inl (1, y.castSucc)) * c (Sum.inr (1, y)) * (c (Sum.inl (1, y.succ)))⁻¹ * (c (Sum.inr (0, y)))⁻¹
+      else c (Sum.inl (2, y.castSucc)) * (c (Sum.inl (2, y.succ)))⁻¹ * (c (Sum.inr (1, y)))⁻¹
+B : F → Matrix C C ℂ := fun p c d => if c = d ∧ word p c = 1 then 1 else 0
+avg : V → Finset G → Matrix C C ℂ := fun v J c d => (↑J.card)⁻¹ * ∑ s ∈ J, if c = action v s d then 1 else 0
+membership : Fin 3 → Matrix C C ℂ := fun x c d => if c = d ∧ c (Sum.inl (x, 2)) ∈ H then 1 else 0
+outputChecks : O → Matrix C C ℂ :=
+  fun i =>
+    match i with
+    | Sum.inl (Sum.inl p) => B p
+    | Sum.inl (Sum.inr v) => avg v (if v.2 = 2 then H else Finset.univ)
+    | Sum.inr x => membership x
+b : G := Equiv.swap 1 2
+c : G := Equiv.swap 0 2
+representatives : Finset G := {1, b, c}
+R : Type := ↥representatives
+Operator : Type := Matrix C C ℂ
+rightCoset : G → Finset G := fun r => Finset.image (fun h => h * r) H
+cosetProjector : R → Operator := fun r out inp => if out = inp ∧ inp (Sum.inl (2, 2)) ∈ rightCoset ↑r then 1 else 0
+binary : Fin 2 → Fin 3 → Operator := fun i x => if i = 0 then membership x else 1 - membership x
+preverification : Fin 2 × Fin 2 → R → Operator := fun ij r => binary ij.1 0 * binary ij.2 1 * cosetProjector r
+boundaryAction : G → C → C :=
+  fun r cfg edge =>
+    match edge with
+    | Sum.inl (x, snd) => if x = 2 then cfg edge * r⁻¹ else cfg edge
+    | Sum.inr val => cfg edge
+T : G → Operator := fun r out inp => if out = boundaryAction r inp then 1 else 0
+D : R → Operator := fun r => T ↑r * cosetProjector r * membership 1 * membership 0
+checkOrder : List O :=
+  (List.ofFn fun x => List.ofFn fun y => Sum.inl (Sum.inl (x, y))).flatten ++
+      (List.ofFn fun x => List.ofFn fun y => Sum.inl (Sum.inr (x, y))).flatten ++
+    List.ofFn fun x => Sum.inr x
+TerminalRecord : Type := O → Fin 2
+terminal : TerminalRecord → Operator :=
+  fun κ => (List.map (fun i => if κ i = 0 then outputChecks i else 1 - outputChecks i) checkOrder).prod
+AbortPair : Type := { ij // ij ≠ (0, 0) }
+Leaf : Type := AbortPair × R ⊕ R × TerminalRecord
+accepted : Leaf → Prop :=
+  fun leaf =>
+    match leaf with
+    | Sum.inl val => False
+    | Sum.inr (fst, κ) => κ = fun x => 0
+kraus : Leaf → Operator :=
+  fun leaf =>
+    match leaf with
+    | Sum.inl (ij, r) => preverification (↑ij) r
+    | Sum.inr (r, κ) => terminal κ * D r
+hR : Fintype.card R = 3
+hA : Fintype.card AbortPair = 3
+hO : Fintype.card O = 15
+X : Operator
+this✝ : Fintype C := Fintype.ofFinite C
+this : DecidableEq C := Classical.decEq C
+h :
+  ∑ x with x ≠ (0, 0),
+        ∑ x_1,
+          (((if x.1 = 0 then fun c d => if c = d ∧ c (Sum.inl (0, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0
+                  else 1 - fun c d => if c = d ∧ c (Sum.inl (0, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) *
+                  if x.2 = 0 then fun c d => if c = d ∧ c (Sum.inl (1, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0
+                  else 1 - fun c d => if c = d ∧ c (Sum.inl (1, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) *
+                fun out inp =>
+                if out = inp ∧ inp (Sum.inl (2, 2)) ∈ Finset.image (fun h => h * ↑x_1) {1, Equiv.swap 0 1} then 1
+                else 0).conjTranspose *
+            (((if x.1 = 0 then fun c d => if c = d ∧ c (Sum.inl (0, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0
+                else 1 - fun c d => if c = d ∧ c (Sum.inl (0, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) *
+                if x.2 = 0 then fun c d => if c = d ∧ c (Sum.inl (1, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0
+                else 1 - fun c d => if c = d ∧ c (Sum.inl (1, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) *
+              fun out inp =>
+              if out = inp ∧ inp (Sum.inl (2, 2)) ∈ Finset.image (fun h => h * ↑x_1) {1, Equiv.swap 0 1} then 1
+              else 0) +
+      ∑ x,
+        ∑ x_1,
+          ((List.map
+                    (fun i =>
+                      if x_1 i = 0 then
+                        match i with
+                        | Sum.inl (Sum.inl p) => fun c d =>
+                          if
+                              c = d ∧
+                                (if p.1 = 0 then
+                                    c (Sum.inl (0, p.2.castSucc)) * c (Sum.inr (0, p.2)) * (c (Sum.inl (0, p.2.succ)))⁻¹
+                                  else
+                                    if p.1 = 1 then
+                                      c (Sum.inl (1, p.2.castSucc)) * c (Sum.inr (1, p.2)) *
+                                          (c (Sum.inl (1, p.2.succ)))⁻¹ *
+                                        (c (Sum.inr (0, p.2)))⁻¹
+                                    else
+                                      c (Sum.inl (2, p.2.castSucc)) * (c (Sum.inl (2, p.2.succ)))⁻¹ *
+                                        (c (Sum.inr (1, p.2)))⁻¹) =
+                                  1 then
+                            1
+                          else 0
+                        | Sum.inl (Sum.inr v) => fun c d =>
+                          (↑(if v.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ).card)⁻¹ *
+                            ∑ x ∈ if v.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ,
+                              if
+                                  c = fun e =>
+                                    (if
+                                            (match e with
+                                              | Sum.inl (x, y) =>
+                                                if x = 0 then none else if x = 1 then some (0, y) else some (1, y)
+                                              | Sum.inr (x, y) => some (x, y.castSucc)) =
+                                              some v then
+                                          x
+                                        else 1) *
+                                        d e *
+                                      if
+                                          (match e with
+                                            | Sum.inl (x, y) =>
+                                              if x = 0 then some (0, y) else if x = 1 then some (1, y) else none
+                                            | Sum.inr (x, y) => some (x, y.succ)) =
+                                            some v then
+                                        x⁻¹
+                                      else 1 then
+                                1
+                              else 0
+                        | Sum.inr x => fun c d => if c = d ∧ c (Sum.inl (x, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0
+                      else
+                        1 -
+                          match i with
+                          | Sum.inl (Sum.inl p) => fun c d =>
+                            if
+                                c = d ∧
+                                  (if p.1 = 0 then
+                                      c (Sum.inl (0, p.2.castSucc)) * c (Sum.inr (0, p.2)) *
+                                        (c (Sum.inl (0, p.2.succ)))⁻¹
+                                    else
+                                      if p.1 = 1 then
+                                        c (Sum.inl (1, p.2.castSucc)) * c (Sum.inr (1, p.2)) *
+                                            (c (Sum.inl (1, p.2.succ)))⁻¹ *
+                                          (c (Sum.inr (0, p.2)))⁻¹
+                                      else
+                                        c (Sum.inl (2, p.2.castSucc)) * (c (Sum.inl (2, p.2.succ)))⁻¹ *
+                                          (c (Sum.inr (1, p.2)))⁻¹) =
+                                    1 then
+                              1
+                            else 0
+                          | Sum.inl (Sum.inr v) => fun c d =>
+                            (↑(if v.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ).card)⁻¹ *
+                              ∑ x ∈ if v.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ,
+                                if
+                                    c = fun e =>
+                                      (if
+                                              (match e with
+                                                | Sum.inl (x, y) =>
+                                                  if x = 0 then none else if x = 1 then some (0, y) else some (1, y)
+                                                | Sum.inr (x, y) => some (x, y.castSucc)) =
+                                                some v then
+                                            x
+                                          else 1) *
+                                          d e *
+                                        if
+                                            (match e with
+                                              | Sum.inl (x, y) =>
+                                                if x = 0 then some (0, y) else if x = 1 then some (1, y) else none
+                                              | Sum.inr (x, y) => some (x, y.succ)) =
+                                              some v then
+                                          x⁻¹
+                                        else 1 then
+                                  1
+                                else 0
+                          | Sum.inr x => fun c d => if c = d ∧ c (Sum.inl (x, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0)
+                    ((List.ofFn fun x => List.ofFn fun y => Sum.inl (Sum.inl (x, y))).flatten ++
+                        (List.ofFn fun x => List.ofFn fun y => Sum.inl (Sum.inr (x, y))).flatten ++
+                      List.ofFn fun x => Sum.inr x)).prod *
+                ((((fun out inp =>
+                        if
+                            out = fun edge =>
+                              match edge with
+                              | Sum.inl (x_2, snd) => if x_2 = 2 then inp edge * (↑x)⁻¹ else inp edge
+                              | Sum.inr val => inp edge then
+                          1
+                        else 0) *
+                      fun out inp =>
+                      if out = inp ∧ inp (Sum.inl (2, 2)) ∈ Finset.image (fun h => h * ↑x) {1, Equiv.swap 0 1} then 1
+                      else 0) *
+                    fun c d => if c = d ∧ c (Sum.inl (1, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) *
+                  fun c d => if c = d ∧ c (Sum.inl (0, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0)).conjTranspose *
+            ((List.map
+                  (fun i =>
+                    if x_1 i = 0 then
+                      match i with
+                      | Sum.inl (Sum.inl p) => fun c d =>
+                        if
+                            c = d ∧
+                              (if p.1 = 0 then
+                                  c (Sum.inl (0, p.2.castSucc)) * c (Sum.inr (0, p.2)) * (c (Sum.inl (0, p.2.succ)))⁻¹
+                                else
+                                  if p.1 = 1 then
+                                    c (Sum.inl (1, p.2.castSucc)) * c (Sum.inr (1, p.2)) *
+                                        (c (Sum.inl (1, p.2.succ)))⁻¹ *
+                                      (c (Sum.inr (0, p.2)))⁻¹
+                                  else
+                                    c (Sum.inl (2, p.2.castSucc)) * (c (Sum.inl (2, p.2.succ)))⁻¹ *
+                                      (c (Sum.inr (1, p.2)))⁻¹) =
+                                1 then
+                          1
+                        else 0
+                      | Sum.inl (Sum.inr v) => fun c d =>
+                        (↑(if v.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ).card)⁻¹ *
+                          ∑ x ∈ if v.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ,
+                            if
+                                c = fun e =>
+                                  (if
+                                          (match e with
+                                            | Sum.inl (x, y) =>
+                                              if x = 0 then none else if x = 1 then some (0, y) else some (1, y)
+                                            | Sum.inr (x, y) => some (x, y.castSucc)) =
+                                            some v then
+                                        x
+                                      else 1) *
+                                      d e *
+                                    if
+                                        (match e with
+                                          | Sum.inl (x, y) =>
+                                            if x = 0 then some (0, y) else if x = 1 then some (1, y) else none
+                                          | Sum.inr (x, y) => some (x, y.succ)) =
+                                          some v then
+                                      x⁻¹
+                                    else 1 then
+                              1
+                            else 0
+                      | Sum.inr x => fun c d => if c = d ∧ c (Sum.inl (x, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0
+                    else
+                      1 -
+                        match i with
+                        | Sum.inl (Sum.inl p) => fun c d =>
+                          if
+                              c = d ∧
+                                (if p.1 = 0 then
+                                    c (Sum.inl (0, p.2.castSucc)) * c (Sum.inr (0, p.2)) * (c (Sum.inl (0, p.2.succ)))⁻¹
+                                  else
+                                    if p.1 = 1 then
+                                      c (Sum.inl (1, p.2.castSucc)) * c (Sum.inr (1, p.2)) *
+                                          (c (Sum.inl (1, p.2.succ)))⁻¹ *
+                                        (c (Sum.inr (0, p.2)))⁻¹
+                                    else
+                                      c (Sum.inl (2, p.2.castSucc)) * (c (Sum.inl (2, p.2.succ)))⁻¹ *
+                                        (c (Sum.inr (1, p.2)))⁻¹) =
+                                  1 then
+                            1
+                          else 0
+                        | Sum.inl (Sum.inr v) => fun c d =>
+                          (↑(if v.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ).card)⁻¹ *
+                            ∑ x ∈ if v.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ,
+                              if
+                                  c = fun e =>
+                                    (if
+                                            (match e with
+                                              | Sum.inl (x, y) =>
+                                                if x = 0 then none else if x = 1 then some (0, y) else some (1, y)
+                                              | Sum.inr (x, y) => some (x, y.castSucc)) =
+                                              some v then
+                                          x
+                                        else 1) *
+                                        d e *
+                                      if
+                                          (match e with
+                                            | Sum.inl (x, y) =>
+                                              if x = 0 then some (0, y) else if x = 1 then some (1, y) else none
+                                            | Sum.inr (x, y) => some (x, y.succ)) =
+                                            some v then
+                                        x⁻¹
+                                      else 1 then
+                                1
+                              else 0
+                        | Sum.inr x => fun c d => if c = d ∧ c (Sum.inl (x, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0)
+                  ((List.ofFn fun x => List.ofFn fun y => Sum.inl (Sum.inl (x, y))).flatten ++
+                      (List.ofFn fun x => List.ofFn fun y => Sum.inl (Sum.inr (x, y))).flatten ++
+                    List.ofFn fun x => Sum.inr x)).prod *
+              ((((fun out inp =>
+                      if
+                          out = fun edge =>
+                            match edge with
+                            | Sum.inl (x_2, snd) => if x_2 = 2 then inp edge * (↑x)⁻¹ else inp edge
+                            | Sum.inr val => inp edge then
+                        1
+                      else 0) *
+                    fun out inp =>
+                    if out = inp ∧ inp (Sum.inl (2, 2)) ∈ Finset.image (fun h => h * ↑x) {1, Equiv.swap 0 1} then 1
+                    else 0) *
+                  fun c d => if c = d ∧ c (Sum.inl (1, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) *
+                fun c d => if c = d ∧ c (Sum.inl (0, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0)) =
+    1
+x✝¹ : Fin 2 × Fin 2
+a✝¹ : x✝¹ ∈ {ij | ij ≠ (0, 0)}
+x✝ : ↥{1, Equiv.swap 1 2, Equiv.swap 0 2}
+a✝ : x✝ ∈ Finset.univ
+⊢ (((if x✝¹.1 = 0 then fun c d => if c = d ∧ c (Sum.inl (0, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0
+        else 1 - fun c d => if c = d ∧ c (Sum.inl (0, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) *
+        if x✝¹.2 = 0 then fun c d => if c = d ∧ c (Sum.inl (1, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0
+        else 1 - fun c d => if c = d ∧ c (Sum.inl (1, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) *
+      fun out inp =>
+      if out = inp ∧ inp (Sum.inl (2, 2)) ∈ Finset.image (fun h => h * ↑x✝) {1, Equiv.swap 0 1} then 1 else 0) =
+    preverification x✝¹ x✝
+
+case e'_6.a.a.e'_5.e'_5.e'_4.h₂
+G : Type := Equiv.Perm (Fin 3)
+a : G := Equiv.swap 0 1
+H : Finset G := {1, a}
+V : Type := Fin 2 × Fin 3
+E : Type := Fin 3 × Fin 3 ⊕ Fin 2 × Fin 2
+C : Type := E → G
+F : Type := Fin 3 × Fin 2
+I : Type := F ⊕ V
+O : Type := I ⊕ Fin 3
+src : E → Option V :=
+  fun e =>
+    match e with
+    | Sum.inl (x, y) => if x = 0 then none else if x = 1 then some (0, y) else some (1, y)
+    | Sum.inr (x, y) => some (x, y.castSucc)
+tgt : E → Option V :=
+  fun e =>
+    match e with
+    | Sum.inl (x, y) => if x = 0 then some (0, y) else if x = 1 then some (1, y) else none
+    | Sum.inr (x, y) => some (x, y.succ)
+action : V → G → C → C := fun v s c e => (if src e = some v then s else 1) * c e * if tgt e = some v then s⁻¹ else 1
+word : F → C → G :=
+  fun p c =>
+    let y := p.2;
+    if p.1 = 0 then c (Sum.inl (0, y.castSucc)) * c (Sum.inr (0, y)) * (c (Sum.inl (0, y.succ)))⁻¹
+    else
+      if p.1 = 1 then
+        c (Sum.inl (1, y.castSucc)) * c (Sum.inr (1, y)) * (c (Sum.inl (1, y.succ)))⁻¹ * (c (Sum.inr (0, y)))⁻¹
+      else c (Sum.inl (2, y.castSucc)) * (c (Sum.inl (2, y.succ)))⁻¹ * (c (Sum.inr (1, y)))⁻¹
+B : F → Matrix C C ℂ := fun p c d => if c = d ∧ word p c = 1 then 1 else 0
+avg : V → Finset G → Matrix C C ℂ := fun v J c d => (↑J.card)⁻¹ * ∑ s ∈ J, if c = action v s d then 1 else 0
+membership : Fin 3 → Matrix C C ℂ := fun x c d => if c = d ∧ c (Sum.inl (x, 2)) ∈ H then 1 else 0
+outputChecks : O → Matrix C C ℂ :=
+  fun i =>
+    match i with
+    | Sum.inl (Sum.inl p) => B p
+    | Sum.inl (Sum.inr v) => avg v (if v.2 = 2 then H else Finset.univ)
+    | Sum.inr x => membership x
+b : G := Equiv.swap 1 2
+c : G := Equiv.swap 0 2
+representatives : Finset G := {1, b, c}
+R : Type := ↥representatives
+Operator : Type := Matrix C C ℂ
+rightCoset : G → Finset G := fun r => Finset.image (fun h => h * r) H
+cosetProjector : R → Operator := fun r out inp => if out = inp ∧ inp (Sum.inl (2, 2)) ∈ rightCoset ↑r then 1 else 0
+binary : Fin 2 → Fin 3 → Operator := fun i x => if i = 0 then membership x else 1 - membership x
+preverification : Fin 2 × Fin 2 → R → Operator := fun ij r => binary ij.1 0 * binary ij.2 1 * cosetProjector r
+boundaryAction : G → C → C :=
+  fun r cfg edge =>
+    match edge with
+    | Sum.inl (x, snd) => if x = 2 then cfg edge * r⁻¹ else cfg edge
+    | Sum.inr val => cfg edge
+T : G → Operator := fun r out inp => if out = boundaryAction r inp then 1 else 0
+D : R → Operator := fun r => T ↑r * cosetProjector r * membership 1 * membership 0
+checkOrder : List O :=
+  (List.ofFn fun x => List.ofFn fun y => Sum.inl (Sum.inl (x, y))).flatten ++
+      (List.ofFn fun x => List.ofFn fun y => Sum.inl (Sum.inr (x, y))).flatten ++
+    List.ofFn fun x => Sum.inr x
+TerminalRecord : Type := O → Fin 2
+terminal : TerminalRecord → Operator :=
+  fun κ => (List.map (fun i => if κ i = 0 then outputChecks i else 1 - outputChecks i) checkOrder).prod
+AbortPair : Type := { ij // ij ≠ (0, 0) }
+Leaf : Type := AbortPair × R ⊕ R × TerminalRecord
+accepted : Leaf → Prop :=
+  fun leaf =>
+    match leaf with
+    | Sum.inl val => False
+    | Sum.inr (fst, κ) => κ = fun x => 0
+kraus : Leaf → Operator :=
+  fun leaf =>
+    match leaf with
+    | Sum.inl (ij, r) => preverification (↑ij) r
+    | Sum.inr (r, κ) => terminal κ * D r
+hR : Fintype.card R = 3
+hA : Fintype.card AbortPair = 3
+hO : Fintype.card O = 15
+X : Operator
+this✝ : Fintype C := Fintype.ofFinite C
+this : DecidableEq C := Classical.decEq C
+h :
+  ∑ x with x ≠ (0, 0),
+        ∑ x_1,
+          (((if x.1 = 0 then fun c d => if c = d ∧ c (Sum.inl (0, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0
+                  else 1 - fun c d => if c = d ∧ c (Sum.inl (0, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) *
+                  if x.2 = 0 then fun c d => if c = d ∧ c (Sum.inl (1, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0
+                  else 1 - fun c d => if c = d ∧ c (Sum.inl (1, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) *
+                fun out inp =>
+                if out = inp ∧ inp (Sum.inl (2, 2)) ∈ Finset.image (fun h => h * ↑x_1) {1, Equiv.swap 0 1} then 1
+                else 0).conjTranspose *
+            (((if x.1 = 0 then fun c d => if c = d ∧ c (Sum.inl (0, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0
+                else 1 - fun c d => if c = d ∧ c (Sum.inl (0, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) *
+                if x.2 = 0 then fun c d => if c = d ∧ c (Sum.inl (1, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0
+                else 1 - fun c d => if c = d ∧ c (Sum.inl (1, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) *
+              fun out inp =>
+              if out = inp ∧ inp (Sum.inl (2, 2)) ∈ Finset.image (fun h => h * ↑x_1) {1, Equiv.swap 0 1} then 1
+              else 0) +
+      ∑ x,
+        ∑ x_1,
+          ((List.map
+                    (fun i =>
+                      if x_1 i = 0 then
+                        match i with
+                        | Sum.inl (Sum.inl p) => fun c d =>
+                          if
+                              c = d ∧
+                                (if p.1 = 0 then
+                                    c (Sum.inl (0, p.2.castSucc)) * c (Sum.inr (0, p.2)) * (c (Sum.inl (0, p.2.succ)))⁻¹
+                                  else
+                                    if p.1 = 1 then
+                                      c (Sum.inl (1, p.2.castSucc)) * c (Sum.inr (1, p.2)) *
+                                          (c (Sum.inl (1, p.2.succ)))⁻¹ *
+                                        (c (Sum.inr (0, p.2)))⁻¹
+                                    else
+                                      c (Sum.inl (2, p.2.castSucc)) * (c (Sum.inl (2, p.2.succ)))⁻¹ *
+                                        (c (Sum.inr (1, p.2)))⁻¹) =
+                                  1 then
+                            1
+                          else 0
+                        | Sum.inl (Sum.inr v) => fun c d =>
+                          (↑(if v.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ).card)⁻¹ *
+                            ∑ x ∈ if v.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ,
+                              if
+                                  c = fun e =>
+                                    (if
+                                            (match e with
+                                              | Sum.inl (x, y) =>
+                                                if x = 0 then none else if x = 1 then some (0, y) else some (1, y)
+                                              | Sum.inr (x, y) => some (x, y.castSucc)) =
+                                              some v then
+                                          x
+                                        else 1) *
+                                        d e *
+                                      if
+                                          (match e with
+                                            | Sum.inl (x, y) =>
+                                              if x = 0 then some (0, y) else if x = 1 then some (1, y) else none
+                                            | Sum.inr (x, y) => some (x, y.succ)) =
+                                            some v then
+                                        x⁻¹
+                                      else 1 then
+                                1
+                              else 0
+                        | Sum.inr x => fun c d => if c = d ∧ c (Sum.inl (x, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0
+                      else
+                        1 -
+                          match i with
+                          | Sum.inl (Sum.inl p) => fun c d =>
+                            if
+                                c = d ∧
+                                  (if p.1 = 0 then
+                                      c (Sum.inl (0, p.2.castSucc)) * c (Sum.inr (0, p.2)) *
+                                        (c (Sum.inl (0, p.2.succ)))⁻¹
+                                    else
+                                      if p.1 = 1 then
+                                        c (Sum.inl (1, p.2.castSucc)) * c (Sum.inr (1, p.2)) *
+                                            (c (Sum.inl (1, p.2.succ)))⁻¹ *
+                                          (c (Sum.inr (0, p.2)))⁻¹
+                                      else
+                                        c (Sum.inl (2, p.2.castSucc)) * (c (Sum.inl (2, p.2.succ)))⁻¹ *
+                                          (c (Sum.inr (1, p.2)))⁻¹) =
+                                    1 then
+                              1
+                            else 0
+                          | Sum.inl (Sum.inr v) => fun c d =>
+                            (↑(if v.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ).card)⁻¹ *
+                              ∑ x ∈ if v.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ,
+                                if
+                                    c = fun e =>
+                                      (if
+                                              (match e with
+                                                | Sum.inl (x, y) =>
+                                                  if x = 0 then none else if x = 1 then some (0, y) else some (1, y)
+                                                | Sum.inr (x, y) => some (x, y.castSucc)) =
+                                                some v then
+                                            x
+                                          else 1) *
+                                          d e *
+                                        if
+                                            (match e with
+                                              | Sum.inl (x, y) =>
+                                                if x = 0 then some (0, y) else if x = 1 then some (1, y) else none
+                                              | Sum.inr (x, y) => some (x, y.succ)) =
+                                              some v then
+                                          x⁻¹
+                                        else 1 then
+                                  1
+                                else 0
+                          | Sum.inr x => fun c d => if c = d ∧ c (Sum.inl (x, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0)
+                    ((List.ofFn fun x => List.ofFn fun y => Sum.inl (Sum.inl (x, y))).flatten ++
+                        (List.ofFn fun x => List.ofFn fun y => Sum.inl (Sum.inr (x, y))).flatten ++
+                      List.ofFn fun x => Sum.inr x)).prod *
+                ((((fun out inp =>
+                        if
+                            out = fun edge =>
+                              match edge with
+                              | Sum.inl (x_2, snd) => if x_2 = 2 then inp edge * (↑x)⁻¹ else inp edge
+                              | Sum.inr val => inp edge then
+                          1
+                        else 0) *
+                      fun out inp =>
+                      if out = inp ∧ inp (Sum.inl (2, 2)) ∈ Finset.image (fun h => h * ↑x) {1, Equiv.swap 0 1} then 1
+                      else 0) *
+                    fun c d => if c = d ∧ c (Sum.inl (1, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) *
+                  fun c d => if c = d ∧ c (Sum.inl (0, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0)).conjTranspose *
+            ((List.map
+                  (fun i =>
+                    if x_1 i = 0 then
+                      match i with
+                      | Sum.inl (Sum.inl p) => fun c d =>
+                        if
+                            c = d ∧
+                              (if p.1 = 0 then
+                                  c (Sum.inl (0, p.2.castSucc)) * c (Sum.inr (0, p.2)) * (c (Sum.inl (0, p.2.succ)))⁻¹
+                                else
+                                  if p.1 = 1 then
+                                    c (Sum.inl (1, p.2.castSucc)) * c (Sum.inr (1, p.2)) *
+                                        (c (Sum.inl (1, p.2.succ)))⁻¹ *
+                                      (c (Sum.inr (0, p.2)))⁻¹
+                                  else
+                                    c (Sum.inl (2, p.2.castSucc)) * (c (Sum.inl (2, p.2.succ)))⁻¹ *
+                                      (c (Sum.inr (1, p.2)))⁻¹) =
+                                1 then
+                          1
+                        else 0
+                      | Sum.inl (Sum.inr v) => fun c d =>
+                        (↑(if v.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ).card)⁻¹ *
+                          ∑ x ∈ if v.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ,
+                            if
+                                c = fun e =>
+                                  (if
+                                          (match e with
+                                            | Sum.inl (x, y) =>
+                                              if x = 0 then none else if x = 1 then some (0, y) else some (1, y)
+                                            | Sum.inr (x, y) => some (x, y.castSucc)) =
+                                            some v then
+                                        x
+                                      else 1) *
+                                      d e *
+                                    if
+                                        (match e with
+                                          | Sum.inl (x, y) =>
+                                            if x = 0 then some (0, y) else if x = 1 then some (1, y) else none
+                                          | Sum.inr (x, y) => some (x, y.succ)) =
+                                          some v then
+                                      x⁻¹
+                                    else 1 then
+                              1
+                            else 0
+                      | Sum.inr x => fun c d => if c = d ∧ c (Sum.inl (x, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0
+                    else
+                      1 -
+                        match i with
+                        | Sum.inl (Sum.inl p) => fun c d =>
+                          if
+                              c = d ∧
+                                (if p.1 = 0 then
+                                    c (Sum.inl (0, p.2.castSucc)) * c (Sum.inr (0, p.2)) * (c (Sum.inl (0, p.2.succ)))⁻¹
+                                  else
+                                    if p.1 = 1 then
+                                      c (Sum.inl (1, p.2.castSucc)) * c (Sum.inr (1, p.2)) *
+                                          (c (Sum.inl (1, p.2.succ)))⁻¹ *
+                                        (c (Sum.inr (0, p.2)))⁻¹
+                                    else
+                                      c (Sum.inl (2, p.2.castSucc)) * (c (Sum.inl (2, p.2.succ)))⁻¹ *
+                                        (c (Sum.inr (1, p.2)))⁻¹) =
+                                  1 then
+                            1
+                          else 0
+                        | Sum.inl (Sum.inr v) => fun c d =>
+                          (↑(if v.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ).card)⁻¹ *
+                            ∑ x ∈ if v.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ,
+                              if
+                                  c = fun e =>
+                                    (if
+                                            (match e with
+                                              | Sum.inl (x, y) =>
+                                                if x = 0 then none else if x = 1 then some (0, y) else some (1, y)
+                                              | Sum.inr (x, y) => some (x, y.castSucc)) =
+                                              some v then
+                                          x
+                                        else 1) *
+                                        d e *
+                                      if
+                                          (match e with
+                                            | Sum.inl (x, y) =>
+                                              if x = 0 then some (0, y) else if x = 1 then some (1, y) else none
+                                            | Sum.inr (x, y) => some (x, y.succ)) =
+                                            some v then
+                                        x⁻¹
+                                      else 1 then
+                                1
+                              else 0
+                        | Sum.inr x => fun c d => if c = d ∧ c (Sum.inl (x, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0)
+                  ((List.ofFn fun x => List.ofFn fun y => Sum.inl (Sum.inl (x, y))).flatten ++
+                      (List.ofFn fun x => List.ofFn fun y => Sum.inl (Sum.inr (x, y))).flatten ++
+                    List.ofFn fun x => Sum.inr x)).prod *
+              ((((fun out inp =>
+                      if
+                          out = fun edge =>
+                            match edge with
+                            | Sum.inl (x_2, snd) => if x_2 = 2 then inp edge * (↑x)⁻¹ else inp edge
+                            | Sum.inr val => inp edge then
+                        1
+                      else 0) *
+                    fun out inp =>
+                    if out = inp ∧ inp (Sum.inl (2, 2)) ∈ Finset.image (fun h => h * ↑x) {1, Equiv.swap 0 1} then 1
+                    else 0) *
+                  fun c d => if c = d ∧ c (Sum.inl (1, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) *
+                fun c d => if c = d ∧ c (Sum.inl (0, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0)) =
+    1
+x✝² : ↥{1, Equiv.swap 1 2, Equiv.swap 0 2}
+a✝² : x✝² ∈ Finset.univ
+x✝¹ : (Fin 3 × Fin 2 ⊕ Fin 2 × Fin 3) ⊕ Fin 3 → Fin 2
+a✝¹ : x✝¹ ∈ Finset.univ
+x✝ : (Fin 3 × Fin 2 ⊕ Fin 2 × Fin 3) ⊕ Fin 3
+a✝ : x✝¹ x✝ = 0
+⊢ (match x✝ with
+    | Sum.inl (Sum.inl p) => fun c d =>
+      if
+          c = d ∧
+            (if p.1 = 0 then c (Sum.inl (0, p.2.castSucc)) * c (Sum.inr (0, p.2)) * (c (Sum.inl (0, p.2.succ)))⁻¹
+              else
+                if p.1 = 1 then
+                  c (Sum.inl (1, p.2.castSucc)) * c (Sum.inr (1, p.2)) * (c (Sum.inl (1, p.2.succ)))⁻¹ *
+                    (c (Sum.inr (0, p.2)))⁻¹
+                else c (Sum.inl (2, p.2.castSucc)) * (c (Sum.inl (2, p.2.succ)))⁻¹ * (c (Sum.inr (1, p.2)))⁻¹) =
+              1 then
+        1
+      else 0
+    | Sum.inl (Sum.inr v) => fun c d =>
+      (↑(if v.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ).card)⁻¹ *
+        ∑ x ∈ if v.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ,
+          if
+              c = fun e =>
+                (if
+                        (match e with
+                          | Sum.inl (x, y) => if x = 0 then none else if x = 1 then some (0, y) else some (1, y)
+                          | Sum.inr (x, y) => some (x, y.castSucc)) =
+                          some v then
+                      x
+                    else 1) *
+                    d e *
+                  if
+                      (match e with
+                        | Sum.inl (x, y) => if x = 0 then some (0, y) else if x = 1 then some (1, y) else none
+                        | Sum.inr (x, y) => some (x, y.succ)) =
+                        some v then
+                    x⁻¹
+                  else 1 then
+            1
+          else 0
+    | Sum.inr x => fun c d => if c = d ∧ c (Sum.inl (x, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) =
+    outputChecks x✝
+
+case e'_6.a.a.e'_5.e'_5.e'_4.h₃
+G : Type := Equiv.Perm (Fin 3)
+a : G := Equiv.swap 0 1
+H : Finset G := {1, a}
+V : Type := Fin 2 × Fin 3
+E : Type := Fin 3 × Fin 3 ⊕ Fin 2 × Fin 2
+C : Type := E → G
+F : Type := Fin 3 × Fin 2
+I : Type := F ⊕ V
+O : Type := I ⊕ Fin 3
+src : E → Option V :=
+  fun e =>
+    match e with
+    | Sum.inl (x, y) => if x = 0 then none else if x = 1 then some (0, y) else some (1, y)
+    | Sum.inr (x, y) => some (x, y.castSucc)
+tgt : E → Option V :=
+  fun e =>
+    match e with
+    | Sum.inl (x, y) => if x = 0 then some (0, y) else if x = 1 then some (1, y) else none
+    | Sum.inr (x, y) => some (x, y.succ)
+action : V → G → C → C := fun v s c e => (if src e = some v then s else 1) * c e * if tgt e = some v then s⁻¹ else 1
+word : F → C → G :=
+  fun p c =>
+    let y := p.2;
+    if p.1 = 0 then c (Sum.inl (0, y.castSucc)) * c (Sum.inr (0, y)) * (c (Sum.inl (0, y.succ)))⁻¹
+    else
+      if p.1 = 1 then
+        c (Sum.inl (1, y.castSucc)) * c (Sum.inr (1, y)) * (c (Sum.inl (1, y.succ)))⁻¹ * (c (Sum.inr (0, y)))⁻¹
+      else c (Sum.inl (2, y.castSucc)) * (c (Sum.inl (2, y.succ)))⁻¹ * (c (Sum.inr (1, y)))⁻¹
+B : F → Matrix C C ℂ := fun p c d => if c = d ∧ word p c = 1 then 1 else 0
+avg : V → Finset G → Matrix C C ℂ := fun v J c d => (↑J.card)⁻¹ * ∑ s ∈ J, if c = action v s d then 1 else 0
+membership : Fin 3 → Matrix C C ℂ := fun x c d => if c = d ∧ c (Sum.inl (x, 2)) ∈ H then 1 else 0
+outputChecks : O → Matrix C C ℂ :=
+  fun i =>
+    match i with
+    | Sum.inl (Sum.inl p) => B p
+    | Sum.inl (Sum.inr v) => avg v (if v.2 = 2 then H else Finset.univ)
+    | Sum.inr x => membership x
+b : G := Equiv.swap 1 2
+c : G := Equiv.swap 0 2
+representatives : Finset G := {1, b, c}
+R : Type := ↥representatives
+Operator : Type := Matrix C C ℂ
+rightCoset : G → Finset G := fun r => Finset.image (fun h => h * r) H
+cosetProjector : R → Operator := fun r out inp => if out = inp ∧ inp (Sum.inl (2, 2)) ∈ rightCoset ↑r then 1 else 0
+binary : Fin 2 → Fin 3 → Operator := fun i x => if i = 0 then membership x else 1 - membership x
+preverification : Fin 2 × Fin 2 → R → Operator := fun ij r => binary ij.1 0 * binary ij.2 1 * cosetProjector r
+boundaryAction : G → C → C :=
+  fun r cfg edge =>
+    match edge with
+    | Sum.inl (x, snd) => if x = 2 then cfg edge * r⁻¹ else cfg edge
+    | Sum.inr val => cfg edge
+T : G → Operator := fun r out inp => if out = boundaryAction r inp then 1 else 0
+D : R → Operator := fun r => T ↑r * cosetProjector r * membership 1 * membership 0
+checkOrder : List O :=
+  (List.ofFn fun x => List.ofFn fun y => Sum.inl (Sum.inl (x, y))).flatten ++
+      (List.ofFn fun x => List.ofFn fun y => Sum.inl (Sum.inr (x, y))).flatten ++
+    List.ofFn fun x => Sum.inr x
+TerminalRecord : Type := O → Fin 2
+terminal : TerminalRecord → Operator :=
+  fun κ => (List.map (fun i => if κ i = 0 then outputChecks i else 1 - outputChecks i) checkOrder).prod
+AbortPair : Type := { ij // ij ≠ (0, 0) }
+Leaf : Type := AbortPair × R ⊕ R × TerminalRecord
+accepted : Leaf → Prop :=
+  fun leaf =>
+    match leaf with
+    | Sum.inl val => False
+    | Sum.inr (fst, κ) => κ = fun x => 0
+kraus : Leaf → Operator :=
+  fun leaf =>
+    match leaf with
+    | Sum.inl (ij, r) => preverification (↑ij) r
+    | Sum.inr (r, κ) => terminal κ * D r
+hR : Fintype.card R = 3
+hA : Fintype.card AbortPair = 3
+hO : Fintype.card O = 15
+X : Operator
+this✝ : Fintype C := Fintype.ofFinite C
+this : DecidableEq C := Classical.decEq C
+h :
+  ∑ x with x ≠ (0, 0),
+        ∑ x_1,
+          (((if x.1 = 0 then fun c d => if c = d ∧ c (Sum.inl (0, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0
+                  else 1 - fun c d => if c = d ∧ c (Sum.inl (0, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) *
+                  if x.2 = 0 then fun c d => if c = d ∧ c (Sum.inl (1, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0
+                  else 1 - fun c d => if c = d ∧ c (Sum.inl (1, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) *
+                fun out inp =>
+                if out = inp ∧ inp (Sum.inl (2, 2)) ∈ Finset.image (fun h => h * ↑x_1) {1, Equiv.swap 0 1} then 1
+                else 0).conjTranspose *
+            (((if x.1 = 0 then fun c d => if c = d ∧ c (Sum.inl (0, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0
+                else 1 - fun c d => if c = d ∧ c (Sum.inl (0, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) *
+                if x.2 = 0 then fun c d => if c = d ∧ c (Sum.inl (1, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0
+                else 1 - fun c d => if c = d ∧ c (Sum.inl (1, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) *
+              fun out inp =>
+              if out = inp ∧ inp (Sum.inl (2, 2)) ∈ Finset.image (fun h => h * ↑x_1) {1, Equiv.swap 0 1} then 1
+              else 0) +
+      ∑ x,
+        ∑ x_1,
+          ((List.map
+                    (fun i =>
+                      if x_1 i = 0 then
+                        match i with
+                        | Sum.inl (Sum.inl p) => fun c d =>
+                          if
+                              c = d ∧
+                                (if p.1 = 0 then
+                                    c (Sum.inl (0, p.2.castSucc)) * c (Sum.inr (0, p.2)) * (c (Sum.inl (0, p.2.succ)))⁻¹
+                                  else
+                                    if p.1 = 1 then
+                                      c (Sum.inl (1, p.2.castSucc)) * c (Sum.inr (1, p.2)) *
+                                          (c (Sum.inl (1, p.2.succ)))⁻¹ *
+                                        (c (Sum.inr (0, p.2)))⁻¹
+                                    else
+                                      c (Sum.inl (2, p.2.castSucc)) * (c (Sum.inl (2, p.2.succ)))⁻¹ *
+                                        (c (Sum.inr (1, p.2)))⁻¹) =
+                                  1 then
+                            1
+                          else 0
+                        | Sum.inl (Sum.inr v) => fun c d =>
+                          (↑(if v.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ).card)⁻¹ *
+                            ∑ x ∈ if v.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ,
+                              if
+                                  c = fun e =>
+                                    (if
+                                            (match e with
+                                              | Sum.inl (x, y) =>
+                                                if x = 0 then none else if x = 1 then some (0, y) else some (1, y)
+                                              | Sum.inr (x, y) => some (x, y.castSucc)) =
+                                              some v then
+                                          x
+                                        else 1) *
+                                        d e *
+                                      if
+                                          (match e with
+                                            | Sum.inl (x, y) =>
+                                              if x = 0 then some (0, y) else if x = 1 then some (1, y) else none
+                                            | Sum.inr (x, y) => some (x, y.succ)) =
+                                            some v then
+                                        x⁻¹
+                                      else 1 then
+                                1
+                              else 0
+                        | Sum.inr x => fun c d => if c = d ∧ c (Sum.inl (x, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0
+                      else
+                        1 -
+                          match i with
+                          | Sum.inl (Sum.inl p) => fun c d =>
+                            if
+                                c = d ∧
+                                  (if p.1 = 0 then
+                                      c (Sum.inl (0, p.2.castSucc)) * c (Sum.inr (0, p.2)) *
+                                        (c (Sum.inl (0, p.2.succ)))⁻¹
+                                    else
+                                      if p.1 = 1 then
+                                        c (Sum.inl (1, p.2.castSucc)) * c (Sum.inr (1, p.2)) *
+                                            (c (Sum.inl (1, p.2.succ)))⁻¹ *
+                                          (c (Sum.inr (0, p.2)))⁻¹
+                                      else
+                                        c (Sum.inl (2, p.2.castSucc)) * (c (Sum.inl (2, p.2.succ)))⁻¹ *
+                                          (c (Sum.inr (1, p.2)))⁻¹) =
+                                    1 then
+                              1
+                            else 0
+                          | Sum.inl (Sum.inr v) => fun c d =>
+                            (↑(if v.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ).card)⁻¹ *
+                              ∑ x ∈ if v.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ,
+                                if
+                                    c = fun e =>
+                                      (if
+                                              (match e with
+                                                | Sum.inl (x, y) =>
+                                                  if x = 0 then none else if x = 1 then some (0, y) else some (1, y)
+                                                | Sum.inr (x, y) => some (x, y.castSucc)) =
+                                                some v then
+                                            x
+                                          else 1) *
+                                          d e *
+                                        if
+                                            (match e with
+                                              | Sum.inl (x, y) =>
+                                                if x = 0 then some (0, y) else if x = 1 then some (1, y) else none
+                                              | Sum.inr (x, y) => some (x, y.succ)) =
+                                              some v then
+                                          x⁻¹
+                                        else 1 then
+                                  1
+                                else 0
+                          | Sum.inr x => fun c d => if c = d ∧ c (Sum.inl (x, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0)
+                    ((List.ofFn fun x => List.ofFn fun y => Sum.inl (Sum.inl (x, y))).flatten ++
+                        (List.ofFn fun x => List.ofFn fun y => Sum.inl (Sum.inr (x, y))).flatten ++
+                      List.ofFn fun x => Sum.inr x)).prod *
+                ((((fun out inp =>
+                        if
+                            out = fun edge =>
+                              match edge with
+                              | Sum.inl (x_2, snd) => if x_2 = 2 then inp edge * (↑x)⁻¹ else inp edge
+                              | Sum.inr val => inp edge then
+                          1
+                        else 0) *
+                      fun out inp =>
+                      if out = inp ∧ inp (Sum.inl (2, 2)) ∈ Finset.image (fun h => h * ↑x) {1, Equiv.swap 0 1} then 1
+                      else 0) *
+                    fun c d => if c = d ∧ c (Sum.inl (1, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) *
+                  fun c d => if c = d ∧ c (Sum.inl (0, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0)).conjTranspose *
+            ((List.map
+                  (fun i =>
+                    if x_1 i = 0 then
+                      match i with
+                      | Sum.inl (Sum.inl p) => fun c d =>
+                        if
+                            c = d ∧
+                              (if p.1 = 0 then
+                                  c (Sum.inl (0, p.2.castSucc)) * c (Sum.inr (0, p.2)) * (c (Sum.inl (0, p.2.succ)))⁻¹
+                                else
+                                  if p.1 = 1 then
+                                    c (Sum.inl (1, p.2.castSucc)) * c (Sum.inr (1, p.2)) *
+                                        (c (Sum.inl (1, p.2.succ)))⁻¹ *
+                                      (c (Sum.inr (0, p.2)))⁻¹
+                                  else
+                                    c (Sum.inl (2, p.2.castSucc)) * (c (Sum.inl (2, p.2.succ)))⁻¹ *
+                                      (c (Sum.inr (1, p.2)))⁻¹) =
+                                1 then
+                          1
+                        else 0
+                      | Sum.inl (Sum.inr v) => fun c d =>
+                        (↑(if v.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ).card)⁻¹ *
+                          ∑ x ∈ if v.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ,
+                            if
+                                c = fun e =>
+                                  (if
+                                          (match e with
+                                            | Sum.inl (x, y) =>
+                                              if x = 0 then none else if x = 1 then some (0, y) else some (1, y)
+                                            | Sum.inr (x, y) => some (x, y.castSucc)) =
+                                            some v then
+                                        x
+                                      else 1) *
+                                      d e *
+                                    if
+                                        (match e with
+                                          | Sum.inl (x, y) =>
+                                            if x = 0 then some (0, y) else if x = 1 then some (1, y) else none
+                                          | Sum.inr (x, y) => some (x, y.succ)) =
+                                          some v then
+                                      x⁻¹
+                                    else 1 then
+                              1
+                            else 0
+                      | Sum.inr x => fun c d => if c = d ∧ c (Sum.inl (x, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0
+                    else
+                      1 -
+                        match i with
+                        | Sum.inl (Sum.inl p) => fun c d =>
+                          if
+                              c = d ∧
+                                (if p.1 = 0 then
+                                    c (Sum.inl (0, p.2.castSucc)) * c (Sum.inr (0, p.2)) * (c (Sum.inl (0, p.2.succ)))⁻¹
+                                  else
+                                    if p.1 = 1 then
+                                      c (Sum.inl (1, p.2.castSucc)) * c (Sum.inr (1, p.2)) *
+                                          (c (Sum.inl (1, p.2.succ)))⁻¹ *
+                                        (c (Sum.inr (0, p.2)))⁻¹
+                                    else
+                                      c (Sum.inl (2, p.2.castSucc)) * (c (Sum.inl (2, p.2.succ)))⁻¹ *
+                                        (c (Sum.inr (1, p.2)))⁻¹) =
+                                  1 then
+                            1
+                          else 0
+                        | Sum.inl (Sum.inr v) => fun c d =>
+                          (↑(if v.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ).card)⁻¹ *
+                            ∑ x ∈ if v.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ,
+                              if
+                                  c = fun e =>
+                                    (if
+                                            (match e with
+                                              | Sum.inl (x, y) =>
+                                                if x = 0 then none else if x = 1 then some (0, y) else some (1, y)
+                                              | Sum.inr (x, y) => some (x, y.castSucc)) =
+                                              some v then
+                                          x
+                                        else 1) *
+                                        d e *
+                                      if
+                                          (match e with
+                                            | Sum.inl (x, y) =>
+                                              if x = 0 then some (0, y) else if x = 1 then some (1, y) else none
+                                            | Sum.inr (x, y) => some (x, y.succ)) =
+                                            some v then
+                                        x⁻¹
+                                      else 1 then
+                                1
+                              else 0
+                        | Sum.inr x => fun c d => if c = d ∧ c (Sum.inl (x, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0)
+                  ((List.ofFn fun x => List.ofFn fun y => Sum.inl (Sum.inl (x, y))).flatten ++
+                      (List.ofFn fun x => List.ofFn fun y => Sum.inl (Sum.inr (x, y))).flatten ++
+                    List.ofFn fun x => Sum.inr x)).prod *
+              ((((fun out inp =>
+                      if
+                          out = fun edge =>
+                            match edge with
+                            | Sum.inl (x_2, snd) => if x_2 = 2 then inp edge * (↑x)⁻¹ else inp edge
+                            | Sum.inr val => inp edge then
+                        1
+                      else 0) *
+                    fun out inp =>
+                    if out = inp ∧ inp (Sum.inl (2, 2)) ∈ Finset.image (fun h => h * ↑x) {1, Equiv.swap 0 1} then 1
+                    else 0) *
+                  fun c d => if c = d ∧ c (Sum.inl (1, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) *
+                fun c d => if c = d ∧ c (Sum.inl (0, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0)) =
+    1
+x✝² : ↥{1, Equiv.swap 1 2, Equiv.swap 0 2}
+a✝² : x✝² ∈ Finset.univ
+x✝¹ : (Fin 3 × Fin 2 ⊕ Fin 2 × Fin 3) ⊕ Fin 3 → Fin 2
+a✝¹ : x✝¹ ∈ Finset.univ
+x✝ : (Fin 3 × Fin 2 ⊕ Fin 2 × Fin 3) ⊕ Fin 3
+a✝ : ¬x✝¹ x✝ = 0
+⊢ (match x✝ with
+    | Sum.inl (Sum.inl p) => fun c d =>
+      if
+          c = d ∧
+            (if p.1 = 0 then c (Sum.inl (0, p.2.castSucc)) * c (Sum.inr (0, p.2)) * (c (Sum.inl (0, p.2.succ)))⁻¹
+              else
+                if p.1 = 1 then
+                  c (Sum.inl (1, p.2.castSucc)) * c (Sum.inr (1, p.2)) * (c (Sum.inl (1, p.2.succ)))⁻¹ *
+                    (c (Sum.inr (0, p.2)))⁻¹
+                else c (Sum.inl (2, p.2.castSucc)) * (c (Sum.inl (2, p.2.succ)))⁻¹ * (c (Sum.inr (1, p.2)))⁻¹) =
+              1 then
+        1
+      else 0
+    | Sum.inl (Sum.inr v) => fun c d =>
+      (↑(if v.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ).card)⁻¹ *
+        ∑ x ∈ if v.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ,
+          if
+              c = fun e =>
+                (if
+                        (match e with
+                          | Sum.inl (x, y) => if x = 0 then none else if x = 1 then some (0, y) else some (1, y)
+                          | Sum.inr (x, y) => some (x, y.castSucc)) =
+                          some v then
+                      x
+                    else 1) *
+                    d e *
+                  if
+                      (match e with
+                        | Sum.inl (x, y) => if x = 0 then some (0, y) else if x = 1 then some (1, y) else none
+                        | Sum.inr (x, y) => some (x, y.succ)) =
+                        some v then
+                    x⁻¹
+                  else 1 then
+            1
+          else 0
+    | Sum.inr x => fun c d => if c = d ∧ c (Sum.inl (x, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) =
+    outputChecks x✝
+
+case e'_6.a.a.e'_5.e'_6
+G : Type := Equiv.Perm (Fin 3)
+a : G := Equiv.swap 0 1
+H : Finset G := {1, a}
+V : Type := Fin 2 × Fin 3
+E : Type := Fin 3 × Fin 3 ⊕ Fin 2 × Fin 2
+C : Type := E → G
+F : Type := Fin 3 × Fin 2
+I : Type := F ⊕ V
+O : Type := I ⊕ Fin 3
+src : E → Option V :=
+  fun e =>
+    match e with
+    | Sum.inl (x, y) => if x = 0 then none else if x = 1 then some (0, y) else some (1, y)
+    | Sum.inr (x, y) => some (x, y.castSucc)
+tgt : E → Option V :=
+  fun e =>
+    match e with
+    | Sum.inl (x, y) => if x = 0 then some (0, y) else if x = 1 then some (1, y) else none
+    | Sum.inr (x, y) => some (x, y.succ)
+action : V → G → C → C := fun v s c e => (if src e = some v then s else 1) * c e * if tgt e = some v then s⁻¹ else 1
+word : F → C → G :=
+  fun p c =>
+    let y := p.2;
+    if p.1 = 0 then c (Sum.inl (0, y.castSucc)) * c (Sum.inr (0, y)) * (c (Sum.inl (0, y.succ)))⁻¹
+    else
+      if p.1 = 1 then
+        c (Sum.inl (1, y.castSucc)) * c (Sum.inr (1, y)) * (c (Sum.inl (1, y.succ)))⁻¹ * (c (Sum.inr (0, y)))⁻¹
+      else c (Sum.inl (2, y.castSucc)) * (c (Sum.inl (2, y.succ)))⁻¹ * (c (Sum.inr (1, y)))⁻¹
+B : F → Matrix C C ℂ := fun p c d => if c = d ∧ word p c = 1 then 1 else 0
+avg : V → Finset G → Matrix C C ℂ := fun v J c d => (↑J.card)⁻¹ * ∑ s ∈ J, if c = action v s d then 1 else 0
+membership : Fin 3 → Matrix C C ℂ := fun x c d => if c = d ∧ c (Sum.inl (x, 2)) ∈ H then 1 else 0
+outputChecks : O → Matrix C C ℂ :=
+  fun i =>
+    match i with
+    | Sum.inl (Sum.inl p) => B p
+    | Sum.inl (Sum.inr v) => avg v (if v.2 = 2 then H else Finset.univ)
+    | Sum.inr x => membership x
+b : G := Equiv.swap 1 2
+c : G := Equiv.swap 0 2
+representatives : Finset G := {1, b, c}
+R : Type := ↥representatives
+Operator : Type := Matrix C C ℂ
+rightCoset : G → Finset G := fun r => Finset.image (fun h => h * r) H
+cosetProjector : R → Operator := fun r out inp => if out = inp ∧ inp (Sum.inl (2, 2)) ∈ rightCoset ↑r then 1 else 0
+binary : Fin 2 → Fin 3 → Operator := fun i x => if i = 0 then membership x else 1 - membership x
+preverification : Fin 2 × Fin 2 → R → Operator := fun ij r => binary ij.1 0 * binary ij.2 1 * cosetProjector r
+boundaryAction : G → C → C :=
+  fun r cfg edge =>
+    match edge with
+    | Sum.inl (x, snd) => if x = 2 then cfg edge * r⁻¹ else cfg edge
+    | Sum.inr val => cfg edge
+T : G → Operator := fun r out inp => if out = boundaryAction r inp then 1 else 0
+D : R → Operator := fun r => T ↑r * cosetProjector r * membership 1 * membership 0
+checkOrder : List O :=
+  (List.ofFn fun x => List.ofFn fun y => Sum.inl (Sum.inl (x, y))).flatten ++
+      (List.ofFn fun x => List.ofFn fun y => Sum.inl (Sum.inr (x, y))).flatten ++
+    List.ofFn fun x => Sum.inr x
+TerminalRecord : Type := O → Fin 2
+terminal : TerminalRecord → Operator :=
+  fun κ => (List.map (fun i => if κ i = 0 then outputChecks i else 1 - outputChecks i) checkOrder).prod
+AbortPair : Type := { ij // ij ≠ (0, 0) }
+Leaf : Type := AbortPair × R ⊕ R × TerminalRecord
+accepted : Leaf → Prop :=
+  fun leaf =>
+    match leaf with
+    | Sum.inl val => False
+    | Sum.inr (fst, κ) => κ = fun x => 0
+kraus : Leaf → Operator :=
+  fun leaf =>
+    match leaf with
+    | Sum.inl (ij, r) => preverification (↑ij) r
+    | Sum.inr (r, κ) => terminal κ * D r
+hR : Fintype.card R = 3
+hA : Fintype.card AbortPair = 3
+hO : Fintype.card O = 15
+X : Operator
+this✝ : Fintype C := Fintype.ofFinite C
+this : DecidableEq C := Classical.decEq C
+h :
+  ∑ x with x ≠ (0, 0),
+        ∑ x_1,
+          (((if x.1 = 0 then fun c d => if c = d ∧ c (Sum.inl (0, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0
+                  else 1 - fun c d => if c = d ∧ c (Sum.inl (0, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) *
+                  if x.2 = 0 then fun c d => if c = d ∧ c (Sum.inl (1, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0
+                  else 1 - fun c d => if c = d ∧ c (Sum.inl (1, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) *
+                fun out inp =>
+                if out = inp ∧ inp (Sum.inl (2, 2)) ∈ Finset.image (fun h => h * ↑x_1) {1, Equiv.swap 0 1} then 1
+                else 0).conjTranspose *
+            (((if x.1 = 0 then fun c d => if c = d ∧ c (Sum.inl (0, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0
+                else 1 - fun c d => if c = d ∧ c (Sum.inl (0, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) *
+                if x.2 = 0 then fun c d => if c = d ∧ c (Sum.inl (1, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0
+                else 1 - fun c d => if c = d ∧ c (Sum.inl (1, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) *
+              fun out inp =>
+              if out = inp ∧ inp (Sum.inl (2, 2)) ∈ Finset.image (fun h => h * ↑x_1) {1, Equiv.swap 0 1} then 1
+              else 0) +
+      ∑ x,
+        ∑ x_1,
+          ((List.map
+                    (fun i =>
+                      if x_1 i = 0 then
+                        match i with
+                        | Sum.inl (Sum.inl p) => fun c d =>
+                          if
+                              c = d ∧
+                                (if p.1 = 0 then
+                                    c (Sum.inl (0, p.2.castSucc)) * c (Sum.inr (0, p.2)) * (c (Sum.inl (0, p.2.succ)))⁻¹
+                                  else
+                                    if p.1 = 1 then
+                                      c (Sum.inl (1, p.2.castSucc)) * c (Sum.inr (1, p.2)) *
+                                          (c (Sum.inl (1, p.2.succ)))⁻¹ *
+                                        (c (Sum.inr (0, p.2)))⁻¹
+                                    else
+                                      c (Sum.inl (2, p.2.castSucc)) * (c (Sum.inl (2, p.2.succ)))⁻¹ *
+                                        (c (Sum.inr (1, p.2)))⁻¹) =
+                                  1 then
+                            1
+                          else 0
+                        | Sum.inl (Sum.inr v) => fun c d =>
+                          (↑(if v.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ).card)⁻¹ *
+                            ∑ x ∈ if v.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ,
+                              if
+                                  c = fun e =>
+                                    (if
+                                            (match e with
+                                              | Sum.inl (x, y) =>
+                                                if x = 0 then none else if x = 1 then some (0, y) else some (1, y)
+                                              | Sum.inr (x, y) => some (x, y.castSucc)) =
+                                              some v then
+                                          x
+                                        else 1) *
+                                        d e *
+                                      if
+                                          (match e with
+                                            | Sum.inl (x, y) =>
+                                              if x = 0 then some (0, y) else if x = 1 then some (1, y) else none
+                                            | Sum.inr (x, y) => some (x, y.succ)) =
+                                            some v then
+                                        x⁻¹
+                                      else 1 then
+                                1
+                              else 0
+                        | Sum.inr x => fun c d => if c = d ∧ c (Sum.inl (x, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0
+                      else
+                        1 -
+                          match i with
+                          | Sum.inl (Sum.inl p) => fun c d =>
+                            if
+                                c = d ∧
+                                  (if p.1 = 0 then
+                                      c (Sum.inl (0, p.2.castSucc)) * c (Sum.inr (0, p.2)) *
+                                        (c (Sum.inl (0, p.2.succ)))⁻¹
+                                    else
+                                      if p.1 = 1 then
+                                        c (Sum.inl (1, p.2.castSucc)) * c (Sum.inr (1, p.2)) *
+                                            (c (Sum.inl (1, p.2.succ)))⁻¹ *
+                                          (c (Sum.inr (0, p.2)))⁻¹
+                                      else
+                                        c (Sum.inl (2, p.2.castSucc)) * (c (Sum.inl (2, p.2.succ)))⁻¹ *
+                                          (c (Sum.inr (1, p.2)))⁻¹) =
+                                    1 then
+                              1
+                            else 0
+                          | Sum.inl (Sum.inr v) => fun c d =>
+                            (↑(if v.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ).card)⁻¹ *
+                              ∑ x ∈ if v.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ,
+                                if
+                                    c = fun e =>
+                                      (if
+                                              (match e with
+                                                | Sum.inl (x, y) =>
+                                                  if x = 0 then none else if x = 1 then some (0, y) else some (1, y)
+                                                | Sum.inr (x, y) => some (x, y.castSucc)) =
+                                                some v then
+                                            x
+                                          else 1) *
+                                          d e *
+                                        if
+                                            (match e with
+                                              | Sum.inl (x, y) =>
+                                                if x = 0 then some (0, y) else if x = 1 then some (1, y) else none
+                                              | Sum.inr (x, y) => some (x, y.succ)) =
+                                              some v then
+                                          x⁻¹
+                                        else 1 then
+                                  1
+                                else 0
+                          | Sum.inr x => fun c d => if c = d ∧ c (Sum.inl (x, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0)
+                    ((List.ofFn fun x => List.ofFn fun y => Sum.inl (Sum.inl (x, y))).flatten ++
+                        (List.ofFn fun x => List.ofFn fun y => Sum.inl (Sum.inr (x, y))).flatten ++
+                      List.ofFn fun x => Sum.inr x)).prod *
+                ((((fun out inp =>
+                        if
+                            out = fun edge =>
+                              match edge with
+                              | Sum.inl (x_2, snd) => if x_2 = 2 then inp edge * (↑x)⁻¹ else inp edge
+                              | Sum.inr val => inp edge then
+                          1
+                        else 0) *
+                      fun out inp =>
+                      if out = inp ∧ inp (Sum.inl (2, 2)) ∈ Finset.image (fun h => h * ↑x) {1, Equiv.swap 0 1} then 1
+                      else 0) *
+                    fun c d => if c = d ∧ c (Sum.inl (1, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) *
+                  fun c d => if c = d ∧ c (Sum.inl (0, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0)).conjTranspose *
+            ((List.map
+                  (fun i =>
+                    if x_1 i = 0 then
+                      match i with
+                      | Sum.inl (Sum.inl p) => fun c d =>
+                        if
+                            c = d ∧
+                              (if p.1 = 0 then
+                                  c (Sum.inl (0, p.2.castSucc)) * c (Sum.inr (0, p.2)) * (c (Sum.inl (0, p.2.succ)))⁻¹
+                                else
+                                  if p.1 = 1 then
+                                    c (Sum.inl (1, p.2.castSucc)) * c (Sum.inr (1, p.2)) *
+                                        (c (Sum.inl (1, p.2.succ)))⁻¹ *
+                                      (c (Sum.inr (0, p.2)))⁻¹
+                                  else
+                                    c (Sum.inl (2, p.2.castSucc)) * (c (Sum.inl (2, p.2.succ)))⁻¹ *
+                                      (c (Sum.inr (1, p.2)))⁻¹) =
+                                1 then
+                          1
+                        else 0
+                      | Sum.inl (Sum.inr v) => fun c d =>
+                        (↑(if v.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ).card)⁻¹ *
+                          ∑ x ∈ if v.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ,
+                            if
+                                c = fun e =>
+                                  (if
+                                          (match e with
+                                            | Sum.inl (x, y) =>
+                                              if x = 0 then none else if x = 1 then some (0, y) else some (1, y)
+                                            | Sum.inr (x, y) => some (x, y.castSucc)) =
+                                            some v then
+                                        x
+                                      else 1) *
+                                      d e *
+                                    if
+                                        (match e with
+                                          | Sum.inl (x, y) =>
+                                            if x = 0 then some (0, y) else if x = 1 then some (1, y) else none
+                                          | Sum.inr (x, y) => some (x, y.succ)) =
+                                          some v then
+                                      x⁻¹
+                                    else 1 then
+                              1
+                            else 0
+                      | Sum.inr x => fun c d => if c = d ∧ c (Sum.inl (x, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0
+                    else
+                      1 -
+                        match i with
+                        | Sum.inl (Sum.inl p) => fun c d =>
+                          if
+                              c = d ∧
+                                (if p.1 = 0 then
+                                    c (Sum.inl (0, p.2.castSucc)) * c (Sum.inr (0, p.2)) * (c (Sum.inl (0, p.2.succ)))⁻¹
+                                  else
+                                    if p.1 = 1 then
+                                      c (Sum.inl (1, p.2.castSucc)) * c (Sum.inr (1, p.2)) *
+                                          (c (Sum.inl (1, p.2.succ)))⁻¹ *
+                                        (c (Sum.inr (0, p.2)))⁻¹
+                                    else
+                                      c (Sum.inl (2, p.2.castSucc)) * (c (Sum.inl (2, p.2.succ)))⁻¹ *
+                                        (c (Sum.inr (1, p.2)))⁻¹) =
+                                  1 then
+                            1
+                          else 0
+                        | Sum.inl (Sum.inr v) => fun c d =>
+                          (↑(if v.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ).card)⁻¹ *
+                            ∑ x ∈ if v.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ,
+                              if
+                                  c = fun e =>
+                                    (if
+                                            (match e with
+                                              | Sum.inl (x, y) =>
+                                                if x = 0 then none else if x = 1 then some (0, y) else some (1, y)
+                                              | Sum.inr (x, y) => some (x, y.castSucc)) =
+                                              some v then
+                                          x
+                                        else 1) *
+                                        d e *
+                                      if
+                                          (match e with
+                                            | Sum.inl (x, y) =>
+                                              if x = 0 then some (0, y) else if x = 1 then some (1, y) else none
+                                            | Sum.inr (x, y) => some (x, y.succ)) =
+                                            some v then
+                                        x⁻¹
+                                      else 1 then
+                                1
+                              else 0
+                        | Sum.inr x => fun c d => if c = d ∧ c (Sum.inl (x, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0)
+                  ((List.ofFn fun x => List.ofFn fun y => Sum.inl (Sum.inl (x, y))).flatten ++
+                      (List.ofFn fun x => List.ofFn fun y => Sum.inl (Sum.inr (x, y))).flatten ++
+                    List.ofFn fun x => Sum.inr x)).prod *
+              ((((fun out inp =>
+                      if
+                          out = fun edge =>
+                            match edge with
+                            | Sum.inl (x_2, snd) => if x_2 = 2 then inp edge * (↑x)⁻¹ else inp edge
+                            | Sum.inr val => inp edge then
+                        1
+                      else 0) *
+                    fun out inp =>
+                    if out = inp ∧ inp (Sum.inl (2, 2)) ∈ Finset.image (fun h => h * ↑x) {1, Equiv.swap 0 1} then 1
+                    else 0) *
+                  fun c d => if c = d ∧ c (Sum.inl (1, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) *
+                fun c d => if c = d ∧ c (Sum.inl (0, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0)) =
+    1
+x✝¹ : ↥{1, Equiv.swap 1 2, Equiv.swap 0 2}
+a✝¹ : x✝¹ ∈ Finset.univ
+x✝ : (Fin 3 × Fin 2 ⊕ Fin 2 × Fin 3) ⊕ Fin 3 → Fin 2
+a✝ : x✝ ∈ Finset.univ
+⊢ ((((fun out inp =>
+            if
+                out = fun edge =>
+                  match edge with
+                  | Sum.inl (x, snd) => if x = 2 then inp edge * (↑x✝¹)⁻¹ else inp edge
+                  | Sum.inr val => inp edge then
+              1
+            else 0) *
+          fun out inp =>
+          if out = inp ∧ inp (Sum.inl (2, 2)) ∈ Finset.image (fun h => h * ↑x✝¹) {1, Equiv.swap 0 1} then 1 else 0) *
+        fun c d => if c = d ∧ c (Sum.inl (1, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) *
+      fun c d => if c = d ∧ c (Sum.inl (0, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) =
+    D x✝¹
+
+case e'_6.a.a.e'_6.e'_5.e'_4.h₂
+G : Type := Equiv.Perm (Fin 3)
+a : G := Equiv.swap 0 1
+H : Finset G := {1, a}
+V : Type := Fin 2 × Fin 3
+E : Type := Fin 3 × Fin 3 ⊕ Fin 2 × Fin 2
+C : Type := E → G
+F : Type := Fin 3 × Fin 2
+I : Type := F ⊕ V
+O : Type := I ⊕ Fin 3
+src : E → Option V :=
+  fun e =>
+    match e with
+    | Sum.inl (x, y) => if x = 0 then none else if x = 1 then some (0, y) else some (1, y)
+    | Sum.inr (x, y) => some (x, y.castSucc)
+tgt : E → Option V :=
+  fun e =>
+    match e with
+    | Sum.inl (x, y) => if x = 0 then some (0, y) else if x = 1 then some (1, y) else none
+    | Sum.inr (x, y) => some (x, y.succ)
+action : V → G → C → C := fun v s c e => (if src e = some v then s else 1) * c e * if tgt e = some v then s⁻¹ else 1
+word : F → C → G :=
+  fun p c =>
+    let y := p.2;
+    if p.1 = 0 then c (Sum.inl (0, y.castSucc)) * c (Sum.inr (0, y)) * (c (Sum.inl (0, y.succ)))⁻¹
+    else
+      if p.1 = 1 then
+        c (Sum.inl (1, y.castSucc)) * c (Sum.inr (1, y)) * (c (Sum.inl (1, y.succ)))⁻¹ * (c (Sum.inr (0, y)))⁻¹
+      else c (Sum.inl (2, y.castSucc)) * (c (Sum.inl (2, y.succ)))⁻¹ * (c (Sum.inr (1, y)))⁻¹
+B : F → Matrix C C ℂ := fun p c d => if c = d ∧ word p c = 1 then 1 else 0
+avg : V → Finset G → Matrix C C ℂ := fun v J c d => (↑J.card)⁻¹ * ∑ s ∈ J, if c = action v s d then 1 else 0
+membership : Fin 3 → Matrix C C ℂ := fun x c d => if c = d ∧ c (Sum.inl (x, 2)) ∈ H then 1 else 0
+outputChecks : O → Matrix C C ℂ :=
+  fun i =>
+    match i with
+    | Sum.inl (Sum.inl p) => B p
+    | Sum.inl (Sum.inr v) => avg v (if v.2 = 2 then H else Finset.univ)
+    | Sum.inr x => membership x
+b : G := Equiv.swap 1 2
+c : G := Equiv.swap 0 2
+representatives : Finset G := {1, b, c}
+R : Type := ↥representatives
+Operator : Type := Matrix C C ℂ
+rightCoset : G → Finset G := fun r => Finset.image (fun h => h * r) H
+cosetProjector : R → Operator := fun r out inp => if out = inp ∧ inp (Sum.inl (2, 2)) ∈ rightCoset ↑r then 1 else 0
+binary : Fin 2 → Fin 3 → Operator := fun i x => if i = 0 then membership x else 1 - membership x
+preverification : Fin 2 × Fin 2 → R → Operator := fun ij r => binary ij.1 0 * binary ij.2 1 * cosetProjector r
+boundaryAction : G → C → C :=
+  fun r cfg edge =>
+    match edge with
+    | Sum.inl (x, snd) => if x = 2 then cfg edge * r⁻¹ else cfg edge
+    | Sum.inr val => cfg edge
+T : G → Operator := fun r out inp => if out = boundaryAction r inp then 1 else 0
+D : R → Operator := fun r => T ↑r * cosetProjector r * membership 1 * membership 0
+checkOrder : List O :=
+  (List.ofFn fun x => List.ofFn fun y => Sum.inl (Sum.inl (x, y))).flatten ++
+      (List.ofFn fun x => List.ofFn fun y => Sum.inl (Sum.inr (x, y))).flatten ++
+    List.ofFn fun x => Sum.inr x
+TerminalRecord : Type := O → Fin 2
+terminal : TerminalRecord → Operator :=
+  fun κ => (List.map (fun i => if κ i = 0 then outputChecks i else 1 - outputChecks i) checkOrder).prod
+AbortPair : Type := { ij // ij ≠ (0, 0) }
+Leaf : Type := AbortPair × R ⊕ R × TerminalRecord
+accepted : Leaf → Prop :=
+  fun leaf =>
+    match leaf with
+    | Sum.inl val => False
+    | Sum.inr (fst, κ) => κ = fun x => 0
+kraus : Leaf → Operator :=
+  fun leaf =>
+    match leaf with
+    | Sum.inl (ij, r) => preverification (↑ij) r
+    | Sum.inr (r, κ) => terminal κ * D r
+hR : Fintype.card R = 3
+hA : Fintype.card AbortPair = 3
+hO : Fintype.card O = 15
+X : Operator
+this✝ : Fintype C := Fintype.ofFinite C
+this : DecidableEq C := Classical.decEq C
+h :
+  ∑ x with x ≠ (0, 0),
+        ∑ x_1,
+          (((if x.1 = 0 then fun c d => if c = d ∧ c (Sum.inl (0, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0
+                  else 1 - fun c d => if c = d ∧ c (Sum.inl (0, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) *
+                  if x.2 = 0 then fun c d => if c = d ∧ c (Sum.inl (1, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0
+                  else 1 - fun c d => if c = d ∧ c (Sum.inl (1, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) *
+                fun out inp =>
+                if out = inp ∧ inp (Sum.inl (2, 2)) ∈ Finset.image (fun h => h * ↑x_1) {1, Equiv.swap 0 1} then 1
+                else 0).conjTranspose *
+            (((if x.1 = 0 then fun c d => if c = d ∧ c (Sum.inl (0, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0
+                else 1 - fun c d => if c = d ∧ c (Sum.inl (0, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) *
+                if x.2 = 0 then fun c d => if c = d ∧ c (Sum.inl (1, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0
+                else 1 - fun c d => if c = d ∧ c (Sum.inl (1, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) *
+              fun out inp =>
+              if out = inp ∧ inp (Sum.inl (2, 2)) ∈ Finset.image (fun h => h * ↑x_1) {1, Equiv.swap 0 1} then 1
+              else 0) +
+      ∑ x,
+        ∑ x_1,
+          ((List.map
+                    (fun i =>
+                      if x_1 i = 0 then
+                        match i with
+                        | Sum.inl (Sum.inl p) => fun c d =>
+                          if
+                              c = d ∧
+                                (if p.1 = 0 then
+                                    c (Sum.inl (0, p.2.castSucc)) * c (Sum.inr (0, p.2)) * (c (Sum.inl (0, p.2.succ)))⁻¹
+                                  else
+                                    if p.1 = 1 then
+                                      c (Sum.inl (1, p.2.castSucc)) * c (Sum.inr (1, p.2)) *
+                                          (c (Sum.inl (1, p.2.succ)))⁻¹ *
+                                        (c (Sum.inr (0, p.2)))⁻¹
+                                    else
+                                      c (Sum.inl (2, p.2.castSucc)) * (c (Sum.inl (2, p.2.succ)))⁻¹ *
+                                        (c (Sum.inr (1, p.2)))⁻¹) =
+                                  1 then
+                            1
+                          else 0
+                        | Sum.inl (Sum.inr v) => fun c d =>
+                          (↑(if v.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ).card)⁻¹ *
+                            ∑ x ∈ if v.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ,
+                              if
+                                  c = fun e =>
+                                    (if
+                                            (match e with
+                                              | Sum.inl (x, y) =>
+                                                if x = 0 then none else if x = 1 then some (0, y) else some (1, y)
+                                              | Sum.inr (x, y) => some (x, y.castSucc)) =
+                                              some v then
+                                          x
+                                        else 1) *
+                                        d e *
+                                      if
+                                          (match e with
+                                            | Sum.inl (x, y) =>
+                                              if x = 0 then some (0, y) else if x = 1 then some (1, y) else none
+                                            | Sum.inr (x, y) => some (x, y.succ)) =
+                                            some v then
+                                        x⁻¹
+                                      else 1 then
+                                1
+                              else 0
+                        | Sum.inr x => fun c d => if c = d ∧ c (Sum.inl (x, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0
+                      else
+                        1 -
+                          match i with
+                          | Sum.inl (Sum.inl p) => fun c d =>
+                            if
+                                c = d ∧
+                                  (if p.1 = 0 then
+                                      c (Sum.inl (0, p.2.castSucc)) * c (Sum.inr (0, p.2)) *
+                                        (c (Sum.inl (0, p.2.succ)))⁻¹
+                                    else
+                                      if p.1 = 1 then
+                                        c (Sum.inl (1, p.2.castSucc)) * c (Sum.inr (1, p.2)) *
+                                            (c (Sum.inl (1, p.2.succ)))⁻¹ *
+                                          (c (Sum.inr (0, p.2)))⁻¹
+                                      else
+                                        c (Sum.inl (2, p.2.castSucc)) * (c (Sum.inl (2, p.2.succ)))⁻¹ *
+                                          (c (Sum.inr (1, p.2)))⁻¹) =
+                                    1 then
+                              1
+                            else 0
+                          | Sum.inl (Sum.inr v) => fun c d =>
+                            (↑(if v.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ).card)⁻¹ *
+                              ∑ x ∈ if v.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ,
+                                if
+                                    c = fun e =>
+                                      (if
+                                              (match e with
+                                                | Sum.inl (x, y) =>
+                                                  if x = 0 then none else if x = 1 then some (0, y) else some (1, y)
+                                                | Sum.inr (x, y) => some (x, y.castSucc)) =
+                                                some v then
+                                            x
+                                          else 1) *
+                                          d e *
+                                        if
+                                            (match e with
+                                              | Sum.inl (x, y) =>
+                                                if x = 0 then some (0, y) else if x = 1 then some (1, y) else none
+                                              | Sum.inr (x, y) => some (x, y.succ)) =
+                                              some v then
+                                          x⁻¹
+                                        else 1 then
+                                  1
+                                else 0
+                          | Sum.inr x => fun c d => if c = d ∧ c (Sum.inl (x, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0)
+                    ((List.ofFn fun x => List.ofFn fun y => Sum.inl (Sum.inl (x, y))).flatten ++
+                        (List.ofFn fun x => List.ofFn fun y => Sum.inl (Sum.inr (x, y))).flatten ++
+                      List.ofFn fun x => Sum.inr x)).prod *
+                ((((fun out inp =>
+                        if
+                            out = fun edge =>
+                              match edge with
+                              | Sum.inl (x_2, snd) => if x_2 = 2 then inp edge * (↑x)⁻¹ else inp edge
+                              | Sum.inr val => inp edge then
+                          1
+                        else 0) *
+                      fun out inp =>
+                      if out = inp ∧ inp (Sum.inl (2, 2)) ∈ Finset.image (fun h => h * ↑x) {1, Equiv.swap 0 1} then 1
+                      else 0) *
+                    fun c d => if c = d ∧ c (Sum.inl (1, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) *
+                  fun c d => if c = d ∧ c (Sum.inl (0, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0)).conjTranspose *
+            ((List.map
+                  (fun i =>
+                    if x_1 i = 0 then
+                      match i with
+                      | Sum.inl (Sum.inl p) => fun c d =>
+                        if
+                            c = d ∧
+                              (if p.1 = 0 then
+                                  c (Sum.inl (0, p.2.castSucc)) * c (Sum.inr (0, p.2)) * (c (Sum.inl (0, p.2.succ)))⁻¹
+                                else
+                                  if p.1 = 1 then
+                                    c (Sum.inl (1, p.2.castSucc)) * c (Sum.inr (1, p.2)) *
+                                        (c (Sum.inl (1, p.2.succ)))⁻¹ *
+                                      (c (Sum.inr (0, p.2)))⁻¹
+                                  else
+                                    c (Sum.inl (2, p.2.castSucc)) * (c (Sum.inl (2, p.2.succ)))⁻¹ *
+                                      (c (Sum.inr (1, p.2)))⁻¹) =
+                                1 then
+                          1
+                        else 0
+                      | Sum.inl (Sum.inr v) => fun c d =>
+                        (↑(if v.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ).card)⁻¹ *
+                          ∑ x ∈ if v.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ,
+                            if
+                                c = fun e =>
+                                  (if
+                                          (match e with
+                                            | Sum.inl (x, y) =>
+                                              if x = 0 then none else if x = 1 then some (0, y) else some (1, y)
+                                            | Sum.inr (x, y) => some (x, y.castSucc)) =
+                                            some v then
+                                        x
+                                      else 1) *
+                                      d e *
+                                    if
+                                        (match e with
+                                          | Sum.inl (x, y) =>
+                                            if x = 0 then some (0, y) else if x = 1 then some (1, y) else none
+                                          | Sum.inr (x, y) => some (x, y.succ)) =
+                                          some v then
+                                      x⁻¹
+                                    else 1 then
+                              1
+                            else 0
+                      | Sum.inr x => fun c d => if c = d ∧ c (Sum.inl (x, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0
+                    else
+                      1 -
+                        match i with
+                        | Sum.inl (Sum.inl p) => fun c d =>
+                          if
+                              c = d ∧
+                                (if p.1 = 0 then
+                                    c (Sum.inl (0, p.2.castSucc)) * c (Sum.inr (0, p.2)) * (c (Sum.inl (0, p.2.succ)))⁻¹
+                                  else
+                                    if p.1 = 1 then
+                                      c (Sum.inl (1, p.2.castSucc)) * c (Sum.inr (1, p.2)) *
+                                          (c (Sum.inl (1, p.2.succ)))⁻¹ *
+                                        (c (Sum.inr (0, p.2)))⁻¹
+                                    else
+                                      c (Sum.inl (2, p.2.castSucc)) * (c (Sum.inl (2, p.2.succ)))⁻¹ *
+                                        (c (Sum.inr (1, p.2)))⁻¹) =
+                                  1 then
+                            1
+                          else 0
+                        | Sum.inl (Sum.inr v) => fun c d =>
+                          (↑(if v.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ).card)⁻¹ *
+                            ∑ x ∈ if v.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ,
+                              if
+                                  c = fun e =>
+                                    (if
+                                            (match e with
+                                              | Sum.inl (x, y) =>
+                                                if x = 0 then none else if x = 1 then some (0, y) else some (1, y)
+                                              | Sum.inr (x, y) => some (x, y.castSucc)) =
+                                              some v then
+                                          x
+                                        else 1) *
+                                        d e *
+                                      if
+                                          (match e with
+                                            | Sum.inl (x, y) =>
+                                              if x = 0 then some (0, y) else if x = 1 then some (1, y) else none
+                                            | Sum.inr (x, y) => some (x, y.succ)) =
+                                            some v then
+                                        x⁻¹
+                                      else 1 then
+                                1
+                              else 0
+                        | Sum.inr x => fun c d => if c = d ∧ c (Sum.inl (x, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0)
+                  ((List.ofFn fun x => List.ofFn fun y => Sum.inl (Sum.inl (x, y))).flatten ++
+                      (List.ofFn fun x => List.ofFn fun y => Sum.inl (Sum.inr (x, y))).flatten ++
+                    List.ofFn fun x => Sum.inr x)).prod *
+              ((((fun out inp =>
+                      if
+                          out = fun edge =>
+                            match edge with
+                            | Sum.inl (x_2, snd) => if x_2 = 2 then inp edge * (↑x)⁻¹ else inp edge
+                            | Sum.inr val => inp edge then
+                        1
+                      else 0) *
+                    fun out inp =>
+                    if out = inp ∧ inp (Sum.inl (2, 2)) ∈ Finset.image (fun h => h * ↑x) {1, Equiv.swap 0 1} then 1
+                    else 0) *
+                  fun c d => if c = d ∧ c (Sum.inl (1, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) *
+                fun c d => if c = d ∧ c (Sum.inl (0, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0)) =
+    1
+x✝² : ↥{1, Equiv.swap 1 2, Equiv.swap 0 2}
+a✝² : x✝² ∈ Finset.univ
+x✝¹ : (Fin 3 × Fin 2 ⊕ Fin 2 × Fin 3) ⊕ Fin 3 → Fin 2
+a✝¹ : x✝¹ ∈ Finset.univ
+x✝ : (Fin 3 × Fin 2 ⊕ Fin 2 × Fin 3) ⊕ Fin 3
+a✝ : x✝¹ x✝ = 0
+⊢ (match x✝ with
+    | Sum.inl (Sum.inl p) => fun c d =>
+      if
+          c = d ∧
+            (if p.1 = 0 then c (Sum.inl (0, p.2.castSucc)) * c (Sum.inr (0, p.2)) * (c (Sum.inl (0, p.2.succ)))⁻¹
+              else
+                if p.1 = 1 then
+                  c (Sum.inl (1, p.2.castSucc)) * c (Sum.inr (1, p.2)) * (c (Sum.inl (1, p.2.succ)))⁻¹ *
+                    (c (Sum.inr (0, p.2)))⁻¹
+                else c (Sum.inl (2, p.2.castSucc)) * (c (Sum.inl (2, p.2.succ)))⁻¹ * (c (Sum.inr (1, p.2)))⁻¹) =
+              1 then
+        1
+      else 0
+    | Sum.inl (Sum.inr v) => fun c d =>
+      (↑(if v.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ).card)⁻¹ *
+        ∑ x ∈ if v.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ,
+          if
+              c = fun e =>
+                (if
+                        (match e with
+                          | Sum.inl (x, y) => if x = 0 then none else if x = 1 then some (0, y) else some (1, y)
+                          | Sum.inr (x, y) => some (x, y.castSucc)) =
+                          some v then
+                      x
+                    else 1) *
+                    d e *
+                  if
+                      (match e with
+                        | Sum.inl (x, y) => if x = 0 then some (0, y) else if x = 1 then some (1, y) else none
+                        | Sum.inr (x, y) => some (x, y.succ)) =
+                        some v then
+                    x⁻¹
+                  else 1 then
+            1
+          else 0
+    | Sum.inr x => fun c d => if c = d ∧ c (Sum.inl (x, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) =
+    outputChecks x✝
+
+case e'_6.a.a.e'_6.e'_5.e'_4.h₃
+G : Type := Equiv.Perm (Fin 3)
+a : G := Equiv.swap 0 1
+H : Finset G := {1, a}
+V : Type := Fin 2 × Fin 3
+E : Type := Fin 3 × Fin 3 ⊕ Fin 2 × Fin 2
+C : Type := E → G
+F : Type := Fin 3 × Fin 2
+I : Type := F ⊕ V
+O : Type := I ⊕ Fin 3
+src : E → Option V :=
+  fun e =>
+    match e with
+    | Sum.inl (x, y) => if x = 0 then none else if x = 1 then some (0, y) else some (1, y)
+    | Sum.inr (x, y) => some (x, y.castSucc)
+tgt : E → Option V :=
+  fun e =>
+    match e with
+    | Sum.inl (x, y) => if x = 0 then some (0, y) else if x = 1 then some (1, y) else none
+    | Sum.inr (x, y) => some (x, y.succ)
+action : V → G → C → C := fun v s c e => (if src e = some v then s else 1) * c e * if tgt e = some v then s⁻¹ else 1
+word : F → C → G :=
+  fun p c =>
+    let y := p.2;
+    if p.1 = 0 then c (Sum.inl (0, y.castSucc)) * c (Sum.inr (0, y)) * (c (Sum.inl (0, y.succ)))⁻¹
+    else
+      if p.1 = 1 then
+        c (Sum.inl (1, y.castSucc)) * c (Sum.inr (1, y)) * (c (Sum.inl (1, y.succ)))⁻¹ * (c (Sum.inr (0, y)))⁻¹
+      else c (Sum.inl (2, y.castSucc)) * (c (Sum.inl (2, y.succ)))⁻¹ * (c (Sum.inr (1, y)))⁻¹
+B : F → Matrix C C ℂ := fun p c d => if c = d ∧ word p c = 1 then 1 else 0
+avg : V → Finset G → Matrix C C ℂ := fun v J c d => (↑J.card)⁻¹ * ∑ s ∈ J, if c = action v s d then 1 else 0
+membership : Fin 3 → Matrix C C ℂ := fun x c d => if c = d ∧ c (Sum.inl (x, 2)) ∈ H then 1 else 0
+outputChecks : O → Matrix C C ℂ :=
+  fun i =>
+    match i with
+    | Sum.inl (Sum.inl p) => B p
+    | Sum.inl (Sum.inr v) => avg v (if v.2 = 2 then H else Finset.univ)
+    | Sum.inr x => membership x
+b : G := Equiv.swap 1 2
+c : G := Equiv.swap 0 2
+representatives : Finset G := {1, b, c}
+R : Type := ↥representatives
+Operator : Type := Matrix C C ℂ
+rightCoset : G → Finset G := fun r => Finset.image (fun h => h * r) H
+cosetProjector : R → Operator := fun r out inp => if out = inp ∧ inp (Sum.inl (2, 2)) ∈ rightCoset ↑r then 1 else 0
+binary : Fin 2 → Fin 3 → Operator := fun i x => if i = 0 then membership x else 1 - membership x
+preverification : Fin 2 × Fin 2 → R → Operator := fun ij r => binary ij.1 0 * binary ij.2 1 * cosetProjector r
+boundaryAction : G → C → C :=
+  fun r cfg edge =>
+    match edge with
+    | Sum.inl (x, snd) => if x = 2 then cfg edge * r⁻¹ else cfg edge
+    | Sum.inr val => cfg edge
+T : G → Operator := fun r out inp => if out = boundaryAction r inp then 1 else 0
+D : R → Operator := fun r => T ↑r * cosetProjector r * membership 1 * membership 0
+checkOrder : List O :=
+  (List.ofFn fun x => List.ofFn fun y => Sum.inl (Sum.inl (x, y))).flatten ++
+      (List.ofFn fun x => List.ofFn fun y => Sum.inl (Sum.inr (x, y))).flatten ++
+    List.ofFn fun x => Sum.inr x
+TerminalRecord : Type := O → Fin 2
+terminal : TerminalRecord → Operator :=
+  fun κ => (List.map (fun i => if κ i = 0 then outputChecks i else 1 - outputChecks i) checkOrder).prod
+AbortPair : Type := { ij // ij ≠ (0, 0) }
+Leaf : Type := AbortPair × R ⊕ R × TerminalRecord
+accepted : Leaf → Prop :=
+  fun leaf =>
+    match leaf with
+    | Sum.inl val => False
+    | Sum.inr (fst, κ) => κ = fun x => 0
+kraus : Leaf → Operator :=
+  fun leaf =>
+    match leaf with
+    | Sum.inl (ij, r) => preverification (↑ij) r
+    | Sum.inr (r, κ) => terminal κ * D r
+hR : Fintype.card R = 3
+hA : Fintype.card AbortPair = 3
+hO : Fintype.card O = 15
+X : Operator
+this✝ : Fintype C := Fintype.ofFinite C
+this : DecidableEq C := Classical.decEq C
+h :
+  ∑ x with x ≠ (0, 0),
+        ∑ x_1,
+          (((if x.1 = 0 then fun c d => if c = d ∧ c (Sum.inl (0, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0
+                  else 1 - fun c d => if c = d ∧ c (Sum.inl (0, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) *
+                  if x.2 = 0 then fun c d => if c = d ∧ c (Sum.inl (1, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0
+                  else 1 - fun c d => if c = d ∧ c (Sum.inl (1, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) *
+                fun out inp =>
+                if out = inp ∧ inp (Sum.inl (2, 2)) ∈ Finset.image (fun h => h * ↑x_1) {1, Equiv.swap 0 1} then 1
+                else 0).conjTranspose *
+            (((if x.1 = 0 then fun c d => if c = d ∧ c (Sum.inl (0, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0
+                else 1 - fun c d => if c = d ∧ c (Sum.inl (0, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) *
+                if x.2 = 0 then fun c d => if c = d ∧ c (Sum.inl (1, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0
+                else 1 - fun c d => if c = d ∧ c (Sum.inl (1, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) *
+              fun out inp =>
+              if out = inp ∧ inp (Sum.inl (2, 2)) ∈ Finset.image (fun h => h * ↑x_1) {1, Equiv.swap 0 1} then 1
+              else 0) +
+      ∑ x,
+        ∑ x_1,
+          ((List.map
+                    (fun i =>
+                      if x_1 i = 0 then
+                        match i with
+                        | Sum.inl (Sum.inl p) => fun c d =>
+                          if
+                              c = d ∧
+                                (if p.1 = 0 then
+                                    c (Sum.inl (0, p.2.castSucc)) * c (Sum.inr (0, p.2)) * (c (Sum.inl (0, p.2.succ)))⁻¹
+                                  else
+                                    if p.1 = 1 then
+                                      c (Sum.inl (1, p.2.castSucc)) * c (Sum.inr (1, p.2)) *
+                                          (c (Sum.inl (1, p.2.succ)))⁻¹ *
+                                        (c (Sum.inr (0, p.2)))⁻¹
+                                    else
+                                      c (Sum.inl (2, p.2.castSucc)) * (c (Sum.inl (2, p.2.succ)))⁻¹ *
+                                        (c (Sum.inr (1, p.2)))⁻¹) =
+                                  1 then
+                            1
+                          else 0
+                        | Sum.inl (Sum.inr v) => fun c d =>
+                          (↑(if v.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ).card)⁻¹ *
+                            ∑ x ∈ if v.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ,
+                              if
+                                  c = fun e =>
+                                    (if
+                                            (match e with
+                                              | Sum.inl (x, y) =>
+                                                if x = 0 then none else if x = 1 then some (0, y) else some (1, y)
+                                              | Sum.inr (x, y) => some (x, y.castSucc)) =
+                                              some v then
+                                          x
+                                        else 1) *
+                                        d e *
+                                      if
+                                          (match e with
+                                            | Sum.inl (x, y) =>
+                                              if x = 0 then some (0, y) else if x = 1 then some (1, y) else none
+                                            | Sum.inr (x, y) => some (x, y.succ)) =
+                                            some v then
+                                        x⁻¹
+                                      else 1 then
+                                1
+                              else 0
+                        | Sum.inr x => fun c d => if c = d ∧ c (Sum.inl (x, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0
+                      else
+                        1 -
+                          match i with
+                          | Sum.inl (Sum.inl p) => fun c d =>
+                            if
+                                c = d ∧
+                                  (if p.1 = 0 then
+                                      c (Sum.inl (0, p.2.castSucc)) * c (Sum.inr (0, p.2)) *
+                                        (c (Sum.inl (0, p.2.succ)))⁻¹
+                                    else
+                                      if p.1 = 1 then
+                                        c (Sum.inl (1, p.2.castSucc)) * c (Sum.inr (1, p.2)) *
+                                            (c (Sum.inl (1, p.2.succ)))⁻¹ *
+                                          (c (Sum.inr (0, p.2)))⁻¹
+                                      else
+                                        c (Sum.inl (2, p.2.castSucc)) * (c (Sum.inl (2, p.2.succ)))⁻¹ *
+                                          (c (Sum.inr (1, p.2)))⁻¹) =
+                                    1 then
+                              1
+                            else 0
+                          | Sum.inl (Sum.inr v) => fun c d =>
+                            (↑(if v.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ).card)⁻¹ *
+                              ∑ x ∈ if v.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ,
+                                if
+                                    c = fun e =>
+                                      (if
+                                              (match e with
+                                                | Sum.inl (x, y) =>
+                                                  if x = 0 then none else if x = 1 then some (0, y) else some (1, y)
+                                                | Sum.inr (x, y) => some (x, y.castSucc)) =
+                                                some v then
+                                            x
+                                          else 1) *
+                                          d e *
+                                        if
+                                            (match e with
+                                              | Sum.inl (x, y) =>
+                                                if x = 0 then some (0, y) else if x = 1 then some (1, y) else none
+                                              | Sum.inr (x, y) => some (x, y.succ)) =
+                                              some v then
+                                          x⁻¹
+                                        else 1 then
+                                  1
+                                else 0
+                          | Sum.inr x => fun c d => if c = d ∧ c (Sum.inl (x, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0)
+                    ((List.ofFn fun x => List.ofFn fun y => Sum.inl (Sum.inl (x, y))).flatten ++
+                        (List.ofFn fun x => List.ofFn fun y => Sum.inl (Sum.inr (x, y))).flatten ++
+                      List.ofFn fun x => Sum.inr x)).prod *
+                ((((fun out inp =>
+                        if
+                            out = fun edge =>
+                              match edge with
+                              | Sum.inl (x_2, snd) => if x_2 = 2 then inp edge * (↑x)⁻¹ else inp edge
+                              | Sum.inr val => inp edge then
+                          1
+                        else 0) *
+                      fun out inp =>
+                      if out = inp ∧ inp (Sum.inl (2, 2)) ∈ Finset.image (fun h => h * ↑x) {1, Equiv.swap 0 1} then 1
+                      else 0) *
+                    fun c d => if c = d ∧ c (Sum.inl (1, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) *
+                  fun c d => if c = d ∧ c (Sum.inl (0, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0)).conjTranspose *
+            ((List.map
+                  (fun i =>
+                    if x_1 i = 0 then
+                      match i with
+                      | Sum.inl (Sum.inl p) => fun c d =>
+                        if
+                            c = d ∧
+                              (if p.1 = 0 then
+                                  c (Sum.inl (0, p.2.castSucc)) * c (Sum.inr (0, p.2)) * (c (Sum.inl (0, p.2.succ)))⁻¹
+                                else
+                                  if p.1 = 1 then
+                                    c (Sum.inl (1, p.2.castSucc)) * c (Sum.inr (1, p.2)) *
+                                        (c (Sum.inl (1, p.2.succ)))⁻¹ *
+                                      (c (Sum.inr (0, p.2)))⁻¹
+                                  else
+                                    c (Sum.inl (2, p.2.castSucc)) * (c (Sum.inl (2, p.2.succ)))⁻¹ *
+                                      (c (Sum.inr (1, p.2)))⁻¹) =
+                                1 then
+                          1
+                        else 0
+                      | Sum.inl (Sum.inr v) => fun c d =>
+                        (↑(if v.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ).card)⁻¹ *
+                          ∑ x ∈ if v.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ,
+                            if
+                                c = fun e =>
+                                  (if
+                                          (match e with
+                                            | Sum.inl (x, y) =>
+                                              if x = 0 then none else if x = 1 then some (0, y) else some (1, y)
+                                            | Sum.inr (x, y) => some (x, y.castSucc)) =
+                                            some v then
+                                        x
+                                      else 1) *
+                                      d e *
+                                    if
+                                        (match e with
+                                          | Sum.inl (x, y) =>
+                                            if x = 0 then some (0, y) else if x = 1 then some (1, y) else none
+                                          | Sum.inr (x, y) => some (x, y.succ)) =
+                                          some v then
+                                      x⁻¹
+                                    else 1 then
+                              1
+                            else 0
+                      | Sum.inr x => fun c d => if c = d ∧ c (Sum.inl (x, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0
+                    else
+                      1 -
+                        match i with
+                        | Sum.inl (Sum.inl p) => fun c d =>
+                          if
+                              c = d ∧
+                                (if p.1 = 0 then
+                                    c (Sum.inl (0, p.2.castSucc)) * c (Sum.inr (0, p.2)) * (c (Sum.inl (0, p.2.succ)))⁻¹
+                                  else
+                                    if p.1 = 1 then
+                                      c (Sum.inl (1, p.2.castSucc)) * c (Sum.inr (1, p.2)) *
+                                          (c (Sum.inl (1, p.2.succ)))⁻¹ *
+                                        (c (Sum.inr (0, p.2)))⁻¹
+                                    else
+                                      c (Sum.inl (2, p.2.castSucc)) * (c (Sum.inl (2, p.2.succ)))⁻¹ *
+                                        (c (Sum.inr (1, p.2)))⁻¹) =
+                                  1 then
+                            1
+                          else 0
+                        | Sum.inl (Sum.inr v) => fun c d =>
+                          (↑(if v.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ).card)⁻¹ *
+                            ∑ x ∈ if v.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ,
+                              if
+                                  c = fun e =>
+                                    (if
+                                            (match e with
+                                              | Sum.inl (x, y) =>
+                                                if x = 0 then none else if x = 1 then some (0, y) else some (1, y)
+                                              | Sum.inr (x, y) => some (x, y.castSucc)) =
+                                              some v then
+                                          x
+                                        else 1) *
+                                        d e *
+                                      if
+                                          (match e with
+                                            | Sum.inl (x, y) =>
+                                              if x = 0 then some (0, y) else if x = 1 then some (1, y) else none
+                                            | Sum.inr (x, y) => some (x, y.succ)) =
+                                            some v then
+                                        x⁻¹
+                                      else 1 then
+                                1
+                              else 0
+                        | Sum.inr x => fun c d => if c = d ∧ c (Sum.inl (x, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0)
+                  ((List.ofFn fun x => List.ofFn fun y => Sum.inl (Sum.inl (x, y))).flatten ++
+                      (List.ofFn fun x => List.ofFn fun y => Sum.inl (Sum.inr (x, y))).flatten ++
+                    List.ofFn fun x => Sum.inr x)).prod *
+              ((((fun out inp =>
+                      if
+                          out = fun edge =>
+                            match edge with
+                            | Sum.inl (x_2, snd) => if x_2 = 2 then inp edge * (↑x)⁻¹ else inp edge
+                            | Sum.inr val => inp edge then
+                        1
+                      else 0) *
+                    fun out inp =>
+                    if out = inp ∧ inp (Sum.inl (2, 2)) ∈ Finset.image (fun h => h * ↑x) {1, Equiv.swap 0 1} then 1
+                    else 0) *
+                  fun c d => if c = d ∧ c (Sum.inl (1, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) *
+                fun c d => if c = d ∧ c (Sum.inl (0, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0)) =
+    1
+x✝² : ↥{1, Equiv.swap 1 2, Equiv.swap 0 2}
+a✝² : x✝² ∈ Finset.univ
+x✝¹ : (Fin 3 × Fin 2 ⊕ Fin 2 × Fin 3) ⊕ Fin 3 → Fin 2
+a✝¹ : x✝¹ ∈ Finset.univ
+x✝ : (Fin 3 × Fin 2 ⊕ Fin 2 × Fin 3) ⊕ Fin 3
+a✝ : ¬x✝¹ x✝ = 0
+⊢ (match x✝ with
+    | Sum.inl (Sum.inl p) => fun c d =>
+      if
+          c = d ∧
+            (if p.1 = 0 then c (Sum.inl (0, p.2.castSucc)) * c (Sum.inr (0, p.2)) * (c (Sum.inl (0, p.2.succ)))⁻¹
+              else
+                if p.1 = 1 then
+                  c (Sum.inl (1, p.2.castSucc)) * c (Sum.inr (1, p.2)) * (c (Sum.inl (1, p.2.succ)))⁻¹ *
+                    (c (Sum.inr (0, p.2)))⁻¹
+                else c (Sum.inl (2, p.2.castSucc)) * (c (Sum.inl (2, p.2.succ)))⁻¹ * (c (Sum.inr (1, p.2)))⁻¹) =
+              1 then
+        1
+      else 0
+    | Sum.inl (Sum.inr v) => fun c d =>
+      (↑(if v.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ).card)⁻¹ *
+        ∑ x ∈ if v.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ,
+          if
+              c = fun e =>
+                (if
+                        (match e with
+                          | Sum.inl (x, y) => if x = 0 then none else if x = 1 then some (0, y) else some (1, y)
+                          | Sum.inr (x, y) => some (x, y.castSucc)) =
+                          some v then
+                      x
+                    else 1) *
+                    d e *
+                  if
+                      (match e with
+                        | Sum.inl (x, y) => if x = 0 then some (0, y) else if x = 1 then some (1, y) else none
+                        | Sum.inr (x, y) => some (x, y.succ)) =
+                        some v then
+                    x⁻¹
+                  else 1 then
+            1
+          else 0
+    | Sum.inr x => fun c d => if c = d ∧ c (Sum.inl (x, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) =
+    outputChecks x✝
+
+case e'_6.a.a.e'_6.e'_6
+G : Type := Equiv.Perm (Fin 3)
+a : G := Equiv.swap 0 1
+H : Finset G := {1, a}
+V : Type := Fin 2 × Fin 3
+E : Type := Fin 3 × Fin 3 ⊕ Fin 2 × Fin 2
+C : Type := E → G
+F : Type := Fin 3 × Fin 2
+I : Type := F ⊕ V
+O : Type := I ⊕ Fin 3
+src : E → Option V :=
+  fun e =>
+    match e with
+    | Sum.inl (x, y) => if x = 0 then none else if x = 1 then some (0, y) else some (1, y)
+    | Sum.inr (x, y) => some (x, y.castSucc)
+tgt : E → Option V :=
+  fun e =>
+    match e with
+    | Sum.inl (x, y) => if x = 0 then some (0, y) else if x = 1 then some (1, y) else none
+    | Sum.inr (x, y) => some (x, y.succ)
+action : V → G → C → C := fun v s c e => (if src e = some v then s else 1) * c e * if tgt e = some v then s⁻¹ else 1
+word : F → C → G :=
+  fun p c =>
+    let y := p.2;
+    if p.1 = 0 then c (Sum.inl (0, y.castSucc)) * c (Sum.inr (0, y)) * (c (Sum.inl (0, y.succ)))⁻¹
+    else
+      if p.1 = 1 then
+        c (Sum.inl (1, y.castSucc)) * c (Sum.inr (1, y)) * (c (Sum.inl (1, y.succ)))⁻¹ * (c (Sum.inr (0, y)))⁻¹
+      else c (Sum.inl (2, y.castSucc)) * (c (Sum.inl (2, y.succ)))⁻¹ * (c (Sum.inr (1, y)))⁻¹
+B : F → Matrix C C ℂ := fun p c d => if c = d ∧ word p c = 1 then 1 else 0
+avg : V → Finset G → Matrix C C ℂ := fun v J c d => (↑J.card)⁻¹ * ∑ s ∈ J, if c = action v s d then 1 else 0
+membership : Fin 3 → Matrix C C ℂ := fun x c d => if c = d ∧ c (Sum.inl (x, 2)) ∈ H then 1 else 0
+outputChecks : O → Matrix C C ℂ :=
+  fun i =>
+    match i with
+    | Sum.inl (Sum.inl p) => B p
+    | Sum.inl (Sum.inr v) => avg v (if v.2 = 2 then H else Finset.univ)
+    | Sum.inr x => membership x
+b : G := Equiv.swap 1 2
+c : G := Equiv.swap 0 2
+representatives : Finset G := {1, b, c}
+R : Type := ↥representatives
+Operator : Type := Matrix C C ℂ
+rightCoset : G → Finset G := fun r => Finset.image (fun h => h * r) H
+cosetProjector : R → Operator := fun r out inp => if out = inp ∧ inp (Sum.inl (2, 2)) ∈ rightCoset ↑r then 1 else 0
+binary : Fin 2 → Fin 3 → Operator := fun i x => if i = 0 then membership x else 1 - membership x
+preverification : Fin 2 × Fin 2 → R → Operator := fun ij r => binary ij.1 0 * binary ij.2 1 * cosetProjector r
+boundaryAction : G → C → C :=
+  fun r cfg edge =>
+    match edge with
+    | Sum.inl (x, snd) => if x = 2 then cfg edge * r⁻¹ else cfg edge
+    | Sum.inr val => cfg edge
+T : G → Operator := fun r out inp => if out = boundaryAction r inp then 1 else 0
+D : R → Operator := fun r => T ↑r * cosetProjector r * membership 1 * membership 0
+checkOrder : List O :=
+  (List.ofFn fun x => List.ofFn fun y => Sum.inl (Sum.inl (x, y))).flatten ++
+      (List.ofFn fun x => List.ofFn fun y => Sum.inl (Sum.inr (x, y))).flatten ++
+    List.ofFn fun x => Sum.inr x
+TerminalRecord : Type := O → Fin 2
+terminal : TerminalRecord → Operator :=
+  fun κ => (List.map (fun i => if κ i = 0 then outputChecks i else 1 - outputChecks i) checkOrder).prod
+AbortPair : Type := { ij // ij ≠ (0, 0) }
+Leaf : Type := AbortPair × R ⊕ R × TerminalRecord
+accepted : Leaf → Prop :=
+  fun leaf =>
+    match leaf with
+    | Sum.inl val => False
+    | Sum.inr (fst, κ) => κ = fun x => 0
+kraus : Leaf → Operator :=
+  fun leaf =>
+    match leaf with
+    | Sum.inl (ij, r) => preverification (↑ij) r
+    | Sum.inr (r, κ) => terminal κ * D r
+hR : Fintype.card R = 3
+hA : Fintype.card AbortPair = 3
+hO : Fintype.card O = 15
+X : Operator
+this✝ : Fintype C := Fintype.ofFinite C
+this : DecidableEq C := Classical.decEq C
+h :
+  ∑ x with x ≠ (0, 0),
+        ∑ x_1,
+          (((if x.1 = 0 then fun c d => if c = d ∧ c (Sum.inl (0, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0
+                  else 1 - fun c d => if c = d ∧ c (Sum.inl (0, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) *
+                  if x.2 = 0 then fun c d => if c = d ∧ c (Sum.inl (1, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0
+                  else 1 - fun c d => if c = d ∧ c (Sum.inl (1, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) *
+                fun out inp =>
+                if out = inp ∧ inp (Sum.inl (2, 2)) ∈ Finset.image (fun h => h * ↑x_1) {1, Equiv.swap 0 1} then 1
+                else 0).conjTranspose *
+            (((if x.1 = 0 then fun c d => if c = d ∧ c (Sum.inl (0, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0
+                else 1 - fun c d => if c = d ∧ c (Sum.inl (0, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) *
+                if x.2 = 0 then fun c d => if c = d ∧ c (Sum.inl (1, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0
+                else 1 - fun c d => if c = d ∧ c (Sum.inl (1, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) *
+              fun out inp =>
+              if out = inp ∧ inp (Sum.inl (2, 2)) ∈ Finset.image (fun h => h * ↑x_1) {1, Equiv.swap 0 1} then 1
+              else 0) +
+      ∑ x,
+        ∑ x_1,
+          ((List.map
+                    (fun i =>
+                      if x_1 i = 0 then
+                        match i with
+                        | Sum.inl (Sum.inl p) => fun c d =>
+                          if
+                              c = d ∧
+                                (if p.1 = 0 then
+                                    c (Sum.inl (0, p.2.castSucc)) * c (Sum.inr (0, p.2)) * (c (Sum.inl (0, p.2.succ)))⁻¹
+                                  else
+                                    if p.1 = 1 then
+                                      c (Sum.inl (1, p.2.castSucc)) * c (Sum.inr (1, p.2)) *
+                                          (c (Sum.inl (1, p.2.succ)))⁻¹ *
+                                        (c (Sum.inr (0, p.2)))⁻¹
+                                    else
+                                      c (Sum.inl (2, p.2.castSucc)) * (c (Sum.inl (2, p.2.succ)))⁻¹ *
+                                        (c (Sum.inr (1, p.2)))⁻¹) =
+                                  1 then
+                            1
+                          else 0
+                        | Sum.inl (Sum.inr v) => fun c d =>
+                          (↑(if v.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ).card)⁻¹ *
+                            ∑ x ∈ if v.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ,
+                              if
+                                  c = fun e =>
+                                    (if
+                                            (match e with
+                                              | Sum.inl (x, y) =>
+                                                if x = 0 then none else if x = 1 then some (0, y) else some (1, y)
+                                              | Sum.inr (x, y) => some (x, y.castSucc)) =
+                                              some v then
+                                          x
+                                        else 1) *
+                                        d e *
+                                      if
+                                          (match e with
+                                            | Sum.inl (x, y) =>
+                                              if x = 0 then some (0, y) else if x = 1 then some (1, y) else none
+                                            | Sum.inr (x, y) => some (x, y.succ)) =
+                                            some v then
+                                        x⁻¹
+                                      else 1 then
+                                1
+                              else 0
+                        | Sum.inr x => fun c d => if c = d ∧ c (Sum.inl (x, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0
+                      else
+                        1 -
+                          match i with
+                          | Sum.inl (Sum.inl p) => fun c d =>
+                            if
+                                c = d ∧
+                                  (if p.1 = 0 then
+                                      c (Sum.inl (0, p.2.castSucc)) * c (Sum.inr (0, p.2)) *
+                                        (c (Sum.inl (0, p.2.succ)))⁻¹
+                                    else
+                                      if p.1 = 1 then
+                                        c (Sum.inl (1, p.2.castSucc)) * c (Sum.inr (1, p.2)) *
+                                            (c (Sum.inl (1, p.2.succ)))⁻¹ *
+                                          (c (Sum.inr (0, p.2)))⁻¹
+                                      else
+                                        c (Sum.inl (2, p.2.castSucc)) * (c (Sum.inl (2, p.2.succ)))⁻¹ *
+                                          (c (Sum.inr (1, p.2)))⁻¹) =
+                                    1 then
+                              1
+                            else 0
+                          | Sum.inl (Sum.inr v) => fun c d =>
+                            (↑(if v.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ).card)⁻¹ *
+                              ∑ x ∈ if v.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ,
+                                if
+                                    c = fun e =>
+                                      (if
+                                              (match e with
+                                                | Sum.inl (x, y) =>
+                                                  if x = 0 then none else if x = 1 then some (0, y) else some (1, y)
+                                                | Sum.inr (x, y) => some (x, y.castSucc)) =
+                                                some v then
+                                            x
+                                          else 1) *
+                                          d e *
+                                        if
+                                            (match e with
+                                              | Sum.inl (x, y) =>
+                                                if x = 0 then some (0, y) else if x = 1 then some (1, y) else none
+                                              | Sum.inr (x, y) => some (x, y.succ)) =
+                                              some v then
+                                          x⁻¹
+                                        else 1 then
+                                  1
+                                else 0
+                          | Sum.inr x => fun c d => if c = d ∧ c (Sum.inl (x, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0)
+                    ((List.ofFn fun x => List.ofFn fun y => Sum.inl (Sum.inl (x, y))).flatten ++
+                        (List.ofFn fun x => List.ofFn fun y => Sum.inl (Sum.inr (x, y))).flatten ++
+                      List.ofFn fun x => Sum.inr x)).prod *
+                ((((fun out inp =>
+                        if
+                            out = fun edge =>
+                              match edge with
+                              | Sum.inl (x_2, snd) => if x_2 = 2 then inp edge * (↑x)⁻¹ else inp edge
+                              | Sum.inr val => inp edge then
+                          1
+                        else 0) *
+                      fun out inp =>
+                      if out = inp ∧ inp (Sum.inl (2, 2)) ∈ Finset.image (fun h => h * ↑x) {1, Equiv.swap 0 1} then 1
+                      else 0) *
+                    fun c d => if c = d ∧ c (Sum.inl (1, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) *
+                  fun c d => if c = d ∧ c (Sum.inl (0, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0)).conjTranspose *
+            ((List.map
+                  (fun i =>
+                    if x_1 i = 0 then
+                      match i with
+                      | Sum.inl (Sum.inl p) => fun c d =>
+                        if
+                            c = d ∧
+                              (if p.1 = 0 then
+                                  c (Sum.inl (0, p.2.castSucc)) * c (Sum.inr (0, p.2)) * (c (Sum.inl (0, p.2.succ)))⁻¹
+                                else
+                                  if p.1 = 1 then
+                                    c (Sum.inl (1, p.2.castSucc)) * c (Sum.inr (1, p.2)) *
+                                        (c (Sum.inl (1, p.2.succ)))⁻¹ *
+                                      (c (Sum.inr (0, p.2)))⁻¹
+                                  else
+                                    c (Sum.inl (2, p.2.castSucc)) * (c (Sum.inl (2, p.2.succ)))⁻¹ *
+                                      (c (Sum.inr (1, p.2)))⁻¹) =
+                                1 then
+                          1
+                        else 0
+                      | Sum.inl (Sum.inr v) => fun c d =>
+                        (↑(if v.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ).card)⁻¹ *
+                          ∑ x ∈ if v.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ,
+                            if
+                                c = fun e =>
+                                  (if
+                                          (match e with
+                                            | Sum.inl (x, y) =>
+                                              if x = 0 then none else if x = 1 then some (0, y) else some (1, y)
+                                            | Sum.inr (x, y) => some (x, y.castSucc)) =
+                                            some v then
+                                        x
+                                      else 1) *
+                                      d e *
+                                    if
+                                        (match e with
+                                          | Sum.inl (x, y) =>
+                                            if x = 0 then some (0, y) else if x = 1 then some (1, y) else none
+                                          | Sum.inr (x, y) => some (x, y.succ)) =
+                                          some v then
+                                      x⁻¹
+                                    else 1 then
+                              1
+                            else 0
+                      | Sum.inr x => fun c d => if c = d ∧ c (Sum.inl (x, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0
+                    else
+                      1 -
+                        match i with
+                        | Sum.inl (Sum.inl p) => fun c d =>
+                          if
+                              c = d ∧
+                                (if p.1 = 0 then
+                                    c (Sum.inl (0, p.2.castSucc)) * c (Sum.inr (0, p.2)) * (c (Sum.inl (0, p.2.succ)))⁻¹
+                                  else
+                                    if p.1 = 1 then
+                                      c (Sum.inl (1, p.2.castSucc)) * c (Sum.inr (1, p.2)) *
+                                          (c (Sum.inl (1, p.2.succ)))⁻¹ *
+                                        (c (Sum.inr (0, p.2)))⁻¹
+                                    else
+                                      c (Sum.inl (2, p.2.castSucc)) * (c (Sum.inl (2, p.2.succ)))⁻¹ *
+                                        (c (Sum.inr (1, p.2)))⁻¹) =
+                                  1 then
+                            1
+                          else 0
+                        | Sum.inl (Sum.inr v) => fun c d =>
+                          (↑(if v.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ).card)⁻¹ *
+                            ∑ x ∈ if v.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ,
+                              if
+                                  c = fun e =>
+                                    (if
+                                            (match e with
+                                              | Sum.inl (x, y) =>
+                                                if x = 0 then none else if x = 1 then some (0, y) else some (1, y)
+                                              | Sum.inr (x, y) => some (x, y.castSucc)) =
+                                              some v then
+                                          x
+                                        else 1) *
+                                        d e *
+                                      if
+                                          (match e with
+                                            | Sum.inl (x, y) =>
+                                              if x = 0 then some (0, y) else if x = 1 then some (1, y) else none
+                                            | Sum.inr (x, y) => some (x, y.succ)) =
+                                            some v then
+                                        x⁻¹
+                                      else 1 then
+                                1
+                              else 0
+                        | Sum.inr x => fun c d => if c = d ∧ c (Sum.inl (x, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0)
+                  ((List.ofFn fun x => List.ofFn fun y => Sum.inl (Sum.inl (x, y))).flatten ++
+                      (List.ofFn fun x => List.ofFn fun y => Sum.inl (Sum.inr (x, y))).flatten ++
+                    List.ofFn fun x => Sum.inr x)).prod *
+              ((((fun out inp =>
+                      if
+                          out = fun edge =>
+                            match edge with
+                            | Sum.inl (x_2, snd) => if x_2 = 2 then inp edge * (↑x)⁻¹ else inp edge
+                            | Sum.inr val => inp edge then
+                        1
+                      else 0) *
+                    fun out inp =>
+                    if out = inp ∧ inp (Sum.inl (2, 2)) ∈ Finset.image (fun h => h * ↑x) {1, Equiv.swap 0 1} then 1
+                    else 0) *
+                  fun c d => if c = d ∧ c (Sum.inl (1, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) *
+                fun c d => if c = d ∧ c (Sum.inl (0, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0)) =
+    1
+x✝¹ : ↥{1, Equiv.swap 1 2, Equiv.swap 0 2}
+a✝¹ : x✝¹ ∈ Finset.univ
+x✝ : (Fin 3 × Fin 2 ⊕ Fin 2 × Fin 3) ⊕ Fin 3 → Fin 2
+a✝ : x✝ ∈ Finset.univ
+⊢ ((((fun out inp =>
+            if
+                out = fun edge =>
+                  match edge with
+                  | Sum.inl (x, snd) => if x = 2 then inp edge * (↑x✝¹)⁻¹ else inp edge
+                  | Sum.inr val => inp edge then
+              1
+            else 0) *
+          fun out inp =>
+          if out = inp ∧ inp (Sum.inl (2, 2)) ∈ Finset.image (fun h => h * ↑x✝¹) {1, Equiv.swap 0 1} then 1 else 0) *
+        fun c d => if c = d ∧ c (Sum.inl (1, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) *
+      fun c d => if c = d ∧ c (Sum.inl (0, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) =
+    D x✝¹
+research/record-tree-connection/DiagnosticCheck.lean:210:4: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+research/record-tree-connection/DiagnosticCheck.lean:211:43: warning: This simp argument is unused:
+  LocalChecks13.mul_fintype
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [LocalChecks13.univ_fintype, LocalChecks13.one_decider] at hK
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'RootRecordTreeEndpoint' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'RootRecordTreeClosed' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

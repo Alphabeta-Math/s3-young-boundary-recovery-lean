@@ -5550,7 +5550,7 @@ Files: [reviewed translation](translations/ParallelProtectedEndpointPrototypeWit
 
 ## ReferenceEntangledParallelBranch: Example 3.18: Reference-entangled parallel branch and its probability
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -6086,7 +6086,7 @@ Files: [reviewed translation](translations/ParallelAndSequentialPreverificationR
 
 ## KnownInputRetryCostAndWidthDependentYield: Known-input mean retry cost and width-dependent heralded yield
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -6343,7 +6343,7 @@ Immediate internal dependencies: ParallelProtectedEndpointPrototypeWithHonestCos
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: WidthRetryIndependentFiniteTails, WidthRetryLIntegralTsum, WidthRetryENNRealGeometricSeries (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: WidthRetryIndependentFiniteTails, WidthRetryLIntegralTsum, WidthRetryENNRealGeometricSeries, MathlibFiniteReferenceKroneckerComposition, MathlibFiniteReferenceKroneckerAdjoint, MathlibFiniteReferenceKroneckerScalar, MathlibFiniteKrausTraceCyclicity, MathlibMatrixAdjointProduct (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
 Files: [reviewed translation](translations/KnownInputRetryCostAndWidthDependentYield.json), [proof](Proofs/KnownInputRetryCostAndWidthDependentYield.lean), [compilation evidence](evidence/KnownInputRetryCostAndWidthDependentYield-compile.json).
 
@@ -6987,7 +6987,7 @@ Files: [reviewed translation](translations/CompletePhysicalQuantumInstrument.jso
 
 ## CompleteInstrumentRecordTree: Example 4.4: The formal complete-instrument record tree
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -8408,7 +8408,7 @@ Files: [reviewed translation](translations/HeraldedCoherentCorrectnessUnderOneFa
 
 ## WrongReadoutRejectionAndScalarAcceptedPhase: Example 5.6: Wrong-readout rejection and scalar accepted diagonal phase
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -9288,7 +9288,7 @@ Files: [reviewed translation](translations/SingleFaultCertificateForTheParallelF
 
 ## FaultyBinaryAcceptReportIsFilteredByTerminalChecks: Example 5.8: Terminal checks filter a faulty membership-test accept report
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -11323,25 +11323,7 @@ No Alphabeta Math source recorded.
 
 ### Lean statement
 
-Translation source: article. Article source: BinaryLudersVerifierAndCompletionDistinction, the unnumbered exact binary Lüders implementation paragraph in Section 6, p. 15 of Heralded boundary restriction on a thirteen-edge S_3 quantum code (4 December 2026), https://github.com/Alphabeta-Math/s3-young-boundary-recovery-lean/raw/7d66f623ff4fb45163f11ce7e13ab5f98733b3d1/english/s3-young-boundary-recovery.pdf#page=15 . Read page 15 from the exact frozen PDF obtained through its local Git object (SHA256 2425db2fceff2daca7296558ed2f9d5df8b34d62ed924c1d0f0508c6081418d1) and the complete matching english/trusted-verifier.tex, especially its paragraph beginning at line 86. The current TeX is byte-for-byte identical to that frozen revision, SHA256 018f0f7e4672867894bdc70143ac81826b80a45c33fa030e3b6a93b302e68679. Also read the necessary graph, gauge-action, output-check and encoding definitions in english/physical-construction.tex and the joint completion in english/complete-instrument.tex. These are the article endpoint and its setup; item.portal is null and no Alphabeta portal endpoint is substituted.
-
-Defect check: read the complete local counterpart of input.defectReport, source/status-and-corrections.md, SHA256 bbd53c47ad4aaa4f4c88713fdcc03ddfac2388286f097b2d6ac677d8faaf9567, at observed project HEAD 5f688461c29d660a5455d981c3423744499f1f6c. It reports no defective statement for this exact original result and explicitly retains the distinction between the two completions. Checked the relevant findings in research/construction/ENGLISH_REVIEW.md, research/fault-testing/ENGLISH_REVIEW.md and research/diagram-bridge/ENGLISH_REVIEW.md. Their native-predicate, accepted-verifier and H-ancilla clarifications are already incorporated into the frozen matching TeX. No necessary correction is missing. Necessary sources were accessible locally; live remote URLs were not independently fetched. No proof concern is used to change the theorem statement.
-
-Conventions: G is the actual Equiv.Perm (Fin 3), with right-to-left composition; article labels 1,2,3 become 0,1,2. H is exactly {1,(0 1)}. E has all nine horizontal and four vertical oriented edges, V has the six internal vertices, and C is the entire configuration basis E → G. Sum.inr (x,y) is the article's vertical edge v_(x+1,y). action applies left multiplication on outgoing edges and right inverse multiplication on incoming edges, with the exact incidences. The six flux words, two top H-vertex averages, four other G-vertex averages and three top H-membership projectors are concrete. VM is exactly the amplitude-1/72 encoding with the two top internal potentials restricted to H. All configuration domains, sums, filters and record spaces remain symbolic. Matrices use output rows and input columns in orthonormal bases; Matrix.conjTranspose is the complex Hilbert adjoint.
-
-The first part represents precisely the completion distinction. Ancilla i is a separate register for each of the fifteen checks: H for the two top vertices and the three binary membership flags, and G for the other vertex and flux checks. The binary membership flag is encoded by identity/ a in H, so multiplying the flag by a means the reversible binary flip. It does not use a quotient-group interpretation of H. controls and gate specify the actual incident-edge controlled gauge actions, oriented flux accumulation and native membership-indicator write. circuit composes those specified gates in execution order. validBasis requires unitary preparation/readout bases, the normalized uniform identity column for a vertex, and identity bases for flux and membership readouts. An existence clause supplies these bases; the conclusions hold for every such choice, so the universal claims are not vacuous or restricted to an assumed correct implementation.
-
-coherent is inverse preparation after the specified controlled circuit after preparation. fine contracts it with an initially identity ancilla and its actual computational fine readout. counted retains every fine record, including zero-probability records, and composes the fifteen local maps. joint retains the abstract fifteen-bit PVM record, using C_i for bit zero and I-C_i for bit one. order lists every check once; their commutation makes the choice of enumeration immaterial. Both actual record families satisfy full-register Kraus completeness, and their all-pass operators equal P=VM*VM-adjoint. Thus arbitrary states entering the terminal verifier have the same accepted operator in both completions. In particular, inserting either completion after the unchanged preverification maps preserves the accepted branches and the existing conditional certificate, including for off-code intermediate states. This is not a second translation of the certificate or its proof. The two rejected families are defined separately: no equality or strict inequality of their rejected CP maps is claimed. 'Potentially different' does not mean they must differ for every input or basis choice.
-
-The second part retains the subgroup parameter: for every subgroup L ≤ S_3 and every internal vertex, subgroupAverage is exactly |L| inverse times the sum of the actual gauge permutations. The printed J is named L locally to avoid confusing it with the earlier function choosing H or G for the counted checks. Its ancilla has orthonormal basis L and distinguished identity, with an actually supplied unitary basis change preparing the normalized uniform state. subgroupCoherent is preparation, controlled gauge action and inverse preparation. The no-leakage equality is an equality into the full data-plus-ancilla space for both zero and nonzero ancilla sectors; it is stronger than merely taking a compressed matrix element. It says those two sectors act as A and I-A with the ancilla still initialized.
-
-binaryOutcome is the actual flag-readout contraction of the larger circuit: initialize data/ancilla/flag, apply the coherent block, reversibly copy the zero/nonzero ancilla indicator into a binary flag, apply the adjoint of the entire coherent block, then read the flag. Its two Kraus maps are exactly subgroupInitialize*A and subgroupInitialize*(I-A). This is the binary Lüders instrument with no ancilla leakage on arbitrary physical data, and therefore also preserves arbitrary reference entanglement. No separate compression calculation or individual proof step is appended as another endpoint. The unitary coherent-block conclusion records the ideal implementation witness. The larger circuit is explicitly distinct from circuit used by counted; the article assigns it no 43-gate budget, and this translation invents no numerical cost for it. The 43-gate resource proposition, storage counts and fault theorems remain separate endpoints.
-
-Applied input.request's distinction between ideal coherence, microscopic operations, encoded distance and circuit-level fault distance. Read the material owner clarification source/quantum-foundations-direction.md (SHA256 9c5a9d405e19c5655845ea43f214cd641fe4ad63ce412819b8583e1ba7425a5a) and evidence/owner-quantum-foundations-extension.json: finite-dimensional quantum mechanics, tensor composition, unitary evolution with initialized ancillas and Born/Kraus interpretation are adopted physical conventions, not consequences of subgroup algebra. The clarification leaves this original endpoint unchanged; it is not an article defect or an owner amendment to this statement. No endpoint amendment request ID was supplied or invented. All terminal operations and readouts here are ideal/trusted. No noise resilience, decoder correctness, robustness to faulty verifier ancillas/readout/common control, encoded-distance conclusion or circuit-level fault-tolerance conclusion is assumed or asserted.
-
-Validation: EndpointCheck.lean defines precisely the returned Prop expression under the internal declaration name BinaryLudersVerifierAndCompletionDistinction. The final shared-slot compilation exited 0 without warnings or errors; its axiom audit reports only propext, Classical.choice and Quot.sound. This is statement elaboration, not a proof of the theorem, hence value=null. All Lean invocations used the mandated compile-with-slot.sh and /run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock, with timeout --kill-after=8s 180s after acquiring the slot, Lean v4.36.0-rc2 and -j1. An initial reserved local identifier was repaired before the successful checks; the final version also retains arbitrary subgroups. There was no memory failure, compiler timeout or separate slot-wait expiry. No sorry, new axiom, native_decide, new prerequisite ID, plan change or upstream rebuild was introduced. context.feedback is empty.
-
-Specific imports are Mathlib.GroupTheory.Perm.Fin, Mathlib.LinearAlgebra.Matrix.ConjTranspose, Mathlib.Basic.Complex.Basic and Mathlib.Analysis.Real.Sqrt, using existing compiled outputs at verified Mathlib pin 048fffa1dbcd080d3058fab41d8c188168595c22 (Apache-2.0). Actual APIs used include Equiv.Perm/swap, Subgroup, finite subtype bases, Finset.sum/filter/card/toList, Real.sqrt, Function.update, List.foldl and Matrix.conjTranspose with matrix arithmetic. The defining setups agree with the supplied LocalCheckExtractionAndResourceCount and CompletePhysicalQuantumInstrument translations. No prerequisite theorem is assumed as an extra correctness hypothesis, and no external Xiao or Physlib result is claimed as a theorem supplier for this statement-only check. All written files are in the temporary workspace; no agents were spawned and no remote repository was modified. [Defect report](https://github.com/Alphabeta-Math/s3-young-boundary-recovery-lean/blob/main/source/status-and-corrections.md).
+Translation source: article. Faithful Lean translation repair only: english/trusted-verifier.tex lines 86-102, specifically lines 94-97, already states U-adjoint P-ancilla-zero U restricted to the zero-ancilla subspace. The reviewed Lean formula accidentally omitted the second U in just its penultimate operator identity. Insert exactly * U before * subgroupInitialize L. The actual binaryOutcome circuit already includes the forward coherent block. No English statement, assumption, cost, prerequisite, or physical model changes. The old b=1 identity has left side U-adjoint (I-P0) E=0 because P0 E=E, but right side E(I-A) is nonzero for the two-element subgroup acting on the identity configuration at v=(0,0). An exact rational check, including its actual S3 gauge orbit and valid Hadamard preparation, is in research/binary-luders-translation-correction/counterexample.json and check_counterexample.py. This is a generated translation defect, not an error in the English paper or consulted literature. Preserve original provenance and pass this unchanged English endpoint through the two independent native endpoint reviews. [Defect report](https://github.com/Alphabeta-Math/s3-young-boundary-recovery-lean/blob/main/source/status-and-corrections.md).
 
 ```lean
 theorem BinaryLudersVerifierAndCompletionDistinction : letI : ∀ p : Prop, Decidable p := Classical.propDecidable
@@ -11557,7 +11539,7 @@ let binaryOutcome : (L : Subgroup G) → Matrix L L Complex → V → Fin 2 →
     isUnitary U ∧
     (∀ b : Fin 2,
       Matrix.conjTranspose U *
-        (if b = 0 then subgroupZeroProjector L else 1 - subgroupZeroProjector L) *
+        (if b = 0 then subgroupZeroProjector L else 1 - subgroupZeroProjector L) * U *
           subgroupInitialize L =
         subgroupInitialize L * (if b = 0 then A else 1 - A)) ∧
     (∀ b : Fin 2,
@@ -11565,7 +11547,7 @@ let binaryOutcome : (L : Subgroup G) → Matrix L L Complex → V → Fin 2 →
 
 ```
 
-Immediate internal dependencies: LocalCheckExtractionAndResourceCount, CompletePhysicalQuantumInstrument, FiniteProjectiveMeasurement, LocalChecksSpecifyExactlyTheEndpointCodes.
+Immediate internal dependencies: LocalCheckExtractionAndResourceCount, CompletePhysicalQuantumInstrument, FiniteProjectiveMeasurement, LocalChecksSpecifyExactlyTheEndpointCodes, TriangularFluxAncillaExtraction, VertexGaugePotentialActionAndEndpointOrbits.
 
 Existing repository dependencies: none.
 
@@ -11936,7 +11918,7 @@ usefulProbability = (5 / 54 : Real) ∧
 
 ```
 
-Immediate internal dependencies: RefinementToTheDesiredInstrument, ParallelProtectedEndpointPrototypeWithHonestCost, KnownInputRetryCostAndWidthDependentYield.
+Immediate internal dependencies: RefinementToTheDesiredInstrument, ParallelProtectedEndpointPrototypeWithHonestCost, KnownInputRetryCostAndWidthDependentYield, LocalChecksSpecifyExactlyTheEndpointCodes.
 
 Existing repository dependencies: none.
 
@@ -14002,7 +13984,7 @@ S3PhysicslibCompat.IsTracePreserving Φ ∧
 
 ```
 
-Immediate internal dependencies: FiniteKrausQuantumOperations, CompletePhysicalQuantumInstrument, ParallelProtectedEndpointPrototypeWithHonestCost, LocalChecksSpecifyExactlyTheEndpointCodes, RefinementToTheDesiredInstrument.
+Immediate internal dependencies: FiniteKrausQuantumOperations, CompletePhysicalQuantumInstrument, ParallelProtectedEndpointPrototypeWithHonestCost, LocalChecksSpecifyExactlyTheEndpointCodes, RefinementToTheDesiredInstrument, CoarseCosetReadoutPreservesPhase.
 
 Existing repository dependencies: none.
 

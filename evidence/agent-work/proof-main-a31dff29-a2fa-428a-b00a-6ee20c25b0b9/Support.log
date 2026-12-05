@@ -1,0 +1,30 @@
+Support.lean:102:36: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+Support.lean:105:2: error: unsolved goals
+case right
+s₁ s₂ r : RecordSymbol
+σ₁ σ₂ σR : Equiv.Perm (Fin 3)
+j : Fin 3
+before after : List Operation
+hs : HeraldedRestoration13.symbol (↑s₁) (↑s₂) (↑r) j = 1
+hcut : schedule s₁ s₂ r σ₁ σ₂ σR = before ++ [(topEdge j, true, OffDiagonal13.selector 1)] ++ after
+he : topEdge j = topEdge j
+hm : OffDiagonal13.selector 1 = OffDiagonal13.selector (HeraldedRestoration13.symbol (↑s₁) (↑s₂) (↑r) j)
+ha : after = List.map Step.forget (HeraldedRestoration13.suffix (↑s₁) (↑s₂) (↑r) σ₁ σ₂ σR j)
+ss : List Step := HeraldedRestoration13.suffix (↑s₁) (↑s₂) (↑r) σ₁ σ₂ σR j
+hcoord : ∀ (out : C), OffDiagonal13.evolve ss out (topEdge j) = out (topEdge j)
+T : HeraldedConnections13.Op :=
+  runMatrix after (onEdge (topEdge j) (OffDiagonal13.selector (Equiv.swap 0 2)) * runMatrix before 1)
+hpoint : ∀ (ψ : C → ℂ) (out : C), out (topEdge j) ∈ H → Matrix.mulVec T ψ out = 0
+ψ : HeraldedConnections13.Config → ℂ
+hz : OffDiagonal13.project (Matrix.mulVec T ψ) = OffDiagonal13.project 0
+⊢ OffDiagonal13.project 0 = 0
+Support.lean:113:10: warning: This simp argument is unused:
+  OffDiagonal13.project
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

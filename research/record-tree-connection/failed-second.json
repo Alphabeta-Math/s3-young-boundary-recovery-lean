@@ -1,0 +1,6 @@
+{
+  "time": "2026-12-04T23:08:43.511087+00:00",
+  "actual_exec_session": 21995,
+  "exit_code": 1,
+  "scope": "Unsuccessful exact record-tree conversion; generic lemmas and small cardinalities succeeded, but no complete endpoint proof or native credit."
+}

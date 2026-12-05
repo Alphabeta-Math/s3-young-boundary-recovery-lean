@@ -1,0 +1,24 @@
+research/record-tree-connection/Check.lean:159:4: error: [Error pretty printing: (deterministic) timeout at `whnf`, maximum number of heartbeats (2000000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.(invalid MessageData.lazy, missing context)]
+research/record-tree-connection/Check.lean:162:4: error: 'change' tactic failed, pattern
+  {l |
+        match l with
+        | Sum.inl val => False
+        | Sum.inr p => p.2 = fun x => 0}.card =
+    3
+is not definitionally equal to target
+  (Finset.filter accepted Finset.univ).card = 3
+research/record-tree-connection/Check.lean:166:4: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (2000000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+research/record-tree-connection/Check.lean:46:0: error: (deterministic) timeout at `isDefEq`, maximum number of heartbeats (2000000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+'RootRecordTreeEndpoint' does not depend on any axioms
+research/record-tree-connection/Check.lean:176:8: error: (kernel) unknown constant 'RootRecordTreeEndpoint'
+'RootRecordTreeClosed' depends on axioms: [RootRecordTreeClosed, propext, Classical.choice, Quot.sound]

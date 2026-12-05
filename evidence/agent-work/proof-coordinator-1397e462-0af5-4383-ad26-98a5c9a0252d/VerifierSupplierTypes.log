@@ -1,0 +1,45 @@
+LCE63Basis.uniform_norm.{u_1} {α : Type u_1} [Fintype α] [Nonempty α] :
+  ‖WithLp.toLp 2 fun x => ↑(√↑(Fintype.card α))⁻¹‖ = 1
+LCE63Basis.matrix_with_column.{u_1} {α : Type u_1} [Fintype α] [DecidableEq α] (zero : α) (v : EuclideanSpace ℂ α)
+  (hv : ‖v‖ = 1) : ∃ U, (U.conjTranspose * U = 1 ∧ U * U.conjTranspose = 1) ∧ ∀ (s : α), U s zero = v.ofLp s
+LCE63.basis_exists :
+  ∃ basis,
+    (∀ (i : LCE63.O), LCE63.isUnitary (basis i)) ∧
+      (∀ (i : LCE63.O) (zero : LCE63.Ancilla i),
+          ↑zero = 1 → ∀ (s : LCE63.Ancilla i), basis i s zero = LCE63.amplitude i s) ∧
+        (∀ (p : LCE63.F), basis (Sum.inl (Sum.inl p)) = 1) ∧ ∀ (x : Fin 3), basis (Sum.inr x) = 1
+LCE63.gates_unitary_all (i : LCE63.O) (t : LCE63.E × Bool) : LCE63.isUnitary (LCE63.gate i t)
+LCE63.controlled_sandwich.{u_1, u_2} {D : Type u_1} {A : Type u_2} [Fintype D] [DecidableEq D] [Fintype A]
+  [DecidableEq A] (u : A → ℂ) (f : A → D → D) :
+  have P := fun out inp => if out.1 = inp then u out.2 else 0;
+  have U := TriangleFlux.graph fun p => (f p.2 p.1, p.2);
+  ∀ (c d : D), (P.conjTranspose * (U * P)) c d = ∑ s, star (u s) * u s * if c = f s d then 1 else 0
+LCE63.accepted_of_flux_membership (hf : ∀ (p : LCE63.F), LCE63.accepted (Sum.inl (Sum.inl p)) = LCE63.B p)
+  (hm : ∀ (x : Fin 3), LCE63.accepted (Sum.inr x) = LCE63.membership x) (i : LCE63.O) :
+  LCE63.accepted i = LCE63.outputChecks i
+LCE63.jointCheck_eq : LCE63.jointCheck = LCE63.VM * LCE63.VM.conjTranspose
+VerifierProduct63.product_eq_rangeProjector.{u_1, u_2, u_3} {ι : Type u_1} {D : Type u_2} {B : Type u_3} [Fintype D]
+  [DecidableEq D] [Fintype B] [DecidableEq B] (K : ι → Matrix D D ℂ) (V : Matrix D B ℂ)
+  (hc : ∀ (i j : ι), K i * K j = K j * K i) (hi : ∀ (i : ι), K i * K i = K i)
+  (hs : ∀ (i : ι), (K i).conjTranspose = K i) (hgram : V.conjTranspose * V = 1)
+  (hrange : ∀ (ψ : D → ℂ), (∀ (i : ι), ψ ∈ Set.range (K i).mulVec) ↔ ψ ∈ Set.range V.mulVec) (l : List ι)
+  (hmem : ∀ (i : ι), i ∈ l) : VerifierProduct63.product K l = V * V.conjTranspose
+CompleteInstrument13.seq_effect_complete.{u_1} {X : Type u_1} [Fintype X] [DecidableEq X] (n : ℕ)
+  (P : Fin n → Matrix X X ℂ) (hsa : ∀ (i : Fin n), (P i).conjTranspose = P i) (hid : ∀ (i : Fin n), P i * P i = P i) :
+  ∑ κ, (CompleteInstrument13.seq P κ).conjTranspose * CompleteInstrument13.seq P κ = 1
+LocalChecks13.avg_idempotent (v : VertexOrbits13.V) (J : Finset VertexOrbits13.G) (hne : J.Nonempty)
+  (hmul : ∀ {s t : VertexOrbits13.G}, s ∈ J → t ∈ J → s * t ∈ J) (hinv : ∀ {s : VertexOrbits13.G}, s ∈ J → s⁻¹ ∈ J) :
+  LocalChecks13.avg v J * LocalChecks13.avg v J = LocalChecks13.avg v J
+LocalChecks13.avg_selfAdjoint (v : VertexOrbits13.V) (J : Finset VertexOrbits13.G)
+  (hinv : ∀ {s : VertexOrbits13.G}, s ∈ J → s⁻¹ ∈ J) : (LocalChecks13.avg v J).conjTranspose = LocalChecks13.avg v J
+TriangleFlux.graph_unitary.{u_1} {X : Type u_1} [Fintype X] [DecidableEq X] (e : X ≃ X) :
+  (TriangleFlux.graph ⇑e).conjTranspose * TriangleFlux.graph ⇑e = 1 ∧
+    TriangleFlux.graph ⇑e * (TriangleFlux.graph ⇑e).conjTranspose = 1
+VertexOrbits13.action_inv (v : VertexOrbits13.V) (s : VertexOrbits13.G) (c : VertexOrbits13.C) :
+  VertexOrbits13.A v s⁻¹ (VertexOrbits13.A v s c) = c
+Matrix.conjTranspose_mul_self_eq_zero.{u_1, u_4, u_5} {m : Type u_1} {R : Type u_4} [Fintype m] [PartialOrder R]
+  [NonUnitalRing R] [StarRing R] [StarOrderedRing R] [IsProperStar R] {n : Type u_5} {A : Matrix m n R} :
+  A.conjTranspose * A = 0 ↔ A = 0
+'LCE63Basis.matrix_with_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompleteInstrument13.seq_effect_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Matrix.conjTranspose_mul_self_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

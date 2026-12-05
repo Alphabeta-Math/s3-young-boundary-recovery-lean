@@ -1,0 +1,41 @@
+research/binary-luders-helper/ProjectionBlock.lean:46:24: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  PartialOrder ℂ
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+research/binary-luders-helper/ProjectionBlock.lean:46:24: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  StarOrderedRing ℂ
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+research/binary-luders-helper/ProjectionBlock.lean:17:25: error: unsolved goals
+D : Type u_1
+C : Type u_2
+inst✝³ : Fintype D
+inst✝² : Fintype C
+inst✝¹ : DecidableEq D
+inst✝ : DecidableEq C
+U : Matrix D D ℂ
+E : Matrix D C ℂ
+A : Matrix C C ℂ
+hU : Uᴴ * U = 1
+hE : Eᴴ * E = 1
+hcomp : Eᴴ * U * E = A
+hstar : Aᴴ = A
+hid : A * A = A
+hcstar : Eᴴ * Uᴴ * E = A
+h00 : (U * E * A)ᴴ * (U * E * A) = A
+h01 : (U * E * A)ᴴ * (E * A) = A
+h10 : (E * A)ᴴ * (U * E * A) = A
+h11 : (E * A)ᴴ * (E * A) = A
+hz : (U * E * A - E * A)ᴴ * (U * E * A - E * A) = 0
+⊢ U * E * A = E * A
+research/binary-luders-helper/ProjectionBlock.lean:74:16: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+research/binary-luders-helper/ProjectionBlock.lean:75:15: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+'ProjectionBlock.fixes_projected_input' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'ProjectionBlock.zero_block' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'ProjectionBlock.binary_blocks' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

@@ -1,0 +1,29 @@
+'WidthRetry.configuration_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidthRetry.prefixLabels_bijective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidthRetry.selectedTuple_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidthRetry.preliminary_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidthRetry.s3_preliminary_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidthRetry.normalized_selected_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidthRetry.failure_prefix_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidthRetry.retry_expectation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidthRetry.retry_mean_nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compression.lean:536:19: warning: This simp argument is unused:
+  ite_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hp]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'WidthRetry.orbit_entry_on_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidthRetry.diagonal_mul_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidthRetry.orbit_gram_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidthRetry.orbit_compression_of_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidthRetry.filtered_univ_card_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidthRetry.width_normalized_selected_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidthRetry.width_preliminary_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidthRetry.widthVG_eq_orbitEncoding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidthRetry.widthPreliminaryPass_eq_diagonalTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidthRetry.preliminary_compression_with_fintypes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidthRetry.preliminary_compression' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidthRetry.reviewed_vertexPotential_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidthRetry.reviewed_z_eq' depends on axioms: [propext, Classical.choice, Quot.sound]

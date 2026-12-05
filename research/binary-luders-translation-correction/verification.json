@@ -1,0 +1,15 @@
+{
+  "time": "2026-12-04T23:26:26.150505+00:00",
+  "actual_exec_session": 79897,
+  "exit_code": 0,
+  "scope": "Well-formed corrected Lean type only, not proof of the binary-verifier theorem. Exact rational original-formula counterexample checked separately. No English change.",
+  "standard_axioms_only": true,
+  "inputs": {
+    "research/binary-luders-translation-correction/CorrectedType.lean": "ddbf0d64b3958aed0906229cdc30bdad525d18fb244898e4c0f9cb1b31371502",
+    "research/binary-luders-translation-correction/type-compile.log": "ff7d4f083f3ed85126879d7a0e17a1e7fbbce9c2ad41631fe75904c8beb114f9",
+    "research/binary-luders-translation-correction/check_counterexample.py": "56e4d4b0780e479b016a508deb30e380b21b550da307b8bae5b988175e74d44c",
+    "research/binary-luders-translation-correction/counterexample.json": "f73601a83cfaa5fffde0c543ba4b4046966ea7e6ddef279bbdc1b0319e72dfef",
+    "research/binary-luders-translation-correction/request.json": "5526a4f47212d5aa84a42e05e26edb9ef93437443c877ac20cf18d85fec3dfac",
+    "research/binary-luders-translation-correction/original-translation.json": "de065bc5d494116f051961129fb9c02aaedf4293d51d164c2a669cbc1bcee7f7"
+  }
+}

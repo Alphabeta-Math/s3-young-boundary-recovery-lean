@@ -1,0 +1,26 @@
+research/binary-luders-helper/Fine.lean:20:38: error: unsolved goals
+D : Type u_1
+A : Type u_2
+inst✝¹ : Fintype D
+inst✝ : Fintype A
+d : D
+a : A
+e : D
+b : A
+⊢ (if d = e then if a = b then 1 else 0 else 0) = (starRingEnd ℂ) (if d = e then if a = b then 1 else 0 else 0)
+research/binary-luders-helper/Fine.lean:24:36: warning: This simp argument is unused:
+  ite_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [mm, read, Matrix.sum_apply, Matrix.mul_apply, Matrix.conjTranspose_apply, Matrix.one_apply,
+    Prod.ext_iff, mul_ite, ite_and, eq_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/binary-luders-helper/Fine.lean:26:0: warning: automatically included section variable(s) unused in theorem `FineReadout.complete`:
+  [Fintype C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'FineReadout.complete_frame' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'FineReadout.complete' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

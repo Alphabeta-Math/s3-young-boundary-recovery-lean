@@ -1,0 +1,6 @@
+{
+  "time": "2026-12-04T23:53:05.145401+00:00",
+  "actual_exec_session": 9018,
+  "exit_code": 1,
+  "scope": "Unsuccessful coherent-block helper check: identity/Kronecker unfolding and associativity rewrites need repair. No full coherent or binary physical endpoint credit."
+}

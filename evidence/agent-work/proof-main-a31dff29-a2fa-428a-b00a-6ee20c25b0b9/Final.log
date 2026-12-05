@@ -1,0 +1,45 @@
+Final.lean:153:4: warning: This simp argument is unused:
+  List.append_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Bool.false_eq_true, ↓reduceIte, List.ofFn_succ, List.ofFn_zero, List.cons_append, List.nil_append,
+    List.foldl_cons, List.foldl_nil]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Final.lean:190:29: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.diagonal, TopCompression13.P, LocalChecks13.diag, phase, topEdge, ht]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Final.lean:192:27: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.diagonal, TopCompression13.P, LocalChecks13.diag, he]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Final.lean:191:48: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Final.lean:191:52: warning: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Final.lean:191:52: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Final.lean:203:31: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h, smul_smul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Final.lean:203:63: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Final.lean:203:63: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'WrongReadoutRejectionAndScalarAcceptedPhase' depends on axioms: [propext, Classical.choice, Quot.sound]

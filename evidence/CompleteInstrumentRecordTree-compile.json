@@ -1,0 +1,34 @@
+{
+  "source_sha256": "672f92459f220cce7c6f8fe577d144dc538e12de21d4529a8d699c45a015f56c",
+  "commands": [
+    [
+      "bash",
+      "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh",
+      "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock",
+      "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lean",
+      "-j1",
+      "-o",
+      ".lake/build/lib/lean/Proofs/CompleteInstrumentRecordTree.olean",
+      "Proofs/CompleteInstrumentRecordTree.lean"
+    ],
+    [
+      "bash",
+      "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh",
+      "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock",
+      "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lean",
+      "-j1",
+      "evidence/CompleteInstrumentRecordTree-axioms.lean"
+    ]
+  ],
+  "build": {
+    "code": 0,
+    "output": "Proofs/CompleteInstrumentRecordTree.lean:198:4: warning: Try this: \n  letI̵\n\nThe goal is a proposition, so `let` is preferred over `letI`.\nThe difference between `let` and `letI` is that `letI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`\nProofs/CompleteInstrumentRecordTree.lean:199:4: warning: Try this: \n  letI̵\n\nThe goal is a proposition, so `let` is preferred over `letI`.\nThe difference between `let` and `letI` is that `letI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`\nProofs/CompleteInstrumentRecordTree.lean:223:4: warning: Try this: \n  letI̵\n\nThe goal is a proposition, so `let` is preferred over `letI`.\nThe difference between `let` and `letI` is that `letI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`\nProofs/CompleteInstrumentRecordTree.lean:224:43: warning: This simp argument is unused:\n  LocalChecks13.mul_fintype\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [LocalChecks13.univ_fintype, LocalChecks13.one_decider] at hK\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nProofs/CompleteInstrumentRecordTree.lean:222:30: warning: this tactic is never executed\n\nNote: This linter can be disabled with `set_option linter.unreachableTactic false`\nProofs/CompleteInstrumentRecordTree.lean:193:8: warning: Unused tactic linter: `exact Subsingleton.elim _ _` does not change the goal.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nProofs/CompleteInstrumentRecordTree.lean:194:8: warning: Unused tactic linter: `with_reducible rfl` does not change the goal.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nProofs/CompleteInstrumentRecordTree.lean:196:4: warning: Unused tactic linter: `all_goals` can be removed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nProofs/CompleteInstrumentRecordTree.lean:219:10: warning: Unused tactic linter: `exact Subsingleton.elim _ _` does not change the goal.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nProofs/CompleteInstrumentRecordTree.lean:222:30: warning: Unused tactic linter: `(funext motive i hp hv; cases i <;> rfl)` is never executed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nProofs/CompleteInstrumentRecordTree.lean:231:8: warning: Unused tactic linter: `exact Subsingleton.elim _ _` does not change the goal.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\n"
+  },
+  "axioms": {
+    "code": 0,
+    "output": "'CompleteInstrumentRecordTree' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "ok": true,
+  "workspace_sha256": "006357c750d5a338f14c5dfe5c74e34912d6181a8e0f2b4d8f1dbb2740dcf22a",
+  "olean_sha256": "78f70f20399bd67d1323138f7d85affd4f34a3fd7887a79233880f6d332b4190"
+}

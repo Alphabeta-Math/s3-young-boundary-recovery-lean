@@ -1,0 +1,16 @@
+WidthLaw.lean:27:2: error: Type mismatch: After simplification, term
+  h
+ has type
+  @Eq ℝ
+    (∑ r,
+          Matrix.kronecker 1 (D n r) * (Matrix.kronecker 1 (VG n) * ρ * (Matrix.kronecker 1 (VG n)).conjTranspose) *
+            (Matrix.kronecker 1 (D n r)).conjTranspose).trace.re
+    (3 ^ n)⁻¹
+but is expected to have type
+  @Eq ℝ (successProbability n d ρ) (3 ^ n)⁻¹
+WidthLaw.lean:37:2: warning: Try this: intro G a b c H representatives R Edge Configuration Potential vertexPotential z VG rightCoset preliminaryPass
+  Q boundaryAction T D referenceVG referenceD successProbability n d ρ _hρ htr
+
+Note: This linter can be disabled with `set_option linter.tacticAnalysis.introMerge false`
+'WidthRetryAssembly.proved_width_law' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'WidthRetryAssembly.closed_endpoint' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

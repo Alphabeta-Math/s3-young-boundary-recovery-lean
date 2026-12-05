@@ -1,0 +1,158 @@
+Diagnostic.lean:75:24: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [representatives, b, c, ActualCosetCoordinates.Rset]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+Diagnostic.lean:76:25: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [representatives, b, c, ActualCosetCoordinates.Rset]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+[diag] Diagnostics
+  [reduction] unfolded reducible declarations (max: 152, num: 3):
+    [reduction] Edge ↦ 152
+    [reduction] DecidableEq ↦ 107
+    [reduction] Configuration ↦ 66
+  use `set_option diagnostics.threshold <num>` to control threshold for reporting counters
+Diagnostic.lean:187:8: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (200000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+[diag] Diagnostics
+  [reduction] unfolded declarations (max: 311142, num: 37):
+    [reduction] Nat.rec ↦ 311142
+    [reduction] Add.add ↦ 226881
+    [reduction] HAdd.hAdd ↦ 226881
+    [reduction] Fin.foldr ↦ 103714
+    [reduction] List.ofFn ↦ 103714
+    [reduction] Fin.foldr.loop ↦ 103713
+    [reduction] Finset.univ ↦ 73773
+    [reduction] Fintype.elems ↦ 73773
+    [reduction] Multiset.ofList ↦ 51858
+    [reduction] Quot.lift ↦ 51858
+    [reduction] SProd.sprod ↦ 51858
+    [reduction] Multiset.map ↦ 50239
+    [reduction] Finset.product ↦ 25929
+    [reduction] Multiset.bind ↦ 25929
+    [reduction] Multiset.foldr ↦ 25929
+    [reduction] Multiset.join ↦ 25929
+    [reduction] Multiset.product ↦ 25929
+    [reduction] Multiset.sum ↦ 25929
+    [reduction] Finset.disjSum ↦ 21915
+    [reduction] Multiset.add ↦ 19449
+    [reduction] Multiset.disjSum ↦ 19449
+    [reduction] Quotient ↦ 4838
+    [reduction] Multiset ↦ 4835
+    [reduction] Multiset.attach ↦ 1408
+    [reduction] Multiset.pmap ↦ 1408
+    [reduction] Multiset.decidableForallMultiset ↦ 252
+    [reduction] DFunLike.coe ↦ 114
+    [reduction] Equiv.refl ↦ 114
+    [reduction] EquivLike.coe ↦ 114
+    [reduction] Matrix.of ↦ 114
+    [reduction] Matrix.transpose ↦ 74
+    [reduction] permutationMatrix ↦ 68
+    [reduction] Matrix.conjTranspose ↦ 40
+    [reduction] Matrix.map ↦ 40
+    [reduction] star ↦ 40
+    [reduction] Matrix ↦ 35
+    [reduction] Mul.mul ↦ 22
+  [reduction] unfolded reducible declarations (max: 414855, num: 25):
+    [reduction] Nat.casesOn ↦ 414855
+    [reduction] Finset.val ↦ 96924
+    [reduction] List.casesOn ↦ 77786
+    [reduction] Quot.liftOn ↦ 76168
+    [reduction] Quotient.lift ↦ 19469
+    [reduction] Quotient.lift₂ ↦ 19463
+    [reduction] Quotient.liftOn₂ ↦ 19449
+    [reduction] PSigma.fst ↦ 3215
+    [reduction] Eq.ndrec ↦ 1660
+    [reduction] Eq.ndrecOn ↦ 1660
+    [reduction] Quot.rec ↦ 1660
+    [reduction] Quot.recOn ↦ 1408
+    [reduction] decidable_of_decidable_of_iff ↦ 352
+    [reduction] decidable_of_iff ↦ 352
+    [reduction] Edge ↦ 264
+    [reduction] Quot.recOnSubsingleton ↦ 252
+    [reduction] Quotient.recOnSubsingleton ↦ 252
+    [reduction] DecidableEq ↦ 173
+    [reduction] Bool.casesOn ↦ 136
+    [reduction] Configuration ↦ 127
+    [reduction] Equiv.toFun ↦ 114
+    [reduction] Complex.re ↦ 44
+    [reduction] Real.cauchy ↦ 44
+    [reduction] Equiv.Perm ↦ 22
+    [reduction] G ↦ 22
+  [def_eq] heuristic for solving `f a =?= f b` (max: 1623, num: 1):
+    [def_eq] instHAdd ↦ 1623
+  [reduction] Axioms (possibly imported non-exposed defs) that were tried to be unfolded (max: 672, num: 1):
+    [reduction] Classical.choice ↦ 672
+  use `set_option diagnostics.threshold <num>` to control threshold for reporting counters
+Diagnostic.lean:194:2: error: Type mismatch
+  projector_adjoint fun inp => ∀ (j : Fin n), inp (Sum.inl (j.castSucc, 2)) ∈ H
+has type
+  (projector fun inp => ∀ (j : Fin n), inp (Sum.inl (j.castSucc, 2)) ∈ H).conjTranspose =
+    projector fun inp => ∀ (j : Fin n), inp (Sum.inl (j.castSucc, 2)) ∈ H
+but is expected to have type
+  (Matrix.conjTranspose fun out inp => if out = inp ∧ ∀ (j : Fin n), inp (Sum.inl (j.castSucc, 2)) ∈ H then 1 else 0) =
+    fun out inp => if out = inp ∧ ∀ (j : Fin n), inp (Sum.inl (j.castSucc, 2)) ∈ H then 1 else 0
+[diag] Diagnostics
+  [reduction] unfolded declarations (max: 211200, num: 27):
+    [reduction] Nat.rec ↦ 211200
+    [reduction] Add.add ↦ 154000
+    [reduction] HAdd.hAdd ↦ 154000
+    [reduction] Fin.foldr ↦ 70400
+    [reduction] List.ofFn ↦ 70400
+    [reduction] Fin.foldr.loop ↦ 70400
+    [reduction] Finset.univ ↦ 50056
+    [reduction] Fintype.elems ↦ 50056
+    [reduction] Multiset.ofList ↦ 35200
+    [reduction] Quot.lift ↦ 35200
+    [reduction] SProd.sprod ↦ 35200
+    [reduction] Multiset.map ↦ 34100
+    [reduction] Finset.product ↦ 17600
+    [reduction] Multiset.bind ↦ 17600
+    [reduction] Multiset.foldr ↦ 17600
+    [reduction] Multiset.join ↦ 17600
+    [reduction] Multiset.product ↦ 17600
+    [reduction] Multiset.sum ↦ 17600
+    [reduction] Finset.disjSum ↦ 14856
+    [reduction] Multiset.add ↦ 13200
+    [reduction] Multiset.disjSum ↦ 13200
+    [reduction] Multiset ↦ 3272
+    [reduction] Quotient ↦ 3272
+    [reduction] Multiset.attach ↦ 952
+    [reduction] Multiset.pmap ↦ 952
+    [reduction] Multiset.decidableForallMultiset ↦ 164
+    [reduction] OfNat.ofNat ↦ 50
+  [reduction] unfolded reducible declarations (max: 281744, num: 20):
+    [reduction] Nat.casesOn ↦ 281744
+    [reduction] Finset.val ↦ 65740
+    [reduction] List.casesOn ↦ 52800
+    [reduction] Quot.liftOn ↦ 51700
+    [reduction] Quotient.lift ↦ 13200
+    [reduction] Quotient.liftOn₂ ↦ 13200
+    [reduction] Quotient.lift₂ ↦ 13200
+    [reduction] PSigma.fst ↦ 2172
+    [reduction] Eq.ndrec ↦ 1116
+    [reduction] Eq.ndrecOn ↦ 1116
+    [reduction] Quot.rec ↦ 1116
+    [reduction] Quot.recOn ↦ 952
+    [reduction] decidable_of_decidable_of_iff ↦ 256
+    [reduction] decidable_of_iff ↦ 256
+    [reduction] Quot.recOnSubsingleton ↦ 164
+    [reduction] Quotient.recOnSubsingleton ↦ 164
+    [reduction] Configuration ↦ 78
+    [reduction] Set.Mem ↦ 64
+    [reduction] Edge ↦ 62
+    [reduction] Bool.casesOn ↦ 24
+  [def_eq] heuristic for solving `f a =?= f b` (max: 1100, num: 3):
+    [def_eq] instHAdd ↦ 1100
+    [def_eq] Multiset.Mem ↦ 32
+    [def_eq] Fin.ofNat ↦ 24
+  [reduction] Axioms (possibly imported non-exposed defs) that were tried to be unfolded (max: 562, num: 1):
+    [reduction] Classical.choice ↦ 562
+  use `set_option diagnostics.threshold <num>` to control threshold for reporting counters
+'WidthEffect.T_col_unitary' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'WidthEffect.preliminaryPass_adjoint' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

@@ -1,0 +1,13 @@
+{
+  "time": "2026-12-04T23:23:50.065177+00:00",
+  "actual_exec_session": 73447,
+  "exit_code": 0,
+  "standard_axioms_only": true,
+  "scope": "Exact unchanged reviewed CompleteInstrumentRecordTree endpoint, plus explicit @ closed-type export: all formal leaves, precisely three accepted leaves, and trace preservation for every full physical input matrix. Uses the registered CompletePhysicalQuantumInstrument normalization, with explicit symbolic finite-instance and subtype-sum transport. No code-membership, positivity or new physical premise.",
+  "inputs": {
+    "research/record-tree-connection/Check.lean": "cc3281a2971e6629124a997754b1c3eebf34037365792970e3ec857cb9ea1bb3",
+    "research/record-tree-connection/compile.log": "e5923183ad62aa96410057dae37496112dc3c7bc5eaa90edf07de2ee9f6b7ed6",
+    "research/record-tree-connection/Support.lean.in": "f3f2f89114d18b956b9f3b5fb17169cc933893a4696bebc7656c659a7feb5c7d",
+    "research/record-tree-connection/Proof.lean.in": "c21c9dcf73f7b1862eca52f7b36b19f232e5cdcdf946ac92062afcd79bd90477"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "time": "2026-12-04T23:18:56.831154+00:00",
+  "actual_exec_session": 40220,
+  "exit_code": 1,
+  "scope": "Both count conjuncts and symbolic subtype reindexing pass; direct normalization proof conversion timed out. No endpoint proof credit."
+}

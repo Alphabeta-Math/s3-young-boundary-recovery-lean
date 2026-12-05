@@ -1,0 +1,13 @@
+import Proofs.ParallelProtectedEndpointPrototypeWithHonestCost
+import Proofs.LocalChecksSpecifyExactlyTheEndpointCodes
+import Mathlib.LinearAlgebra.Matrix.Kronecker
+#check VertexOrbits13.orthonormal_linear
+#check Fintype.sum_subtype
+#check Finset.sum_subtype
+#check Complex.normSq_eq_conj_mul_self
+#check Matrix.mulVec_mulVec
+#check Matrix.mulVec_smul
+#check Matrix.smul_mulVec
+#check Finset.sum_bij
+#print axioms ParallelProtectedEndpointPrototypeWithHonestCost
+#print axioms LocalChecksSpecifyExactlyTheEndpointCodes

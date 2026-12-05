@@ -1,0 +1,6 @@
+'Component3.identity_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Component3.phase_compression' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Component3.explicit_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Component3.branch_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Component3.component3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Component3.endpoint_component3' depends on axioms: [propext, Classical.choice, Quot.sound]

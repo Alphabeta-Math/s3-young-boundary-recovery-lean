@@ -1,0 +1,11 @@
+WidthLaw.lean:27:2: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (200000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+WidthLaw.lean:37:2: warning: Try this: intro G a b c H representatives R Edge Configuration Potential vertexPotential z VG rightCoset preliminaryPass
+  Q boundaryAction T D referenceVG referenceD successProbability n d ρ _hρ htr
+
+Note: This linter can be disabled with `set_option linter.tacticAnalysis.introMerge false`
+'WidthRetryAssembly.proved_width_law' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'WidthRetryAssembly.closed_endpoint' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

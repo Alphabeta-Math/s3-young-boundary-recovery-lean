@@ -1,0 +1,43 @@
+Connection.lean:27:18: error: Tactic `rfl` failed: The left-hand side
+  1
+is not definitionally equal to the right-hand side
+  (Equiv.refl (WidthRetry.WidthConfiguration n → WidthRetry.WidthConfiguration n → ℂ))
+    (fun out inp => if out = inp ∧ ∀ (j : Fin n), inp (Sum.inl (j.castSucc, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) out
+    inp
+
+case pos
+propDec : (p : Prop) → Decidable p
+n : ℕ
+hv : VG n = WidthRetry.widthVG n
+out inp : Configuration n
+h✝ : out = inp ∧ ∀ (j : Fin n), inp (Sum.inl (j.castSucc, 2)) ∈ {1, Equiv.swap 0 1}
+⊢ 1 =
+    (Equiv.refl (WidthRetry.WidthConfiguration n → WidthRetry.WidthConfiguration n → ℂ))
+      (fun out inp => if out = inp ∧ ∀ (j : Fin n), inp (Sum.inl (j.castSucc, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0)
+      out inp
+Connection.lean:27:18: error: Tactic `rfl` failed: The left-hand side
+  0
+is not definitionally equal to the right-hand side
+  (Equiv.refl (WidthRetry.WidthConfiguration n → WidthRetry.WidthConfiguration n → ℂ))
+    (fun out inp => if out = inp ∧ ∀ (j : Fin n), inp (Sum.inl (j.castSucc, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) out
+    inp
+
+case neg
+propDec : (p : Prop) → Decidable p
+n : ℕ
+hv : VG n = WidthRetry.widthVG n
+out inp : Configuration n
+h✝ : ¬(out = inp ∧ ∀ (j : Fin n), inp (Sum.inl (j.castSucc, 2)) ∈ {1, Equiv.swap 0 1})
+⊢ 0 =
+    (Equiv.refl (WidthRetry.WidthConfiguration n → WidthRetry.WidthConfiguration n → ℂ))
+      (fun out inp => if out = inp ∧ ∀ (j : Fin n), inp (Sum.inl (j.castSucc, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0)
+      out inp
+Connection.lean:26:15: warning: This simp argument is unused:
+  Equiv.refl_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [swap_classical]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'WidthEffect.VG_compression_bridge' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'WidthEffect.accepted_compression' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

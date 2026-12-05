@@ -1,0 +1,7 @@
+'WrongPhase13.diagonal_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WrongPhase13.assembly_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeraldedAssembly13.assemble' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeraldedFinal13.diagonalInsertion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeraldedFinal13.diagonalReplacement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WrongPhase13.phase_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WrongPhase13.phase_scalar_input' depends on axioms: [propext, Classical.choice, Quot.sound]

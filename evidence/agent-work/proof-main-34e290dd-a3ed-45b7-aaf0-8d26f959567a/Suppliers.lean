@@ -1,0 +1,10 @@
+import Proofs.ParallelProtectedEndpointPrototypeWithHonestCost
+import Proofs.HeraldedVerificationContract
+import Proofs.RefinementToTheDesiredInstrument
+#check ParallelProtectedEndpointPrototypeWithHonestCost
+#check HeraldedVerificationContract
+#check ActualCosetCoordinates.equivalence
+#check ActualCosetCoordinates.equivalence_apply
+#print axioms ActualCosetCoordinates.equivalence
+#print axioms ParallelProtectedEndpointPrototypeWithHonestCost
+#print axioms HeraldedVerificationContract

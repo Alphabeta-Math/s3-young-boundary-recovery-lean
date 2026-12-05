@@ -1,0 +1,10 @@
+import Proofs.CompletePhysicalQuantumInstrument
+import Proofs.CoarseCosetReadoutPreservesPhase
+import Proofs.FiniteKrausQuantumOperations
+#check CompletePhysicalQuantumInstrument
+#check LocalChecks13.VG_gram
+#check LocalChecks13.VM_gram
+#check CoarseCosetReadoutPreservesPhase
+#check S3PhysicslibCompat.ofKraus_isCompletelyPositive
+#print axioms CompletePhysicalQuantumInstrument
+#print axioms CoarseCosetReadoutPreservesPhase

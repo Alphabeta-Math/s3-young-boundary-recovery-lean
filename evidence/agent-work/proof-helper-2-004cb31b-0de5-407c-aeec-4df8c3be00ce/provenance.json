@@ -1,0 +1,82 @@
+{
+  "endpoint": "KnownInputRetryCostAndWidthDependentYield",
+  "subtask": "Task 2: total physical accepted effect, independently of VG",
+  "lean": "leanprover/lean4:v4.36.0-rc2",
+  "mathlib": "048fffa1dbcd080d3058fab41d8c188168595c22",
+  "mathlibLicense": "Apache-2.0",
+  "projectRevisionObserved": "d37fb6356a6020d60281d3ad29ba70e65edb58c2",
+  "registeredSuppliers": [
+    {
+      "module": "Proofs.RefinementToTheDesiredInstrument",
+      "declarations": [
+        "ActualCosetCoordinates.equivalence",
+        "RefinedMackeyCoordinates.ite_classical"
+      ],
+      "use": "Transport actual right-coset coordinates and normalize subsingleton decision procedures."
+    },
+    {
+      "module": "Proofs.EvaluatedMackeyInclusionAndProjectionMaps",
+      "declarations": [
+        "EvaluatedMackeyLocal.s3_memH"
+      ],
+      "use": "Connect exact finset {1,swap 0 1} to the registered zpowers subgroup."
+    }
+  ],
+  "sourceHashes": {
+    "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/RefinementToTheDesiredInstrument.lean": "471c3f76bdbc32a9f31b23d100b607ad7b94a0dd0d64dc84026f483e3d27ac24",
+    "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/EvaluatedMackeyInclusionAndProjectionMaps.lean": "6c9fc00e82fb256dce171f76e04779cf630839d265e268325f9946f6c59014ad",
+    "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/.lake/build/lib/lean/Proofs/RefinementToTheDesiredInstrument.olean": "abc0db8e7921028d575732a10e9c74b38ce60a01a2479f912798b444c0ec6b47",
+    "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/research/width-yield-proof.md": "56d5116fb14b2b9629309b1f9e424c12f25adcc703eca37b9008abcc108b70ef",
+    "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/english/physical-construction.tex": "4f8073dfba3f9512165e78ea31a04db1f4204bfa4f0cec31f5bdbf8aefbb9280"
+  },
+  "ownerClosure": {
+    "repository": "https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean",
+    "revision": "e365e037251b6961dd46aad7dd37066d28745dcf",
+    "license": "No general repository license declared; research reuse expressly authorized by owner, per vendor/mackey-core/README.md. No blanket Apache/MIT license inferred.",
+    "use": "Existing transitive import closure of the registered project supplier; no new direct owner theorem invocation claimed."
+  },
+  "method": "Unnumbered article paragraph, english/physical-construction.tex 466–472 and research/width-yield-proof.md; retain all final right-coset outcomes and use invertible right translation. No numbered steps exist. Symbolic projector/permutation lemmas and decision adapters are local elaboration decompositions.",
+  "fullEndpointProved": false,
+  "upstreamRebuilt": false,
+  "newPrerequisiteIDs": [],
+  "agentsSpawned": false,
+  "compilerCommand": "bash \"/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh\" \"/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock\" timeout --kill-after=8s 180s \"/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lean\" -j1 FILE",
+  "checks": [
+    {
+      "file": "/tmp/lean-agent-yW9zkI/Effect.lean",
+      "log": "/tmp/lean-agent-yW9zkI/Effect.log",
+      "exitCode": 0,
+      "warnings": false,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "/tmp/lean-agent-yW9zkI/EffectParam.lean",
+      "log": "/tmp/lean-agent-yW9zkI/EffectParam.log",
+      "exitCode": 0,
+      "warnings": [
+        "Unused propDec section variable on swap_classical.",
+        "Unused VG let binding deliberately retained from the exact reviewed expression."
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "exactReviewedConnection": "WidthEffect.reviewed_total_accepted_effect"
+    }
+  ],
+  "compilationNotes": "Exploratory failures: concrete finite vs classical decidability mismatches caused heartbeat failures, one 180-second compiler timeout, and an identity-matrix DecidableEq mismatch. Repaired with ite_classical adapters and explicit DecidableEq on generic unitary lemmas. No memory failure or separate slot-wait deadline occurred. Only existing compiled registered imports were used; no missing compiled import closure was identified. The exact reviewed connection exposed additional swap/subtype and Fintype decision mismatches. The successful final repair parametrizes local helper declarations by the decision procedure and supplies Classical.propDecidable in the closed reviewed theorem. This is data already explicitly present in the reviewed expression, not an added mathematical hypothesis. Exploratory EffectExact.lean and ConnectionPointwise.lean are not successful artifacts and are not the recommended handoff.",
+  "localArtifacts": {
+    "/tmp/lean-agent-yW9zkI/EffectParam.lean": "637898b62d91c1e97752a9088c88e28f8d203320b7741528df66d5fe17815ba4",
+    "/tmp/lean-agent-yW9zkI/EffectParam.log": "8c09c12376328d2aae00bed63b4f03ec78a67c3e9e7f4f6fff0b9a99d1244881",
+    "/tmp/lean-agent-yW9zkI/Effect.lean": "fc979370856a2f13a5f306aa54d78a09e8358e8ddf87fd7223d89fe669f0f737",
+    "/tmp/lean-agent-yW9zkI/Effect.log": "e775721a27f9e44f183ed8449e4a1712a948324fba7cce173cdce0de669946b2",
+    "/tmp/lean-agent-yW9zkI/Support.lean": "fed0b7809c0c855d32b3e4f44957208d05d610659a1575fa37ccfbef75985f68"
+  },
+  "recommendedSource": "/tmp/lean-agent-yW9zkI/EffectParam.lean",
+  "noRemainingSubtaskBlocker": true
+}

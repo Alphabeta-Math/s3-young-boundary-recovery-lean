@@ -1,0 +1,11 @@
+{
+  "time": "2026-12-05T00:06:20.208833+00:00",
+  "actual_exec_session": 9801,
+  "exit_code": 0,
+  "standard_axioms_only": true,
+  "scope": "Two generic computational ancilla-readout frame and whole local-family normalization lemmas. The physical circuit U and initial embedding E must supply their actual isometry equations.",
+  "inputs": {
+    "research/binary-luders-helper/Fine.lean": "329985bd17eceedd1b7f474463b04c75e7baf50065bc491c39cfd59499b218d0",
+    "research/binary-luders-helper/fine-compile.log": "49ebc4ae6f52ecee1c2dbc316b26b1501c63b8eaa49bf67dc4821975e6ae2a20"
+  }
+}

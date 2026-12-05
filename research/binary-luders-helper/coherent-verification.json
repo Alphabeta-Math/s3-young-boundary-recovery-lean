@@ -1,0 +1,14 @@
+{
+  "time": "2026-12-04T23:55:14.350600+00:00",
+  "actual_exec_session": 35348,
+  "exit_code": 0,
+  "standard_axioms_only": true,
+  "scope": "Six actual arbitrary-subgroup coherent-block lemmas, together with the five subgroup support and three generic projector lemmas. Proves actual initial isometry, lifted preparation unitarity, coherent-block unitarity, uniform preparation, exact average compression and both binary no-leakage branches under precisely the unitary/first-column conditions on the preparation basis. Not the whole reviewed verifier endpoint; the explicit flag/projector and full fine-record family connections remain.",
+  "inputs": {
+    "research/binary-luders-helper/Subgroup.lean": "f5207ef922a7afdf5f0590b2f32bd5000989d3cc19d8acc27cd658eed4e1d38e",
+    "research/binary-luders-helper/ProjectionBlock.lean": "ea355728d794b6203c64263d09a152345d52dc76e690d12e75ef642ee662a98e",
+    "research/binary-luders-helper/Coherent.lean.in": "8066b0f5ed7c5dbcd4515fca9d3167376d20c088eb51f46f5ee826a273014d32",
+    "research/binary-luders-helper/CoherentCheck.lean": "bbfd540e323f89724a5fe159242abfba130ec9c7e7f9b720044de1c1cb36154d",
+    "research/binary-luders-helper/coherent-compile.log": "6c28a6658e221f4a52241c345c1f56bec8163c29fdeff153a4adc5d17101a4ad"
+  }
+}

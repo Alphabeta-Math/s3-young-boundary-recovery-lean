@@ -1,0 +1,6 @@
+{
+  "time": "2026-12-04T23:16:41.820572+00:00",
+  "actual_exec_session": 55788,
+  "exit_code": 1,
+  "scope": "Unsuccessful full endpoint: generated matcher equality and opaque finite-sum instance remain. No proof credit."
+}

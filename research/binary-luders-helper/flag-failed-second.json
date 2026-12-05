@@ -1,0 +1,6 @@
+{
+  "time": "2026-12-04T23:37:54.133536+00:00",
+  "actual_exec_session": 52950,
+  "exit_code": 1,
+  "scope": "Unsuccessful whole generic flag check; two remaining finite-sum/reassociation goals. No credit for flag_kraus."
+}

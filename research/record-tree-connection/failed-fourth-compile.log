@@ -1,0 +1,51 @@
+research/record-tree-connection/Check.lean:176:4: error: Type mismatch
+  Eq.trans hc hR
+has type
+  {l |
+        match l with
+        | Sum.inl val => False
+        | Sum.inr p => p.2 = fun x => 0}.card =
+    3
+but is expected to have type
+  {l |
+        match l with
+        | Sum.inl val => False
+        | Sum.inr p => p.2 = fun x => 0}.card =
+    3
+research/record-tree-connection/Check.lean:178:4: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+research/record-tree-connection/Check.lean:179:4: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+research/record-tree-connection/Check.lean:180:4: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+research/record-tree-connection/Check.lean:182:11: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (2000000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+research/record-tree-connection/Check.lean:49:0: error: (deterministic) timeout at `isDefEq`, maximum number of heartbeats (2000000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+'RootRecordTreeEndpoint' does not depend on any axioms
+research/record-tree-connection/Check.lean:194:8: error: (kernel) unknown constant 'RootRecordTreeEndpoint'
+'RootRecordTreeClosed' depends on axioms: [RootRecordTreeClosed, propext, Classical.choice, Quot.sound]

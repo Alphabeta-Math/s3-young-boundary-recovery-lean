@@ -1,0 +1,27 @@
+FastCertificate13.restore (r : OffDiagonal13.RecordSymbol) (σM σR : Equiv.Perm (Fin 3))
+  (before after : List OffDiagonal13.Operation) (e : VertexOrbits13.E)
+  (ideal : Matrix VertexOrbits13.G VertexOrbits13.G ℂ)
+  (hcut : FastCertificate13.ops r σM σR = before ++ [(e, true, ideal)] ++ after) (u : VertexOrbits13.G) :
+  FastCertificate13.Praw *
+        FastConnections13.runMatrix after
+          (FastConnections13.onEdge e (OffDiagonal13.matrixUnit u u) * FastConnections13.runMatrix before 1) *
+      LocalChecks13.VG =
+    FastCertificate13.Praw *
+        FastConnections13.runMatrix after
+          (FastConnections13.onEdge e (OffDiagonal13.matrixUnit u u) *
+            FastConnections13.runMatrix (before ++ [(e, true, ideal)]) 1) *
+      LocalChecks13.VG
+FastRestoration13.restore_on_top (ss : List OffDiagonal13.Step) (x : Fin 3) (s u : VertexOrbits13.G)
+  (ψ : OffDiagonal13.Vector)
+  (hcoord :
+    ∀ (c : VertexOrbits13.C), OffDiagonal13.evolve ss c (OffDiagonal13.topEdge x) = c (OffDiagonal13.topEdge x) * s⁻¹)
+  (out : VertexOrbits13.C) (ht : VertexOrbits13.top out) :
+  OffDiagonal13.execute ss (OffDiagonal13.onEdge (OffDiagonal13.topEdge x) (OffDiagonal13.matrixUnit u u) ψ) out =
+    OffDiagonal13.execute ss
+      (OffDiagonal13.onEdge (OffDiagonal13.topEdge x) (OffDiagonal13.matrixUnit u u)
+        (OffDiagonal13.onEdge (OffDiagonal13.topEdge x) (OffDiagonal13.selector s) ψ))
+      out
+'FaultyBinary13.scalar_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FastCertificate13.certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FastCertificate13.restore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FastRestoration13.restore_on_top' depends on axioms: [propext, Classical.choice, Quot.sound]

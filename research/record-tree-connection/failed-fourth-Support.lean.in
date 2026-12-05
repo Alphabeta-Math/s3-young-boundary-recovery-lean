@@ -1,0 +1,42 @@
+/- Local symbolic assembly of the existing Example 4.4 endpoint.
+   Uses the registered full-instrument normalization; does not enumerate
+   configurations or terminal records and assumes no code membership. -/
+namespace RootRecordTree
+noncomputable section
+open scoped BigOperators
+variable {C L A R T : Type} [Fintype C] [DecidableEq C]
+  [Fintype L] [Fintype A] [Fintype R] [Fintype T]
+
+lemma card_fintype {α : Type*} [Finite α] (d : Fintype α) :
+    @Fintype.card α d = @Fintype.card α (Fintype.ofFinite α) := by
+  cases Subsingleton.elim d (Fintype.ofFinite α)
+  rfl
+
+lemma trace_preserving (K : L → Matrix C C ℂ)
+    (hK : ∑ l, (K l).conjTranspose * K l = 1)
+    (X : Matrix C C ℂ) :
+    Matrix.trace (∑ l, K l * X * (K l).conjTranspose) = Matrix.trace X := by
+  rw [Matrix.trace_sum]
+  calc
+    _ = ∑ l, Matrix.trace ((K l).conjTranspose * K l * X) := by
+      apply Finset.sum_congr rfl
+      intro l hl
+      rw [Matrix.trace_mul_comm, ← Matrix.mul_assoc]
+    _ = Matrix.trace ((∑ l, (K l).conjTranspose * K l) * X) := by
+      rw [Matrix.sum_mul, Matrix.trace_sum]
+    _ = _ := by rw [hK, Matrix.one_mul]
+
+lemma reps_card : ({1, Equiv.swap 1 2, Equiv.swap 0 2} : Finset (Equiv.Perm (Fin 3))).card = 3 := by decide
+
+local instance : (p : Prop) → Decidable p := Classical.propDecidable
+
+lemma accepted_card (t0 : T) :
+    (Finset.univ.filter (fun l : Sum (A × R) (R × T) =>
+      match l with | .inl _ => False | .inr p => p.2 = t0)).card = Fintype.card R := by
+  classical
+  simp only [Finset.card_eq_sum_ones, Finset.sum_filter,
+    Fintype.sum_sum_type, Fintype.sum_prod_type]
+  simp
+
+end
+end RootRecordTree

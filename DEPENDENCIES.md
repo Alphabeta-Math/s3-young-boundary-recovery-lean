@@ -186,10 +186,13 @@ graph TD
   CompletePhysicalQuantumInstrument --> BinaryLudersVerifierAndCompletionDistinction
   FiniteProjectiveMeasurement --> BinaryLudersVerifierAndCompletionDistinction
   LocalChecksSpecifyExactlyTheEndpointCodes --> BinaryLudersVerifierAndCompletionDistinction
+  TriangularFluxAncillaExtraction --> BinaryLudersVerifierAndCompletionDistinction
+  VertexGaugePotentialActionAndEndpointOrbits --> BinaryLudersVerifierAndCompletionDistinction
   CompletelyEvaluatedNonstabilizerOutput["CompletelyEvaluatedNonstabilizerOutput"]
   RefinementToTheDesiredInstrument --> CompletelyEvaluatedNonstabilizerOutput
   ParallelProtectedEndpointPrototypeWithHonestCost --> CompletelyEvaluatedNonstabilizerOutput
   KnownInputRetryCostAndWidthDependentYield --> CompletelyEvaluatedNonstabilizerOutput
+  LocalChecksSpecifyExactlyTheEndpointCodes --> CompletelyEvaluatedNonstabilizerOutput
   ExactFiniteConfigurationAudit["ExactFiniteConfigurationAudit"]
   UniqueFlatPotentialReconstruction --> ExactFiniteConfigurationAudit
   EndpointOrbitSizesAndAmplitudes --> ExactFiniteConfigurationAudit
@@ -223,4 +226,5 @@ graph TD
   ParallelProtectedEndpointPrototypeWithHonestCost --> PhysicalInstrumentQuantumMechanicsConnection
   LocalChecksSpecifyExactlyTheEndpointCodes --> PhysicalInstrumentQuantumMechanicsConnection
   RefinementToTheDesiredInstrument --> PhysicalInstrumentQuantumMechanicsConnection
+  CoarseCosetReadoutPreservesPhase --> PhysicalInstrumentQuantumMechanicsConnection
 ```

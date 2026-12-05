@@ -1,0 +1,11 @@
+{
+  "time": "2026-12-04T23:31:16.506600+00:00",
+  "actual_exec_session": 24602,
+  "exit_code": 0,
+  "standard_axioms_only": true,
+  "scope": "Three generic projector-compression/no-leakage lemmas. Their isometry, unitary, compression and self-adjoint idempotence hypotheses remain explicit. Not the physical subgroup circuit or a completed article endpoint.",
+  "inputs": {
+    "research/binary-luders-helper/ProjectionBlock.lean": "ea355728d794b6203c64263d09a152345d52dc76e690d12e75ef642ee662a98e",
+    "research/binary-luders-helper/compile.log": "f4bdfe04154d6ce0590f9b773d740bb15f216e9cd018ad7706ee2783733479d2"
+  }
+}

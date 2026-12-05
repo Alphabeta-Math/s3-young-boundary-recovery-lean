@@ -1,0 +1,28 @@
+Connection.lean:27:18: error: Tactic `rfl` failed: The left-hand side
+  1
+is not definitionally equal to the right-hand side
+  0
+
+case neg
+propDec : (p : Prop) → Decidable p
+n : ℕ
+hv : VG n = WidthRetry.widthVG n
+out inp : Configuration n
+h✝¹ : out = inp ∧ ∀ (j : Fin n), inp (Sum.inl (j.castSucc, 2)) ∈ {1, Equiv.swap 0 1}
+h✝ : ¬(out = inp ∧ ∀ (j : Fin n), inp (Sum.inl (j.castSucc, 2)) ∈ {1, Equiv.swap 0 1})
+⊢ 1 = 0
+Connection.lean:27:18: error: Tactic `rfl` failed: The left-hand side
+  0
+is not definitionally equal to the right-hand side
+  1
+
+case pos
+propDec : (p : Prop) → Decidable p
+n : ℕ
+hv : VG n = WidthRetry.widthVG n
+out inp : Configuration n
+h✝¹ : ¬(out = inp ∧ ∀ (j : Fin n), inp (Sum.inl (j.castSucc, 2)) ∈ {1, Equiv.swap 0 1})
+h✝ : out = inp ∧ ∀ (j : Fin n), inp (Sum.inl (j.castSucc, 2)) ∈ {1, Equiv.swap 0 1}
+⊢ 0 = 1
+'WidthEffect.VG_compression_bridge' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'WidthEffect.accepted_compression' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

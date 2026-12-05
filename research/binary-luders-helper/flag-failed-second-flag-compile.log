@@ -1,0 +1,64 @@
+research/binary-luders-helper/FlagCheck.lean:74:16: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+research/binary-luders-helper/FlagCheck.lean:75:15: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+'ProjectionBlock.fixes_projected_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProjectionBlock.zero_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProjectionBlock.binary_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+research/binary-luders-helper/FlagCheck.lean:111:0: warning: automatically included section variable(s) unused in theorem `FlagUncompute.lift_adjoint`:
+  [Fintype D]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype D] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+research/binary-luders-helper/FlagCheck.lean:115:0: warning: automatically included section variable(s) unused in theorem `FlagUncompute.lift_initial`:
+  [Fintype C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+research/binary-luders-helper/FlagCheck.lean:118:69: warning: This simp argument is unused:
+  Fin.sum_univ_two
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [mm, Matrix.mul_apply, Fintype.sum_prod_type, lift, initial, ite_mul, mul_ite]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/binary-luders-helper/FlagCheck.lean:122:54: error: unsolved goals
+D : Type u_1
+inst✝ : Fintype D
+U : Matrix D D ℂ
+b : Fin 2
+d e : D
+c : Fin 2
+⊢ (if b = c then U d e else 0) = ∑ x, if e = x ∧ b = c then U d x else 0
+research/binary-luders-helper/FlagCheck.lean:125:51: warning: This simp argument is unused:
+  ite_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [mm, Matrix.mul_apply, read, lift, eq_comm, mul_ite]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/binary-luders-helper/FlagCheck.lean:129:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  ?L * ?M * ?N
+in the target expression
+  read b ⬝ copy p ⬝ initial E = projector p b ⬝ E
+
+D : Type u_1
+C : Type u_2
+inst✝¹ : Fintype D
+inst✝ : Fintype C
+p : D → Prop
+b : Fin 2
+E : Matrix D C ℂ
+⊢ read b ⬝ copy p ⬝ initial E = projector p b ⬝ E
+'FlagUncompute.read_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlagUncompute.lift_adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlagUncompute.lift_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlagUncompute.read_lift' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'FlagUncompute.read_copy_initial' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'FlagUncompute.flag_kraus' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

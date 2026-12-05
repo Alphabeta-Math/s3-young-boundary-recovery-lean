@@ -1,0 +1,15 @@
+WidthLaw.lean:28:20: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+WidthLaw.lean:28:24: warning: Unused tactic linter: `simp only [Complex.ofReal_re]` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+WidthLaw.lean:28:24: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+WidthLaw.lean:38:2: warning: Try this: intro G a b c H representatives R Edge Configuration Potential vertexPotential z VG rightCoset preliminaryPass
+  Q boundaryAction T D referenceVG referenceD successProbability n d ρ _hρ htr
+
+Note: This linter can be disabled with `set_option linter.tacticAnalysis.introMerge false`
+'WidthRetryAssembly.proved_width_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidthRetryAssembly.closed_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]

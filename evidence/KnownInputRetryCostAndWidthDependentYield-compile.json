@@ -1,0 +1,34 @@
+{
+  "source_sha256": "2c23c799272e0bc30229b86970e91365e5c008afbe37d5a3059ca01558d158a6",
+  "commands": [
+    [
+      "bash",
+      "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh",
+      "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock",
+      "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lean",
+      "-j1",
+      "-o",
+      ".lake/build/lib/lean/Proofs/KnownInputRetryCostAndWidthDependentYield.olean",
+      "Proofs/KnownInputRetryCostAndWidthDependentYield.lean"
+    ],
+    [
+      "bash",
+      "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh",
+      "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock",
+      "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lean",
+      "-j1",
+      "evidence/KnownInputRetryCostAndWidthDependentYield-axioms.lean"
+    ]
+  ],
+  "build": {
+    "code": 0,
+    "output": "Proofs/KnownInputRetryCostAndWidthDependentYield.lean:559:19: warning: This simp argument is unused:\n  ite_true\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [hp]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nProofs/KnownInputRetryCostAndWidthDependentYield.lean:668:0: warning: automatically included section variable(s) unused in theorem `WidthEffect.swap_classical`:\n  propDec\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit propDec in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`\nProofs/KnownInputRetryCostAndWidthDependentYield.lean:927:4: warning: Variable name `VG` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _VG\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\nProofs/KnownInputRetryCostAndWidthDependentYield.lean:1078:0: warning: automatically included section variable(s) unused in theorem `WidthRetryReference.empty_reference_not_trace_one`:\n  [DecidableEq L]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [DecidableEq L] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`\nProofs/KnownInputRetryCostAndWidthDependentYield.lean:1310:4: warning: Variable name `successProbability` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _successProbability\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\nProofs/KnownInputRetryCostAndWidthDependentYield.lean:1410:2: warning: Try this: intro G a b c H representatives R Edge Configuration Potential vertexPotential z VG rightCoset preliminaryPass\n  Q boundaryAction T D referenceVG referenceD successProbability n d ρ _hρ htr\n\nNote: This linter can be disabled with `set_option linter.tacticAnalysis.introMerge false`\n"
+  },
+  "axioms": {
+    "code": 0,
+    "output": "'KnownInputRetryCostAndWidthDependentYield' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "ok": true,
+  "workspace_sha256": "006357c750d5a338f14c5dfe5c74e34912d6181a8e0f2b4d8f1dbb2740dcf22a",
+  "olean_sha256": "2d09067fb4702eb1ccaa73404a21bb9c16285f3d835282546b02897a105be08a"
+}

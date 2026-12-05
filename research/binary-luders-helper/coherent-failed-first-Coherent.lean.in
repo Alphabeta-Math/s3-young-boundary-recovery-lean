@@ -1,0 +1,104 @@
+
+namespace SubgroupLuders
+noncomputable section
+local instance : ∀ p : Prop, Decidable p := Classical.propDecidable
+open scoped Matrix Kronecker ComplexOrder
+
+def initial (L : Subgroup G) : Matrix (C × L) C ℂ :=
+  TriangleFlux.graph (fun c => (c,zero L))
+def lift (L : Subgroup G) (B : Matrix L L ℂ) : Matrix (C × L) (C × L) ℂ :=
+  Matrix.kronecker (1 : Matrix C C ℂ) B
+def coherent (L : Subgroup G) (B : Matrix L L ℂ) (v : V) :
+    Matrix (C × L) (C × L) ℂ :=
+  (lift L B).conjTranspose * controlled L v * lift L B
+
+def prepared (L : Subgroup G) : Matrix (C × L) C ℂ :=
+  fun out inp => if out.1 = inp then amplitude L else 0
+
+lemma initial_isometry (L : Subgroup G) :
+    (initial L).conjTranspose * initial L = (1 : Matrix C C ℂ) := by
+  ext out inp
+  simp [initial, TriangleFlux.graph, Matrix.mul_apply, Matrix.conjTranspose_apply,
+    ite_mul, mul_ite]
+
+lemma lift_unitary (L : Subgroup G) (B : Matrix L L ℂ)
+    (hB : B.conjTranspose * B = 1 ∧ B * B.conjTranspose = 1) :
+    (lift L B).conjTranspose * lift L B = 1 ∧
+      lift L B * (lift L B).conjTranspose = 1 := by
+  simp only [lift, Matrix.conjTranspose_kronecker, Matrix.conjTranspose_one,
+    ← Matrix.mul_kronecker_mul, Matrix.one_mul, hB.1, hB.2,
+    Matrix.one_kronecker_one, and_self]
+
+lemma coherent_unitary (L : Subgroup G) (B : Matrix L L ℂ)
+    (hB : B.conjTranspose * B = 1 ∧ B * B.conjTranspose = 1) (v : V) :
+    (coherent L B v).conjTranspose * coherent L B v = 1 ∧
+      coherent L B v * (coherent L B v).conjTranspose = 1 := by
+  have hw := lift_unitary L B hB
+  have hf := controlled_unitary L v
+  constructor
+  · calc
+      _ = (lift L B).conjTranspose * (controlled L v).conjTranspose *
+          (lift L B * (lift L B).conjTranspose) * controlled L v * lift L B := by
+        simp only [coherent, Matrix.conjTranspose_mul,
+          Matrix.conjTranspose_conjTranspose, Matrix.mul_assoc]
+      _ = 1 := by rw [hw.2, Matrix.mul_one, Matrix.mul_assoc,
+        hf.1, Matrix.mul_one, hw.1]
+  · calc
+      _ = (lift L B).conjTranspose * controlled L v *
+          (lift L B * (lift L B).conjTranspose) *
+          (controlled L v).conjTranspose * lift L B := by
+        simp only [coherent, Matrix.conjTranspose_mul,
+          Matrix.conjTranspose_conjTranspose, Matrix.mul_assoc]
+      _ = 1 := by rw [hw.2, Matrix.mul_one, Matrix.mul_assoc,
+        hf.2, Matrix.mul_one, hw.1]
+
+lemma lift_initial (L : Subgroup G) (B : Matrix L L ℂ)
+    (hcol : ∀ s : L, B s (zero L) = amplitude L) :
+    lift L B * initial L = prepared L := by
+  ext ⟨c,s⟩ d
+  simp [lift, initial, prepared, Matrix.kronecker, Matrix.kroneckerMap_apply,
+    TriangleFlux.graph, Matrix.mul_apply, Fintype.sum_prod_type, ite_mul, mul_ite, hcol]
+
+lemma coherent_compression (L : Subgroup G) (B : Matrix L L ℂ)
+    (hcol : ∀ s : L, B s (zero L) = amplitude L) (v : V) :
+    (initial L).conjTranspose * coherent L B v * initial L = average L v := by
+  have hp := lift_initial L B hcol
+  have hs := LCE63.controlled_sandwich (fun _ : L => amplitude L)
+    (fun s : L => VertexOrbits13.A v s.val)
+  dsimp only at hs
+  calc
+    _ = (lift L B * initial L).conjTranspose *
+        (controlled L v * (lift L B * initial L)) := by
+      simp only [coherent, Matrix.conjTranspose_mul, Matrix.mul_assoc]
+    _ = (prepared L).conjTranspose * (controlled L v * prepared L) := by rw [hp]
+    _ = average L v := by
+      apply Matrix.ext
+      intro c d
+      have h := hs c d
+      change ((prepared L).conjTranspose * (controlled L v * prepared L)) c d = _
+      rw [show ((prepared L).conjTranspose * (controlled L v * prepared L)) c d =
+        ∑ s : L, star (amplitude L) * amplitude L *
+          (if c = VertexOrbits13.A v s.val d then 1 else 0) from h]
+      simp only [amplitude, LCE63.uniform_weight, average, Finset.mul_sum]
+
+lemma binary_no_leakage (L : Subgroup G) (B : Matrix L L ℂ)
+    (hB : B.conjTranspose * B = 1 ∧ B * B.conjTranspose = 1)
+    (hcol : ∀ s : L, B s (zero L) = amplitude L) (v : V) (b : Fin 2) :
+    (coherent L B v).conjTranspose *
+      (if b = 0 then initial L * (initial L).conjTranspose
+       else 1 - initial L * (initial L).conjTranspose) *
+      coherent L B v * initial L =
+    initial L * (if b = 0 then average L v else 1 - average L v) :=
+  ProjectionBlock.binary_blocks (coherent L B v) (initial L) (average L v)
+    (coherent_unitary L B hB v).1 (initial_isometry L)
+    (coherent_compression L B hcol v) (average_selfAdjoint L v)
+    (average_idempotent L v) b
+
+#print axioms initial_isometry
+#print axioms lift_unitary
+#print axioms coherent_unitary
+#print axioms lift_initial
+#print axioms coherent_compression
+#print axioms binary_no_leakage
+end
+end SubgroupLuders

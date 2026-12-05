@@ -1,0 +1,11 @@
+{
+  "time": "2026-12-04T23:59:49.812050+00:00",
+  "actual_exec_session": 62044,
+  "exit_code": 0,
+  "standard_axioms_only": true,
+  "scope": "Symbolic completeness for chronological finite instruments with a different finite outcome type at each index, plus exact noncommutative foldl/reversed-product relation. Every local Kraus normalization remains an explicit premise.",
+  "inputs": {
+    "research/binary-luders-helper/Sequential.lean": "e5e36975476f748e9429166b8d6a7a908025f7de57e6621bf6280f72c9144a82",
+    "research/binary-luders-helper/sequential-compile.log": "ee80b3b552c7e52a8b9846268a45c0da887de903f1d2da39b7e1b3c18df24a56"
+  }
+}

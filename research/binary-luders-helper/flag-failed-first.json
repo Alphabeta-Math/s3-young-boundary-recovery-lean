@@ -1,0 +1,6 @@
+{
+  "time": "2026-12-04T23:36:37.538688+00:00",
+  "actual_exec_session": 78722,
+  "exit_code": 1,
+  "scope": "Unsuccessful generic flag check: ambiguous CStarMatrix multiplication inference. ProjectionBlock.lean remains independently checked."
+}

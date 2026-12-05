@@ -1,0 +1,4 @@
+'SequentialInstrument.compose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SequentialInstrument.ordered_cons' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SequentialInstrument.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SequentialInstrument.foldl_reverse_prod' depends on axioms: [propext]

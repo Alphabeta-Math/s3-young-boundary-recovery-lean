@@ -1,0 +1,6 @@
+{
+  "time": "2026-12-04T23:42:39.222331+00:00",
+  "actual_exec_session": 25786,
+  "exit_code": 1,
+  "scope": "Unsuccessful generic flag export: a Matrix/bare-function equality cast persists in the intermediate calc. No whole flag proof credit."
+}

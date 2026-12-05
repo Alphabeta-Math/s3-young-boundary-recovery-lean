@@ -1,0 +1,49 @@
+Integrated.lean:532:19: warning: This simp argument is unused:
+  ite_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hp]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Integrated.lean:641:0: warning: automatically included section variable(s) unused in theorem `WidthEffect.swap_classical`:
+  propDec
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit propDec in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Integrated.lean:900:4: warning: Variable name `VG` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _VG
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Integrated.lean:1051:0: warning: automatically included section variable(s) unused in theorem `WidthRetryReference.empty_reference_not_trace_one`:
+  [DecidableEq L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Integrated.lean:1283:4: warning: Variable name `successProbability` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _successProbability
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Integrated.lean:1308:4: error: Tactic `simp` failed with a nested error:
+(deterministic) timeout at `isDefEq`, maximum number of heartbeats (200000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+Integrated.lean:1320:2: error: (deterministic) timeout at `«tactic execution»`, maximum number of heartbeats (200000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+Integrated.lean:1329:8: error: (deterministic) timeout at `isDefEq`, maximum number of heartbeats (200000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+'WidthEffect.VG_compression_bridge' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'WidthEffect.accepted_compression' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

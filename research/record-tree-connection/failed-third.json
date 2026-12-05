@@ -1,0 +1,6 @@
+{
+  "time": "2026-12-04T23:11:10.754207+00:00",
+  "actual_exec_session": 32478,
+  "exit_code": 1,
+  "scope": "Unsuccessful exact record-tree assembly; incompatible finite-enumeration representations and tuple-pattern predicate conversion remain, not mathematical counterexamples."
+}

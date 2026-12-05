@@ -1,0 +1,147 @@
+research/binary-luders-helper/FlagCheck.lean:74:16: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+research/binary-luders-helper/FlagCheck.lean:75:15: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+'ProjectionBlock.fixes_projected_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProjectionBlock.zero_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProjectionBlock.binary_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+research/binary-luders-helper/FlagCheck.lean:105:2: error: `simp` made no progress
+research/binary-luders-helper/FlagCheck.lean:107:0: warning: automatically included section variable(s) unused in theorem `FlagUncompute.lift_adjoint`:
+  [Fintype D]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype D] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+research/binary-luders-helper/FlagCheck.lean:111:0: warning: automatically included section variable(s) unused in theorem `FlagUncompute.lift_initial`:
+  [Fintype C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+research/binary-luders-helper/FlagCheck.lean:114:65: warning: This simp argument is unused:
+  Fin.sum_univ_two
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.mul_apply, Fintype.sum_prod_type, lift, initial, ite_mul, mul_ite]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/binary-luders-helper/FlagCheck.lean:119:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  read ?b * ?N
+in the target expression
+  read b * lift U = U * read b
+
+D : Type u_1
+inst✝ : Fintype D
+U : Matrix D D ℂ
+b : Fin 2
+⊢ read b * lift U = U * read b
+
+Note: The target expression is not type-correct under the `implicit` transparency level, which may have triggered the failure. This is usually caused by unfolding of semireducible definitions in prior tactic steps. Use `set_option linter.tacticCheckInstances true` to investigate the source of the issue.
+Full error:
+  Application type mismatch: The argument
+    CStarMatrix.instHMulOfFintypeOfMulOfAddCommMonoid
+  has type
+    HMul (CStarMatrix D (D × Fin 2) ℂ) (CStarMatrix (D × Fin 2) (D × Fin 2) ℂ) (CStarMatrix D (D × Fin 2) ℂ)
+  but is expected to have type
+    HMul (Matrix D (D × Fin 2) ℂ) (Matrix (D × Fin 2) (D × Fin 2) ℂ) (CStarMatrix D (D × Fin 2) ℂ)
+  in the application
+    @HMul.hMul (Matrix D (D × Fin 2) ℂ) (Matrix (D × Fin 2) (D × Fin 2) ℂ) (CStarMatrix D (D × Fin 2) ℂ)
+      CStarMatrix.instHMulOfFintypeOfMulOfAddCommMonoid
+research/binary-luders-helper/FlagCheck.lean:124:4: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  HMul (CStarMatrix D (D × Fin 2) ℂ) (Matrix (D × Fin 2) C ℂ) (Matrix D C ℂ)
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+research/binary-luders-helper/FlagCheck.lean:125:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  ?L * ?M * ?N
+in the target expression
+  read b * copy p * initial E = projector p b * E
+
+D : Type u_1
+C : Type u_2
+inst✝¹ : Fintype D
+inst✝ : Fintype C
+p : D → Prop
+b : Fin 2
+E : Matrix D C ℂ
+⊢ read b * copy p * initial E = projector p b * E
+
+Note: The target expression is not type-correct under the `implicit` transparency level, which may have triggered the failure. This is usually caused by unfolding of semireducible definitions in prior tactic steps. Use `set_option linter.tacticCheckInstances true` to investigate the source of the issue.
+Full error:
+  Application type mismatch: The argument
+    CStarMatrix.instHMulOfFintypeOfMulOfAddCommMonoid
+  has type
+    HMul (CStarMatrix D (D × Fin 2) ℂ) (CStarMatrix (D × Fin 2) (D × Fin 2) ℂ) (CStarMatrix D (D × Fin 2) ℂ)
+  but is expected to have type
+    HMul (Matrix D (D × Fin 2) ℂ) (Matrix (D × Fin 2) (D × Fin 2) ℂ) (CStarMatrix D (D × Fin 2) ℂ)
+  in the application
+    @HMul.hMul (Matrix D (D × Fin 2) ℂ) (Matrix (D × Fin 2) (D × Fin 2) ℂ) (CStarMatrix D (D × Fin 2) ℂ)
+      CStarMatrix.instHMulOfFintypeOfMulOfAddCommMonoid
+research/binary-luders-helper/FlagCheck.lean:133:4: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  HMul (CStarMatrix D (D × Fin 2) ℂ) (Matrix (D × Fin 2) C ℂ) (Matrix D C ℂ)
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+research/binary-luders-helper/FlagCheck.lean:139:27: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  HMul (CStarMatrix D (D × Fin 2) ℂ) (Matrix (D × Fin 2) C ℂ) ?m.113
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+research/binary-luders-helper/FlagCheck.lean:137:75: error: unsolved goals
+D : Type u_1
+C : Type u_2
+inst✝¹ : Fintype D
+inst✝ : Fintype C
+p : D → Prop
+U : Matrix D D ℂ
+E : Matrix D C ℂ
+b : Fin 2
+⊢ ?m.61 = read b * lift Uᴴ * (copy p * (lift U * initial E))
+research/binary-luders-helper/FlagCheck.lean:140:10: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  read ?b * lift ?U
+in the target expression
+  read b * lift Uᴴ * copy p * (lift U * initial E) = Uᴴ * (read b * copy p * initial (U * E))
+
+D : Type u_1
+C : Type u_2
+inst✝¹ : Fintype D
+inst✝ : Fintype C
+p : D → Prop
+U : Matrix D D ℂ
+E : Matrix D C ℂ
+b : Fin 2
+⊢ read b * lift Uᴴ * copy p * (lift U * initial E) = Uᴴ * (read b * copy p * initial (U * E))
+
+Note: The target expression is not type-correct under the `implicit` transparency level, which may have triggered the failure. This is usually caused by unfolding of semireducible definitions in prior tactic steps. Use `set_option linter.tacticCheckInstances true` to investigate the source of the issue.
+Full error:
+  Application type mismatch: The argument
+    CStarMatrix.instHMulOfFintypeOfMulOfAddCommMonoid
+  has type
+    HMul (CStarMatrix D (D × Fin 2) ℂ) (CStarMatrix (D × Fin 2) (D × Fin 2) ℂ) (CStarMatrix D (D × Fin 2) ℂ)
+  but is expected to have type
+    HMul (Matrix D (D × Fin 2) ℂ) (Matrix (D × Fin 2) (D × Fin 2) ℂ) (CStarMatrix D (D × Fin 2) ℂ)
+  in the application
+    @HMul.hMul (Matrix D (D × Fin 2) ℂ) (Matrix (D × Fin 2) (D × Fin 2) ℂ) (CStarMatrix D (D × Fin 2) ℂ)
+      CStarMatrix.instHMulOfFintypeOfMulOfAddCommMonoid
+research/binary-luders-helper/FlagCheck.lean:142:20: error(lean.unknownIdentifier): Unknown identifier `read_copy_initial`
+research/binary-luders-helper/FlagCheck.lean:142:13: error: unsolved goals
+D : Type u_1
+C : Type u_2
+inst✝¹ : Fintype D
+inst✝ : Fintype C
+p : D → Prop
+U : Matrix D D ℂ
+E : Matrix D C ℂ
+b : Fin 2
+⊢ Uᴴ * (read b * copy p * initial (U * E)) = ?m.131
+research/binary-luders-helper/FlagCheck.lean:136:2: error: 'calc' expression has type
+  ?m.61 = ?m.131
+but is expected to have type
+  read b * (lift Uᴴ * copy p * lift U) * initial E = Uᴴ * projector p b * U * E
+'FlagUncompute.read_mul' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'FlagUncompute.lift_adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlagUncompute.lift_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlagUncompute.read_lift' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+research/binary-luders-helper/FlagCheck.lean:148:14: error(lean.unknownIdentifier): Unknown constant `read_copy_initial`
+'FlagUncompute.flag_kraus' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

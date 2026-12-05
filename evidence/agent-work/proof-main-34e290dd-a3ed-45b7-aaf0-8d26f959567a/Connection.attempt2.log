@@ -1,0 +1,34 @@
+Connection.lean:26:4: error: Tactic `rfl` failed: The left-hand side
+  if out = inp ∧ ∀ (j : Fin n), inp (Sum.inl (j.castSucc, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0
+is not definitionally equal to the right-hand side
+  (Equiv.refl (WidthRetry.WidthConfiguration n → WidthRetry.WidthConfiguration n → ℂ))
+    (fun out inp => if out = inp ∧ ∀ (j : Fin n), inp (Sum.inl (j.castSucc, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) out
+    inp
+
+propDec : (p : Prop) → Decidable p
+n : ℕ
+hv : VG n = WidthRetry.widthVG n
+out inp : Configuration n
+⊢ (if out = inp ∧ ∀ (j : Fin n), inp (Sum.inl (j.castSucc, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) =
+    (Equiv.refl (WidthRetry.WidthConfiguration n → WidthRetry.WidthConfiguration n → ℂ))
+      (fun out inp => if out = inp ∧ ∀ (j : Fin n), inp (Sum.inl (j.castSucc, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0)
+      out inp
+Connection.lean:31:6: error: Application type mismatch: The argument
+  WidthRetry.preliminary_compression_with_fintypes n
+has type
+  (WidthRetry.widthVG n).conjTranspose * WidthRetry.widthPreliminaryPass n * WidthRetry.widthVG n =
+    ↑(3 ^ n)⁻¹ •
+      @OfNat.ofNat (Matrix (Equiv.Perm (Fin 3)) (Equiv.Perm (Fin 3)) ℂ) 1
+        (@One.toOfNat1 (Matrix (Equiv.Perm (Fin 3)) (Equiv.Perm (Fin 3)) ℂ)
+          (@Matrix.one (Equiv.Perm (Fin 3)) ℂ (fun a b => Fintype.decidableEqEquivFintype a b) Complex.instZero
+            Complex.instOne))
+but is expected to have type
+  (WidthRetry.widthVG n).conjTranspose * WidthRetry.widthPreliminaryPass n * WidthRetry.widthVG n =
+    ↑(3 ^ n)⁻¹ •
+      @OfNat.ofNat (Matrix G G ℂ) 1
+        (@One.toOfNat1 (Matrix G G ℂ) (@Matrix.one G ℂ (fun a b => propDec (a = b)) Complex.instZero Complex.instOne))
+in the application
+  Eq.trans (congrArg (fun P => (WidthRetry.widthVG n).conjTranspose * P * WidthRetry.widthVG n) hp)
+    (WidthRetry.preliminary_compression_with_fintypes n)
+'WidthEffect.VG_compression_bridge' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'WidthEffect.accepted_compression' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

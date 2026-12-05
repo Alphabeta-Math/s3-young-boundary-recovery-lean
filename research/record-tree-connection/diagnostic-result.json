@@ -1,0 +1,6 @@
+{
+  "time": "2026-12-04T23:22:24.627208+00:00",
+  "actual_exec_session": 92313,
+  "exit_code": 1,
+  "scope": "Intentional incomplete structural-goal diagnostic. Remaining targets are expanded native matrices versus local let-bound preverification, outputChecks and D definitions. Not a completed proof or new axiom."
+}

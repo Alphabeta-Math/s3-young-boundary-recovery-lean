@@ -1,0 +1,13 @@
+{
+  "time": "2026-12-04T23:44:47.331679+00:00",
+  "actual_exec_session": 38610,
+  "exit_code": 0,
+  "standard_axioms_only": true,
+  "scope": "Six generic explicit flag-matrix lemmas plus the three prior projector-block lemmas. flag_kraus is the actual prepare/copy/uncompute/read coefficient identity for arbitrary finite matrices; no physical subgroup correctness premise is asserted.",
+  "inputs": {
+    "research/binary-luders-helper/ProjectionBlock.lean": "ea355728d794b6203c64263d09a152345d52dc76e690d12e75ef642ee662a98e",
+    "research/binary-luders-helper/Flag.lean.in": "7b4751661bccb26115bdaad8b21e834172035553ff8bc35c99a349d1f1e4f21f",
+    "research/binary-luders-helper/FlagCheck.lean": "5eef567a0185cfebdeb9103d970b5ff4aaaf2a14e50ef48d23fdb04195223476",
+    "research/binary-luders-helper/flag-compile.log": "40cac4d7a1322b5aa3d38e221bbae970dfc915e573481ca59c085fde1a9ce112"
+  }
+}

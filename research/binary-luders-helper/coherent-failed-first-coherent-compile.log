@@ -1,0 +1,152 @@
+'SubgroupLuders.average_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SubgroupLuders.average_selfAdjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SubgroupLuders.average_idempotent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SubgroupLuders.uniform_basis_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SubgroupLuders.controlled_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+research/binary-luders-helper/CoherentCheck.lean:164:16: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+research/binary-luders-helper/CoherentCheck.lean:165:15: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+'ProjectionBlock.fixes_projected_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProjectionBlock.zero_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProjectionBlock.binary_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+research/binary-luders-helper/CoherentCheck.lean:191:66: error: unsolved goals
+L : Subgroup G
+out inp : C
+⊢ (if inp = out then 1 else 0) = 1 out inp
+research/binary-luders-helper/CoherentCheck.lean:194:4: warning: This simp argument is unused:
+  ite_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [initial, TriangleFlux.graph, Matrix.mul_apply, Matrix.conjTranspose_apply, mul_ite]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/binary-luders-helper/CoherentCheck.lean:199:49: error: unsolved goals
+L : Subgroup G
+B : Matrix ↥L ↥L ℂ
+hB : Bᴴ * B = 1 ∧ B * Bᴴ = 1
+⊢ (Matrix.kronecker 1 B)ᴴ * Matrix.kronecker 1 B = 1 ∧ Matrix.kronecker 1 B * (Matrix.kronecker 1 B)ᴴ = 1
+research/binary-luders-helper/CoherentCheck.lean:200:19: warning: This simp argument is unused:
+  Matrix.conjTranspose_kronecker
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [lift, Matrix.conjTranspose_one, ← Matrix.mul_kronecker_mul, Matrix.one_mul, hB.1, hB.2,
+    Matrix.one_kronecker_one, and_self]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/binary-luders-helper/CoherentCheck.lean:200:51: warning: This simp argument is unused:
+  Matrix.conjTranspose_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [lift, Matrix.conjTranspose_kronecker, ← Matrix.mul_kronecker_mul, Matrix.one_mul, hB.1, hB.2,
+    Matrix.one_kronecker_one, and_self]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/binary-luders-helper/CoherentCheck.lean:201:4: warning: This simp argument is unused:
+  ← Matrix.mul_kronecker_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [lift, Matrix.conjTranspose_kronecker, Matrix.conjTranspose_one, Matrix.one_mul, hB.1, hB.2,
+    Matrix.one_kronecker_one, and_self]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/binary-luders-helper/CoherentCheck.lean:201:32: warning: This simp argument is unused:
+  Matrix.one_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [lift, Matrix.conjTranspose_kronecker, Matrix.conjTranspose_one, ← Matrix.mul_kronecker_mul, hB.1,
+    hB.2, Matrix.one_kronecker_one, and_self]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/binary-luders-helper/CoherentCheck.lean:201:48: warning: This simp argument is unused:
+  hB.1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [lift, Matrix.conjTranspose_kronecker, Matrix.conjTranspose_one, ← Matrix.mul_kronecker_mul,
+    Matrix.one_mul, hB.2, Matrix.one_kronecker_one, and_self]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/binary-luders-helper/CoherentCheck.lean:201:54: warning: This simp argument is unused:
+  hB.2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [lift, Matrix.conjTranspose_kronecker, Matrix.conjTranspose_one, ← Matrix.mul_kronecker_mul,
+    Matrix.one_mul, hB.1, Matrix.one_kronecker_one, and_self]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/binary-luders-helper/CoherentCheck.lean:202:4: warning: This simp argument is unused:
+  Matrix.one_kronecker_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [lift, Matrix.conjTranspose_kronecker, Matrix.conjTranspose_one, ← Matrix.mul_kronecker_mul,
+    Matrix.one_mul, hB.1, hB.2, and_self]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/binary-luders-helper/CoherentCheck.lean:202:30: warning: This simp argument is unused:
+  and_self
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [lift, Matrix.conjTranspose_kronecker, Matrix.conjTranspose_one, ← Matrix.mul_kronecker_mul,
+    Matrix.one_mul, hB.1, hB.2, Matrix.one_kronecker_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/binary-luders-helper/CoherentCheck.lean:217:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  (controlled L v)ᴴ * controlled L v
+in the target expression
+  (lift L B)ᴴ * (controlled L v)ᴴ * (controlled L v * lift L B) = 1
+
+L : Subgroup G
+B : Matrix ↥L ↥L ℂ
+hB : Bᴴ * B = 1 ∧ B * Bᴴ = 1
+v : V
+hw : (lift L B)ᴴ * lift L B = 1 ∧ lift L B * (lift L B)ᴴ = 1
+hf : (controlled L v)ᴴ * controlled L v = 1 ∧ controlled L v * (controlled L v)ᴴ = 1
+⊢ (lift L B)ᴴ * (controlled L v)ᴴ * (controlled L v * lift L B) = 1
+research/binary-luders-helper/CoherentCheck.lean:225:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  controlled L v * (controlled L v)ᴴ
+in the target expression
+  (lift L B)ᴴ * controlled L v * ((controlled L v)ᴴ * lift L B) = 1
+
+L : Subgroup G
+B : Matrix ↥L ↥L ℂ
+hB : Bᴴ * B = 1 ∧ B * Bᴴ = 1
+v : V
+hw : (lift L B)ᴴ * lift L B = 1 ∧ lift L B * (lift L B)ᴴ = 1
+hf : (controlled L v)ᴴ * controlled L v = 1 ∧ controlled L v * (controlled L v)ᴴ = 1
+⊢ (lift L B)ᴴ * controlled L v * ((controlled L v)ᴴ * lift L B) = 1
+research/binary-luders-helper/CoherentCheck.lean:229:41: error: unsolved goals
+L : Subgroup G
+B : Matrix ↥L ↥L ℂ
+hcol : ∀ (s : ↥L), B s (zero L) = amplitude L
+c : C
+s : ↥L
+d : C
+⊢ 1 (c, s).1 (d, zero L).1 * amplitude L = if c = d then amplitude L else 0
+research/binary-luders-helper/CoherentCheck.lean:232:42: warning: This simp argument is unused:
+  Fintype.sum_prod_type
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [lift, initial, prepared, Matrix.kronecker, Matrix.kroneckerMap_apply, TriangleFlux.graph,
+    Matrix.mul_apply, ite_mul, mul_ite, hcol]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/binary-luders-helper/CoherentCheck.lean:232:65: warning: This simp argument is unused:
+  ite_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [lift, initial, prepared, Matrix.kronecker, Matrix.kroneckerMap_apply, TriangleFlux.graph,
+    Matrix.mul_apply, Fintype.sum_prod_type, mul_ite, hcol]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'SubgroupLuders.initial_isometry' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'SubgroupLuders.lift_unitary' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'SubgroupLuders.coherent_unitary' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'SubgroupLuders.lift_initial' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'SubgroupLuders.coherent_compression' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'SubgroupLuders.binary_no_leakage' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
