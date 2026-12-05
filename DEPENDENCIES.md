@@ -7,7 +7,6 @@ graph TD
   YoungSubgroupHasNoSubnormalChain["YoungSubgroupHasNoSubnormalChain"]
   RightCosetPartitionAndPhasePreservingBranch["RightCosetPartitionAndPhasePreservingBranch"]
   ActualParabolicSpecialization["ActualParabolicSpecialization"]
-  RightCosetPartitionAndPhasePreservingBranch --> ActualParabolicSpecialization
   ParabolicCellStabilizerEvaluation["ParabolicCellStabilizerEvaluation"]
   ActualParabolicSpecialization --> ParabolicCellStabilizerEvaluation
   EvaluatedMackeyInclusionAndProjectionMaps["EvaluatedMackeyInclusionAndProjectionMaps"]
@@ -15,16 +14,10 @@ graph TD
   ParabolicCellStabilizerEvaluation --> EvaluatedMackeyInclusionAndProjectionMaps
   FullSixVectorMackeyEvaluation["FullSixVectorMackeyEvaluation"]
   EvaluatedMackeyInclusionAndProjectionMaps --> FullSixVectorMackeyEvaluation
-  RightCosetPartitionAndPhasePreservingBranch --> FullSixVectorMackeyEvaluation
   IdentitySectorOrbitNormalization["IdentitySectorOrbitNormalization"]
   BalancedSummandHilbertIsometries["BalancedSummandHilbertIsometries"]
   EvaluatedMackeyInclusionAndProjectionMaps --> BalancedSummandHilbertIsometries
-  IdentitySectorOrbitNormalization --> BalancedSummandHilbertIsometries
   RefinementToTheDesiredInstrument["RefinementToTheDesiredInstrument"]
-  FullSixVectorMackeyEvaluation --> RefinementToTheDesiredInstrument
-  BalancedSummandHilbertIsometries --> RefinementToTheDesiredInstrument
-  FiniteKrausRepresentation --> RefinementToTheDesiredInstrument
-  FiniteProjectiveMeasurement --> RefinementToTheDesiredInstrument
   NecessaryCosetFrameCorrection["NecessaryCosetFrameCorrection"]
   FullSixVectorMackeyEvaluation --> NecessaryCosetFrameCorrection
   RefinementToTheDesiredInstrument --> NecessaryCosetFrameCorrection
@@ -33,8 +26,6 @@ graph TD
   EligibleTrivialSourceDotAndIneligibleSubgroupDot["EligibleTrivialSourceDotAndIneligibleSubgroupDot"]
   ActualParabolicSpecialization --> EligibleTrivialSourceDotAndIneligibleSubgroupDot
   ExactEvaluatedDiagram["ExactEvaluatedDiagram"]
-  EligibleTrivialSourceDotAndIneligibleSubgroupDot --> ExactEvaluatedDiagram
-  RightCosetPartitionAndPhasePreservingBranch --> ExactEvaluatedDiagram
   EvaluatedTraceCompositeOnTheCosetC["EvaluatedTraceCompositeOnTheCosetC"]
   ExactEvaluatedDiagram --> EvaluatedTraceCompositeOnTheCosetC
   DiagramDualAndHilbertAdjointDifferForComplexDots["DiagramDualAndHilbertAdjointDifferForComplexDots"]
@@ -43,11 +34,7 @@ graph TD
   UniqueFlatPotentialReconstruction --> EndpointOrbitSizesAndAmplitudes
   TwoEdgeErasureGraphProperties --> EndpointOrbitSizesAndAmplitudes
   LocalChecksSpecifyExactlyTheEndpointCodes["LocalChecksSpecifyExactlyTheEndpointCodes"]
-  UniqueFlatPotentialReconstruction --> LocalChecksSpecifyExactlyTheEndpointCodes
   VertexGaugePotentialActionAndEndpointOrbits --> LocalChecksSpecifyExactlyTheEndpointCodes
-  EndpointOrbitSizesAndAmplitudes --> LocalChecksSpecifyExactlyTheEndpointCodes
-  QuantumCodeEncoding --> LocalChecksSpecifyExactlyTheEndpointCodes
-  FiniteProjectiveMeasurement --> LocalChecksSpecifyExactlyTheEndpointCodes
   TopVertexPotentialUpdate["TopVertexPotentialUpdate"]
   UniqueFlatPotentialReconstruction["UniqueFlatPotentialReconstruction"]
   VertexGaugePotentialActionAndEndpointOrbits["VertexGaugePotentialActionAndEndpointOrbits"]
@@ -61,19 +48,12 @@ graph TD
   LocalChecksSpecifyExactlyTheEndpointCodes --> BothEndpointCodesHaveQuantumDistanceThree
   TwoEdgeErasureGraphProperties --> BothEndpointCodesHaveQuantumDistanceThree
   WeightThreeLogicalSignOperator --> BothEndpointCodesHaveQuantumDistanceThree
-  QuantumCodeDistance --> BothEndpointCodesHaveQuantumDistanceThree
   KnillLaflammeSyndromeRecovery --> BothEndpointCodesHaveQuantumDistanceThree
-  EndpointOrbitSizesAndAmplitudes --> BothEndpointCodesHaveQuantumDistanceThree
-  UniqueFlatPotentialReconstruction --> BothEndpointCodesHaveQuantumDistanceThree
-  LocalOperatorSupport --> BothEndpointCodesHaveQuantumDistanceThree
   CorrelatedTwoEdgeMarginalDoesNotRevealTheQubit["CorrelatedTwoEdgeMarginalDoesNotRevealTheQubit"]
   LocalChecksSpecifyExactlyTheEndpointCodes --> CorrelatedTwoEdgeMarginalDoesNotRevealTheQubit
   EndpointOrbitSizesAndAmplitudes --> CorrelatedTwoEdgeMarginalDoesNotRevealTheQubit
-  UniqueFlatPotentialReconstruction --> CorrelatedTwoEdgeMarginalDoesNotRevealTheQubit
-  TwoEdgeErasureGraphProperties --> CorrelatedTwoEdgeMarginalDoesNotRevealTheQubit
   TwoEdgeErasureGraphProperties["TwoEdgeErasureGraphProperties"]
   WeightThreeLogicalSignOperator["WeightThreeLogicalSignOperator"]
-  LocalChecksSpecifyExactlyTheEndpointCodes --> WeightThreeLogicalSignOperator
   QutritCosetReadoutIsUnitary["QutritCosetReadoutIsUnitary"]
   RightCosetPartitionAndPhasePreservingBranch --> QutritCosetReadoutIsUnitary
   CoarseCosetReadoutPreservesPhase["CoarseCosetReadoutPreservesPhase"]
@@ -81,16 +61,12 @@ graph TD
   RefinementToTheDesiredInstrument --> CoarseCosetReadoutPreservesPhase
   ExactFullLatticeBranchIdentity["ExactFullLatticeBranchIdentity"]
   FixedRecordSelectedTupleBijection --> ExactFullLatticeBranchIdentity
-  RightBoundaryTranslationOfPotentials --> ExactFullLatticeBranchIdentity
-  LocalChecksSpecifyExactlyTheEndpointCodes --> ExactFullLatticeBranchIdentity
   RefinementToTheDesiredInstrument --> ExactFullLatticeBranchIdentity
   SequentialMicroscopicWorkedBranch["SequentialMicroscopicWorkedBranch"]
   ExactFullLatticeBranchIdentity --> SequentialMicroscopicWorkedBranch
-  TopVertexPotentialUpdate --> SequentialMicroscopicWorkedBranch
   LocalChecksSpecifyExactlyTheEndpointCodes --> SequentialMicroscopicWorkedBranch
   RightBoundaryTranslationOfPotentials["RightBoundaryTranslationOfPotentials"]
   FixedRecordSelectedTupleBijection["FixedRecordSelectedTupleBijection"]
-  UniqueFlatPotentialReconstruction --> FixedRecordSelectedTupleBijection
   TopVertexPotentialUpdate --> FixedRecordSelectedTupleBijection
   RightBoundaryTranslationOfPotentials --> FixedRecordSelectedTupleBijection
   EndpointOrbitSizesAndAmplitudes --> FixedRecordSelectedTupleBijection
@@ -100,131 +76,90 @@ graph TD
   ExactFullLatticeBranchIdentity --> ParallelProtectedEndpointPrototypeWithHonestCost
   BothEndpointCodesHaveQuantumDistanceThree --> ParallelProtectedEndpointPrototypeWithHonestCost
   RefinementToTheDesiredInstrument --> ParallelProtectedEndpointPrototypeWithHonestCost
-  HeraldedVerificationContract --> ParallelProtectedEndpointPrototypeWithHonestCost
   LocalChecksSpecifyExactlyTheEndpointCodes --> ParallelProtectedEndpointPrototypeWithHonestCost
   ReferenceEntangledParallelBranch["ReferenceEntangledParallelBranch"]
   ParallelProtectedEndpointPrototypeWithHonestCost --> ReferenceEntangledParallelBranch
   LocalChecksSpecifyExactlyTheEndpointCodes --> ReferenceEntangledParallelBranch
   ParallelAndSequentialPreverificationResourceCounts["ParallelAndSequentialPreverificationResourceCounts"]
-  QutritCosetReadoutIsUnitary --> ParallelAndSequentialPreverificationResourceCounts
-  TopVertexPotentialUpdate --> ParallelAndSequentialPreverificationResourceCounts
   KnownInputRetryCostAndWidthDependentYield["KnownInputRetryCostAndWidthDependentYield"]
-  ParallelProtectedEndpointPrototypeWithHonestCost --> KnownInputRetryCostAndWidthDependentYield
-  HeraldedVerificationContract --> KnownInputRetryCostAndWidthDependentYield
   BinaryAbortRetainsNonidentityCosetCoherence["BinaryAbortRetainsNonidentityCosetCoherence"]
   RightCosetPartitionAndPhasePreservingBranch --> BinaryAbortRetainsNonidentityCosetCoherence
-  FiniteProjectiveMeasurement --> BinaryAbortRetainsNonidentityCosetCoherence
   LocalChecksSpecifyExactlyTheEndpointCodes --> BinaryAbortRetainsNonidentityCosetCoherence
   CompletePhysicalQuantumInstrument["CompletePhysicalQuantumInstrument"]
   LocalChecksSpecifyExactlyTheEndpointCodes --> CompletePhysicalQuantumInstrument
   ParallelProtectedEndpointPrototypeWithHonestCost --> CompletePhysicalQuantumInstrument
-  FiniteQuantumInstrument --> CompletePhysicalQuantumInstrument
-  FiniteProjectiveMeasurement --> CompletePhysicalQuantumInstrument
   CompleteInstrumentRecordTree["CompleteInstrumentRecordTree"]
   CompletePhysicalQuantumInstrument --> CompleteInstrumentRecordTree
   DedicatedAncillaFaultAndExcludedCommonControl["DedicatedAncillaFaultAndExcludedCommonControl"]
-  FiniteKrausRepresentation --> DedicatedAncillaFaultAndExcludedCommonControl
   LocalChecksSpecifyExactlyTheEndpointCodes --> DedicatedAncillaFaultAndExcludedCommonControl
-  RightBoundaryTranslationOfPotentials --> DedicatedAncillaFaultAndExcludedCommonControl
   OffDiagonalFaultTermsAreRejected["OffDiagonalFaultTermsAreRejected"]
   TwoEdgeErasureGraphProperties --> OffDiagonalFaultTermsAreRejected
   LocalChecksSpecifyExactlyTheEndpointCodes --> OffDiagonalFaultTermsAreRejected
   RightBoundaryTranslationOfPotentials --> OffDiagonalFaultTermsAreRejected
-  UniqueFlatPotentialReconstruction --> OffDiagonalFaultTermsAreRejected
   OneRightmostEdgeChangeIsRejected["OneRightmostEdgeChangeIsRejected"]
   OffDiagonalFaultTermsAreRejected --> OneRightmostEdgeChangeIsRejected
   LocalChecksSpecifyExactlyTheEndpointCodes --> OneRightmostEdgeChangeIsRejected
-  UniqueFlatPotentialReconstruction --> OneRightmostEdgeChangeIsRejected
-  TwoEdgeErasureGraphProperties --> OneRightmostEdgeChangeIsRejected
-  RightBoundaryTranslationOfPotentials --> OneRightmostEdgeChangeIsRejected
   HeraldedCoherentCorrectnessUnderOneFault["HeraldedCoherentCorrectnessUnderOneFault"]
   OffDiagonalFaultTermsAreRejected --> HeraldedCoherentCorrectnessUnderOneFault
-  TerminalMembershipRestoresMissingSelections --> HeraldedCoherentCorrectnessUnderOneFault
   ExactFullLatticeBranchIdentity --> HeraldedCoherentCorrectnessUnderOneFault
   BothEndpointCodesHaveQuantumDistanceThree --> HeraldedCoherentCorrectnessUnderOneFault
-  DedicatedAncillaFaultAndExcludedCommonControl --> HeraldedCoherentCorrectnessUnderOneFault
-  HeraldedVerificationContract --> HeraldedCoherentCorrectnessUnderOneFault
   WrongReadoutRejectionAndScalarAcceptedPhase["WrongReadoutRejectionAndScalarAcceptedPhase"]
   HeraldedCoherentCorrectnessUnderOneFault --> WrongReadoutRejectionAndScalarAcceptedPhase
-  TerminalMembershipRestoresMissingSelections --> WrongReadoutRejectionAndScalarAcceptedPhase
   TopEdgeProjectorScalarCompression --> WrongReadoutRejectionAndScalarAcceptedPhase
   TerminalMembershipRestoresMissingSelections["TerminalMembershipRestoresMissingSelections"]
-  RefinementToTheDesiredInstrument --> TerminalMembershipRestoresMissingSelections
-  TopVertexPotentialUpdate --> TerminalMembershipRestoresMissingSelections
   LocalChecksSpecifyExactlyTheEndpointCodes --> TerminalMembershipRestoresMissingSelections
-  RightBoundaryTranslationOfPotentials --> TerminalMembershipRestoresMissingSelections
   SingleFaultCertificateForTheParallelFastPath["SingleFaultCertificateForTheParallelFastPath"]
   OffDiagonalFaultTermsAreRejected --> SingleFaultCertificateForTheParallelFastPath
-  TerminalMembershipRestoresMissingSelections --> SingleFaultCertificateForTheParallelFastPath
-  ParallelProtectedEndpointPrototypeWithHonestCost --> SingleFaultCertificateForTheParallelFastPath
   BothEndpointCodesHaveQuantumDistanceThree --> SingleFaultCertificateForTheParallelFastPath
-  DedicatedAncillaFaultAndExcludedCommonControl --> SingleFaultCertificateForTheParallelFastPath
   FaultyBinaryAcceptReportIsFilteredByTerminalChecks["FaultyBinaryAcceptReportIsFilteredByTerminalChecks"]
   SingleFaultCertificateForTheParallelFastPath --> FaultyBinaryAcceptReportIsFilteredByTerminalChecks
   OffDiagonalFaultTermsAreRejected --> FaultyBinaryAcceptReportIsFilteredByTerminalChecks
-  TerminalMembershipRestoresMissingSelections --> FaultyBinaryAcceptReportIsFilteredByTerminalChecks
   SharedClassicalControlCanInvalidateTheCertificate["SharedClassicalControlCanInvalidateTheCertificate"]
-  RightBoundaryTranslationOfPotentials --> SharedClassicalControlCanInvalidateTheCertificate
   LocalChecksSpecifyExactlyTheEndpointCodes --> SharedClassicalControlCanInvalidateTheCertificate
   CommonControllerUndetectedBellStateFlip["CommonControllerUndetectedBellStateFlip"]
   SharedClassicalControlCanInvalidateTheCertificate --> CommonControllerUndetectedBellStateFlip
   LocalChecksSpecifyExactlyTheEndpointCodes --> CommonControllerUndetectedBellStateFlip
   TriangularFluxAncillaExtraction["TriangularFluxAncillaExtraction"]
-  FiniteProjectiveMeasurement --> TriangularFluxAncillaExtraction
   LocalCheckExtractionAndResourceCount["LocalCheckExtractionAndResourceCount"]
   LocalChecksSpecifyExactlyTheEndpointCodes --> LocalCheckExtractionAndResourceCount
   TriangularFluxAncillaExtraction --> LocalCheckExtractionAndResourceCount
-  ParallelAndSequentialPreverificationResourceCounts --> LocalCheckExtractionAndResourceCount
-  QutritCosetReadoutIsUnitary --> LocalCheckExtractionAndResourceCount
   ExplicitVertexAndFluxAcceptedExtraction["ExplicitVertexAndFluxAcceptedExtraction"]
   LocalCheckExtractionAndResourceCount --> ExplicitVertexAndFluxAcceptedExtraction
   TriangularFluxAncillaExtraction --> ExplicitVertexAndFluxAcceptedExtraction
   TerminalFineRecordStorageCount["TerminalFineRecordStorageCount"]
-  LocalCheckExtractionAndResourceCount --> TerminalFineRecordStorageCount
   BinaryLudersVerifierAndCompletionDistinction["BinaryLudersVerifierAndCompletionDistinction"]
   LocalCheckExtractionAndResourceCount --> BinaryLudersVerifierAndCompletionDistinction
   CompletePhysicalQuantumInstrument --> BinaryLudersVerifierAndCompletionDistinction
-  FiniteProjectiveMeasurement --> BinaryLudersVerifierAndCompletionDistinction
   LocalChecksSpecifyExactlyTheEndpointCodes --> BinaryLudersVerifierAndCompletionDistinction
   TriangularFluxAncillaExtraction --> BinaryLudersVerifierAndCompletionDistinction
   VertexGaugePotentialActionAndEndpointOrbits --> BinaryLudersVerifierAndCompletionDistinction
   CompletelyEvaluatedNonstabilizerOutput["CompletelyEvaluatedNonstabilizerOutput"]
   RefinementToTheDesiredInstrument --> CompletelyEvaluatedNonstabilizerOutput
   ParallelProtectedEndpointPrototypeWithHonestCost --> CompletelyEvaluatedNonstabilizerOutput
-  KnownInputRetryCostAndWidthDependentYield --> CompletelyEvaluatedNonstabilizerOutput
   LocalChecksSpecifyExactlyTheEndpointCodes --> CompletelyEvaluatedNonstabilizerOutput
   ExactFiniteConfigurationAudit["ExactFiniteConfigurationAudit"]
-  UniqueFlatPotentialReconstruction --> ExactFiniteConfigurationAudit
   EndpointOrbitSizesAndAmplitudes --> ExactFiniteConfigurationAudit
   FixedRecordSelectedTupleBijection --> ExactFiniteConfigurationAudit
   TwoEdgeErasureGraphProperties --> ExactFiniteConfigurationAudit
   SharedClassicalControlCanInvalidateTheCertificate --> ExactFiniteConfigurationAudit
   RowOnlyHolonomyEncodingHasWeightOneLogicalTranslation["RowOnlyHolonomyEncodingHasWeightOneLogicalTranslation"]
-  LocalOperatorSupport --> RowOnlyHolonomyEncodingHasWeightOneLogicalTranslation
   FullPrefixMeasurementConcentratesUnknownState["FullPrefixMeasurementConcentratesUnknownState"]
   RowOnlyHolonomyEncodingHasWeightOneLogicalTranslation --> FullPrefixMeasurementConcentratesUnknownState
-  FiniteProjectiveMeasurement --> FullPrefixMeasurementConcentratesUnknownState
   QuantumCodeEncoding["QuantumCodeEncoding"]
   LocalOperatorSupport["LocalOperatorSupport"]
-  QuantumCodeEncoding --> LocalOperatorSupport
   QuantumCodeDistance["QuantumCodeDistance"]
-  QuantumCodeEncoding --> QuantumCodeDistance
   LocalOperatorSupport --> QuantumCodeDistance
   FiniteKrausRepresentation["FiniteKrausRepresentation"]
   KnillLaflammeSyndromeRecovery["KnillLaflammeSyndromeRecovery"]
-  QuantumCodeEncoding --> KnillLaflammeSyndromeRecovery
   FiniteKrausRepresentation --> KnillLaflammeSyndromeRecovery
   FiniteProjectiveMeasurement["FiniteProjectiveMeasurement"]
   FiniteQuantumInstrument["FiniteQuantumInstrument"]
-  FiniteKrausRepresentation --> FiniteQuantumInstrument
   HeraldedVerificationContract["HeraldedVerificationContract"]
   FiniteQuantumInstrument --> HeraldedVerificationContract
   FiniteKrausQuantumOperations["FiniteKrausQuantumOperations"]
   PhysicalInstrumentQuantumMechanicsConnection["PhysicalInstrumentQuantumMechanicsConnection"]
   FiniteKrausQuantumOperations --> PhysicalInstrumentQuantumMechanicsConnection
   CompletePhysicalQuantumInstrument --> PhysicalInstrumentQuantumMechanicsConnection
-  ParallelProtectedEndpointPrototypeWithHonestCost --> PhysicalInstrumentQuantumMechanicsConnection
   LocalChecksSpecifyExactlyTheEndpointCodes --> PhysicalInstrumentQuantumMechanicsConnection
-  RefinementToTheDesiredInstrument --> PhysicalInstrumentQuantumMechanicsConnection
   CoarseCosetReadoutPreservesPhase --> PhysicalInstrumentQuantumMechanicsConnection
 ```

@@ -1,0 +1,396 @@
+{
+  "hasValue": false,
+  "id": "ExplicitFlatBasisConfiguration",
+  "locals": [
+    "ExplicitFlatBasisConfiguration.match_1"
+  ],
+  "module": "Proofs.ExplicitFlatBasisConfiguration",
+  "proofRefs": [
+    {
+      "declaration": "ite_eq_left_of_eq_true",
+      "module": "Init.SimpLemmas"
+    },
+    {
+      "declaration": "MulOne.toOne",
+      "module": "Mathlib.Algebra.Group.Monoid"
+    },
+    {
+      "declaration": "ite_eq_right_of_eq_false",
+      "module": "Init.SimpLemmas"
+    },
+    {
+      "declaration": "NonUnitalCommRing.toNonUnitalNonAssocCommRing",
+      "module": "Mathlib.Algebra.Ring.Defs"
+    },
+    {
+      "declaration": "InvOneClass.toOne",
+      "module": "Mathlib.Algebra.Group.DivInvMonoid"
+    },
+    {
+      "declaration": "HMul.hMul",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Equiv.swap_mul_self",
+      "module": "Mathlib.Algebra.Group.End"
+    },
+    {
+      "declaration": "Equiv.Perm.instOne",
+      "module": "Mathlib.Algebra.Group.End"
+    },
+    {
+      "declaration": "Equiv.Perm.instInv",
+      "module": "Mathlib.Algebra.Group.End"
+    },
+    {
+      "declaration": "DivInvOneMonoid.toInvOneClass",
+      "module": "Mathlib.Algebra.Group.DivInvMonoid"
+    },
+    {
+      "declaration": "inv_one",
+      "module": "Mathlib.Algebra.Group.DivInvMonoid"
+    },
+    {
+      "declaration": "Fin.succ",
+      "module": "Init.Data.Fin.Basic"
+    },
+    {
+      "declaration": "Monoid.toMulOneClass",
+      "module": "Mathlib.Algebra.Group.Monoid"
+    },
+    {
+      "declaration": "congrArg",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "and_self",
+      "module": "Init.SimpLemmas"
+    },
+    {
+      "declaration": "Fin.instNonUnitalCommRing",
+      "module": "Mathlib.Data.ZMod.Defs"
+    },
+    {
+      "declaration": "Fin.instNeZeroHAddNatOfNat_mathlib_1",
+      "module": "Mathlib.Data.ZMod.Defs"
+    },
+    {
+      "declaration": "instDecidableEqFin",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Equiv.swap",
+      "module": "Mathlib.Logic.Equiv.Basic"
+    },
+    {
+      "declaration": "eq_false_of_decide",
+      "module": "Init.SimpLemmas"
+    },
+    {
+      "declaration": "NonUnitalNonAssocSemiring.toMulZeroClass",
+      "module": "Mathlib.Algebra.Ring.Defs"
+    },
+    {
+      "declaration": "Group.toDivisionMonoid",
+      "module": "Mathlib.Algebra.Group.Defs"
+    },
+    {
+      "declaration": "DivisionMonoid.toDivInvOneMonoid",
+      "module": "Mathlib.Algebra.Group.Basic"
+    },
+    {
+      "declaration": "Sum.casesOn",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "Sum",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "id",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Fin.instOfNat",
+      "module": "Init.Data.Fin.Basic"
+    },
+    {
+      "declaration": "one_ne_zero._simp_1",
+      "module": "Mathlib.Algebra.NeZero"
+    },
+    {
+      "declaration": "Fin.instCommMonoid",
+      "module": "Mathlib.Data.ZMod.Defs"
+    },
+    {
+      "declaration": "NonUnitalNonAssocRing.toNonUnitalNonAssocSemiring",
+      "module": "Mathlib.Algebra.Ring.Defs"
+    },
+    {
+      "declaration": "DivInvMonoid.toMonoid",
+      "module": "Mathlib.Algebra.Group.DivInvMonoid"
+    },
+    {
+      "declaration": "Prod.mk",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "instOfNatNat",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Sum.inl",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "Group.toDivInvMonoid",
+      "module": "Mathlib.Algebra.Group.Defs"
+    },
+    {
+      "declaration": "Equiv.Perm.permGroup",
+      "module": "Mathlib.Algebra.Group.End"
+    },
+    {
+      "declaration": "MulOneClass.toMulOne",
+      "module": "Mathlib.Algebra.Group.Monoid"
+    },
+    {
+      "declaration": "And",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Inv.inv",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "CommMonoid.toMonoid",
+      "module": "Mathlib.Algebra.Group.Monoid"
+    },
+    {
+      "declaration": "Sum.inr",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "Nat.instNeZeroSucc",
+      "module": "Init.Data.Nat.Basic"
+    },
+    {
+      "declaration": "Equiv.Perm",
+      "module": "Mathlib.Logic.Equiv.Defs"
+    },
+    {
+      "declaration": "implies_congr",
+      "module": "Init.SimpLemmas"
+    },
+    {
+      "declaration": "Equiv.Perm.instMul",
+      "module": "Mathlib.Algebra.Group.End"
+    },
+    {
+      "declaration": "Nat",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "congr",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "NonUnitalNonAssocCommRing.toNonUnitalNonAssocRing",
+      "module": "Mathlib.Algebra.Ring.Defs"
+    },
+    {
+      "declaration": "True",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "eq_self",
+      "module": "Init.SimpLemmas"
+    },
+    {
+      "declaration": "Bool",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "of_eq_true",
+      "module": "Init.SimpLemmas"
+    },
+    {
+      "declaration": "One.toOfNat1",
+      "module": "Init.Data.Zero"
+    },
+    {
+      "declaration": "Eq.refl",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "congrFun'",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "implies_true",
+      "module": "Init.SimpLemmas"
+    },
+    {
+      "declaration": "mul_one",
+      "module": "Mathlib.Algebra.Group.Monoid"
+    },
+    {
+      "declaration": "Fin.castSucc",
+      "module": "Init.Data.Fin.Basic"
+    },
+    {
+      "declaration": "Prod",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Prod.casesOn",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "OfNat.ofNat",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Bool.false",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Fin",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Eq",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Eq.trans",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "MulZeroClass.toZero",
+      "module": "Mathlib.Algebra.GroupWithZero.Defs"
+    },
+    {
+      "declaration": "instHMul",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "ite",
+      "module": "Init.Prelude"
+    }
+  ],
+  "statementRefs": [
+    {
+      "declaration": "HMul.hMul",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Equiv.Perm.instOne",
+      "module": "Mathlib.Algebra.Group.End"
+    },
+    {
+      "declaration": "Equiv.Perm.instInv",
+      "module": "Mathlib.Algebra.Group.End"
+    },
+    {
+      "declaration": "Fin.succ",
+      "module": "Init.Data.Fin.Basic"
+    },
+    {
+      "declaration": "instDecidableEqFin",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Equiv.swap",
+      "module": "Mathlib.Logic.Equiv.Basic"
+    },
+    {
+      "declaration": "Sum.casesOn",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "Sum",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "Fin.instOfNat",
+      "module": "Init.Data.Fin.Basic"
+    },
+    {
+      "declaration": "Prod.mk",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "instOfNatNat",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Sum.inl",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "And",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Inv.inv",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Sum.inr",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "Nat.instNeZeroSucc",
+      "module": "Init.Data.Nat.Basic"
+    },
+    {
+      "declaration": "Equiv.Perm",
+      "module": "Mathlib.Logic.Equiv.Defs"
+    },
+    {
+      "declaration": "Equiv.Perm.instMul",
+      "module": "Mathlib.Algebra.Group.End"
+    },
+    {
+      "declaration": "Nat",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "One.toOfNat1",
+      "module": "Init.Data.Zero"
+    },
+    {
+      "declaration": "Fin.castSucc",
+      "module": "Init.Data.Fin.Basic"
+    },
+    {
+      "declaration": "Prod",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Prod.casesOn",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "OfNat.ofNat",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Fin",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Eq",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "instHMul",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "ite",
+      "module": "Init.Prelude"
+    }
+  ]
+}

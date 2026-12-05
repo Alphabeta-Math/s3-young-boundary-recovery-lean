@@ -1,0 +1,14 @@
+{
+  "phase": "verify",
+  "routes": 69,
+  "supplierRecords": 405,
+  "sourceAndOleanReceipts": "all 69 match supplied proofHash and project receipts",
+  "literalReviewedTypes": "69/69 exact",
+  "isolatedProofTermInspections": "69/69 successful shared-slot checks",
+  "ownerClosureHashes": "164/164 match staging inventory",
+  "physlibPortReceipt": "current source/compiled/import-audit artifact hashes all match",
+  "graph": "acyclic, topological order validated",
+  "repairCount": 0,
+  "holdCount": 0,
+  "verificationScope": "each endpoint in its own assigned compiled import closure; no combined all-endpoints module is asserted"
+}

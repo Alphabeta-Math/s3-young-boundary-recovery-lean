@@ -100,5 +100,19 @@
       }
     ],
     "scope": "Local generated proof support with exact source/log receipt and only the three standard axioms; not external literature, a new axiom, an installed import or native proof credit."
+  },
+  "RefinementToTheDesiredInstrument": {
+    "status": "Compiled proof and fresh exact-type audit remain valid; final graph-report metadata correction only.",
+    "localIntegration": "Only metadata repair: route.deps at final verification must be a subset of the exact current item.deps. Keep all actually used transitive declarations in available, with their pinned defining modules and the existing compiled import paths documented in approach. Do not add or relabel prerequisites, omit actual suppliers, alter proofs/types/credit, or rerun unchanged successful Lean checks. Reuse retained successful inspection/audit evidence. Return corrected routes through the same continuing coordinator and ordinary native validation. Read evidence/final-graph-metadata-correction.json for all29 affected routes, the rejection, unchanged source hashes, and verified paths through existing scheduled imports. This applies to every affected route, not only this endpoint. The last coordinator report is evidence/proof-coordinator-25e5e5b7-a58b-4f63-9c15-93a3584d038c.json, with successful retained inspections in evidence/agent-work/proof-coordinator-8699f170-1ea3-479b-812a-bd4554485c41/. The prior report had no holds or repairs and all69 supplied proofHash values match current state. Root exact-type audit result also passed69 isolated imports. Do not repeat those checks without a new input or concrete concern.",
+    "sources": [
+      {
+        "declaration": "RefinementToTheDesiredInstrument",
+        "lean": "leanprover/lean4:v4.36.0-rc2",
+        "revision": "source sha256:471c3f76bdbc32a9f31b23d100b607ad7b94a0dd0d64dc84026f483e3d27ac24",
+        "sourceUrl": "https://github.com/Alphabeta-Math/s3-young-boundary-recovery-lean/blob/c421748/Proofs/RefinementToTheDesiredInstrument.lean",
+        "verificationUrl": "https://github.com/Alphabeta-Math/s3-young-boundary-recovery-lean/blob/c421748/evidence/RefinementToTheDesiredInstrument-compile.json"
+      }
+    ],
+    "scope": "Owner-authorized mechanical recovery guidance and actual checked local source evidence only; no grant of native graph verification or new proof credit."
   }
 }

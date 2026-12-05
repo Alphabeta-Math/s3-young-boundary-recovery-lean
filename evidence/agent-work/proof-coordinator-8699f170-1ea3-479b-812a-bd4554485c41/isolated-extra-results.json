@@ -1,0 +1,149 @@
+[
+  {
+    "id": "RightCosetPartitionAndPhasePreservingBranch",
+    "code": 0,
+    "seconds": 15.35,
+    "data": true,
+    "error": ""
+  },
+  {
+    "id": "ParabolicCellStabilizerEvaluation",
+    "code": 0,
+    "seconds": 19.13,
+    "data": true,
+    "error": ""
+  },
+  {
+    "id": "ActualParabolicSpecialization",
+    "code": 0,
+    "seconds": 23.51,
+    "data": true,
+    "error": ""
+  },
+  {
+    "id": "EvaluatedMackeyInclusionAndProjectionMaps",
+    "code": 0,
+    "seconds": 11.92,
+    "data": true,
+    "error": ""
+  },
+  {
+    "id": "FullSixVectorMackeyEvaluation",
+    "code": 0,
+    "seconds": 11.96,
+    "data": true,
+    "error": ""
+  },
+  {
+    "id": "IdentitySectorOrbitNormalization",
+    "code": 0,
+    "seconds": 11.8,
+    "data": true,
+    "error": ""
+  },
+  {
+    "id": "BalancedSummandHilbertIsometries",
+    "code": 0,
+    "seconds": 11.71,
+    "data": true,
+    "error": ""
+  },
+  {
+    "id": "RefinementToTheDesiredInstrument",
+    "code": 0,
+    "seconds": 13.35,
+    "data": true,
+    "error": ""
+  },
+  {
+    "id": "NecessaryCosetFrameCorrection",
+    "code": 0,
+    "seconds": 11.57,
+    "data": true,
+    "error": ""
+  },
+  {
+    "id": "UndecoratedKrausSumIsNotTheCosetUnitary",
+    "code": 0,
+    "seconds": 10.34,
+    "data": true,
+    "error": ""
+  },
+  {
+    "id": "EligibleTrivialSourceDotAndIneligibleSubgroupDot",
+    "code": 0,
+    "seconds": 6.19,
+    "data": true,
+    "error": ""
+  },
+  {
+    "id": "ExactEvaluatedDiagram",
+    "code": 0,
+    "seconds": 4.99,
+    "data": true,
+    "error": ""
+  },
+  {
+    "id": "EvaluatedTraceCompositeOnTheCosetC",
+    "code": 0,
+    "seconds": 3.77,
+    "data": true,
+    "error": ""
+  },
+  {
+    "id": "DiagramDualAndHilbertAdjointDifferForComplexDots",
+    "code": 0,
+    "seconds": 3.46,
+    "data": true,
+    "error": ""
+  },
+  {
+    "id": "ExplicitFlatBasisConfiguration",
+    "code": 0,
+    "seconds": 3.21,
+    "data": true,
+    "error": ""
+  },
+  {
+    "id": "EndpointOrbitSizesAndAmplitudes",
+    "code": 0,
+    "seconds": 3.05,
+    "data": true,
+    "error": ""
+  },
+  {
+    "id": "LocalChecksSpecifyExactlyTheEndpointCodes",
+    "code": 0,
+    "seconds": 4.59,
+    "data": true,
+    "error": ""
+  },
+  {
+    "id": "TopVertexPotentialUpdate",
+    "code": 0,
+    "seconds": 4.56,
+    "data": true,
+    "error": ""
+  },
+  {
+    "id": "UniqueFlatPotentialReconstruction",
+    "code": 0,
+    "seconds": 4.45,
+    "data": true,
+    "error": ""
+  },
+  {
+    "id": "VertexGaugePotentialActionAndEndpointOrbits",
+    "code": 0,
+    "seconds": 2.93,
+    "data": true,
+    "error": ""
+  },
+  {
+    "id": "TopEdgeProjectorScalarCompression",
+    "code": 0,
+    "seconds": 4.49,
+    "data": true,
+    "error": ""
+  }
+]

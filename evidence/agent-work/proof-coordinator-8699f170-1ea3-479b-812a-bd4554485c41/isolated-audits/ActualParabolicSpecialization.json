@@ -1,0 +1,774 @@
+{
+  "hasValue": false,
+  "id": "ActualParabolicSpecialization",
+  "locals": [],
+  "module": "Proofs.ActualParabolicSpecialization",
+  "proofRefs": [
+    {
+      "declaration": "Iff.mpr",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "Set.ext",
+      "module": "Mathlib.Data.Set.Defs"
+    },
+    {
+      "declaration": "Eq.mpr",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "instDecidableNot",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Finset.mem_singleton",
+      "module": "Mathlib.Data.Finset.Insert"
+    },
+    {
+      "declaration": "MulOne.toOne",
+      "module": "Mathlib.Algebra.Group.Monoid"
+    },
+    {
+      "declaration": "Semigroup.toMul",
+      "module": "Mathlib.Algebra.Group.Semigroup"
+    },
+    {
+      "declaration": "Trans.trans",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "InvOneClass.toOne",
+      "module": "Mathlib.Algebra.Group.DivInvMonoid"
+    },
+    {
+      "declaration": "Equiv.instEquivLike",
+      "module": "Mathlib.Logic.Equiv.Defs"
+    },
+    {
+      "declaration": "HMul.hMul",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Equiv.Perm.instOne",
+      "module": "Mathlib.Algebra.Group.End"
+    },
+    {
+      "declaration": "of_decide_eq_true",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Equiv.Perm.instInv",
+      "module": "Mathlib.Algebra.Group.End"
+    },
+    {
+      "declaration": "Finset.univ",
+      "module": "Mathlib.Data.Fintype.Defs"
+    },
+    {
+      "declaration": "DivInvOneMonoid.toInvOneClass",
+      "module": "Mathlib.Algebra.Group.DivInvMonoid"
+    },
+    {
+      "declaration": "inv_mul_cancel_left",
+      "module": "Mathlib.Algebra.Group.Defs"
+    },
+    {
+      "declaration": "Matrix.decidableEq",
+      "module": "Mathlib.Data.Matrix.Basic"
+    },
+    {
+      "declaration": "Finset.mem_image",
+      "module": "Mathlib.Data.Finset.Image"
+    },
+    {
+      "declaration": "Monoid.toMulOneClass",
+      "module": "Mathlib.Algebra.Group.Monoid"
+    },
+    {
+      "declaration": "SProd.sprod",
+      "module": "Mathlib.Basic.SProd"
+    },
+    {
+      "declaration": "congrArg",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Matrix",
+      "module": "Mathlib.LinearAlgebra.Matrix.Defs"
+    },
+    {
+      "declaration": "Finset.card_product",
+      "module": "Mathlib.Data.Finset.Prod"
+    },
+    {
+      "declaration": "Finset",
+      "module": "Mathlib.Data.Finset.Defs"
+    },
+    {
+      "declaration": "Matrix.of",
+      "module": "Mathlib.LinearAlgebra.Matrix.Defs"
+    },
+    {
+      "declaration": "CancelMonoid.toLeftCancelMonoid",
+      "module": "Mathlib.Algebra.Group.Monoid"
+    },
+    {
+      "declaration": "mul_assoc",
+      "module": "Mathlib.Algebra.Group.Semigroup"
+    },
+    {
+      "declaration": "instDecidableEqFin",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Equiv.swap",
+      "module": "Mathlib.Logic.Equiv.Basic"
+    },
+    {
+      "declaration": "Fintype.decidableEqEquivFintype",
+      "module": "Mathlib.Data.Fintype.Defs"
+    },
+    {
+      "declaration": "Group",
+      "module": "Mathlib.Algebra.Group.Defs"
+    },
+    {
+      "declaration": "Mul",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Group.toDivisionMonoid",
+      "module": "Mathlib.Algebra.Group.Defs"
+    },
+    {
+      "declaration": "Finset.instSDiff",
+      "module": "Mathlib.Data.Finset.SDiff"
+    },
+    {
+      "declaration": "DoubleCoset.mem_doubleCoset",
+      "module": "Mathlib.GroupTheory.DoubleCoset"
+    },
+    {
+      "declaration": "Membership.mem",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "DivisionMonoid.toDivInvOneMonoid",
+      "module": "Mathlib.Algebra.Group.Basic"
+    },
+    {
+      "declaration": "LeftCancelSemigroup.toIsLeftCancelMul",
+      "module": "Mathlib.Algebra.Group.Semigroup"
+    },
+    {
+      "declaration": "Exists",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "Finset.coe_inj",
+      "module": "Mathlib.Data.Finset.Defs"
+    },
+    {
+      "declaration": "Eq.mp",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "mul_left_cancel",
+      "module": "Mathlib.Algebra.Group.Semigroup"
+    },
+    {
+      "declaration": "LeftCancelMonoid.toLeftCancelSemigroup",
+      "module": "Mathlib.Algebra.Group.Monoid"
+    },
+    {
+      "declaration": "id",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Fin.instOfNat",
+      "module": "Init.Data.Fin.Basic"
+    },
+    {
+      "declaration": "Equiv",
+      "module": "Mathlib.Logic.Equiv.Defs"
+    },
+    {
+      "declaration": "MulOne.toMul",
+      "module": "Mathlib.Algebra.Group.Monoid"
+    },
+    {
+      "declaration": "Insert.insert",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "DivInvMonoid.toMonoid",
+      "module": "Mathlib.Algebra.Group.DivInvMonoid"
+    },
+    {
+      "declaration": "Prod.mk",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "forall_prop_decidable",
+      "module": "Init.PropLemmas"
+    },
+    {
+      "declaration": "Ne",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "Ne.symm",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "instMulNat",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "instOfNatNat",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Finset.decidableEq",
+      "module": "Mathlib.Data.Finset.Defs"
+    },
+    {
+      "declaration": "Prod.fst",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Finset.instInsert",
+      "module": "Mathlib.Data.Finset.Insert"
+    },
+    {
+      "declaration": "Fin.fintype",
+      "module": "Mathlib.Data.Fintype.Basic"
+    },
+    {
+      "declaration": "Or.casesOn",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "iff_of_false",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "And.casesOn",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Group.toDivInvMonoid",
+      "module": "Mathlib.Algebra.Group.Defs"
+    },
+    {
+      "declaration": "instTransEq",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "SDiff.sdiff",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "Equiv.instFintype",
+      "module": "Mathlib.Data.Fintype.Perm"
+    },
+    {
+      "declaration": "Equiv.Perm.permGroup",
+      "module": "Mathlib.Algebra.Group.End"
+    },
+    {
+      "declaration": "MulOneClass.toMulOne",
+      "module": "Mathlib.Algebra.Group.Monoid"
+    },
+    {
+      "declaration": "And",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Iff",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "Finset.instSProd",
+      "module": "Mathlib.Data.Finset.Prod"
+    },
+    {
+      "declaration": "Inv.inv",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Exists.casesOn",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "iff_of_true",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "SetLike.coe",
+      "module": "Mathlib.Basic.SetLike.Basic"
+    },
+    {
+      "declaration": "Finset.instSetLike",
+      "module": "Mathlib.Data.Finset.Defs"
+    },
+    {
+      "declaration": "And.left",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Nat.instNeZeroSucc",
+      "module": "Init.Data.Nat.Basic"
+    },
+    {
+      "declaration": "Equiv.Perm",
+      "module": "Mathlib.Logic.Equiv.Defs"
+    },
+    {
+      "declaration": "Equiv.Perm.instMul",
+      "module": "Mathlib.Algebra.Group.End"
+    },
+    {
+      "declaration": "Prod.ext",
+      "module": "Init.Ext"
+    },
+    {
+      "declaration": "Nat",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "And.intro",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "congr",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "True",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Iff.intro",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "eq_self",
+      "module": "Init.SimpLemmas"
+    },
+    {
+      "declaration": "Finset.card_image_iff",
+      "module": "Mathlib.Data.Finset.Card"
+    },
+    {
+      "declaration": "propext",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "Exists.intro",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "Matrix.vecEmpty",
+      "module": "Mathlib.Data.Fin.VecNotation"
+    },
+    {
+      "declaration": "Iff.mp",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "Monoid.toSemigroup",
+      "module": "Mathlib.Algebra.Group.Monoid"
+    },
+    {
+      "declaration": "Finset.card",
+      "module": "Mathlib.Data.Finset.Card"
+    },
+    {
+      "declaration": "DoubleCoset.doubleCoset",
+      "module": "Mathlib.GroupTheory.DoubleCoset"
+    },
+    {
+      "declaration": "Bool",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "of_eq_true",
+      "module": "Init.SimpLemmas"
+    },
+    {
+      "declaration": "Eq.ndrec",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "mul_inv_cancel",
+      "module": "Mathlib.Algebra.Group.Defs"
+    },
+    {
+      "declaration": "One.toOfNat1",
+      "module": "Init.Data.Zero"
+    },
+    {
+      "declaration": "Finset.instMin",
+      "module": "Mathlib.Data.Finset.Lattice.Basic"
+    },
+    {
+      "declaration": "Fintype.decidableForallFintype",
+      "module": "Mathlib.Data.Fintype.Defs"
+    },
+    {
+      "declaration": "Eq.refl",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "congrFun'",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "InvOneClass.toInv",
+      "module": "Mathlib.Algebra.Group.DivInvMonoid"
+    },
+    {
+      "declaration": "instDecidableEqNat",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Or.inl",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Or",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "instDecidableAnd",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "mul_one",
+      "module": "Mathlib.Algebra.Group.Monoid"
+    },
+    {
+      "declaration": "Set.InjOn",
+      "module": "Mathlib.Data.Set.Operations"
+    },
+    {
+      "declaration": "Finset.mem_inter",
+      "module": "Mathlib.Data.Finset.Lattice.Basic"
+    },
+    {
+      "declaration": "Prod",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Finset.instSingleton",
+      "module": "Mathlib.Data.Finset.Insert"
+    },
+    {
+      "declaration": "Or.elim",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Prod.casesOn",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Finset.decidableMem",
+      "module": "Mathlib.Data.Finset.Defs"
+    },
+    {
+      "declaration": "Set.ncard",
+      "module": "Mathlib.Data.Set.Card"
+    },
+    {
+      "declaration": "Singleton.singleton",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "OfNat.ofNat",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Eq.symm",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Fin",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Decidable.decide",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Eq",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Set.instMembership",
+      "module": "Mathlib.Data.Set.Defs"
+    },
+    {
+      "declaration": "Prod.snd",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Finset.mem_product",
+      "module": "Mathlib.Data.Finset.Prod"
+    },
+    {
+      "declaration": "DFunLike.coe",
+      "module": "Mathlib.Basic.FunLike.Basic"
+    },
+    {
+      "declaration": "Finset.image",
+      "module": "Mathlib.Data.Finset.Image"
+    },
+    {
+      "declaration": "instDecidableOr",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Matrix.vecCons",
+      "module": "Mathlib.Data.Fin.VecNotation"
+    },
+    {
+      "declaration": "Group.toCancelMonoid",
+      "module": "Mathlib.Algebra.Group.Defs"
+    },
+    {
+      "declaration": "Finset.product",
+      "module": "Mathlib.Data.Finset.Prod"
+    },
+    {
+      "declaration": "SetLike.instMembership",
+      "module": "Mathlib.Basic.SetLike.Basic"
+    },
+    {
+      "declaration": "Min.min",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Or.inr",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "rfl",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Set.ncard_coe_finset",
+      "module": "Mathlib.Data.Set.Card"
+    },
+    {
+      "declaration": "Eq.trans",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "EquivLike.toFunLike",
+      "module": "Mathlib.Basic.FunLike.Equiv"
+    },
+    {
+      "declaration": "inv_mul_eq_one",
+      "module": "Mathlib.Algebra.Group.Basic"
+    },
+    {
+      "declaration": "instHMul",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "DecidableEq",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "ite",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Set",
+      "module": "Mathlib.Data.Set.Defs"
+    }
+  ],
+  "statementRefs": [
+    {
+      "declaration": "Equiv.instEquivLike",
+      "module": "Mathlib.Logic.Equiv.Defs"
+    },
+    {
+      "declaration": "HMul.hMul",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Equiv.Perm.instOne",
+      "module": "Mathlib.Algebra.Group.End"
+    },
+    {
+      "declaration": "Equiv.Perm.instInv",
+      "module": "Mathlib.Algebra.Group.End"
+    },
+    {
+      "declaration": "Matrix",
+      "module": "Mathlib.LinearAlgebra.Matrix.Defs"
+    },
+    {
+      "declaration": "Finset",
+      "module": "Mathlib.Data.Finset.Defs"
+    },
+    {
+      "declaration": "Matrix.of",
+      "module": "Mathlib.LinearAlgebra.Matrix.Defs"
+    },
+    {
+      "declaration": "instDecidableEqFin",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Equiv.swap",
+      "module": "Mathlib.Logic.Equiv.Basic"
+    },
+    {
+      "declaration": "Fintype.decidableEqEquivFintype",
+      "module": "Mathlib.Data.Fintype.Defs"
+    },
+    {
+      "declaration": "Fin.instOfNat",
+      "module": "Init.Data.Fin.Basic"
+    },
+    {
+      "declaration": "Equiv",
+      "module": "Mathlib.Logic.Equiv.Defs"
+    },
+    {
+      "declaration": "Insert.insert",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "instOfNatNat",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Finset.instInsert",
+      "module": "Mathlib.Data.Finset.Insert"
+    },
+    {
+      "declaration": "Fin.fintype",
+      "module": "Mathlib.Data.Fintype.Basic"
+    },
+    {
+      "declaration": "And",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Iff",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "Inv.inv",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "SetLike.coe",
+      "module": "Mathlib.Basic.SetLike.Basic"
+    },
+    {
+      "declaration": "Finset.instSetLike",
+      "module": "Mathlib.Data.Finset.Defs"
+    },
+    {
+      "declaration": "Nat.instNeZeroSucc",
+      "module": "Init.Data.Nat.Basic"
+    },
+    {
+      "declaration": "Equiv.Perm",
+      "module": "Mathlib.Logic.Equiv.Defs"
+    },
+    {
+      "declaration": "Equiv.Perm.instMul",
+      "module": "Mathlib.Algebra.Group.End"
+    },
+    {
+      "declaration": "Nat",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Matrix.vecEmpty",
+      "module": "Mathlib.Data.Fin.VecNotation"
+    },
+    {
+      "declaration": "Finset.card",
+      "module": "Mathlib.Data.Finset.Card"
+    },
+    {
+      "declaration": "DoubleCoset.doubleCoset",
+      "module": "Mathlib.GroupTheory.DoubleCoset"
+    },
+    {
+      "declaration": "One.toOfNat1",
+      "module": "Init.Data.Zero"
+    },
+    {
+      "declaration": "Finset.instMin",
+      "module": "Mathlib.Data.Finset.Lattice.Basic"
+    },
+    {
+      "declaration": "Or",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Finset.instSingleton",
+      "module": "Mathlib.Data.Finset.Insert"
+    },
+    {
+      "declaration": "Set.ncard",
+      "module": "Mathlib.Data.Set.Card"
+    },
+    {
+      "declaration": "Singleton.singleton",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "OfNat.ofNat",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Fin",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Eq",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "DFunLike.coe",
+      "module": "Mathlib.Basic.FunLike.Basic"
+    },
+    {
+      "declaration": "Finset.image",
+      "module": "Mathlib.Data.Finset.Image"
+    },
+    {
+      "declaration": "Matrix.vecCons",
+      "module": "Mathlib.Data.Fin.VecNotation"
+    },
+    {
+      "declaration": "Min.min",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "EquivLike.toFunLike",
+      "module": "Mathlib.Basic.FunLike.Equiv"
+    },
+    {
+      "declaration": "instHMul",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "ite",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Set",
+      "module": "Mathlib.Data.Set.Defs"
+    }
+  ]
+}

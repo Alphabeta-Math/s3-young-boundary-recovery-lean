@@ -1,0 +1,1208 @@
+{
+  "hasValue": true,
+  "id": "FiniteQuantumInstrument",
+  "locals": [
+    "FiniteQuantumInstrument._proof_1",
+    "FiniteQuantumInstrument._proof_2",
+    "FiniteQuantumInstrument._proof_4",
+    "FiniteQuantumInstrument._proof_6",
+    "FiniteQuantumInstrument._proof_8",
+    "FiniteQuantumInstrument._simp_1",
+    "FiniteQuantumInstrument._proof_5",
+    "FiniteQuantumInstrument._proof_3",
+    "FiniteQuantumInstrument._proof_7"
+  ],
+  "module": "Proofs.FiniteQuantumInstrument",
+  "proofRefs": [
+    {
+      "declaration": "LinearMap.trace",
+      "module": "Mathlib.LinearAlgebra.Trace"
+    },
+    {
+      "declaration": "Nontrivial",
+      "module": "Mathlib.Basic.Nontrivial.Defs"
+    },
+    {
+      "declaration": "Iff.mpr",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "Eq.mpr",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "GroupWithZero.toMonoidWithZero",
+      "module": "Mathlib.Algebra.GroupWithZero.Defs"
+    },
+    {
+      "declaration": "InnerProductSpace.toNormedSpace",
+      "module": "Mathlib.Analysis.InnerProductSpace.Defs"
+    },
+    {
+      "declaration": "False",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Real.partialOrder",
+      "module": "Mathlib.Basic.Real.Basic"
+    },
+    {
+      "declaration": "Real.instLE",
+      "module": "Mathlib.Basic.Real.Basic"
+    },
+    {
+      "declaration": "Real",
+      "module": "Mathlib.Basic.Real.Basic"
+    },
+    {
+      "declaration": "dite_congr",
+      "module": "Init.SimpLemmas"
+    },
+    {
+      "declaration": "instHSMul",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Preorder.toLT",
+      "module": "Mathlib.Order.Defs.PartialOrder"
+    },
+    {
+      "declaration": "instHDiv",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Matrix.submatrix",
+      "module": "Mathlib.LinearAlgebra.Matrix.Defs"
+    },
+    {
+      "declaration": "Semiring.toModule",
+      "module": "Mathlib.Algebra.Module.Defs"
+    },
+    {
+      "declaration": "instSMulOfMul",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "SemilinearMapClass.toMulActionSemiHomClass",
+      "module": "Mathlib.Algebra.Module.LinearMap.Defs"
+    },
+    {
+      "declaration": "Finset.univ",
+      "module": "Mathlib.Data.Fintype.Defs"
+    },
+    {
+      "declaration": "Complex.commRing",
+      "module": "Mathlib.Basic.Complex.Basic"
+    },
+    {
+      "declaration": "Matrix.module",
+      "module": "Mathlib.LinearAlgebra.Matrix.Defs"
+    },
+    {
+      "declaration": "MulZeroClass.toMul",
+      "module": "Mathlib.Algebra.GroupWithZero.Defs"
+    },
+    {
+      "declaration": "Real.instZero",
+      "module": "Mathlib.Basic.Real.Basic"
+    },
+    {
+      "declaration": "congrArg",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "CommSemiring.toSemiring",
+      "module": "Mathlib.Algebra.Ring.Defs"
+    },
+    {
+      "declaration": "DistribMulAction.toDistribSMul",
+      "module": "Mathlib.Algebra.GroupWithZero.Action.Defs"
+    },
+    {
+      "declaration": "AddCommGroup.toAddCommMonoid",
+      "module": "Mathlib.Algebra.Group.Defs"
+    },
+    {
+      "declaration": "Matrix",
+      "module": "Mathlib.LinearAlgebra.Matrix.Defs"
+    },
+    {
+      "declaration": "Complex.im",
+      "module": "Mathlib.Basic.Complex.Basic"
+    },
+    {
+      "declaration": "Real.instDivInvMonoid",
+      "module": "Mathlib.Basic.Real.Basic"
+    },
+    {
+      "declaration": "False.elim",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "NormedSpace.toModule",
+      "module": "Mathlib.Analysis.Normed.Module.Basic"
+    },
+    {
+      "declaration": "PartialOrder.toPreorder",
+      "module": "Mathlib.Order.Defs.PartialOrder"
+    },
+    {
+      "declaration": "instDecidableEqFin",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Complex.instNormedField",
+      "module": "Mathlib.Analysis.Complex.Basic"
+    },
+    {
+      "declaration": "Real.decidableLT",
+      "module": "Mathlib.Basic.Real.Basic"
+    },
+    {
+      "declaration": "LinearMap.instFunLike",
+      "module": "Mathlib.Algebra.Module.LinearMap.Defs"
+    },
+    {
+      "declaration": "Decidable",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "MonoidWithZeroHom.funLike",
+      "module": "Mathlib.Algebra.GroupWithZero.Hom"
+    },
+    {
+      "declaration": "zero_div",
+      "module": "Mathlib.Algebra.GroupWithZero.Basic"
+    },
+    {
+      "declaration": "Complex.instZero",
+      "module": "Mathlib.Basic.Complex.Basic"
+    },
+    {
+      "declaration": "Real.instLT",
+      "module": "Mathlib.Basic.Real.Basic"
+    },
+    {
+      "declaration": "DivisionSemiring.toGroupWithZero",
+      "module": "Mathlib.Algebra.Field.Defs"
+    },
+    {
+      "declaration": "Preorder.toLE",
+      "module": "Mathlib.Order.Defs.PartialOrder"
+    },
+    {
+      "declaration": "AddCommGroup.toAddGroup",
+      "module": "Mathlib.Algebra.Group.Defs"
+    },
+    {
+      "declaration": "Option.some",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "NormedField.toField",
+      "module": "Mathlib.Analysis.Normed.Field.Basic"
+    },
+    {
+      "declaration": "RCLike.toPartialOrder",
+      "module": "Mathlib.Analysis.RCLike.Basic"
+    },
+    {
+      "declaration": "Field.toDivisionRing",
+      "module": "Mathlib.Algebra.Field.Defs"
+    },
+    {
+      "declaration": "Complex.instMul",
+      "module": "Mathlib.Basic.Complex.Basic"
+    },
+    {
+      "declaration": "Real.semiring",
+      "module": "Mathlib.Basic.Real.Basic"
+    },
+    {
+      "declaration": "Eq.mp",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "Complex.inv_re",
+      "module": "Mathlib.Basic.Complex.Basic"
+    },
+    {
+      "declaration": "id",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Fin.instOfNat",
+      "module": "Init.Data.Fin.Basic"
+    },
+    {
+      "declaration": "Subtype",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "HDiv.hDiv",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "dite_eq_left",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "LinearMap.semilinearMapClass",
+      "module": "Mathlib.Algebra.Module.LinearMap.Defs"
+    },
+    {
+      "declaration": "Prod.mk",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Complex.normSq",
+      "module": "Mathlib.Basic.Complex.Basic"
+    },
+    {
+      "declaration": "Ne",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "DivisionRing.toRing",
+      "module": "Mathlib.Algebra.Field.Defs"
+    },
+    {
+      "declaration": "SubtractionMonoid.toSubNegZeroMonoid",
+      "module": "Mathlib.Algebra.Group.Basic"
+    },
+    {
+      "declaration": "instOfNatNat",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Matrix.addCommMonoid",
+      "module": "Mathlib.LinearAlgebra.Matrix.Defs"
+    },
+    {
+      "declaration": "Complex.instRCLike",
+      "module": "Mathlib.Analysis.Complex.Basic"
+    },
+    {
+      "declaration": "dite_eq_right",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "LE.le",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Finite.of_fintype",
+      "module": "Mathlib.Data.Fintype.EquivFin"
+    },
+    {
+      "declaration": "SubNegZeroMonoid.toNegZeroClass",
+      "module": "Mathlib.Algebra.Group.DivInvMonoid"
+    },
+    {
+      "declaration": "Real.instAddCommGroup",
+      "module": "Mathlib.Basic.Real.Basic"
+    },
+    {
+      "declaration": "LinearMap.module",
+      "module": "Mathlib.Algebra.Module.LinearMap.Defs"
+    },
+    {
+      "declaration": "SubtractionCommMonoid.toSubtractionMonoid",
+      "module": "Mathlib.Algebra.Group.DivInvMonoid"
+    },
+    {
+      "declaration": "Field.toSemifield",
+      "module": "Mathlib.Algebra.Field.Defs"
+    },
+    {
+      "declaration": "LinearMap",
+      "module": "Mathlib.Algebra.Module.LinearMap.Defs"
+    },
+    {
+      "declaration": "Prod.fst",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "dite",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "smulCommClass_self",
+      "module": "Mathlib.Algebra.Group.Action.Defs"
+    },
+    {
+      "declaration": "Fin.fintype",
+      "module": "Mathlib.Data.Fintype.Basic"
+    },
+    {
+      "declaration": "RCLike.toDenselyNormedField",
+      "module": "Mathlib.Analysis.RCLike.Basic"
+    },
+    {
+      "declaration": "Subtype.mk",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Complex.re",
+      "module": "Mathlib.Basic.Complex.Basic"
+    },
+    {
+      "declaration": "instMulZeroOneClassOfSemiring",
+      "module": "Mathlib.Algebra.Ring.Defs"
+    },
+    {
+      "declaration": "Matrix.PosSemidef",
+      "module": "Mathlib.LinearAlgebra.Matrix.PosDef"
+    },
+    {
+      "declaration": "LinearMap.IsPositive",
+      "module": "Mathlib.Analysis.InnerProductSpace.Positive"
+    },
+    {
+      "declaration": "LinearMap.IsPositive.smul_of_nonneg",
+      "module": "Mathlib.Analysis.InnerProductSpace.Positive"
+    },
+    {
+      "declaration": "funext",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Option.none",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Option.map",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "And",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "MonoidWithZeroHom",
+      "module": "Mathlib.Algebra.GroupWithZero.Hom"
+    },
+    {
+      "declaration": "LinearMap.IsPositive.trace_nonneg",
+      "module": "Mathlib.Analysis.InnerProductSpace.Positive"
+    },
+    {
+      "declaration": "FiniteDimensional",
+      "module": "Mathlib.LinearAlgebra.FiniteDimensional.Defs"
+    },
+    {
+      "declaration": "Inv.inv",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Semifield.toDivisionSemiring",
+      "module": "Mathlib.Algebra.Field.Defs"
+    },
+    {
+      "declaration": "Fintype",
+      "module": "Mathlib.Data.Fintype.Defs"
+    },
+    {
+      "declaration": "AddGroup.toSubNegMonoid",
+      "module": "Mathlib.Algebra.Group.Defs"
+    },
+    {
+      "declaration": "MonoidWithZero.toMulZeroOneClass",
+      "module": "Mathlib.Algebra.GroupWithZero.Defs"
+    },
+    {
+      "declaration": "And.right",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "LinearMap.instSMul",
+      "module": "Mathlib.Algebra.Module.LinearMap.Defs"
+    },
+    {
+      "declaration": "And.left",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "CommMonoid.toMonoid",
+      "module": "Mathlib.Algebra.Group.Monoid"
+    },
+    {
+      "declaration": "Nat.instNeZeroSucc",
+      "module": "Init.Data.Nat.Basic"
+    },
+    {
+      "declaration": "Complex.normSq_nonneg",
+      "module": "Mathlib.Basic.Complex.Basic"
+    },
+    {
+      "declaration": "Complex.instCommSemiring",
+      "module": "Mathlib.Basic.Complex.Basic"
+    },
+    {
+      "declaration": "lt_self_iff_false",
+      "module": "Mathlib.Order.Basic"
+    },
+    {
+      "declaration": "Nat",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "OrthonormalBasis",
+      "module": "Mathlib.Analysis.InnerProductSpace.PiL2"
+    },
+    {
+      "declaration": "RingHomInvPair.ids",
+      "module": "Mathlib.Algebra.Ring.CompTypeclasses"
+    },
+    {
+      "declaration": "And.intro",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "LT.lt",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "True",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "LinearMap.addCommMonoid",
+      "module": "Mathlib.Algebra.Module.LinearMap.Defs"
+    },
+    {
+      "declaration": "Real.instNeg",
+      "module": "Mathlib.Basic.Real.Basic"
+    },
+    {
+      "declaration": "CommSemiring.toCommMonoid",
+      "module": "Mathlib.Algebra.Ring.Defs"
+    },
+    {
+      "declaration": "LinearEquiv",
+      "module": "Mathlib.Algebra.Module.Equiv.Defs"
+    },
+    {
+      "declaration": "eq_self",
+      "module": "Init.SimpLemmas"
+    },
+    {
+      "declaration": "Complex.instStarRing",
+      "module": "Mathlib.Basic.Complex.Basic"
+    },
+    {
+      "declaration": "Semiring.toMonoid",
+      "module": "Mathlib.Algebra.Ring.Defs"
+    },
+    {
+      "declaration": "propext",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "Iff.mp",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "DivInvMonoid.toDiv",
+      "module": "Mathlib.Algebra.Group.DivInvMonoid"
+    },
+    {
+      "declaration": "PSigma.mk",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "of_eq_true",
+      "module": "Init.SimpLemmas"
+    },
+    {
+      "declaration": "Complex.inv_im",
+      "module": "Mathlib.Basic.Complex.Basic"
+    },
+    {
+      "declaration": "Matrix.PosSemidef.submatrix",
+      "module": "Mathlib.LinearAlgebra.Matrix.PosDef"
+    },
+    {
+      "declaration": "One.toOfNat1",
+      "module": "Init.Data.Zero"
+    },
+    {
+      "declaration": "Nonempty",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Zero.toOfNat0",
+      "module": "Init.Data.Zero"
+    },
+    {
+      "declaration": "NormedAddCommGroup.toAddCommGroup",
+      "module": "Mathlib.Analysis.Normed.Group.Defs"
+    },
+    {
+      "declaration": "Eq.refl",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "PosMulStrictMono.toPosMulReflectLE",
+      "module": "Mathlib.Algebra.Order.GroupWithZero.Defs"
+    },
+    {
+      "declaration": "HSMul.hSMul",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Module.toDistribMulAction",
+      "module": "Mathlib.Algebra.Module.Defs"
+    },
+    {
+      "declaration": "congrFun'",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "AddCommMonoid.toAddMonoid",
+      "module": "Mathlib.Algebra.Group.Monoid"
+    },
+    {
+      "declaration": "div_nonneg",
+      "module": "Mathlib.Algebra.Order.GroupWithZero.Basic"
+    },
+    {
+      "declaration": "Semifield.toCommSemiring",
+      "module": "Mathlib.Algebra.Field.Defs"
+    },
+    {
+      "declaration": "MulZeroOneClass.toMulZeroClass",
+      "module": "Mathlib.Algebra.GroupWithZero.Defs"
+    },
+    {
+      "declaration": "SubNegMonoid.toAddMonoid",
+      "module": "Mathlib.Algebra.Group.DivInvMonoid"
+    },
+    {
+      "declaration": "Complex.nonneg_iff",
+      "module": "Mathlib.Analysis.Complex.Order"
+    },
+    {
+      "declaration": "DFinsupp.instEquivLikeLinearEquiv",
+      "module": "Mathlib.LinearAlgebra.DFinsupp"
+    },
+    {
+      "declaration": "Complex",
+      "module": "Mathlib.Basic.Complex.Basic"
+    },
+    {
+      "declaration": "AddCommGroup.toDivisionAddCommMonoid",
+      "module": "Mathlib.Algebra.Group.Defs"
+    },
+    {
+      "declaration": "CommRing.toCommMonoid",
+      "module": "Mathlib.Algebra.Ring.Defs"
+    },
+    {
+      "declaration": "Prod",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Complex.instRing",
+      "module": "Mathlib.Basic.Complex.Basic"
+    },
+    {
+      "declaration": "OfNat.ofNat",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Eq.symm",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "not_false_eq_true",
+      "module": "Init.SimpLemmas"
+    },
+    {
+      "declaration": "DenselyNormedField.toNormedField",
+      "module": "Mathlib.Analysis.Normed.Field.Basic"
+    },
+    {
+      "declaration": "neg_zero",
+      "module": "Mathlib.Algebra.Group.DivInvMonoid"
+    },
+    {
+      "declaration": "Fin",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Subtype.val",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Eq.mpr_prop",
+      "module": "Init.SimpLemmas"
+    },
+    {
+      "declaration": "NormedAddCommGroup.toSeminormedAddCommGroup",
+      "module": "Mathlib.Analysis.Normed.Group.Defs"
+    },
+    {
+      "declaration": "RingHom.id",
+      "module": "Mathlib.Algebra.Ring.Hom.Defs"
+    },
+    {
+      "declaration": "NegZeroClass.toZero",
+      "module": "Mathlib.Algebra.Group.DivInvMonoid"
+    },
+    {
+      "declaration": "Real.instField",
+      "module": "Mathlib.Basic.Real.Basic"
+    },
+    {
+      "declaration": "PSigma",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "Semiring.toNonAssocSemiring",
+      "module": "Mathlib.Algebra.Ring.Defs"
+    },
+    {
+      "declaration": "Eq",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Prod.snd",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "DFunLike.coe",
+      "module": "Mathlib.Basic.FunLike.Basic"
+    },
+    {
+      "declaration": "inv_mul_cancel\u2080",
+      "module": "Mathlib.Algebra.GroupWithZero.NeZero"
+    },
+    {
+      "declaration": "InnerProductSpace",
+      "module": "Mathlib.Analysis.InnerProductSpace.Defs"
+    },
+    {
+      "declaration": "LinearMap.posSemidef_toMatrix_iff",
+      "module": "Mathlib.Analysis.InnerProductSpace.Positive"
+    },
+    {
+      "declaration": "IsStrictOrderedRing.toPosMulStrictMono",
+      "module": "Mathlib.Algebra.Order.Ring.Defs"
+    },
+    {
+      "declaration": "Semiring.toAddCommMonoid",
+      "module": "Mathlib.Algebra.Ring.Defs"
+    },
+    {
+      "declaration": "Not",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Complex.instOne",
+      "module": "Mathlib.Basic.Complex.Basic"
+    },
+    {
+      "declaration": "Complex.instAddCommMonoid",
+      "module": "Mathlib.Basic.Complex.Basic"
+    },
+    {
+      "declaration": "Finset.sum",
+      "module": "Mathlib.Algebra.BigOperators.Group.Finset.Defs"
+    },
+    {
+      "declaration": "Complex.partialOrder",
+      "module": "Mathlib.Analysis.Complex.Order"
+    },
+    {
+      "declaration": "Neg.neg",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Real.instPreorder",
+      "module": "Mathlib.Basic.Real.Basic"
+    },
+    {
+      "declaration": "Module.finrank",
+      "module": "Mathlib.LinearAlgebra.Dimension.Finrank"
+    },
+    {
+      "declaration": "Complex.instInv",
+      "module": "Mathlib.Basic.Complex.Basic"
+    },
+    {
+      "declaration": "Real.linearOrder",
+      "module": "Mathlib.Basic.Real.Basic"
+    },
+    {
+      "declaration": "Preorder",
+      "module": "Mathlib.Order.Defs.PartialOrder"
+    },
+    {
+      "declaration": "RCLike.toStarRing",
+      "module": "Mathlib.Analysis.RCLike.Basic"
+    },
+    {
+      "declaration": "Eq.trans",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "OrthonormalBasis.toBasis",
+      "module": "Mathlib.Analysis.InnerProductSpace.PiL2"
+    },
+    {
+      "declaration": "Complex.instField",
+      "module": "Mathlib.Basic.Complex.Basic"
+    },
+    {
+      "declaration": "NormedAddCommGroup",
+      "module": "Mathlib.Analysis.Normed.Group.Defs"
+    },
+    {
+      "declaration": "MulZeroClass.toZero",
+      "module": "Mathlib.Algebra.GroupWithZero.Defs"
+    },
+    {
+      "declaration": "EquivLike.toFunLike",
+      "module": "Mathlib.Basic.FunLike.Equiv"
+    },
+    {
+      "declaration": "map_smul",
+      "module": "Mathlib.GroupTheory.GroupAction.Hom"
+    },
+    {
+      "declaration": "Subtype.property",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "instMulZeroClassOfSemiring",
+      "module": "Mathlib.Algebra.Ring.Defs"
+    },
+    {
+      "declaration": "DistribMulAction.toMulAction",
+      "module": "Mathlib.Algebra.GroupWithZero.Action.Defs"
+    },
+    {
+      "declaration": "Complex.instSemiring",
+      "module": "Mathlib.Basic.Complex.Basic"
+    },
+    {
+      "declaration": "PosMulReflectLE.toPosMulReflectLT",
+      "module": "Mathlib.Algebra.Order.GroupWithZero.Basic"
+    },
+    {
+      "declaration": "stdOrthonormalBasis",
+      "module": "Mathlib.Analysis.InnerProductSpace.PiL2"
+    },
+    {
+      "declaration": "Option",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "LinearMap.toMatrix",
+      "module": "Mathlib.LinearAlgebra.Matrix.ToLin"
+    },
+    {
+      "declaration": "Real.instIsStrictOrderedRing",
+      "module": "Mathlib.Basic.Real.Basic"
+    }
+  ],
+  "statementRefs": [
+    {
+      "declaration": "LinearMap.trace",
+      "module": "Mathlib.LinearAlgebra.Trace"
+    },
+    {
+      "declaration": "Nontrivial",
+      "module": "Mathlib.Basic.Nontrivial.Defs"
+    },
+    {
+      "declaration": "InnerProductSpace.toNormedSpace",
+      "module": "Mathlib.Analysis.InnerProductSpace.Defs"
+    },
+    {
+      "declaration": "Real",
+      "module": "Mathlib.Basic.Real.Basic"
+    },
+    {
+      "declaration": "instHSMul",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Semiring.toModule",
+      "module": "Mathlib.Algebra.Module.Defs"
+    },
+    {
+      "declaration": "Finset.univ",
+      "module": "Mathlib.Data.Fintype.Defs"
+    },
+    {
+      "declaration": "Complex.commRing",
+      "module": "Mathlib.Basic.Complex.Basic"
+    },
+    {
+      "declaration": "Matrix.module",
+      "module": "Mathlib.LinearAlgebra.Matrix.Defs"
+    },
+    {
+      "declaration": "Real.instZero",
+      "module": "Mathlib.Basic.Real.Basic"
+    },
+    {
+      "declaration": "CommSemiring.toSemiring",
+      "module": "Mathlib.Algebra.Ring.Defs"
+    },
+    {
+      "declaration": "DistribMulAction.toDistribSMul",
+      "module": "Mathlib.Algebra.GroupWithZero.Action.Defs"
+    },
+    {
+      "declaration": "AddCommGroup.toAddCommMonoid",
+      "module": "Mathlib.Algebra.Group.Defs"
+    },
+    {
+      "declaration": "Matrix",
+      "module": "Mathlib.LinearAlgebra.Matrix.Defs"
+    },
+    {
+      "declaration": "NormedSpace.toModule",
+      "module": "Mathlib.Analysis.Normed.Module.Basic"
+    },
+    {
+      "declaration": "instDecidableEqFin",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Complex.instNormedField",
+      "module": "Mathlib.Analysis.Complex.Basic"
+    },
+    {
+      "declaration": "LinearMap.instFunLike",
+      "module": "Mathlib.Algebra.Module.LinearMap.Defs"
+    },
+    {
+      "declaration": "Complex.instZero",
+      "module": "Mathlib.Basic.Complex.Basic"
+    },
+    {
+      "declaration": "Real.instLT",
+      "module": "Mathlib.Basic.Real.Basic"
+    },
+    {
+      "declaration": "AddCommGroup.toAddGroup",
+      "module": "Mathlib.Algebra.Group.Defs"
+    },
+    {
+      "declaration": "Option.some",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "NormedField.toField",
+      "module": "Mathlib.Analysis.Normed.Field.Basic"
+    },
+    {
+      "declaration": "Field.toDivisionRing",
+      "module": "Mathlib.Algebra.Field.Defs"
+    },
+    {
+      "declaration": "Subtype",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Matrix.addCommMonoid",
+      "module": "Mathlib.LinearAlgebra.Matrix.Defs"
+    },
+    {
+      "declaration": "Complex.instRCLike",
+      "module": "Mathlib.Analysis.Complex.Basic"
+    },
+    {
+      "declaration": "Finite.of_fintype",
+      "module": "Mathlib.Data.Fintype.EquivFin"
+    },
+    {
+      "declaration": "LinearMap.module",
+      "module": "Mathlib.Algebra.Module.LinearMap.Defs"
+    },
+    {
+      "declaration": "Field.toSemifield",
+      "module": "Mathlib.Algebra.Field.Defs"
+    },
+    {
+      "declaration": "LinearMap",
+      "module": "Mathlib.Algebra.Module.LinearMap.Defs"
+    },
+    {
+      "declaration": "Prod.fst",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "smulCommClass_self",
+      "module": "Mathlib.Algebra.Group.Action.Defs"
+    },
+    {
+      "declaration": "Fin.fintype",
+      "module": "Mathlib.Data.Fintype.Basic"
+    },
+    {
+      "declaration": "RCLike.toDenselyNormedField",
+      "module": "Mathlib.Analysis.RCLike.Basic"
+    },
+    {
+      "declaration": "Complex.re",
+      "module": "Mathlib.Basic.Complex.Basic"
+    },
+    {
+      "declaration": "Matrix.PosSemidef",
+      "module": "Mathlib.LinearAlgebra.Matrix.PosDef"
+    },
+    {
+      "declaration": "LinearMap.IsPositive",
+      "module": "Mathlib.Analysis.InnerProductSpace.Positive"
+    },
+    {
+      "declaration": "Option.none",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Option.map",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "And",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "FiniteDimensional",
+      "module": "Mathlib.LinearAlgebra.FiniteDimensional.Defs"
+    },
+    {
+      "declaration": "Inv.inv",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Fintype",
+      "module": "Mathlib.Data.Fintype.Defs"
+    },
+    {
+      "declaration": "AddGroup.toSubNegMonoid",
+      "module": "Mathlib.Algebra.Group.Defs"
+    },
+    {
+      "declaration": "LinearMap.instSMul",
+      "module": "Mathlib.Algebra.Module.LinearMap.Defs"
+    },
+    {
+      "declaration": "CommMonoid.toMonoid",
+      "module": "Mathlib.Algebra.Group.Monoid"
+    },
+    {
+      "declaration": "Complex.instCommSemiring",
+      "module": "Mathlib.Basic.Complex.Basic"
+    },
+    {
+      "declaration": "Nat",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "OrthonormalBasis",
+      "module": "Mathlib.Analysis.InnerProductSpace.PiL2"
+    },
+    {
+      "declaration": "RingHomInvPair.ids",
+      "module": "Mathlib.Algebra.Ring.CompTypeclasses"
+    },
+    {
+      "declaration": "LT.lt",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "LinearMap.addCommMonoid",
+      "module": "Mathlib.Algebra.Module.LinearMap.Defs"
+    },
+    {
+      "declaration": "CommSemiring.toCommMonoid",
+      "module": "Mathlib.Algebra.Ring.Defs"
+    },
+    {
+      "declaration": "LinearEquiv",
+      "module": "Mathlib.Algebra.Module.Equiv.Defs"
+    },
+    {
+      "declaration": "Complex.instStarRing",
+      "module": "Mathlib.Basic.Complex.Basic"
+    },
+    {
+      "declaration": "Semiring.toMonoid",
+      "module": "Mathlib.Algebra.Ring.Defs"
+    },
+    {
+      "declaration": "One.toOfNat1",
+      "module": "Init.Data.Zero"
+    },
+    {
+      "declaration": "Nonempty",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Zero.toOfNat0",
+      "module": "Init.Data.Zero"
+    },
+    {
+      "declaration": "NormedAddCommGroup.toAddCommGroup",
+      "module": "Mathlib.Analysis.Normed.Group.Defs"
+    },
+    {
+      "declaration": "HSMul.hSMul",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Module.toDistribMulAction",
+      "module": "Mathlib.Algebra.Module.Defs"
+    },
+    {
+      "declaration": "AddCommMonoid.toAddMonoid",
+      "module": "Mathlib.Algebra.Group.Monoid"
+    },
+    {
+      "declaration": "Semifield.toCommSemiring",
+      "module": "Mathlib.Algebra.Field.Defs"
+    },
+    {
+      "declaration": "SubNegMonoid.toAddMonoid",
+      "module": "Mathlib.Algebra.Group.DivInvMonoid"
+    },
+    {
+      "declaration": "DFinsupp.instEquivLikeLinearEquiv",
+      "module": "Mathlib.LinearAlgebra.DFinsupp"
+    },
+    {
+      "declaration": "Complex",
+      "module": "Mathlib.Basic.Complex.Basic"
+    },
+    {
+      "declaration": "CommRing.toCommMonoid",
+      "module": "Mathlib.Algebra.Ring.Defs"
+    },
+    {
+      "declaration": "Prod",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Complex.instRing",
+      "module": "Mathlib.Basic.Complex.Basic"
+    },
+    {
+      "declaration": "OfNat.ofNat",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "DenselyNormedField.toNormedField",
+      "module": "Mathlib.Analysis.Normed.Field.Basic"
+    },
+    {
+      "declaration": "Fin",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Subtype.val",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "NormedAddCommGroup.toSeminormedAddCommGroup",
+      "module": "Mathlib.Analysis.Normed.Group.Defs"
+    },
+    {
+      "declaration": "RingHom.id",
+      "module": "Mathlib.Algebra.Ring.Hom.Defs"
+    },
+    {
+      "declaration": "PSigma",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "Semiring.toNonAssocSemiring",
+      "module": "Mathlib.Algebra.Ring.Defs"
+    },
+    {
+      "declaration": "Eq",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Prod.snd",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "DFunLike.coe",
+      "module": "Mathlib.Basic.FunLike.Basic"
+    },
+    {
+      "declaration": "InnerProductSpace",
+      "module": "Mathlib.Analysis.InnerProductSpace.Defs"
+    },
+    {
+      "declaration": "Semiring.toAddCommMonoid",
+      "module": "Mathlib.Algebra.Ring.Defs"
+    },
+    {
+      "declaration": "Complex.instOne",
+      "module": "Mathlib.Basic.Complex.Basic"
+    },
+    {
+      "declaration": "Complex.instAddCommMonoid",
+      "module": "Mathlib.Basic.Complex.Basic"
+    },
+    {
+      "declaration": "Finset.sum",
+      "module": "Mathlib.Algebra.BigOperators.Group.Finset.Defs"
+    },
+    {
+      "declaration": "Complex.partialOrder",
+      "module": "Mathlib.Analysis.Complex.Order"
+    },
+    {
+      "declaration": "Module.finrank",
+      "module": "Mathlib.LinearAlgebra.Dimension.Finrank"
+    },
+    {
+      "declaration": "Complex.instInv",
+      "module": "Mathlib.Basic.Complex.Basic"
+    },
+    {
+      "declaration": "OrthonormalBasis.toBasis",
+      "module": "Mathlib.Analysis.InnerProductSpace.PiL2"
+    },
+    {
+      "declaration": "Complex.instField",
+      "module": "Mathlib.Basic.Complex.Basic"
+    },
+    {
+      "declaration": "NormedAddCommGroup",
+      "module": "Mathlib.Analysis.Normed.Group.Defs"
+    },
+    {
+      "declaration": "EquivLike.toFunLike",
+      "module": "Mathlib.Basic.FunLike.Equiv"
+    },
+    {
+      "declaration": "DistribMulAction.toMulAction",
+      "module": "Mathlib.Algebra.GroupWithZero.Action.Defs"
+    },
+    {
+      "declaration": "Complex.instSemiring",
+      "module": "Mathlib.Basic.Complex.Basic"
+    },
+    {
+      "declaration": "stdOrthonormalBasis",
+      "module": "Mathlib.Analysis.InnerProductSpace.PiL2"
+    },
+    {
+      "declaration": "Option",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "LinearMap.toMatrix",
+      "module": "Mathlib.LinearAlgebra.Matrix.ToLin"
+    }
+  ]
+}

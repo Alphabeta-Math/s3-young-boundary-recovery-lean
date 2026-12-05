@@ -150,8 +150,14 @@ else:
             if sha((root / name).read_bytes()) != digest:
                 raise SystemExit(f'Unplanned mathematical source edit: {name}')
     pdf = root / 'english/s3-young-boundary-recovery.pdf'
-    info = subprocess.check_output(['pdfinfo', str(pdf)], text=True)
-    pages = int(next(line.split(':',1)[1] for line in info.splitlines() if line.startswith('Pages:')))
+    try:
+        import fitz
+    except ImportError:
+        info = subprocess.check_output(['pdfinfo', str(pdf)], text=True)
+        pages = int(next(line.split(':',1)[1] for line in info.splitlines() if line.startswith('Pages:')))
+    else:
+        with fitz.open(pdf) as document:
+            pages = len(document)
     names = [name for name in baseline['inputs'] if name.endswith('.tex')] + ['english/s3-young-boundary-recovery.pdf']
     record.update({'bound_at': now, 'status': 'Final editorial source/PDF hashes bound; actual visual inspection evidence recorded separately.',
                    'pages': pages, 'final_inputs': {name: sha((root / name).read_bytes()) for name in names}})

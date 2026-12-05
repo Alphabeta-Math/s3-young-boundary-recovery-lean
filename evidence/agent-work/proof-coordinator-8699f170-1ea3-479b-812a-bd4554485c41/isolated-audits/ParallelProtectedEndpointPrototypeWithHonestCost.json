@@ -1,0 +1,1800 @@
+{
+  "hasValue": false,
+  "id": "ParallelProtectedEndpointPrototypeWithHonestCost",
+  "locals": [
+    "ParallelEndpoint13.success_operator",
+    "ParallelEndpoint13.amplify_branch._simp_1_1",
+    "ParallelEndpoint13.amplify_isometry",
+    "ParallelEndpoint13.trace_fintype",
+    "ParallelEndpoint13.trace_kraus",
+    "ParallelEndpoint13.amplify_isometry._simp_1_1",
+    "ParallelEndpoint13.state_conclusions",
+    "ParallelProtectedEndpointPrototypeWithHonestCost.match_3",
+    "ParallelEndpoint13.amplify_complete",
+    "ParallelProtectedEndpointPrototypeWithHonestCost._simp_1_8",
+    "ParallelProtectedEndpointPrototypeWithHonestCost._simp_1_9",
+    "ParallelProtectedEndpointPrototypeWithHonestCost.match_1",
+    "ParallelEndpoint13.right_identity",
+    "ParallelEndpoint13.amplify_complete._simp_1_1",
+    "ParallelEndpoint13.amplify_branch",
+    "ParallelEndpoint13.trace_encoding",
+    "ParallelProtectedEndpointPrototypeWithHonestCost._simp_1_7"
+  ],
+  "module": "Proofs.ParallelProtectedEndpointPrototypeWithHonestCost",
+  "proofRefs": [
+    {
+      "declaration": "FullBranchAdapters.swap_eq",
+      "module": "Proofs.ExactFullLatticeBranchIdentity"
+    },
+    {
+      "declaration": "Iff.mpr",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "NonUnitalNonAssocCommRing.toNonUnitalNonAssocCommSemiring",
+      "module": "Mathlib.Algebra.Ring.Defs"
+    },
+    {
+      "declaration": "Eq.mpr",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "Finset.mul_sum",
+      "module": "Mathlib.Algebra.BigOperators.Ring.Finset"
+    },
+    {
+      "declaration": "GroupWithZero.toMonoidWithZero",
+      "module": "Mathlib.Algebra.GroupWithZero.Defs"
+    },
+    {
+      "declaration": "Matrix.smul",
+      "module": "Mathlib.LinearAlgebra.Matrix.Defs"
+    },
+    {
+      "declaration": "NonAssocSemiring.toAddCommMonoidWithOne",
+      "module": "Mathlib.Algebra.Ring.Defs"
+    },
+    {
+      "declaration": "star_ofNat",
+      "module": "Mathlib.Algebra.Star.Basic"
+    },
+    {
+      "declaration": "Finset.mem_singleton",
+      "module": "Mathlib.Data.Finset.Insert"
+    },
+    {
+      "declaration": "MulOne.toOne",
+      "module": "Mathlib.Algebra.Group.Monoid"
+    },
+    {
+      "declaration": "Algebra.to_smulCommClass",
+      "module": "Mathlib.Algebra.Algebra.Basic"
+    },
+    {
+      "declaration": "DivInvMonoid.toInv",
+      "module": "Mathlib.Algebra.Group.DivInvMonoid"
+    },
+    {
+      "declaration": "instFintypeSum",
+      "module": "Mathlib.Data.Fintype.Sum"
+    },
+    {
+      "declaration": "instHSMul",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Trans.trans",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Fintype.ofFinite",
+      "module": "Mathlib.Data.Fintype.EquivFin"
+    },
+    {
+      "declaration": "LocalChecks13.mul_fintype",
+      "module": "Proofs.LocalChecksSpecifyExactlyTheEndpointCodes"
+    },
+    {
+      "declaration": "instHDiv",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "NonUnitalCommRing.toNonUnitalNonAssocCommRing",
+      "module": "Mathlib.Algebra.Ring.Defs"
+    },
+    {
+      "declaration": "Mathlib.Meta.NormNum.IsNat.to_isNNRat",
+      "module": "Mathlib.Tactic.NormNum.Result"
+    },
+    {
+      "declaration": "Matrix.mul_smul",
+      "module": "Mathlib.Data.Matrix.Mul"
+    },
+    {
+      "declaration": "Semiring.toModule",
+      "module": "Mathlib.Algebra.Module.Defs"
+    },
+    {
+      "declaration": "instSMulOfMul",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "GroupWithZero.toDivisionMonoid",
+      "module": "Mathlib.Algebra.GroupWithZero.Basic"
+    },
+    {
+      "declaration": "InvOneClass.toOne",
+      "module": "Mathlib.Algebra.Group.DivInvMonoid"
+    },
+    {
+      "declaration": "Equiv.instEquivLike",
+      "module": "Mathlib.Logic.Equiv.Defs"
+    },
+    {
+      "declaration": "HMul.hMul",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "GroupWithZero.toDivInvMonoid",
+      "module": "Mathlib.Algebra.GroupWithZero.Defs"
+    },
+    {
+      "declaration": "IsScalarTower.right",
+      "module": "Mathlib.Algebra.Algebra.Defs"
+    },
+    {
+      "declaration": "Equiv.Perm.instOne",
+      "module": "Mathlib.Algebra.Group.End"
+    },
+    {
+      "declaration": "LocalChecks13.ite_decider",
+      "module": "Proofs.LocalChecksSpecifyExactlyTheEndpointCodes"
+    },
+    {
+      "declaration": "Equiv.Perm.instInv",
+      "module": "Mathlib.Algebra.Group.End"
+    },
+    {
+      "declaration": "Finset.univ",
+      "module": "Mathlib.Data.Fintype.Defs"
+    },
+    {
+      "declaration": "DivInvOneMonoid.toInvOneClass",
+      "module": "Mathlib.Algebra.Group.DivInvMonoid"
+    },
+    {
+      "declaration": "outParam",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "ActualCosetCoordinates.c",
+      "module": "Proofs.RefinementToTheDesiredInstrument"
+    },
+    {
+      "declaration": "inv_one",
+      "module": "Mathlib.Algebra.Group.DivInvMonoid"
+    },
+    {
+      "declaration": "MulZeroClass.toMul",
+      "module": "Mathlib.Algebra.GroupWithZero.Defs"
+    },
+    {
+      "declaration": "LocalChecks13.swap_decider",
+      "module": "Proofs.LocalChecksSpecifyExactlyTheEndpointCodes"
+    },
+    {
+      "declaration": "Fin.succ",
+      "module": "Init.Data.Fin.Basic"
+    },
+    {
+      "declaration": "instDecidableEqProd",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "Iff.of_eq",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "Finset.mem_image",
+      "module": "Mathlib.Data.Finset.Image"
+    },
+    {
+      "declaration": "Monoid.toMulOneClass",
+      "module": "Mathlib.Algebra.Group.Monoid"
+    },
+    {
+      "declaration": "congrArg",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "CommSemiring.toSemiring",
+      "module": "Mathlib.Algebra.Ring.Defs"
+    },
+    {
+      "declaration": "Set.ofPred",
+      "module": "Mathlib.Data.Set.Defs"
+    },
+    {
+      "declaration": "Equiv.trans",
+      "module": "Mathlib.Logic.Equiv.Defs"
+    },
+    {
+      "declaration": "DistribMulAction.toDistribSMul",
+      "module": "Mathlib.Algebra.GroupWithZero.Action.Defs"
+    },
+    {
+      "declaration": "HMul",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Matrix",
+      "module": "Mathlib.LinearAlgebra.Matrix.Defs"
+    },
+    {
+      "declaration": "HEq.refl",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Matrix.trace_mul_comm",
+      "module": "Mathlib.LinearAlgebra.Matrix.Trace"
+    },
+    {
+      "declaration": "true_or",
+      "module": "Init.SimpLemmas"
+    },
+    {
+      "declaration": "Finset",
+      "module": "Mathlib.Data.Finset.Defs"
+    },
+    {
+      "declaration": "Subtype.finite",
+      "module": "Mathlib.Data.Fintype.EquivFin"
+    },
+    {
+      "declaration": "ite_self",
+      "module": "Init.SimpLemmas"
+    },
+    {
+      "declaration": "Pi.finite",
+      "module": "Mathlib.Basic.Finite.Prod"
+    },
+    {
+      "declaration": "Matrix.instHMulOfFintypeOfMulOfAddCommMonoid",
+      "module": "Mathlib.Data.Matrix.Mul"
+    },
+    {
+      "declaration": "Finite",
+      "module": "Mathlib.Basic.Finite.Defs"
+    },
+    {
+      "declaration": "Matrix.sum_apply",
+      "module": "Mathlib.Data.Matrix.Basic"
+    },
+    {
+      "declaration": "AddMonoid.toAddZeroClass",
+      "module": "Mathlib.Algebra.Group.Monoid"
+    },
+    {
+      "declaration": "Matrix.conjTranspose_kronecker",
+      "module": "Mathlib.LinearAlgebra.Matrix.Kronecker"
+    },
+    {
+      "declaration": "instDecidableEqFin",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Nat.instAtLeastTwoHAddOfNat",
+      "module": "Mathlib.Data.Nat.Init"
+    },
+    {
+      "declaration": "Pi.instFintype",
+      "module": "Mathlib.Data.Fintype.Pi"
+    },
+    {
+      "declaration": "Matrix.mul_assoc",
+      "module": "Mathlib.Data.Matrix.Mul"
+    },
+    {
+      "declaration": "Equiv.swap",
+      "module": "Mathlib.Logic.Equiv.Basic"
+    },
+    {
+      "declaration": "AddGroupWithOne.toAddMonoidWithOne",
+      "module": "Mathlib.Data.Int.Cast.Defs"
+    },
+    {
+      "declaration": "ActualCosetCoordinates.R",
+      "module": "Proofs.RefinementToTheDesiredInstrument"
+    },
+    {
+      "declaration": "Fintype.decidableEqEquivFintype",
+      "module": "Mathlib.Data.Fintype.Defs"
+    },
+    {
+      "declaration": "Fintype.subsingleton",
+      "module": "Mathlib.Data.Fintype.Defs"
+    },
+    {
+      "declaration": "Complex.instZero",
+      "module": "Mathlib.Basic.Complex.Basic"
+    },
+    {
+      "declaration": "NonUnitalNonAssocSemiring.toDistribSMul",
+      "module": "Mathlib.GroupTheory.GroupAction.Ring"
+    },
+    {
+      "declaration": "LocalChecksSpecifyExactlyTheEndpointCodes.match_3",
+      "module": "Proofs.LocalChecksSpecifyExactlyTheEndpointCodes"
+    },
+    {
+      "declaration": "Classical.propDecidable",
+      "module": "Init.Classical"
+    },
+    {
+      "declaration": "Finset.ext",
+      "module": "Mathlib.Data.Finset.Defs"
+    },
+    {
+      "declaration": "DivisionSemiring.toGroupWithZero",
+      "module": "Mathlib.Algebra.Field.Defs"
+    },
+    {
+      "declaration": "NonUnitalNonAssocSemiring.toMulZeroClass",
+      "module": "Mathlib.Algebra.Ring.Defs"
+    },
+    {
+      "declaration": "Group.toDivisionMonoid",
+      "module": "Mathlib.Algebra.Group.Defs"
+    },
+    {
+      "declaration": "Option.some",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "ite_eq_right",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "Membership.mem",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Complex.instDivInvMonoid",
+      "module": "Mathlib.Basic.Complex.Basic"
+    },
+    {
+      "declaration": "Matrix.mulAction",
+      "module": "Mathlib.LinearAlgebra.Matrix.Defs"
+    },
+    {
+      "declaration": "DivisionMonoid.toDivInvOneMonoid",
+      "module": "Mathlib.Algebra.Group.Basic"
+    },
+    {
+      "declaration": "Exists",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "Complex.instMul",
+      "module": "Mathlib.Basic.Complex.Basic"
+    },
+    {
+      "declaration": "LocalChecksSpecifyExactlyTheEndpointCodes.match_5",
+      "module": "Proofs.LocalChecksSpecifyExactlyTheEndpointCodes"
+    },
+    {
+      "declaration": "smul_smul",
+      "module": "Mathlib.Algebra.Group.Action.Defs"
+    },
+    {
+      "declaration": "Eq.rec",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "AddZeroClass.toAddZero",
+      "module": "Mathlib.Algebra.Group.Monoid"
+    },
+    {
+      "declaration": "Equiv.mk",
+      "module": "Mathlib.Logic.Equiv.Defs"
+    },
+    {
+      "declaration": "Matrix.mul_kronecker_mul",
+      "module": "Mathlib.LinearAlgebra.Matrix.Kronecker"
+    },
+    {
+      "declaration": "Matrix.trace",
+      "module": "Mathlib.LinearAlgebra.Matrix.Trace"
+    },
+    {
+      "declaration": "Sum.casesOn",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "Complex.addGroupWithOne",
+      "module": "Mathlib.Basic.Complex.Basic"
+    },
+    {
+      "declaration": "Eq.mp",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "Algebra.id",
+      "module": "Mathlib.Algebra.Algebra.Defs"
+    },
+    {
+      "declaration": "InfSet",
+      "module": "Mathlib.Order.Bounds.Defs"
+    },
+    {
+      "declaration": "Sum",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "Eq.casesOn",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Finite.instProd",
+      "module": "Mathlib.Basic.Finite.Prod"
+    },
+    {
+      "declaration": "id",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Fin.instOfNat",
+      "module": "Init.Data.Fin.Basic"
+    },
+    {
+      "declaration": "Equiv",
+      "module": "Mathlib.Logic.Equiv.Defs"
+    },
+    {
+      "declaration": "MulOne.toMul",
+      "module": "Mathlib.Algebra.Group.Monoid"
+    },
+    {
+      "declaration": "Subtype",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "HDiv.hDiv",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Insert.insert",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "NonUnitalNonAssocRing.toNonUnitalNonAssocSemiring",
+      "module": "Mathlib.Algebra.Ring.Defs"
+    },
+    {
+      "declaration": "DistribSMul.toSMulZeroClass",
+      "module": "Mathlib.Algebra.GroupWithZero.Action.Defs"
+    },
+    {
+      "declaration": "DivInvMonoid.toMonoid",
+      "module": "Mathlib.Algebra.Group.DivInvMonoid"
+    },
+    {
+      "declaration": "Prod.mk",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Subgroup",
+      "module": "Mathlib.Algebra.Group.Subgroup.Defs"
+    },
+    {
+      "declaration": "AddMonoidWithOne.toNatCast",
+      "module": "Mathlib.Data.Nat.Cast.Defs"
+    },
+    {
+      "declaration": "Finset.mem_insert",
+      "module": "Mathlib.Data.Finset.Insert"
+    },
+    {
+      "declaration": "NonUnitalSemiring.toNonUnitalNonAssocSemiring",
+      "module": "Mathlib.Algebra.Ring.Defs"
+    },
+    {
+      "declaration": "Finset.filter.congr_simp",
+      "module": "Mathlib.Data.Finset.Filter"
+    },
+    {
+      "declaration": "Matrix.trace_sum",
+      "module": "Mathlib.LinearAlgebra.Matrix.Trace"
+    },
+    {
+      "declaration": "CommMagma.toMul",
+      "module": "Mathlib.Algebra.Group.Semigroup"
+    },
+    {
+      "declaration": "instOfNatNat",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Matrix.addCommMonoid",
+      "module": "Mathlib.LinearAlgebra.Matrix.Defs"
+    },
+    {
+      "declaration": "Sum.inl",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "AddCommMonoidWithOne.toAddMonoidWithOne",
+      "module": "Mathlib.Data.Nat.Cast.Defs"
+    },
+    {
+      "declaration": "Mathlib.Meta.NormNum.isNat_ofNat",
+      "module": "Mathlib.Tactic.NormNum.Basic"
+    },
+    {
+      "declaration": "Mathlib.Meta.NormNum.IsNNRat.to_eq",
+      "module": "Mathlib.Tactic.NormNum.Result"
+    },
+    {
+      "declaration": "Mathlib.Meta.NormNum.isNNRat_inv_pos",
+      "module": "Mathlib.Tactic.NormNum.Inv"
+    },
+    {
+      "declaration": "LocalChecksSpecifyExactlyTheEndpointCodes.match_1",
+      "module": "Proofs.LocalChecksSpecifyExactlyTheEndpointCodes"
+    },
+    {
+      "declaration": "Complex.instNatCast",
+      "module": "Mathlib.Basic.Complex.Basic"
+    },
+    {
+      "declaration": "Complex.instNonUnitalCommRing",
+      "module": "Mathlib.Basic.Complex.Basic"
+    },
+    {
+      "declaration": "Finite.of_fintype",
+      "module": "Mathlib.Data.Fintype.EquivFin"
+    },
+    {
+      "declaration": "ExactFullLatticeBranchIdentity.match_3",
+      "module": "Proofs.ExactFullLatticeBranchIdentity"
+    },
+    {
+      "declaration": "StarAddMonoid.toInvolutiveStar",
+      "module": "Mathlib.Algebra.Star.Basic"
+    },
+    {
+      "declaration": "Equiv.finite_left",
+      "module": "Mathlib.Basic.Finite.Prod"
+    },
+    {
+      "declaration": "Nat.cast",
+      "module": "Init.Data.Cast"
+    },
+    {
+      "declaration": "Field.toSemifield",
+      "module": "Mathlib.Algebra.Field.Defs"
+    },
+    {
+      "declaration": "Prod.fst",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "FullBranchAdapters.encoded_branch",
+      "module": "Proofs.ExactFullLatticeBranchIdentity"
+    },
+    {
+      "declaration": "Finset.instInsert",
+      "module": "Mathlib.Data.Finset.Insert"
+    },
+    {
+      "declaration": "Nat.instInfSet",
+      "module": "Mathlib.Order.Lattice.Nat"
+    },
+    {
+      "declaration": "dite",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "one_smul",
+      "module": "Mathlib.Algebra.Group.Action.Defs"
+    },
+    {
+      "declaration": "Fin.fintype",
+      "module": "Mathlib.Data.Fintype.Basic"
+    },
+    {
+      "declaration": "Finset.mem_singleton._simp_1",
+      "module": "Mathlib.Data.Finset.Insert"
+    },
+    {
+      "declaration": "MulZeroOneClass.toMulOneClass",
+      "module": "Mathlib.Algebra.GroupWithZero.Defs"
+    },
+    {
+      "declaration": "instDistribOfSemiring",
+      "module": "Mathlib.Algebra.Ring.Defs"
+    },
+    {
+      "declaration": "Subtype.mk",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "And.casesOn",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "NonUnitalCommSemiring.toNonUnitalSemiring",
+      "module": "Mathlib.Algebra.Ring.Defs"
+    },
+    {
+      "declaration": "instMulZeroOneClassOfSemiring",
+      "module": "Mathlib.Algebra.Ring.Defs"
+    },
+    {
+      "declaration": "Group.toDivInvMonoid",
+      "module": "Mathlib.Algebra.Group.Defs"
+    },
+    {
+      "declaration": "instTransEq",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "CommSemiring",
+      "module": "Mathlib.Algebra.Ring.Defs"
+    },
+    {
+      "declaration": "EndpointDistance13.exact_scalar_endpoint.match_1",
+      "module": "Proofs.BothEndpointCodesHaveQuantumDistanceThree"
+    },
+    {
+      "declaration": "Matrix.PosSemidef",
+      "module": "Mathlib.LinearAlgebra.Matrix.PosDef"
+    },
+    {
+      "declaration": "NonUnitalNonAssocSemiring.toAddCommMonoid",
+      "module": "Mathlib.Algebra.Ring.Defs"
+    },
+    {
+      "declaration": "StarRing.toStarAddMonoid",
+      "module": "Mathlib.Algebra.Star.Basic"
+    },
+    {
+      "declaration": "AddMonoidWithOne.toOne",
+      "module": "Mathlib.Data.Nat.Cast.Defs"
+    },
+    {
+      "declaration": "Matrix.conjTranspose_one",
+      "module": "Mathlib.LinearAlgebra.Matrix.ConjTranspose"
+    },
+    {
+      "declaration": "ActualCosetCoordinates.b",
+      "module": "Proofs.RefinementToTheDesiredInstrument"
+    },
+    {
+      "declaration": "Matrix.sum_mul",
+      "module": "Mathlib.Data.Matrix.Mul"
+    },
+    {
+      "declaration": "AddZero.toZero",
+      "module": "Mathlib.Algebra.Group.Monoid"
+    },
+    {
+      "declaration": "Equiv.instFintype",
+      "module": "Mathlib.Data.Fintype.Perm"
+    },
+    {
+      "declaration": "ActualCosetCoordinates.a",
+      "module": "Proofs.RefinementToTheDesiredInstrument"
+    },
+    {
+      "declaration": "funext",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Equiv.Perm.permGroup",
+      "module": "Mathlib.Algebra.Group.End"
+    },
+    {
+      "declaration": "Option.none",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "LocalChecksSpecifyExactlyTheEndpointCodes",
+      "module": "Proofs.LocalChecksSpecifyExactlyTheEndpointCodes"
+    },
+    {
+      "declaration": "instHAdd",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "MulOneClass.toMulOne",
+      "module": "Mathlib.Algebra.Group.Monoid"
+    },
+    {
+      "declaration": "And",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Finite.instSum",
+      "module": "Mathlib.Basic.Finite.Sum"
+    },
+    {
+      "declaration": "Mathlib.Meta.NormNum.instAddMonoidWithOne'",
+      "module": "Mathlib.Tactic.NormNum.Result"
+    },
+    {
+      "declaration": "Iff",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "Matrix.one_kronecker_one",
+      "module": "Mathlib.LinearAlgebra.Matrix.Kronecker"
+    },
+    {
+      "declaration": "Mathlib.Meta.NormNum.instAtLeastTwo",
+      "module": "Mathlib.Tactic.NormNum.Result"
+    },
+    {
+      "declaration": "Inv.inv",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Semifield.toDivisionSemiring",
+      "module": "Mathlib.Algebra.Field.Defs"
+    },
+    {
+      "declaration": "Exists.casesOn",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "Fintype",
+      "module": "Mathlib.Data.Fintype.Defs"
+    },
+    {
+      "declaration": "MonoidWithZero.toMulZeroOneClass",
+      "module": "Mathlib.Algebra.GroupWithZero.Defs"
+    },
+    {
+      "declaration": "And.right",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Finset.instSetLike",
+      "module": "Mathlib.Data.Finset.Defs"
+    },
+    {
+      "declaration": "Distrib.toMul",
+      "module": "Mathlib.Algebra.Ring.Defs"
+    },
+    {
+      "declaration": "And.left",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "HAdd.hAdd",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "NonUnitalCommRing.toNonUnitalCommSemiring",
+      "module": "Mathlib.Algebra.Ring.Defs"
+    },
+    {
+      "declaration": "Sum.inr",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "Nat.instNeZeroSucc",
+      "module": "Init.Data.Nat.Basic"
+    },
+    {
+      "declaration": "congrFun",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Equiv.Perm",
+      "module": "Mathlib.Logic.Equiv.Defs"
+    },
+    {
+      "declaration": "Matrix.addMonoid",
+      "module": "Mathlib.LinearAlgebra.Matrix.Defs"
+    },
+    {
+      "declaration": "Complex.instCommSemiring",
+      "module": "Mathlib.Basic.Complex.Basic"
+    },
+    {
+      "declaration": "Equiv.Perm.instMul",
+      "module": "Mathlib.Algebra.Group.End"
+    },
+    {
+      "declaration": "ActualCosetCoordinates.G",
+      "module": "Proofs.RefinementToTheDesiredInstrument"
+    },
+    {
+      "declaration": "Star",
+      "module": "Mathlib.Algebra.Notation.Defs"
+    },
+    {
+      "declaration": "NonAssocSemiring.toNonUnitalNonAssocSemiring",
+      "module": "Mathlib.Algebra.Ring.Defs"
+    },
+    {
+      "declaration": "star_zero",
+      "module": "Mathlib.Algebra.Star.Basic"
+    },
+    {
+      "declaration": "RefinedInstrument.rows_complete",
+      "module": "Proofs.RefinementToTheDesiredInstrument"
+    },
+    {
+      "declaration": "Nat",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Matrix.smul_mul",
+      "module": "Mathlib.Data.Matrix.Mul"
+    },
+    {
+      "declaration": "Prod.mk.injEq",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "Subgroup.zpowers",
+      "module": "Mathlib.Algebra.Group.Subgroup.ZPowers.Basic"
+    },
+    {
+      "declaration": "ite_eq_left",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "NonUnitalNonAssocCommSemiring.toCommMagma",
+      "module": "Mathlib.Algebra.Ring.Defs"
+    },
+    {
+      "declaration": "And.intro",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "congr",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Semifield.toCommGroupWithZero",
+      "module": "Mathlib.Algebra.Field.Defs"
+    },
+    {
+      "declaration": "NonUnitalNonAssocCommRing.toNonUnitalNonAssocRing",
+      "module": "Mathlib.Algebra.Ring.Defs"
+    },
+    {
+      "declaration": "one_div",
+      "module": "Mathlib.Algebra.Group.DivInvMonoid"
+    },
+    {
+      "declaration": "True",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Iff.intro",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "ActualCosetCoordinates.equivalence",
+      "module": "Proofs.RefinementToTheDesiredInstrument"
+    },
+    {
+      "declaration": "eq_self",
+      "module": "Init.SimpLemmas"
+    },
+    {
+      "declaration": "Complex.instStarRing",
+      "module": "Mathlib.Basic.Complex.Basic"
+    },
+    {
+      "declaration": "Semiring.toMonoid",
+      "module": "Mathlib.Algebra.Ring.Defs"
+    },
+    {
+      "declaration": "Mathlib.Meta.NormNum.IsNat.to_eq",
+      "module": "Mathlib.Tactic.NormNum.Result"
+    },
+    {
+      "declaration": "StarMul.toInvolutiveStar",
+      "module": "Mathlib.Algebra.Star.Basic"
+    },
+    {
+      "declaration": "propext",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "Exists.intro",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "Finset.smul_sum",
+      "module": "Mathlib.Algebra.BigOperators.GroupWithZero.Action"
+    },
+    {
+      "declaration": "EndpointDistance13.exact_distance_endpoint",
+      "module": "Proofs.BothEndpointCodesHaveQuantumDistanceThree"
+    },
+    {
+      "declaration": "Iff.mp",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "Monoid.toSemigroup",
+      "module": "Mathlib.Algebra.Group.Monoid"
+    },
+    {
+      "declaration": "DivInvMonoid.toDiv",
+      "module": "Mathlib.Algebra.Group.DivInvMonoid"
+    },
+    {
+      "declaration": "Mathlib.Meta.NormNum.IsNNRat.to_isNat",
+      "module": "Mathlib.Tactic.NormNum.Result"
+    },
+    {
+      "declaration": "Matrix.kroneckerMap",
+      "module": "Mathlib.LinearAlgebra.Matrix.Kronecker"
+    },
+    {
+      "declaration": "eq_true",
+      "module": "Init.SimpLemmas"
+    },
+    {
+      "declaration": "Finset.card",
+      "module": "Mathlib.Data.Finset.Card"
+    },
+    {
+      "declaration": "DivisionSemiring.toSemiring",
+      "module": "Mathlib.Algebra.Field.Defs"
+    },
+    {
+      "declaration": "Finset.Subtype.fintype",
+      "module": "Mathlib.Data.Fintype.Sets"
+    },
+    {
+      "declaration": "of_eq_true",
+      "module": "Init.SimpLemmas"
+    },
+    {
+      "declaration": "eq_of_heq",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Eq.ndrec",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Monoid.toMulAction",
+      "module": "Mathlib.Algebra.Group.Action.Defs"
+    },
+    {
+      "declaration": "One.toOfNat1",
+      "module": "Init.Data.Zero"
+    },
+    {
+      "declaration": "NonUnitalNonAssocCommSemiring.toNonUnitalNonAssocSemiring",
+      "module": "Mathlib.Algebra.Ring.Defs"
+    },
+    {
+      "declaration": "RefinedInstrument.row",
+      "module": "Proofs.RefinementToTheDesiredInstrument"
+    },
+    {
+      "declaration": "Matrix.one",
+      "module": "Mathlib.Data.Matrix.Diagonal"
+    },
+    {
+      "declaration": "NonUnitalNonAssocSemiring.toDistrib",
+      "module": "Mathlib.Algebra.Ring.Defs"
+    },
+    {
+      "declaration": "instAddNat",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Finset.filter_congr",
+      "module": "Mathlib.Data.Finset.Filter"
+    },
+    {
+      "declaration": "Zero.toOfNat0",
+      "module": "Init.Data.Zero"
+    },
+    {
+      "declaration": "Matrix.trace_smul",
+      "module": "Mathlib.LinearAlgebra.Matrix.Trace"
+    },
+    {
+      "declaration": "Eq.refl",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Matrix.kronecker",
+      "module": "Mathlib.LinearAlgebra.Matrix.Kronecker"
+    },
+    {
+      "declaration": "HEq",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Mathlib.Meta.NormNum.isNNRat_mul",
+      "module": "Mathlib.Tactic.NormNum.Basic"
+    },
+    {
+      "declaration": "HSMul.hSMul",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Module.toDistribMulAction",
+      "module": "Mathlib.Algebra.Module.Defs"
+    },
+    {
+      "declaration": "SMulZeroClass.toSMul",
+      "module": "Mathlib.Algebra.GroupWithZero.Action.Defs"
+    },
+    {
+      "declaration": "InvolutiveStar.toStar",
+      "module": "Mathlib.Algebra.Star.Basic"
+    },
+    {
+      "declaration": "instFintypeProd",
+      "module": "Mathlib.Data.Fintype.Prod"
+    },
+    {
+      "declaration": "StarRing.toStarMul",
+      "module": "Mathlib.Algebra.Star.Basic"
+    },
+    {
+      "declaration": "SemigroupAction.toSMul",
+      "module": "Mathlib.Algebra.Group.Action.Defs"
+    },
+    {
+      "declaration": "congrFun'",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "AddCommMonoid.toAddMonoid",
+      "module": "Mathlib.Algebra.Group.Monoid"
+    },
+    {
+      "declaration": "Matrix.mul_one",
+      "module": "Mathlib.Data.Matrix.Mul"
+    },
+    {
+      "declaration": "InvOneClass.toInv",
+      "module": "Mathlib.Algebra.Group.DivInvMonoid"
+    },
+    {
+      "declaration": "Or",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Nat.mul",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Set.range",
+      "module": "Mathlib.Data.Set.Operations"
+    },
+    {
+      "declaration": "AddMonoidWithOne.toAddMonoid",
+      "module": "Mathlib.Data.Nat.Cast.Defs"
+    },
+    {
+      "declaration": "instCommCStarAlgebraComplex",
+      "module": "Mathlib.Analysis.CStarAlgebra.Classes"
+    },
+    {
+      "declaration": "MulZeroOneClass.toMulZeroClass",
+      "module": "Mathlib.Algebra.GroupWithZero.Defs"
+    },
+    {
+      "declaration": "Matrix.conjTranspose_smul",
+      "module": "Mathlib.LinearAlgebra.Matrix.ConjTranspose"
+    },
+    {
+      "declaration": "Finset.mem_insert._simp_1",
+      "module": "Mathlib.Data.Finset.Insert"
+    },
+    {
+      "declaration": "mul_one",
+      "module": "Mathlib.Algebra.Group.Monoid"
+    },
+    {
+      "declaration": "Complex",
+      "module": "Mathlib.Basic.Complex.Basic"
+    },
+    {
+      "declaration": "Fin.castSucc",
+      "module": "Init.Data.Fin.Basic"
+    },
+    {
+      "declaration": "CommGroupWithZero.toGroupWithZero",
+      "module": "Mathlib.Algebra.GroupWithZero.Defs"
+    },
+    {
+      "declaration": "ActualCosetCoordinates.H",
+      "module": "Proofs.RefinementToTheDesiredInstrument"
+    },
+    {
+      "declaration": "Prod",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Subsingleton.elim",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "LocalChecks13.univ_fintype",
+      "module": "Proofs.LocalChecksSpecifyExactlyTheEndpointCodes"
+    },
+    {
+      "declaration": "Equiv.prodCongr",
+      "module": "Mathlib.Logic.Equiv.Prod"
+    },
+    {
+      "declaration": "Finset.instSingleton",
+      "module": "Mathlib.Data.Finset.Insert"
+    },
+    {
+      "declaration": "MulAction.toSemigroupAction",
+      "module": "Mathlib.Algebra.Group.Action.Defs"
+    },
+    {
+      "declaration": "ite_congr",
+      "module": "Init.SimpLemmas"
+    },
+    {
+      "declaration": "Prod.casesOn",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Complex.instRing",
+      "module": "Mathlib.Basic.Complex.Basic"
+    },
+    {
+      "declaration": "CStarAlgebra.toStarModule",
+      "module": "Mathlib.Analysis.CStarAlgebra.Classes"
+    },
+    {
+      "declaration": "Singleton.singleton",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "star_div\u2080",
+      "module": "Mathlib.Algebra.Star.Basic"
+    },
+    {
+      "declaration": "OfNat.ofNat",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Eq.symm",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "HSMul",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Matrix.conjTranspose",
+      "module": "Mathlib.LinearAlgebra.Matrix.ConjTranspose"
+    },
+    {
+      "declaration": "Fin",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Subtype.val",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Finset.filter",
+      "module": "Mathlib.Data.Finset.Filter"
+    },
+    {
+      "declaration": "Matrix.mulVec",
+      "module": "Mathlib.Data.Matrix.Mul"
+    },
+    {
+      "declaration": "Semiring.toNonAssocSemiring",
+      "module": "Mathlib.Algebra.Ring.Defs"
+    },
+    {
+      "declaration": "Eq",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Set.instMembership",
+      "module": "Mathlib.Data.Set.Defs"
+    },
+    {
+      "declaration": "Prod.snd",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Nat.cast_one",
+      "module": "Mathlib.Data.Nat.Cast.Defs"
+    },
+    {
+      "declaration": "DFunLike.coe",
+      "module": "Mathlib.Basic.FunLike.Basic"
+    },
+    {
+      "declaration": "Mathlib.Meta.NormNum.isNNRat_div",
+      "module": "Mathlib.Tactic.NormNum.Basic"
+    },
+    {
+      "declaration": "Matrix.ext",
+      "module": "Mathlib.LinearAlgebra.Matrix.Defs"
+    },
+    {
+      "declaration": "Finset.image",
+      "module": "Mathlib.Data.Finset.Image"
+    },
+    {
+      "declaration": "Classical.decEq",
+      "module": "Mathlib.Basic.Logic.Basic"
+    },
+    {
+      "declaration": "Semiring.toAddCommMonoid",
+      "module": "Mathlib.Algebra.Ring.Defs"
+    },
+    {
+      "declaration": "VertexOrbits13.filter_decider",
+      "module": "Proofs.VertexGaugePotentialActionAndEndpointOrbits"
+    },
+    {
+      "declaration": "Matrix.conjTranspose_mul",
+      "module": "Mathlib.LinearAlgebra.Matrix.ConjTranspose"
+    },
+    {
+      "declaration": "instOfNatAtLeastTwo",
+      "module": "Mathlib.Data.Nat.Cast.Defs"
+    },
+    {
+      "declaration": "Not",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Complex.instOne",
+      "module": "Mathlib.Basic.Complex.Basic"
+    },
+    {
+      "declaration": "Complex.instAddCommMonoid",
+      "module": "Mathlib.Basic.Complex.Basic"
+    },
+    {
+      "declaration": "SetLike.instMembership",
+      "module": "Mathlib.Basic.SetLike.Basic"
+    },
+    {
+      "declaration": "Finset.sum_congr",
+      "module": "Mathlib.Algebra.BigOperators.Group.Finset.Basic"
+    },
+    {
+      "declaration": "ExactFullLatticeBranchIdentity.match_1",
+      "module": "Proofs.ExactFullLatticeBranchIdentity"
+    },
+    {
+      "declaration": "Finset.sum",
+      "module": "Mathlib.Algebra.BigOperators.Group.Finset.Defs"
+    },
+    {
+      "declaration": "InfSet.sInf",
+      "module": "Mathlib.Order.Bounds.Defs"
+    },
+    {
+      "declaration": "Complex.partialOrder",
+      "module": "Mathlib.Analysis.Complex.Order"
+    },
+    {
+      "declaration": "ExactFullLatticeBranchIdentity",
+      "module": "Proofs.ExactFullLatticeBranchIdentity"
+    },
+    {
+      "declaration": "CommCStarAlgebra.toCStarAlgebra",
+      "module": "Mathlib.Analysis.CStarAlgebra.Classes"
+    },
+    {
+      "declaration": "Matrix.one_mul",
+      "module": "Mathlib.Data.Matrix.Mul"
+    },
+    {
+      "declaration": "ActualCosetCoordinates.a._proof_1",
+      "module": "Proofs.RefinementToTheDesiredInstrument"
+    },
+    {
+      "declaration": "LocalChecks13.one_decider",
+      "module": "Proofs.LocalChecksSpecifyExactlyTheEndpointCodes"
+    },
+    {
+      "declaration": "ActualCosetCoordinates.Rset",
+      "module": "Proofs.RefinementToTheDesiredInstrument"
+    },
+    {
+      "declaration": "Matrix.kronecker_smul",
+      "module": "Mathlib.LinearAlgebra.Matrix.Kronecker"
+    },
+    {
+      "declaration": "one_mul",
+      "module": "Mathlib.Algebra.Group.Monoid"
+    },
+    {
+      "declaration": "Subgroup.instSetLike",
+      "module": "Mathlib.Algebra.Group.Subgroup.Defs"
+    },
+    {
+      "declaration": "Complex.instInv",
+      "module": "Mathlib.Basic.Complex.Basic"
+    },
+    {
+      "declaration": "LocalChecks13.insert_decider",
+      "module": "Proofs.LocalChecksSpecifyExactlyTheEndpointCodes"
+    },
+    {
+      "declaration": "rfl",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "pi_congr",
+      "module": "Init.SimpLemmas"
+    },
+    {
+      "declaration": "star_one",
+      "module": "Mathlib.Algebra.Star.Basic"
+    },
+    {
+      "declaration": "Eq.trans",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Complex.instField",
+      "module": "Mathlib.Basic.Complex.Basic"
+    },
+    {
+      "declaration": "MulZeroClass.toZero",
+      "module": "Mathlib.Algebra.GroupWithZero.Defs"
+    },
+    {
+      "declaration": "Matrix.mul_sum",
+      "module": "Mathlib.Data.Matrix.Mul"
+    },
+    {
+      "declaration": "EquivLike.toFunLike",
+      "module": "Mathlib.Basic.FunLike.Equiv"
+    },
+    {
+      "declaration": "Subtype.property",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Complex.instCharZero",
+      "module": "Mathlib.Basic.Complex.Basic"
+    },
+    {
+      "declaration": "RefinedInstrument.instDecidable_proofs",
+      "module": "Proofs.RefinementToTheDesiredInstrument"
+    },
+    {
+      "declaration": "EvaluatedMackeyLocal.s3_memH",
+      "module": "Proofs.EvaluatedMackeyInclusionAndProjectionMaps"
+    },
+    {
+      "declaration": "Complex.instSemiring",
+      "module": "Mathlib.Basic.Complex.Basic"
+    },
+    {
+      "declaration": "True.intro",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "iff_of_eq",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "instHMul",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Star.star",
+      "module": "Mathlib.Algebra.Notation.Defs"
+    },
+    {
+      "declaration": "Matrix.distribMulAction",
+      "module": "Mathlib.LinearAlgebra.Matrix.Defs"
+    },
+    {
+      "declaration": "Option",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "DecidableEq",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "forall_congr",
+      "module": "Init.SimpLemmas"
+    },
+    {
+      "declaration": "ite",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Set",
+      "module": "Mathlib.Data.Set.Defs"
+    }
+  ],
+  "statementRefs": [
+    {
+      "declaration": "Matrix.smul",
+      "module": "Mathlib.LinearAlgebra.Matrix.Defs"
+    },
+    {
+      "declaration": "instFintypeSum",
+      "module": "Mathlib.Data.Fintype.Sum"
+    },
+    {
+      "declaration": "instHSMul",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "instHDiv",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "NonUnitalCommRing.toNonUnitalNonAssocCommRing",
+      "module": "Mathlib.Algebra.Ring.Defs"
+    },
+    {
+      "declaration": "instSMulOfMul",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "HMul.hMul",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Equiv.Perm.instOne",
+      "module": "Mathlib.Algebra.Group.End"
+    },
+    {
+      "declaration": "Equiv.Perm.instInv",
+      "module": "Mathlib.Algebra.Group.End"
+    },
+    {
+      "declaration": "Finset.univ",
+      "module": "Mathlib.Data.Fintype.Defs"
+    },
+    {
+      "declaration": "Fin.succ",
+      "module": "Init.Data.Fin.Basic"
+    },
+    {
+      "declaration": "Set.ofPred",
+      "module": "Mathlib.Data.Set.Defs"
+    },
+    {
+      "declaration": "Matrix",
+      "module": "Mathlib.LinearAlgebra.Matrix.Defs"
+    },
+    {
+      "declaration": "Finset",
+      "module": "Mathlib.Data.Finset.Defs"
+    },
+    {
+      "declaration": "Matrix.instHMulOfFintypeOfMulOfAddCommMonoid",
+      "module": "Mathlib.Data.Matrix.Mul"
+    },
+    {
+      "declaration": "Nat.instAtLeastTwoHAddOfNat",
+      "module": "Mathlib.Data.Nat.Init"
+    },
+    {
+      "declaration": "Pi.instFintype",
+      "module": "Mathlib.Data.Fintype.Pi"
+    },
+    {
+      "declaration": "Equiv.swap",
+      "module": "Mathlib.Logic.Equiv.Basic"
+    },
+    {
+      "declaration": "Complex.instZero",
+      "module": "Mathlib.Basic.Complex.Basic"
+    },
+    {
+      "declaration": "Classical.propDecidable",
+      "module": "Init.Classical"
+    },
+    {
+      "declaration": "Membership.mem",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Complex.instDivInvMonoid",
+      "module": "Mathlib.Basic.Complex.Basic"
+    },
+    {
+      "declaration": "Exists",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "Complex.instMul",
+      "module": "Mathlib.Basic.Complex.Basic"
+    },
+    {
+      "declaration": "Matrix.trace",
+      "module": "Mathlib.LinearAlgebra.Matrix.Trace"
+    },
+    {
+      "declaration": "Sum.casesOn",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "Sum",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "Fin.instOfNat",
+      "module": "Init.Data.Fin.Basic"
+    },
+    {
+      "declaration": "Subtype",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "HDiv.hDiv",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Insert.insert",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "NonUnitalNonAssocRing.toNonUnitalNonAssocSemiring",
+      "module": "Mathlib.Algebra.Ring.Defs"
+    },
+    {
+      "declaration": "Prod.mk",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "instOfNatNat",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Matrix.addCommMonoid",
+      "module": "Mathlib.LinearAlgebra.Matrix.Defs"
+    },
+    {
+      "declaration": "Sum.inl",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "Complex.instNatCast",
+      "module": "Mathlib.Basic.Complex.Basic"
+    },
+    {
+      "declaration": "Complex.instNonUnitalCommRing",
+      "module": "Mathlib.Basic.Complex.Basic"
+    },
+    {
+      "declaration": "StarAddMonoid.toInvolutiveStar",
+      "module": "Mathlib.Algebra.Star.Basic"
+    },
+    {
+      "declaration": "Finset.instInsert",
+      "module": "Mathlib.Data.Finset.Insert"
+    },
+    {
+      "declaration": "Nat.instInfSet",
+      "module": "Mathlib.Order.Lattice.Nat"
+    },
+    {
+      "declaration": "Fin.fintype",
+      "module": "Mathlib.Data.Fintype.Basic"
+    },
+    {
+      "declaration": "Matrix.PosSemidef",
+      "module": "Mathlib.LinearAlgebra.Matrix.PosDef"
+    },
+    {
+      "declaration": "NonUnitalNonAssocSemiring.toAddCommMonoid",
+      "module": "Mathlib.Algebra.Ring.Defs"
+    },
+    {
+      "declaration": "StarRing.toStarAddMonoid",
+      "module": "Mathlib.Algebra.Star.Basic"
+    },
+    {
+      "declaration": "Equiv.instFintype",
+      "module": "Mathlib.Data.Fintype.Perm"
+    },
+    {
+      "declaration": "And",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Inv.inv",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Finset.instSetLike",
+      "module": "Mathlib.Data.Finset.Defs"
+    },
+    {
+      "declaration": "Sum.inr",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "Nat.instNeZeroSucc",
+      "module": "Init.Data.Nat.Basic"
+    },
+    {
+      "declaration": "Equiv.Perm",
+      "module": "Mathlib.Logic.Equiv.Defs"
+    },
+    {
+      "declaration": "Equiv.Perm.instMul",
+      "module": "Mathlib.Algebra.Group.End"
+    },
+    {
+      "declaration": "Nat",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "NonUnitalNonAssocCommRing.toNonUnitalNonAssocRing",
+      "module": "Mathlib.Algebra.Ring.Defs"
+    },
+    {
+      "declaration": "Complex.instStarRing",
+      "module": "Mathlib.Basic.Complex.Basic"
+    },
+    {
+      "declaration": "DivInvMonoid.toDiv",
+      "module": "Mathlib.Algebra.Group.DivInvMonoid"
+    },
+    {
+      "declaration": "Finset.card",
+      "module": "Mathlib.Data.Finset.Card"
+    },
+    {
+      "declaration": "Finset.Subtype.fintype",
+      "module": "Mathlib.Data.Fintype.Sets"
+    },
+    {
+      "declaration": "One.toOfNat1",
+      "module": "Init.Data.Zero"
+    },
+    {
+      "declaration": "Matrix.one",
+      "module": "Mathlib.Data.Matrix.Diagonal"
+    },
+    {
+      "declaration": "Zero.toOfNat0",
+      "module": "Init.Data.Zero"
+    },
+    {
+      "declaration": "Matrix.kronecker",
+      "module": "Mathlib.LinearAlgebra.Matrix.Kronecker"
+    },
+    {
+      "declaration": "HSMul.hSMul",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "InvolutiveStar.toStar",
+      "module": "Mathlib.Algebra.Star.Basic"
+    },
+    {
+      "declaration": "instFintypeProd",
+      "module": "Mathlib.Data.Fintype.Prod"
+    },
+    {
+      "declaration": "AddCommMonoid.toAddMonoid",
+      "module": "Mathlib.Algebra.Group.Monoid"
+    },
+    {
+      "declaration": "Complex",
+      "module": "Mathlib.Basic.Complex.Basic"
+    },
+    {
+      "declaration": "Fin.castSucc",
+      "module": "Init.Data.Fin.Basic"
+    },
+    {
+      "declaration": "Prod",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Finset.instSingleton",
+      "module": "Mathlib.Data.Finset.Insert"
+    },
+    {
+      "declaration": "Prod.casesOn",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Complex.instRing",
+      "module": "Mathlib.Basic.Complex.Basic"
+    },
+    {
+      "declaration": "Singleton.singleton",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "OfNat.ofNat",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Matrix.conjTranspose",
+      "module": "Mathlib.LinearAlgebra.Matrix.ConjTranspose"
+    },
+    {
+      "declaration": "Fin",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Subtype.val",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Finset.filter",
+      "module": "Mathlib.Data.Finset.Filter"
+    },
+    {
+      "declaration": "Eq",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Finset.image",
+      "module": "Mathlib.Data.Finset.Image"
+    },
+    {
+      "declaration": "instOfNatAtLeastTwo",
+      "module": "Mathlib.Data.Nat.Cast.Defs"
+    },
+    {
+      "declaration": "Not",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Complex.instOne",
+      "module": "Mathlib.Basic.Complex.Basic"
+    },
+    {
+      "declaration": "Complex.instAddCommMonoid",
+      "module": "Mathlib.Basic.Complex.Basic"
+    },
+    {
+      "declaration": "SetLike.instMembership",
+      "module": "Mathlib.Basic.SetLike.Basic"
+    },
+    {
+      "declaration": "Finset.sum",
+      "module": "Mathlib.Algebra.BigOperators.Group.Finset.Defs"
+    },
+    {
+      "declaration": "InfSet.sInf",
+      "module": "Mathlib.Order.Bounds.Defs"
+    },
+    {
+      "declaration": "Complex.partialOrder",
+      "module": "Mathlib.Analysis.Complex.Order"
+    },
+    {
+      "declaration": "Complex.instInv",
+      "module": "Mathlib.Basic.Complex.Basic"
+    },
+    {
+      "declaration": "instHMul",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "ite",
+      "module": "Init.Prelude"
+    }
+  ]
+}

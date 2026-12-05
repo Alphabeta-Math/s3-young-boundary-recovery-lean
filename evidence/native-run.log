@@ -8127,3 +8127,36 @@ lean-workflow: 2026-12-05T02:11:34.075Z running proof-coordinator
 lean-workflow: 2026-12-05T02:12:04.075Z running proof-coordinator
 lean-workflow: 2026-12-05T02:12:34.075Z running proof-coordinator
 lean-workflow: 2026-12-05T02:13:04.075Z running proof-coordinator
+lean-workflow: 2026-12-05T02:13:34.074Z running proof-coordinator
+lean-workflow: 2026-12-05T02:14:04.074Z running proof-coordinator
+lean-workflow: 2026-12-05T02:14:34.076Z running proof-coordinator
+lean-workflow: 2026-12-05T02:15:04.077Z running proof-coordinator
+lean-workflow: 2026-12-05T02:15:34.077Z running proof-coordinator
+lean-workflow: 2026-12-05T02:16:04.079Z running proof-coordinator
+lean-workflow: 2026-12-05T02:16:34.079Z running proof-coordinator
+lean-workflow: 2026-12-05T02:17:04.080Z running proof-coordinator
+lean-workflow: 2026-12-05T02:17:34.082Z running proof-coordinator
+lean-workflow: 2026-12-05T02:18:04.082Z running proof-coordinator
+lean-workflow: 2026-12-05T02:18:34.083Z running proof-coordinator
+lean-workflow: 2026-12-05T02:19:04.084Z running proof-coordinator
+lean-workflow: 2026-12-05T02:19:30.275Z retaining 221 files for proof-coordinator
+lean-workflow: 2026-12-05T02:19:31.463Z finish proof-coordinator
+Error: Proof graph verification does not match the compiled inputs for RefinementToTheDesiredInstrument
+lean-workflow: 2026-12-05T02:22:04.958Z start proof-coordinator
+lean-workflow: 2026-12-05T02:22:34.961Z running proof-coordinator
+lean-workflow: 2026-12-05T02:23:04.961Z running proof-coordinator
+lean-workflow: 2026-12-05T02:23:34.962Z running proof-coordinator
+lean-workflow: 2026-12-05T02:24:04.963Z running proof-coordinator
+lean-workflow: 2026-12-05T02:24:19.888Z retaining 3 files for proof-coordinator
+lean-workflow: 2026-12-05T02:24:19.923Z finish proof-coordinator
+Error: Proof graph verification does not match the compiled inputs for RefinementToTheDesiredInstrument
+lean-workflow: 2026-12-05T02:27:39.096Z start proof-coordinator
+lean-workflow: 2026-12-05T02:28:09.098Z running proof-coordinator
+lean-workflow: 2026-12-05T02:28:39.099Z running proof-coordinator
+lean-workflow: 2026-12-05T02:29:09.100Z running proof-coordinator
+lean-workflow: 2026-12-05T02:29:39.101Z running proof-coordinator
+lean-workflow: 2026-12-05T02:30:09.105Z running proof-coordinator
+lean-workflow: 2026-12-05T02:30:39.105Z running proof-coordinator
+lean-workflow: 2026-12-05T02:30:55.361Z retaining 7 files for proof-coordinator
+lean-workflow: 2026-12-05T02:30:55.483Z finish proof-coordinator
+All planned proofs compiled; closeout deferred until the related formalization finishes.

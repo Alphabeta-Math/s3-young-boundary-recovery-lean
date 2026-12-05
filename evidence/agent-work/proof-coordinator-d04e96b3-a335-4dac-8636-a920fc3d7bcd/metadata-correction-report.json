@@ -1,0 +1,787 @@
+{
+  "contract": "verify route.deps subset of CURRENT item.deps",
+  "changedRouteCount": 29,
+  "additionalExactPlannedSupplierDeclarations": 1113,
+  "corrections": [
+    {
+      "id": "RefinementToTheDesiredInstrument",
+      "actualProofSuppliers": [
+        "EvaluatedMackeyInclusionAndProjectionMaps"
+      ],
+      "returnedAllowedDirectDeps": [],
+      "transitivePaths": {
+        "EvaluatedMackeyInclusionAndProjectionMaps": [
+          "RefinementToTheDesiredInstrument",
+          "FullSixVectorMackeyEvaluation",
+          "EvaluatedMackeyInclusionAndProjectionMaps"
+        ]
+      },
+      "unusedScheduledDirectDeps": [
+        "FullSixVectorMackeyEvaluation",
+        "BalancedSummandHilbertIsometries",
+        "FiniteKrausRepresentation",
+        "FiniteProjectiveMeasurement"
+      ]
+    },
+    {
+      "id": "UndecoratedKrausSumIsNotTheCosetUnitary",
+      "actualProofSuppliers": [
+        "EvaluatedMackeyInclusionAndProjectionMaps",
+        "RefinementToTheDesiredInstrument"
+      ],
+      "returnedAllowedDirectDeps": [
+        "RefinementToTheDesiredInstrument"
+      ],
+      "transitivePaths": {
+        "EvaluatedMackeyInclusionAndProjectionMaps": [
+          "UndecoratedKrausSumIsNotTheCosetUnitary",
+          "RefinementToTheDesiredInstrument",
+          "FullSixVectorMackeyEvaluation",
+          "EvaluatedMackeyInclusionAndProjectionMaps"
+        ]
+      },
+      "unusedScheduledDirectDeps": []
+    },
+    {
+      "id": "TopEdgeProjectorScalarCompression",
+      "actualProofSuppliers": [
+        "EndpointOrbitSizesAndAmplitudes",
+        "LocalChecksSpecifyExactlyTheEndpointCodes",
+        "VertexGaugePotentialActionAndEndpointOrbits"
+      ],
+      "returnedAllowedDirectDeps": [
+        "LocalChecksSpecifyExactlyTheEndpointCodes",
+        "EndpointOrbitSizesAndAmplitudes"
+      ],
+      "transitivePaths": {
+        "VertexGaugePotentialActionAndEndpointOrbits": [
+          "TopEdgeProjectorScalarCompression",
+          "LocalChecksSpecifyExactlyTheEndpointCodes",
+          "VertexGaugePotentialActionAndEndpointOrbits"
+        ]
+      },
+      "unusedScheduledDirectDeps": []
+    },
+    {
+      "id": "BothEndpointCodesHaveQuantumDistanceThree",
+      "actualProofSuppliers": [
+        "FiniteKrausRepresentation",
+        "KnillLaflammeSyndromeRecovery",
+        "LocalChecksSpecifyExactlyTheEndpointCodes",
+        "TwoEdgeErasureGraphProperties",
+        "VertexGaugePotentialActionAndEndpointOrbits",
+        "WeightThreeLogicalSignOperator"
+      ],
+      "returnedAllowedDirectDeps": [
+        "LocalChecksSpecifyExactlyTheEndpointCodes",
+        "TwoEdgeErasureGraphProperties",
+        "WeightThreeLogicalSignOperator",
+        "KnillLaflammeSyndromeRecovery"
+      ],
+      "transitivePaths": {
+        "FiniteKrausRepresentation": [
+          "BothEndpointCodesHaveQuantumDistanceThree",
+          "KnillLaflammeSyndromeRecovery",
+          "FiniteKrausRepresentation"
+        ],
+        "VertexGaugePotentialActionAndEndpointOrbits": [
+          "BothEndpointCodesHaveQuantumDistanceThree",
+          "LocalChecksSpecifyExactlyTheEndpointCodes",
+          "VertexGaugePotentialActionAndEndpointOrbits"
+        ]
+      },
+      "unusedScheduledDirectDeps": [
+        "QuantumCodeDistance",
+        "EndpointOrbitSizesAndAmplitudes",
+        "UniqueFlatPotentialReconstruction",
+        "LocalOperatorSupport"
+      ]
+    },
+    {
+      "id": "CorrelatedTwoEdgeMarginalDoesNotRevealTheQubit",
+      "actualProofSuppliers": [
+        "EndpointOrbitSizesAndAmplitudes",
+        "LocalChecksSpecifyExactlyTheEndpointCodes",
+        "VertexGaugePotentialActionAndEndpointOrbits"
+      ],
+      "returnedAllowedDirectDeps": [
+        "LocalChecksSpecifyExactlyTheEndpointCodes",
+        "EndpointOrbitSizesAndAmplitudes"
+      ],
+      "transitivePaths": {
+        "VertexGaugePotentialActionAndEndpointOrbits": [
+          "CorrelatedTwoEdgeMarginalDoesNotRevealTheQubit",
+          "LocalChecksSpecifyExactlyTheEndpointCodes",
+          "VertexGaugePotentialActionAndEndpointOrbits"
+        ]
+      },
+      "unusedScheduledDirectDeps": [
+        "UniqueFlatPotentialReconstruction",
+        "TwoEdgeErasureGraphProperties"
+      ]
+    },
+    {
+      "id": "CoarseCosetReadoutPreservesPhase",
+      "actualProofSuppliers": [
+        "EvaluatedMackeyInclusionAndProjectionMaps",
+        "QutritCosetReadoutIsUnitary",
+        "RefinementToTheDesiredInstrument"
+      ],
+      "returnedAllowedDirectDeps": [
+        "QutritCosetReadoutIsUnitary",
+        "RefinementToTheDesiredInstrument"
+      ],
+      "transitivePaths": {
+        "EvaluatedMackeyInclusionAndProjectionMaps": [
+          "CoarseCosetReadoutPreservesPhase",
+          "RefinementToTheDesiredInstrument",
+          "FullSixVectorMackeyEvaluation",
+          "EvaluatedMackeyInclusionAndProjectionMaps"
+        ]
+      },
+      "unusedScheduledDirectDeps": []
+    },
+    {
+      "id": "ExactFullLatticeBranchIdentity",
+      "actualProofSuppliers": [
+        "FixedRecordSelectedTupleBijection",
+        "RefinementToTheDesiredInstrument",
+        "VertexGaugePotentialActionAndEndpointOrbits"
+      ],
+      "returnedAllowedDirectDeps": [
+        "FixedRecordSelectedTupleBijection",
+        "RefinementToTheDesiredInstrument"
+      ],
+      "transitivePaths": {
+        "VertexGaugePotentialActionAndEndpointOrbits": [
+          "ExactFullLatticeBranchIdentity",
+          "LocalChecksSpecifyExactlyTheEndpointCodes",
+          "VertexGaugePotentialActionAndEndpointOrbits"
+        ]
+      },
+      "unusedScheduledDirectDeps": [
+        "RightBoundaryTranslationOfPotentials",
+        "LocalChecksSpecifyExactlyTheEndpointCodes"
+      ]
+    },
+    {
+      "id": "KnownInputRetryCostAndWidthDependentYield",
+      "actualProofSuppliers": [
+        "EvaluatedMackeyInclusionAndProjectionMaps",
+        "RefinementToTheDesiredInstrument"
+      ],
+      "returnedAllowedDirectDeps": [],
+      "transitivePaths": {
+        "EvaluatedMackeyInclusionAndProjectionMaps": [
+          "KnownInputRetryCostAndWidthDependentYield",
+          "ParallelProtectedEndpointPrototypeWithHonestCost",
+          "RefinementToTheDesiredInstrument",
+          "FullSixVectorMackeyEvaluation",
+          "EvaluatedMackeyInclusionAndProjectionMaps"
+        ],
+        "RefinementToTheDesiredInstrument": [
+          "KnownInputRetryCostAndWidthDependentYield",
+          "ParallelProtectedEndpointPrototypeWithHonestCost",
+          "RefinementToTheDesiredInstrument"
+        ]
+      },
+      "unusedScheduledDirectDeps": [
+        "ParallelProtectedEndpointPrototypeWithHonestCost",
+        "HeraldedVerificationContract"
+      ]
+    },
+    {
+      "id": "BinaryAbortRetainsNonidentityCosetCoherence",
+      "actualProofSuppliers": [
+        "LocalChecksSpecifyExactlyTheEndpointCodes",
+        "RightCosetPartitionAndPhasePreservingBranch",
+        "VertexGaugePotentialActionAndEndpointOrbits"
+      ],
+      "returnedAllowedDirectDeps": [
+        "RightCosetPartitionAndPhasePreservingBranch",
+        "LocalChecksSpecifyExactlyTheEndpointCodes"
+      ],
+      "transitivePaths": {
+        "VertexGaugePotentialActionAndEndpointOrbits": [
+          "BinaryAbortRetainsNonidentityCosetCoherence",
+          "LocalChecksSpecifyExactlyTheEndpointCodes",
+          "VertexGaugePotentialActionAndEndpointOrbits"
+        ]
+      },
+      "unusedScheduledDirectDeps": [
+        "FiniteProjectiveMeasurement"
+      ]
+    },
+    {
+      "id": "DedicatedAncillaFaultAndExcludedCommonControl",
+      "actualProofSuppliers": [
+        "LocalChecksSpecifyExactlyTheEndpointCodes",
+        "VertexGaugePotentialActionAndEndpointOrbits"
+      ],
+      "returnedAllowedDirectDeps": [
+        "LocalChecksSpecifyExactlyTheEndpointCodes"
+      ],
+      "transitivePaths": {
+        "VertexGaugePotentialActionAndEndpointOrbits": [
+          "DedicatedAncillaFaultAndExcludedCommonControl",
+          "LocalChecksSpecifyExactlyTheEndpointCodes",
+          "VertexGaugePotentialActionAndEndpointOrbits"
+        ]
+      },
+      "unusedScheduledDirectDeps": [
+        "FiniteKrausRepresentation",
+        "RightBoundaryTranslationOfPotentials"
+      ]
+    },
+    {
+      "id": "OffDiagonalFaultTermsAreRejected",
+      "actualProofSuppliers": [
+        "LocalChecksSpecifyExactlyTheEndpointCodes",
+        "RightBoundaryTranslationOfPotentials",
+        "TwoEdgeErasureGraphProperties",
+        "VertexGaugePotentialActionAndEndpointOrbits"
+      ],
+      "returnedAllowedDirectDeps": [
+        "TwoEdgeErasureGraphProperties",
+        "LocalChecksSpecifyExactlyTheEndpointCodes",
+        "RightBoundaryTranslationOfPotentials"
+      ],
+      "transitivePaths": {
+        "VertexGaugePotentialActionAndEndpointOrbits": [
+          "OffDiagonalFaultTermsAreRejected",
+          "LocalChecksSpecifyExactlyTheEndpointCodes",
+          "VertexGaugePotentialActionAndEndpointOrbits"
+        ]
+      },
+      "unusedScheduledDirectDeps": [
+        "UniqueFlatPotentialReconstruction"
+      ]
+    },
+    {
+      "id": "TerminalMembershipRestoresMissingSelections",
+      "actualProofSuppliers": [
+        "LocalChecksSpecifyExactlyTheEndpointCodes",
+        "VertexGaugePotentialActionAndEndpointOrbits"
+      ],
+      "returnedAllowedDirectDeps": [
+        "LocalChecksSpecifyExactlyTheEndpointCodes"
+      ],
+      "transitivePaths": {
+        "VertexGaugePotentialActionAndEndpointOrbits": [
+          "TerminalMembershipRestoresMissingSelections",
+          "LocalChecksSpecifyExactlyTheEndpointCodes",
+          "VertexGaugePotentialActionAndEndpointOrbits"
+        ]
+      },
+      "unusedScheduledDirectDeps": [
+        "RefinementToTheDesiredInstrument",
+        "TopVertexPotentialUpdate",
+        "RightBoundaryTranslationOfPotentials"
+      ]
+    },
+    {
+      "id": "SharedClassicalControlCanInvalidateTheCertificate",
+      "actualProofSuppliers": [
+        "LocalChecksSpecifyExactlyTheEndpointCodes",
+        "VertexGaugePotentialActionAndEndpointOrbits"
+      ],
+      "returnedAllowedDirectDeps": [
+        "LocalChecksSpecifyExactlyTheEndpointCodes"
+      ],
+      "transitivePaths": {
+        "VertexGaugePotentialActionAndEndpointOrbits": [
+          "SharedClassicalControlCanInvalidateTheCertificate",
+          "LocalChecksSpecifyExactlyTheEndpointCodes",
+          "VertexGaugePotentialActionAndEndpointOrbits"
+        ]
+      },
+      "unusedScheduledDirectDeps": [
+        "RightBoundaryTranslationOfPotentials"
+      ]
+    },
+    {
+      "id": "LocalCheckExtractionAndResourceCount",
+      "actualProofSuppliers": [
+        "LocalChecksSpecifyExactlyTheEndpointCodes",
+        "TriangularFluxAncillaExtraction",
+        "VertexGaugePotentialActionAndEndpointOrbits"
+      ],
+      "returnedAllowedDirectDeps": [
+        "LocalChecksSpecifyExactlyTheEndpointCodes",
+        "TriangularFluxAncillaExtraction"
+      ],
+      "transitivePaths": {
+        "VertexGaugePotentialActionAndEndpointOrbits": [
+          "LocalCheckExtractionAndResourceCount",
+          "LocalChecksSpecifyExactlyTheEndpointCodes",
+          "VertexGaugePotentialActionAndEndpointOrbits"
+        ]
+      },
+      "unusedScheduledDirectDeps": [
+        "ParallelAndSequentialPreverificationResourceCounts",
+        "QutritCosetReadoutIsUnitary"
+      ]
+    },
+    {
+      "id": "SequentialMicroscopicWorkedBranch",
+      "actualProofSuppliers": [
+        "ExactFullLatticeBranchIdentity",
+        "LocalChecksSpecifyExactlyTheEndpointCodes",
+        "RefinementToTheDesiredInstrument"
+      ],
+      "returnedAllowedDirectDeps": [
+        "ExactFullLatticeBranchIdentity",
+        "LocalChecksSpecifyExactlyTheEndpointCodes"
+      ],
+      "transitivePaths": {
+        "RefinementToTheDesiredInstrument": [
+          "SequentialMicroscopicWorkedBranch",
+          "ExactFullLatticeBranchIdentity",
+          "RefinementToTheDesiredInstrument"
+        ]
+      },
+      "unusedScheduledDirectDeps": [
+        "TopVertexPotentialUpdate"
+      ]
+    },
+    {
+      "id": "ParallelAcceptedComponentForAnUnknownQubit",
+      "actualProofSuppliers": [
+        "ExactFullLatticeBranchIdentity",
+        "FixedRecordSelectedTupleBijection",
+        "RefinementToTheDesiredInstrument",
+        "VertexGaugePotentialActionAndEndpointOrbits"
+      ],
+      "returnedAllowedDirectDeps": [
+        "ExactFullLatticeBranchIdentity"
+      ],
+      "transitivePaths": {
+        "FixedRecordSelectedTupleBijection": [
+          "ParallelAcceptedComponentForAnUnknownQubit",
+          "ExactFullLatticeBranchIdentity",
+          "FixedRecordSelectedTupleBijection"
+        ],
+        "RefinementToTheDesiredInstrument": [
+          "ParallelAcceptedComponentForAnUnknownQubit",
+          "ExactFullLatticeBranchIdentity",
+          "RefinementToTheDesiredInstrument"
+        ],
+        "VertexGaugePotentialActionAndEndpointOrbits": [
+          "ParallelAcceptedComponentForAnUnknownQubit",
+          "ExactFullLatticeBranchIdentity",
+          "LocalChecksSpecifyExactlyTheEndpointCodes",
+          "VertexGaugePotentialActionAndEndpointOrbits"
+        ]
+      },
+      "unusedScheduledDirectDeps": []
+    },
+    {
+      "id": "ParallelProtectedEndpointPrototypeWithHonestCost",
+      "actualProofSuppliers": [
+        "BothEndpointCodesHaveQuantumDistanceThree",
+        "EvaluatedMackeyInclusionAndProjectionMaps",
+        "ExactFullLatticeBranchIdentity",
+        "LocalChecksSpecifyExactlyTheEndpointCodes",
+        "RefinementToTheDesiredInstrument",
+        "VertexGaugePotentialActionAndEndpointOrbits"
+      ],
+      "returnedAllowedDirectDeps": [
+        "ExactFullLatticeBranchIdentity",
+        "BothEndpointCodesHaveQuantumDistanceThree",
+        "RefinementToTheDesiredInstrument",
+        "LocalChecksSpecifyExactlyTheEndpointCodes"
+      ],
+      "transitivePaths": {
+        "EvaluatedMackeyInclusionAndProjectionMaps": [
+          "ParallelProtectedEndpointPrototypeWithHonestCost",
+          "RefinementToTheDesiredInstrument",
+          "FullSixVectorMackeyEvaluation",
+          "EvaluatedMackeyInclusionAndProjectionMaps"
+        ],
+        "VertexGaugePotentialActionAndEndpointOrbits": [
+          "ParallelProtectedEndpointPrototypeWithHonestCost",
+          "LocalChecksSpecifyExactlyTheEndpointCodes",
+          "VertexGaugePotentialActionAndEndpointOrbits"
+        ]
+      },
+      "unusedScheduledDirectDeps": [
+        "HeraldedVerificationContract"
+      ]
+    },
+    {
+      "id": "OneRightmostEdgeChangeIsRejected",
+      "actualProofSuppliers": [
+        "LocalChecksSpecifyExactlyTheEndpointCodes",
+        "OffDiagonalFaultTermsAreRejected",
+        "VertexGaugePotentialActionAndEndpointOrbits"
+      ],
+      "returnedAllowedDirectDeps": [
+        "OffDiagonalFaultTermsAreRejected",
+        "LocalChecksSpecifyExactlyTheEndpointCodes"
+      ],
+      "transitivePaths": {
+        "VertexGaugePotentialActionAndEndpointOrbits": [
+          "OneRightmostEdgeChangeIsRejected",
+          "LocalChecksSpecifyExactlyTheEndpointCodes",
+          "VertexGaugePotentialActionAndEndpointOrbits"
+        ]
+      },
+      "unusedScheduledDirectDeps": [
+        "UniqueFlatPotentialReconstruction",
+        "TwoEdgeErasureGraphProperties",
+        "RightBoundaryTranslationOfPotentials"
+      ]
+    },
+    {
+      "id": "HeraldedCoherentCorrectnessUnderOneFault",
+      "actualProofSuppliers": [
+        "BothEndpointCodesHaveQuantumDistanceThree",
+        "ExactFullLatticeBranchIdentity",
+        "FixedRecordSelectedTupleBijection",
+        "LocalChecksSpecifyExactlyTheEndpointCodes",
+        "OffDiagonalFaultTermsAreRejected",
+        "RefinementToTheDesiredInstrument",
+        "TwoEdgeErasureGraphProperties",
+        "VertexGaugePotentialActionAndEndpointOrbits"
+      ],
+      "returnedAllowedDirectDeps": [
+        "OffDiagonalFaultTermsAreRejected",
+        "ExactFullLatticeBranchIdentity",
+        "BothEndpointCodesHaveQuantumDistanceThree"
+      ],
+      "transitivePaths": {
+        "FixedRecordSelectedTupleBijection": [
+          "HeraldedCoherentCorrectnessUnderOneFault",
+          "ExactFullLatticeBranchIdentity",
+          "FixedRecordSelectedTupleBijection"
+        ],
+        "LocalChecksSpecifyExactlyTheEndpointCodes": [
+          "HeraldedCoherentCorrectnessUnderOneFault",
+          "OffDiagonalFaultTermsAreRejected",
+          "LocalChecksSpecifyExactlyTheEndpointCodes"
+        ],
+        "RefinementToTheDesiredInstrument": [
+          "HeraldedCoherentCorrectnessUnderOneFault",
+          "TerminalMembershipRestoresMissingSelections",
+          "RefinementToTheDesiredInstrument"
+        ],
+        "TwoEdgeErasureGraphProperties": [
+          "HeraldedCoherentCorrectnessUnderOneFault",
+          "OffDiagonalFaultTermsAreRejected",
+          "TwoEdgeErasureGraphProperties"
+        ],
+        "VertexGaugePotentialActionAndEndpointOrbits": [
+          "HeraldedCoherentCorrectnessUnderOneFault",
+          "OffDiagonalFaultTermsAreRejected",
+          "LocalChecksSpecifyExactlyTheEndpointCodes",
+          "VertexGaugePotentialActionAndEndpointOrbits"
+        ]
+      },
+      "unusedScheduledDirectDeps": [
+        "TerminalMembershipRestoresMissingSelections",
+        "DedicatedAncillaFaultAndExcludedCommonControl",
+        "HeraldedVerificationContract"
+      ]
+    },
+    {
+      "id": "SingleFaultCertificateForTheParallelFastPath",
+      "actualProofSuppliers": [
+        "BothEndpointCodesHaveQuantumDistanceThree",
+        "ExactFullLatticeBranchIdentity",
+        "FixedRecordSelectedTupleBijection",
+        "LocalChecksSpecifyExactlyTheEndpointCodes",
+        "OffDiagonalFaultTermsAreRejected",
+        "RefinementToTheDesiredInstrument",
+        "TwoEdgeErasureGraphProperties",
+        "VertexGaugePotentialActionAndEndpointOrbits"
+      ],
+      "returnedAllowedDirectDeps": [
+        "OffDiagonalFaultTermsAreRejected",
+        "BothEndpointCodesHaveQuantumDistanceThree"
+      ],
+      "transitivePaths": {
+        "ExactFullLatticeBranchIdentity": [
+          "SingleFaultCertificateForTheParallelFastPath",
+          "ParallelProtectedEndpointPrototypeWithHonestCost",
+          "ExactFullLatticeBranchIdentity"
+        ],
+        "FixedRecordSelectedTupleBijection": [
+          "SingleFaultCertificateForTheParallelFastPath",
+          "ParallelProtectedEndpointPrototypeWithHonestCost",
+          "ExactFullLatticeBranchIdentity",
+          "FixedRecordSelectedTupleBijection"
+        ],
+        "LocalChecksSpecifyExactlyTheEndpointCodes": [
+          "SingleFaultCertificateForTheParallelFastPath",
+          "OffDiagonalFaultTermsAreRejected",
+          "LocalChecksSpecifyExactlyTheEndpointCodes"
+        ],
+        "RefinementToTheDesiredInstrument": [
+          "SingleFaultCertificateForTheParallelFastPath",
+          "TerminalMembershipRestoresMissingSelections",
+          "RefinementToTheDesiredInstrument"
+        ],
+        "TwoEdgeErasureGraphProperties": [
+          "SingleFaultCertificateForTheParallelFastPath",
+          "OffDiagonalFaultTermsAreRejected",
+          "TwoEdgeErasureGraphProperties"
+        ],
+        "VertexGaugePotentialActionAndEndpointOrbits": [
+          "SingleFaultCertificateForTheParallelFastPath",
+          "OffDiagonalFaultTermsAreRejected",
+          "LocalChecksSpecifyExactlyTheEndpointCodes",
+          "VertexGaugePotentialActionAndEndpointOrbits"
+        ]
+      },
+      "unusedScheduledDirectDeps": [
+        "TerminalMembershipRestoresMissingSelections",
+        "ParallelProtectedEndpointPrototypeWithHonestCost",
+        "DedicatedAncillaFaultAndExcludedCommonControl"
+      ]
+    },
+    {
+      "id": "CommonControllerUndetectedBellStateFlip",
+      "actualProofSuppliers": [
+        "LocalChecksSpecifyExactlyTheEndpointCodes",
+        "SharedClassicalControlCanInvalidateTheCertificate",
+        "VertexGaugePotentialActionAndEndpointOrbits"
+      ],
+      "returnedAllowedDirectDeps": [
+        "SharedClassicalControlCanInvalidateTheCertificate",
+        "LocalChecksSpecifyExactlyTheEndpointCodes"
+      ],
+      "transitivePaths": {
+        "VertexGaugePotentialActionAndEndpointOrbits": [
+          "CommonControllerUndetectedBellStateFlip",
+          "LocalChecksSpecifyExactlyTheEndpointCodes",
+          "VertexGaugePotentialActionAndEndpointOrbits"
+        ]
+      },
+      "unusedScheduledDirectDeps": []
+    },
+    {
+      "id": "ExplicitVertexAndFluxAcceptedExtraction",
+      "actualProofSuppliers": [
+        "LocalCheckExtractionAndResourceCount",
+        "LocalChecksSpecifyExactlyTheEndpointCodes",
+        "TriangularFluxAncillaExtraction"
+      ],
+      "returnedAllowedDirectDeps": [
+        "LocalCheckExtractionAndResourceCount",
+        "TriangularFluxAncillaExtraction"
+      ],
+      "transitivePaths": {
+        "LocalChecksSpecifyExactlyTheEndpointCodes": [
+          "ExplicitVertexAndFluxAcceptedExtraction",
+          "LocalCheckExtractionAndResourceCount",
+          "LocalChecksSpecifyExactlyTheEndpointCodes"
+        ]
+      },
+      "unusedScheduledDirectDeps": []
+    },
+    {
+      "id": "ExactFiniteConfigurationAudit",
+      "actualProofSuppliers": [
+        "EndpointOrbitSizesAndAmplitudes",
+        "FixedRecordSelectedTupleBijection",
+        "LocalChecksSpecifyExactlyTheEndpointCodes",
+        "SharedClassicalControlCanInvalidateTheCertificate",
+        "TwoEdgeErasureGraphProperties",
+        "VertexGaugePotentialActionAndEndpointOrbits"
+      ],
+      "returnedAllowedDirectDeps": [
+        "EndpointOrbitSizesAndAmplitudes",
+        "FixedRecordSelectedTupleBijection",
+        "TwoEdgeErasureGraphProperties",
+        "SharedClassicalControlCanInvalidateTheCertificate"
+      ],
+      "transitivePaths": {
+        "LocalChecksSpecifyExactlyTheEndpointCodes": [
+          "ExactFiniteConfigurationAudit",
+          "SharedClassicalControlCanInvalidateTheCertificate",
+          "LocalChecksSpecifyExactlyTheEndpointCodes"
+        ],
+        "VertexGaugePotentialActionAndEndpointOrbits": [
+          "ExactFiniteConfigurationAudit",
+          "SharedClassicalControlCanInvalidateTheCertificate",
+          "LocalChecksSpecifyExactlyTheEndpointCodes",
+          "VertexGaugePotentialActionAndEndpointOrbits"
+        ]
+      },
+      "unusedScheduledDirectDeps": [
+        "UniqueFlatPotentialReconstruction"
+      ]
+    },
+    {
+      "id": "ReferenceEntangledParallelBranch",
+      "actualProofSuppliers": [
+        "LocalChecksSpecifyExactlyTheEndpointCodes",
+        "ParallelProtectedEndpointPrototypeWithHonestCost",
+        "VertexGaugePotentialActionAndEndpointOrbits"
+      ],
+      "returnedAllowedDirectDeps": [
+        "ParallelProtectedEndpointPrototypeWithHonestCost",
+        "LocalChecksSpecifyExactlyTheEndpointCodes"
+      ],
+      "transitivePaths": {
+        "VertexGaugePotentialActionAndEndpointOrbits": [
+          "ReferenceEntangledParallelBranch",
+          "LocalChecksSpecifyExactlyTheEndpointCodes",
+          "VertexGaugePotentialActionAndEndpointOrbits"
+        ]
+      },
+      "unusedScheduledDirectDeps": []
+    },
+    {
+      "id": "CompletePhysicalQuantumInstrument",
+      "actualProofSuppliers": [
+        "EvaluatedMackeyInclusionAndProjectionMaps",
+        "LocalChecksSpecifyExactlyTheEndpointCodes",
+        "ParallelProtectedEndpointPrototypeWithHonestCost",
+        "RefinementToTheDesiredInstrument",
+        "VertexGaugePotentialActionAndEndpointOrbits"
+      ],
+      "returnedAllowedDirectDeps": [
+        "LocalChecksSpecifyExactlyTheEndpointCodes",
+        "ParallelProtectedEndpointPrototypeWithHonestCost"
+      ],
+      "transitivePaths": {
+        "EvaluatedMackeyInclusionAndProjectionMaps": [
+          "CompletePhysicalQuantumInstrument",
+          "ParallelProtectedEndpointPrototypeWithHonestCost",
+          "RefinementToTheDesiredInstrument",
+          "FullSixVectorMackeyEvaluation",
+          "EvaluatedMackeyInclusionAndProjectionMaps"
+        ],
+        "RefinementToTheDesiredInstrument": [
+          "CompletePhysicalQuantumInstrument",
+          "ParallelProtectedEndpointPrototypeWithHonestCost",
+          "RefinementToTheDesiredInstrument"
+        ],
+        "VertexGaugePotentialActionAndEndpointOrbits": [
+          "CompletePhysicalQuantumInstrument",
+          "LocalChecksSpecifyExactlyTheEndpointCodes",
+          "VertexGaugePotentialActionAndEndpointOrbits"
+        ]
+      },
+      "unusedScheduledDirectDeps": [
+        "FiniteQuantumInstrument",
+        "FiniteProjectiveMeasurement"
+      ]
+    },
+    {
+      "id": "WrongReadoutRejectionAndScalarAcceptedPhase",
+      "actualProofSuppliers": [
+        "HeraldedCoherentCorrectnessUnderOneFault",
+        "LocalChecksSpecifyExactlyTheEndpointCodes",
+        "OffDiagonalFaultTermsAreRejected",
+        "TopEdgeProjectorScalarCompression",
+        "VertexGaugePotentialActionAndEndpointOrbits"
+      ],
+      "returnedAllowedDirectDeps": [
+        "HeraldedCoherentCorrectnessUnderOneFault",
+        "TopEdgeProjectorScalarCompression"
+      ],
+      "transitivePaths": {
+        "LocalChecksSpecifyExactlyTheEndpointCodes": [
+          "WrongReadoutRejectionAndScalarAcceptedPhase",
+          "TerminalMembershipRestoresMissingSelections",
+          "LocalChecksSpecifyExactlyTheEndpointCodes"
+        ],
+        "OffDiagonalFaultTermsAreRejected": [
+          "WrongReadoutRejectionAndScalarAcceptedPhase",
+          "HeraldedCoherentCorrectnessUnderOneFault",
+          "OffDiagonalFaultTermsAreRejected"
+        ],
+        "VertexGaugePotentialActionAndEndpointOrbits": [
+          "WrongReadoutRejectionAndScalarAcceptedPhase",
+          "TerminalMembershipRestoresMissingSelections",
+          "LocalChecksSpecifyExactlyTheEndpointCodes",
+          "VertexGaugePotentialActionAndEndpointOrbits"
+        ]
+      },
+      "unusedScheduledDirectDeps": [
+        "TerminalMembershipRestoresMissingSelections"
+      ]
+    },
+    {
+      "id": "FaultyBinaryAcceptReportIsFilteredByTerminalChecks",
+      "actualProofSuppliers": [
+        "LocalChecksSpecifyExactlyTheEndpointCodes",
+        "OffDiagonalFaultTermsAreRejected",
+        "SingleFaultCertificateForTheParallelFastPath",
+        "VertexGaugePotentialActionAndEndpointOrbits"
+      ],
+      "returnedAllowedDirectDeps": [
+        "SingleFaultCertificateForTheParallelFastPath",
+        "OffDiagonalFaultTermsAreRejected"
+      ],
+      "transitivePaths": {
+        "LocalChecksSpecifyExactlyTheEndpointCodes": [
+          "FaultyBinaryAcceptReportIsFilteredByTerminalChecks",
+          "OffDiagonalFaultTermsAreRejected",
+          "LocalChecksSpecifyExactlyTheEndpointCodes"
+        ],
+        "VertexGaugePotentialActionAndEndpointOrbits": [
+          "FaultyBinaryAcceptReportIsFilteredByTerminalChecks",
+          "OffDiagonalFaultTermsAreRejected",
+          "LocalChecksSpecifyExactlyTheEndpointCodes",
+          "VertexGaugePotentialActionAndEndpointOrbits"
+        ]
+      },
+      "unusedScheduledDirectDeps": [
+        "TerminalMembershipRestoresMissingSelections"
+      ]
+    },
+    {
+      "id": "CompletelyEvaluatedNonstabilizerOutput",
+      "actualProofSuppliers": [
+        "LocalChecksSpecifyExactlyTheEndpointCodes",
+        "ParallelProtectedEndpointPrototypeWithHonestCost",
+        "RefinementToTheDesiredInstrument",
+        "VertexGaugePotentialActionAndEndpointOrbits"
+      ],
+      "returnedAllowedDirectDeps": [
+        "RefinementToTheDesiredInstrument",
+        "ParallelProtectedEndpointPrototypeWithHonestCost",
+        "LocalChecksSpecifyExactlyTheEndpointCodes"
+      ],
+      "transitivePaths": {
+        "VertexGaugePotentialActionAndEndpointOrbits": [
+          "CompletelyEvaluatedNonstabilizerOutput",
+          "LocalChecksSpecifyExactlyTheEndpointCodes",
+          "VertexGaugePotentialActionAndEndpointOrbits"
+        ]
+      },
+      "unusedScheduledDirectDeps": [
+        "KnownInputRetryCostAndWidthDependentYield"
+      ]
+    },
+    {
+      "id": "CompleteInstrumentRecordTree",
+      "actualProofSuppliers": [
+        "CompletePhysicalQuantumInstrument",
+        "LocalChecksSpecifyExactlyTheEndpointCodes",
+        "ParallelProtectedEndpointPrototypeWithHonestCost"
+      ],
+      "returnedAllowedDirectDeps": [
+        "CompletePhysicalQuantumInstrument"
+      ],
+      "transitivePaths": {
+        "LocalChecksSpecifyExactlyTheEndpointCodes": [
+          "CompleteInstrumentRecordTree",
+          "CompletePhysicalQuantumInstrument",
+          "LocalChecksSpecifyExactlyTheEndpointCodes"
+        ],
+        "ParallelProtectedEndpointPrototypeWithHonestCost": [
+          "CompleteInstrumentRecordTree",
+          "CompletePhysicalQuantumInstrument",
+          "ParallelProtectedEndpointPrototypeWithHonestCost"
+        ]
+      },
+      "unusedScheduledDirectDeps": []
+    }
+  ],
+  "proofWorkRequested": false,
+  "actualGraphPreservedSHA256": "dd69275305420896fc9a216ba0de3dbec7814e93fe59718c7cc623a22c30c7f4"
+}

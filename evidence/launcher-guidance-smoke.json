@@ -1,0 +1,25 @@
+{
+  "time": "2026-12-05T02:27:36.353015+00:00",
+  "source_sha256": "28ca057d826626681d0c1a4aeaf6e36de7d6d0bd8ca368b15d2877f807ff66c6",
+  "scope": "Three isolated fake executables; original prompt bytes and model selection preserved; note only for matching final verify. No LLM invocation or native proof credit.",
+  "results": [
+    {
+      "phase": "verify",
+      "project_matches": true,
+      "note_appended": true,
+      "exit_code": 0
+    },
+    {
+      "phase": "update",
+      "project_matches": true,
+      "note_appended": false,
+      "exit_code": 0
+    },
+    {
+      "phase": "verify",
+      "project_matches": false,
+      "note_appended": false,
+      "exit_code": 0
+    }
+  ]
+}

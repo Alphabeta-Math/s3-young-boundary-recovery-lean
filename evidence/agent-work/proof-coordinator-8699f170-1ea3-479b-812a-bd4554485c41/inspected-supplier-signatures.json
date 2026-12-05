@@ -1,0 +1,1941 @@
+[
+  {
+    "module": "Mathlib.GroupTheory.IsSubnormal",
+    "declaration": "Subgroup.IsSubnormal.exists_normal_and_le_and_lt_top_of_ne",
+    "source": "/home/lazyinspirit/Projects/kronecker-parabolic-lean/.lake/packages/TauCeti/.lake/packages/mathlib/Mathlib/GroupTheory/IsSubnormal.lean",
+    "line": 147,
+    "header": "lemma exists_normal_and_le_and_lt_top_of_ne (hN : H.IsSubnormal) (ne_top : H ≠ ⊤) :\n    ∃ K, K.Normal ∧ H ≤ K ∧ K < ⊤"
+  },
+  {
+    "module": "Mathlib.Logic.Equiv.Basic",
+    "declaration": "Equiv.swap",
+    "source": "/home/lazyinspirit/Projects/kronecker-parabolic-lean/.lake/packages/TauCeti/.lake/packages/mathlib/Mathlib/Logic/Equiv/Basic.lean",
+    "line": 639,
+    "header": "def swap (a b : α) : Perm α"
+  },
+  {
+    "module": "Mathlib.Analysis.InnerProductSpace.Adjoint",
+    "declaration": "Matrix.toEuclideanLin_conjTranspose_eq_adjoint",
+    "source": "/home/lazyinspirit/Projects/kronecker-parabolic-lean/.lake/packages/TauCeti/.lake/packages/mathlib/Mathlib/Analysis/InnerProductSpace/Adjoint.lean",
+    "line": 1058,
+    "header": "theorem Matrix.toEuclideanLin_conjTranspose_eq_adjoint (A : Matrix m n 𝕜) :\n    A.conjTranspose.toEuclideanLin = A.toEuclideanLin.adjoint"
+  },
+  {
+    "module": "Mathlib.GroupTheory.DoubleCoset",
+    "declaration": "DoubleCoset.mem_doubleCoset",
+    "source": "/home/lazyinspirit/Projects/kronecker-parabolic-lean/.lake/packages/TauCeti/.lake/packages/mathlib/Mathlib/GroupTheory/DoubleCoset.lean",
+    "line": 44,
+    "header": "lemma mem_doubleCoset {s t : Set α} {a b : α} :\n    b ∈ doubleCoset a s t ↔ ∃ x ∈ s, ∃ y ∈ t, b = x * a * y"
+  },
+  {
+    "module": "Mathlib.Data.Finset.Card",
+    "declaration": "Finset.card_image_iff",
+    "source": "/home/lazyinspirit/Projects/kronecker-parabolic-lean/.lake/packages/TauCeti/.lake/packages/mathlib/Mathlib/Data/Finset/Card.lean",
+    "line": 251,
+    "header": "theorem card_image_iff [DecidableEq β] : #(s.image f) = #s ↔ Set.InjOn f s"
+  },
+  {
+    "module": "Proofs.IdentitySectorOrbitNormalization",
+    "declaration": "IdentityOrbit.norm_orbit1",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/IdentitySectorOrbitNormalization.lean",
+    "line": 183,
+    "header": "lemma norm_orbit1 : ‖orbit 1 1 1‖ = 1"
+  },
+  {
+    "module": "Proofs.IdentitySectorOrbitNormalization",
+    "declaration": "IdentityOrbit.physical_orbitb",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/IdentitySectorOrbitNormalization.lean",
+    "line": 202,
+    "header": "lemma physical_orbitb (k h : H) : physical b (orbit b k h) = ketG ((k : G) * b * (h : G))"
+  },
+  {
+    "module": "MackeyDiagrams.Embedding",
+    "declaration": "MackeyDiagrams.ConjEmbedding.injective",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/vendor/mackey-core/MackeyDiagrams/Embedding.lean",
+    "line": 88,
+    "header": "theorem injective (a : ConjEmbedding H G) : Function.Injective a.toHom"
+  },
+  {
+    "module": "MackeyDiagrams.Identities",
+    "declaration": "MackeyDiagrams.Diagram.eval_horizontal_single",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/vendor/mackey-core/MackeyDiagrams/Identities.lean",
+    "line": 87,
+    "header": "@[simp] theorem eval_horizontal_single {K H J : Subgroup U}\n    {p p' : Word K H} {q q' : Word H J}\n    (d : Diagram R p p') (e : Diagram R q q')\n    (x : p.basis.carrier) (y : q.basis.carrier) (r : R) :\n    (d.horizontal e).eval.toLinearMap (Finsupp.single (p.basis.pair q.basis x y) r) =\n      r • Biset.pairLinear R p'.basis q'.basis\n        (d.eval.toLinearMap (Finsupp.single x 1)) (e.eval.toLinearMap (Finsupp.single y 1))"
+  },
+  {
+    "module": "MackeyDiagrams.Identities",
+    "declaration": "MackeyDiagrams.Diagram.eval_id_apply",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/vendor/mackey-core/MackeyDiagrams/Identities.lean",
+    "line": 84,
+    "header": "@[simp] theorem eval_id_apply {K H : Subgroup U} (p : Word K H)\n    (z : p.basis.carrier →₀ R) : (id (R := R) p).eval.toLinearMap z = z := rfl\n\n@[simp] theorem eval_horizontal_single {K H J : Subgroup U}\n    {p p' : Word K H} {q q' : Word H J}\n    (d : Diagram R p p') (e : Diagram R q q')\n    (x : p.basis.carrier) (y : q.basis.carrier) (r : R) :\n    (d.horizontal e).eval.toLinearMap (Finsupp.single (p.basis.pair q.basis x y) r) =\n      r • Biset.pairLinear R p'.basis q'.basis\n        (d.eval.toLinearMap (Finsupp.single x 1)) (e.eval.toLinearMap (Finsupp.single y 1))"
+  },
+  {
+    "module": "MackeyDiagrams.Identities",
+    "declaration": "MackeyDiagrams.Diagram.eval_upDot_single",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/vendor/mackey-core/MackeyDiagrams/Identities.lean",
+    "line": 34,
+    "header": "@[simp] theorem eval_upDot_single {a b : ConjEmbedding A B} (d : Dot a b)\n    (z : B) (r : R) :\n    (upDot (R := R) d).eval.toLinearMap (Finsupp.single z r) =\n      Finsupp.single (z * d.element) r"
+  },
+  {
+    "module": "MackeyDiagrams.Linear",
+    "declaration": "MackeyDiagrams.Biset.actLinear_single",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/vendor/mackey-core/MackeyDiagrams/Linear.lean",
+    "line": 38,
+    "header": "@[simp] theorem actLinear_single (X : Biset K H) (g : K × H) (x : X.carrier) (r : R) :\n    X.actLinear R g (Finsupp.single x r) = Finsupp.single (X.act g x) r"
+  },
+  {
+    "module": "MackeyDiagrams.Linear",
+    "declaration": "MackeyDiagrams.Biset.pairLinear_single",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/vendor/mackey-core/MackeyDiagrams/Linear.lean",
+    "line": 122,
+    "header": "@[simp] theorem pairLinear_single (X : Biset K H) (Y : Biset H J)\n    (x : X.carrier) (y : Y.carrier) (a b : R) :\n    pairLinear R X Y (Finsupp.single x a) (Finsupp.single y b) =\n      Finsupp.single (X.pair Y x y) (a * b)"
+  },
+  {
+    "module": "MackeyDiagrams.Linear",
+    "declaration": "MackeyDiagrams.freeLift_single",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/vendor/mackey-core/MackeyDiagrams/Linear.lean",
+    "line": 25,
+    "header": "@[simp] theorem freeLift_single {X : Type u} {M : Type*} [AddCommMonoid M] [Module R M]\n    (f : X → M) (x : X) (r : R) :\n    freeLift R f (Finsupp.single x r) = r • f x"
+  },
+  {
+    "module": "MackeyDiagrams.StructuralBasis",
+    "declaration": "MackeyDiagrams.Diagram.eval_traceCapOnLeft_image",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/vendor/mackey-core/MackeyDiagrams/StructuralBasis.lean",
+    "line": 47,
+    "header": "theorem eval_traceCapOnLeft_image (a : ConjEmbedding K G) (l : ConjEmbedding H K)\n    (x y : G) (k : K) (h : x * y = a.toHom k) :\n    (traceCapOnLeft (R := R) a l).eval.toLinearMap\n      (Finsupp.single ((Biset.restriction a).pair (Biset.induction (a.comp l)) x y) 1) =\n    Finsupp.single k 1"
+  },
+  {
+    "module": "MackeyDiagrams.StructuralBasis",
+    "declaration": "MackeyDiagrams.Diagram.eval_traceCapOnLeft_outside",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/vendor/mackey-core/MackeyDiagrams/StructuralBasis.lean",
+    "line": 67,
+    "header": "theorem eval_traceCapOnLeft_outside (a : ConjEmbedding K G) (l : ConjEmbedding H K)\n    (x y : G) (h : ¬ ∃ k, a.toHom k = x * y) :\n    (traceCapOnLeft (R := R) a l).eval.toLinearMap\n      (Finsupp.single ((Biset.restriction a).pair (Biset.induction (a.comp l)) x y) 1) = 0"
+  },
+  {
+    "module": "MackeyDiagrams.Trace",
+    "declaration": "MackeyDiagrams.Generator.traceBasis_equivariant",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/vendor/mackey-core/MackeyDiagrams/Trace.lean",
+    "line": 35,
+    "header": "theorem traceBasis_equivariant (a : ConjEmbedding A B) (x : B) (g h : A) :\n    traceBasis R a (a.toHom g * x * (a.toHom h)⁻¹) =\n      (Biset.regular A).actLinear R (g,h) (traceBasis R a x)"
+  },
+  {
+    "module": "MackeyDiagrams.Trace",
+    "declaration": "MackeyDiagrams.Generator.traceBasis_image",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/vendor/mackey-core/MackeyDiagrams/Trace.lean",
+    "line": 23,
+    "header": "@[simp] theorem traceBasis_image (a : ConjEmbedding A B) (x : A) :\n    traceBasis R a (a.toHom x) = Finsupp.single x 1"
+  },
+  {
+    "module": "MackeyDiagrams.Trace",
+    "declaration": "MackeyDiagrams.Generator.traceBasis_outside",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/vendor/mackey-core/MackeyDiagrams/Trace.lean",
+    "line": 30,
+    "header": "theorem traceBasis_outside (a : ConjEmbedding A B) (x : B)\n    (h : ¬ ∃ y : A, a.toHom y = x) : traceBasis R a x = 0"
+  },
+  {
+    "module": "Proofs.DiagramDualAndHilbertAdjointDifferForComplexDots",
+    "declaration": "ComplexDotAdjoint.down_coordinates",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/DiagramDualAndHilbertAdjointDifferForComplexDots.lean",
+    "line": 66,
+    "header": "lemma down_coordinates (z : MackeyDiagrams.Dot α β →₀ ℂ) :\n    (fun y x => ((MackeyDiagrams.Diagram.linearDownDot z).eval.toLinearMap\n      (Finsupp.single x (1 : ℂ))) y) =\n    ∑ d ∈ z.support, z d • left d.element⁻¹"
+  },
+  {
+    "module": "Proofs.DiagramDualAndHilbertAdjointDifferForComplexDots",
+    "declaration": "ComplexDotAdjoint.i_discrepancy",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/DiagramDualAndHilbertAdjointDifferForComplexDots.lean",
+    "line": 113,
+    "header": "lemma i_discrepancy (d : MackeyDiagrams.Dot α β) :\n    (fun y x => ((MackeyDiagrams.Diagram.linearDownDot (Finsupp.single d Complex.I)).eval.toLinearMap\n      (Finsupp.single x (1 : ℂ))) y) ≠\n    (∑ e ∈ (Finsupp.single d Complex.I).support,\n      (Finsupp.single d Complex.I) e • left e.element).conjTranspose"
+  },
+  {
+    "module": "MackeyDiagrams.LinearDots",
+    "declaration": "MackeyDiagrams.Diagram.eval_linearDownDot_single",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/vendor/mackey-core/MackeyDiagrams/LinearDots.lean",
+    "line": 44,
+    "header": "theorem eval_linearDownDot_single (c : Dot a b →₀ R) (x : K) :\n    (linearDownDot c).eval.toLinearMap (Finsupp.single x 1) =\n      (c.support.toList.map (fun d => c d • Finsupp.single (d.element⁻¹ * x) 1)).sum"
+  },
+  {
+    "module": "MackeyDiagrams.LinearDots",
+    "declaration": "MackeyDiagrams.Diagram.eval_linearUpDot_single",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/vendor/mackey-core/MackeyDiagrams/LinearDots.lean",
+    "line": 33,
+    "header": "theorem eval_linearUpDot_single (c : Dot a b →₀ R) (x : K) :\n    (linearUpDot c).eval.toLinearMap (Finsupp.single x 1) =\n      (c.support.toList.map (fun d => c d • Finsupp.single (x * d.element) 1)).sum"
+  },
+  {
+    "module": "Proofs.UniqueFlatPotentialReconstruction",
+    "declaration": "FlatPotentialReconstruction.endpoint",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/UniqueFlatPotentialReconstruction.lean",
+    "line": 125,
+    "header": "theorem endpoint : (∀ p : G × Potential G, flat (z p)) ∧\n    (∀ cfg : Configuration G, flat cfg → ∃! p : G × Potential G, z p = cfg)"
+  },
+  {
+    "module": "Proofs.TwoEdgeErasureGraphProperties",
+    "declaration": "Erasure13.card_three",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/TwoEdgeErasureGraphProperties.lean",
+    "line": 133,
+    "header": "lemma card_three {α : Type*} [DecidableEq α] (S : Finset α) (a b c : α)\n    (ha : a ∈ S) (hb : b ∈ S) (hc : c ∈ S)\n    (hab : a ≠ b) (hac : a ≠ c) (hbc : b ≠ c) : 3 ≤ S.card"
+  },
+  {
+    "module": "Proofs.TwoEdgeErasureGraphProperties",
+    "declaration": "Erasure13.complement_connected",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/TwoEdgeErasureGraphProperties.lean",
+    "line": 169,
+    "header": "lemma complement_connected (S : Finset Edge) (hs : S.card ≤ 2) :\n    (graph (Finset.univ \\ S)).Connected"
+  },
+  {
+    "module": "Proofs.WeightThreeLogicalSignOperator",
+    "declaration": "WeightThreeSign13.VG_action",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/WeightThreeLogicalSignOperator.lean",
+    "line": 319,
+    "header": "lemma VG_action (g : G) : Z (VG g) = sign g • VG g"
+  },
+  {
+    "module": "Proofs.WeightThreeLogicalSignOperator",
+    "declaration": "WeightThreeSign13.VG_nonzero",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/WeightThreeLogicalSignOperator.lean",
+    "line": 312,
+    "header": "lemma VG_nonzero (g : G) : VG g ≠ 0"
+  },
+  {
+    "module": "Proofs.ParallelAndSequentialPreverificationResourceCounts",
+    "declaration": "PRC.complete",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/ParallelAndSequentialPreverificationResourceCounts.lean",
+    "line": 60,
+    "header": "theorem complete {C R : Type} [Fintype C] [DecidableEq C]\n    [Fintype R] [DecidableEq R]\n    (selected : R → C → Prop) [∀ r, DecidablePred (selected r)]\n    (corrected : R → C → C)\n    (hi : ∀ r, Function.Injective (corrected r))\n    (hu : ∀ w, ∃! r, selected r w) :\n    let B : R → Matrix C C Complex := fun r o i =>\n      if selected r i ∧ o = corrected r i then 1 else 0\n    (∑ r : R, Matrix.conjTranspose (B r) * B r) = 1"
+  },
+  {
+    "module": "Proofs.ParallelAndSequentialPreverificationResourceCounts",
+    "declaration": "PRC.branch_gram",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/ParallelAndSequentialPreverificationResourceCounts.lean",
+    "line": 41,
+    "header": "theorem branch_gram {C : Type} [Fintype C] [DecidableEq C]\n    (p : C → Prop) [DecidablePred p] (t : C → C) (ht : Function.Injective t) :\n    let B : Matrix C C Complex := fun o i => if p i ∧ o = t i then 1 else 0\n    ∀ x y, (Matrix.conjTranspose B * B) x y =\n      if x = y ∧ p x then 1 else 0"
+  },
+  {
+    "module": "Mathlib.Data.List.NodupEquivFin",
+    "declaration": "List.Nodup.getEquivOfForallMemList",
+    "source": "/home/lazyinspirit/Projects/kronecker-parabolic-lean/.lake/packages/TauCeti/.lake/packages/mathlib/Mathlib/Data/List/NodupEquivFin.lean",
+    "line": 65,
+    "header": "def getEquivOfForallMemList (l : List α) (nd : l.Nodup) (h : ∀ x : α, x ∈ l) :\n    Fin l.length ≃ α"
+  },
+  {
+    "module": "Proofs.TriangularFluxAncillaExtraction",
+    "declaration": "TriangleFlux.diag_adjoint",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/TriangularFluxAncillaExtraction.lean",
+    "line": 83,
+    "header": "lemma diag_adjoint {D : Type*} [DecidableEq D] (P : D → Prop) [DecidablePred P] :\n    Matrix.conjTranspose (fun p q : D => if p = q ∧ P q then (1 : Complex) else 0) =\n      (fun p q : D => if p = q ∧ P q then (1 : Complex) else 0)"
+  },
+  {
+    "module": "Proofs.TriangularFluxAncillaExtraction",
+    "declaration": "TriangleFlux.diag_idempotent",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/TriangularFluxAncillaExtraction.lean",
+    "line": 94,
+    "header": "lemma diag_idempotent {D : Type*} [Fintype D] [DecidableEq D]\n    (P : D → Prop) [DecidablePred P] :\n    let B : Matrix D D Complex := fun p q => if p = q ∧ P q then 1 else 0\n    B * B = B"
+  },
+  {
+    "module": "Mathlib.SetTheory.Cardinal.Finite",
+    "declaration": "Nat.card_eq_fintype_card",
+    "source": "/home/lazyinspirit/Projects/kronecker-parabolic-lean/.lake/packages/TauCeti/.lake/packages/mathlib/Mathlib/SetTheory/Cardinal/Finite.lean",
+    "line": 47,
+    "header": "theorem card_eq_fintype_card [Fintype α] : Nat.card α = Fintype.card α"
+  },
+  {
+    "module": "Proofs.RowOnlyHolonomyEncodingHasWeightOneLogicalTranslation",
+    "declaration": "RowWitness.enc_isometry",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/RowOnlyHolonomyEncodingHasWeightOneLogicalTranslation.lean",
+    "line": 149,
+    "header": "lemma enc_isometry (n : ℕ) : (enc (Q := Q) n).conjTranspose * enc (Q := Q) n = 1"
+  },
+  {
+    "module": "Proofs.RowOnlyHolonomyEncodingHasWeightOneLogicalTranslation",
+    "declaration": "RowWitness.amp_norm",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/RowOnlyHolonomyEncodingHasWeightOneLogicalTranslation.lean",
+    "line": 138,
+    "header": "lemma amp_norm (n : ℕ) :\n    (Fintype.card Q : ℂ)^n * (star (amplitude (Q := Q) n) * amplitude (Q := Q) n) = 1"
+  },
+  {
+    "module": "Mathlib.Analysis.InnerProductSpace.Adjoint",
+    "declaration": "LinearIsometry.adjoint_comp_self'",
+    "source": "/home/lazyinspirit/Projects/kronecker-parabolic-lean/.lake/packages/TauCeti/.lake/packages/mathlib/Mathlib/Analysis/InnerProductSpace/Adjoint.lean",
+    "line": 1073,
+    "header": "theorem LinearIsometry.adjoint_comp_self' {E E' : Type*}\n    [NormedAddCommGroup E] [InnerProductSpace 𝕜 E] [FiniteDimensional 𝕜 E]\n    [NormedAddCommGroup E'] [InnerProductSpace 𝕜 E'] [FiniteDimensional 𝕜 E'] (f : E →ₗᵢ[𝕜] E') :\n    f.adjoint ∘ₗ f.toLinearMap = LinearMap.id"
+  },
+  {
+    "module": "Mathlib.Analysis.InnerProductSpace.Adjoint",
+    "declaration": "LinearMap.range_self_comp_adjoint",
+    "source": "/home/lazyinspirit/Projects/kronecker-parabolic-lean/.lake/packages/TauCeti/.lake/packages/mathlib/Mathlib/Analysis/InnerProductSpace/Adjoint.lean",
+    "line": 676,
+    "header": "lemma range_self_comp_adjoint (A : E →ₗ[𝕜] F) : (A ∘ₗ A.adjoint).range = A.range"
+  },
+  {
+    "module": "Mathlib.Analysis.InnerProductSpace.PiL2",
+    "declaration": "stdOrthonormalBasis",
+    "source": "/home/lazyinspirit/Projects/kronecker-parabolic-lean/.lake/packages/TauCeti/.lake/packages/mathlib/Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+    "line": 1058,
+    "header": "@[no_expose] def stdOrthonormalBasis : OrthonormalBasis (Fin (finrank 𝕜 E)) 𝕜 E"
+  },
+  {
+    "module": "Proofs.LocalOperatorSupport",
+    "declaration": "LocalOperatorSupport_properties",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/LocalOperatorSupport.lean",
+    "line": 179,
+    "header": "theorem LocalOperatorSupport_properties (n : Nat) (H : Fin n → Type)\n    [factorNorm : ∀ j, NormedAddCommGroup (H j)]\n    [factorInner : ∀ j, InnerProductSpace Complex (H j)]\n    [factorFinite : ∀ j, FiniteDimensional Complex (H j)] :\n  let factors := fun (σ : Equiv.Perm (Fin n)) (j : Fin n) => H (σ.symm j)\n  let physical := fun σ : Equiv.Perm (Fin n) => PiTensorProduct Complex (factors σ)\n  let selected := fun (σ : Equiv.Perm (Fin n)) (S : Finset (Fin n)) =>\n    PiTensorProduct Complex (fun j : {j : Fin n // j ∈ S} => factors σ j.val)\n  let complement := fun (σ : Equiv.Perm (Fin n)) (S : Finset (Fin n)) =>\n    PiTensorProduct Complex (fun j : {j : Fin n // j ∉ S} => factors σ j.val)\n  let wire : (σ : Equiv.Perm (Fin n)) →\n      LinearEquiv (RingHom.id Complex) (physical (Equiv.refl (Fin n))) (physical σ)"
+  },
+  {
+    "module": "Mathlib.LinearAlgebra.PiTensorProduct.Basic",
+    "declaration": "PiTensorProduct.reindex",
+    "source": "/home/lazyinspirit/Projects/kronecker-parabolic-lean/.lake/packages/TauCeti/.lake/packages/mathlib/Mathlib/LinearAlgebra/PiTensorProduct/Basic.lean",
+    "line": 677,
+    "header": "def reindex (e : ι ≃ ι₂) : (⨂[R] i : ι, s i) ≃ₗ[R] ⨂[R] i : ι₂, s (e.symm i)"
+  },
+  {
+    "module": "Mathlib.LinearAlgebra.PiTensorProduct.Basic",
+    "declaration": "PiTensorProduct.isEmptyEquiv",
+    "source": "/home/lazyinspirit/Projects/kronecker-parabolic-lean/.lake/packages/TauCeti/.lake/packages/mathlib/Mathlib/LinearAlgebra/PiTensorProduct/Basic.lean",
+    "line": 785,
+    "header": "def isEmptyEquiv [IsEmpty ι] : (⨂[R] i : ι, s i) ≃ₗ[R] R"
+  },
+  {
+    "module": "Mathlib.LinearAlgebra.PiTensorProduct.Basic",
+    "declaration": "PiTensorProduct.tmulEquivDep",
+    "source": "/home/lazyinspirit/Projects/kronecker-parabolic-lean/.lake/packages/TauCeti/.lake/packages/mathlib/Mathlib/LinearAlgebra/PiTensorProduct/Basic.lean",
+    "line": 853,
+    "header": "def tmulEquivDep :\n    (⨂[R] i₁, N (.inl i₁)) ⊗[R] (⨂[R] i₂, N (.inr i₂)) ≃ₗ[R] ⨂[R] i, N i"
+  },
+  {
+    "module": "Mathlib.Analysis.InnerProductSpace.Adjoint",
+    "declaration": "LinearMap.adjoint",
+    "source": "/home/lazyinspirit/Projects/kronecker-parabolic-lean/.lake/packages/TauCeti/.lake/packages/mathlib/Mathlib/Analysis/InnerProductSpace/Adjoint.lean",
+    "line": 549,
+    "header": "def adjoint : (E →ₗ[𝕜] F) ≃ₗ⋆[𝕜] F →ₗ[𝕜] E"
+  },
+  {
+    "module": "Mathlib.LinearAlgebra.Trace",
+    "declaration": "LinearMap.trace",
+    "source": "/home/lazyinspirit/Projects/kronecker-parabolic-lean/.lake/packages/TauCeti/.lake/packages/mathlib/Mathlib/LinearAlgebra/Trace.lean",
+    "line": 75,
+    "header": "def trace : (M →ₗ[R] M) →ₗ[R] R"
+  },
+  {
+    "module": "Mathlib.Analysis.InnerProductSpace.Positive",
+    "declaration": "LinearMap.IsPositive.smul_of_nonneg",
+    "source": "/home/lazyinspirit/Projects/kronecker-parabolic-lean/.lake/packages/TauCeti/.lake/packages/mathlib/Mathlib/Analysis/InnerProductSpace/Positive.lean",
+    "line": 142,
+    "header": "theorem IsPositive.smul_of_nonneg {T : E →ₗ[𝕜] E} (hT : T.IsPositive) {c : 𝕜} (hc : 0 ≤ c) :\n    (c • T).IsPositive"
+  },
+  {
+    "module": "Mathlib.Analysis.InnerProductSpace.Positive",
+    "declaration": "LinearMap.IsPositive.trace_nonneg",
+    "source": "/home/lazyinspirit/Projects/kronecker-parabolic-lean/.lake/packages/TauCeti/.lake/packages/mathlib/Mathlib/Analysis/InnerProductSpace/Positive.lean",
+    "line": 250,
+    "header": "theorem IsPositive.trace_nonneg {f : E →ₗ[𝕜] E} (hf : f.IsPositive) : 0 ≤ f.trace 𝕜 E"
+  },
+  {
+    "module": "Mathlib.Analysis.InnerProductSpace.Positive",
+    "declaration": "LinearMap.posSemidef_toMatrix_iff",
+    "source": "/home/lazyinspirit/Projects/kronecker-parabolic-lean/.lake/packages/TauCeti/.lake/packages/mathlib/Mathlib/Analysis/InnerProductSpace/Positive.lean",
+    "line": 222,
+    "header": "@[simp] theorem posSemidef_toMatrix_iff {ι : Type*} [Fintype ι] [DecidableEq ι]\n    {A : E →ₗ[𝕜] E} (b : OrthonormalBasis ι 𝕜 E) :\n    (A.toMatrix b.toBasis b.toBasis).PosSemidef ↔ A.IsPositive"
+  },
+  {
+    "module": "Proofs.PhyslibCompat.Kraus",
+    "declaration": "S3PhysicslibCompat.kraus_outcome_law",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/PhyslibCompat/Kraus.lean",
+    "line": 136,
+    "header": "theorem kraus_outcome_law [DecidableEq A]\n    (M : I → Matrix B A Complex)\n    (hTP : (∑ k, (M k).conjTranspose * M k) = 1)\n    (ρ : Matrix A A Complex) (hρ : ρ.PosSemidef) (htrace : ρ.trace = 1) :\n    (∀ k, 0 ≤ (M k * ρ * (M k).conjTranspose).trace.re) ∧\n      (∑ k, (M k * ρ * (M k).conjTranspose).trace.re) = 1"
+  },
+  {
+    "module": "Proofs.PhyslibCompat.Kraus",
+    "declaration": "S3PhysicslibCompat.ofKraus_density",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/PhyslibCompat/Kraus.lean",
+    "line": 123,
+    "header": "theorem ofKraus_density [DecidableEq A]\n    (M : I → Matrix B A Complex)\n    (hTP : (∑ k, (M k).conjTranspose * M k) = 1)\n    (ρ : Matrix A A Complex) (hρ : ρ.PosSemidef) (htrace : ρ.trace = 1) :\n    (ofKraus M M ρ).PosSemidef ∧ (ofKraus M M ρ).trace = 1"
+  },
+  {
+    "module": "Proofs.PhyslibCompat.Kraus",
+    "declaration": "S3PhysicslibCompat.ofKraus_isCompletelyPositive",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/PhyslibCompat/Kraus.lean",
+    "line": 107,
+    "header": "theorem ofKraus_isCompletelyPositive [DecidableEq A]\n    (M : I → Matrix B A Complex) : IsCompletelyPositive (ofKraus M M)"
+  },
+  {
+    "module": "Proofs.PhyslibCompat.Kraus",
+    "declaration": "S3PhysicslibCompat.ofKraus_isTracePreserving",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/PhyslibCompat/Kraus.lean",
+    "line": 77,
+    "header": "theorem ofKraus_isTracePreserving [DecidableEq A]\n    (M N : I → Matrix B A Complex)\n    (hTP : (∑ k, (N k).conjTranspose * M k) = 1) :\n    IsTracePreserving (ofKraus M N)"
+  },
+  {
+    "module": "Proofs.ActualParabolicSpecialization",
+    "declaration": "ActualParabolicSpecialization",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/ActualParabolicSpecialization.lean",
+    "line": 15,
+    "header": "theorem ActualParabolicSpecialization : (\nlet G := Equiv.Perm (Fin 3)\nlet a : G := Equiv.swap 0 1\nlet b : G := Equiv.swap 1 2\nlet H : Finset G := {1, a}\nlet A : Fin 2 → Finset (Fin 3) := fun i => if i = 0 then {0, 1} else {2}\nlet M : G → Matrix (Fin 2) (Fin 2) Nat := fun σ i j =>\n  Finset.card (A i ∩ Finset.image (fun x => σ x) (A j))\nlet M₀ : Matrix (Fin 2) (Fin 2) Nat := !![2, 0; 0, 1]\nlet M₁ : Matrix (Fin 2) (Fin 2) Nat := !![1, 1; 1, 0]\nlet D : G → Set G := fun σ => DoubleCoset.doubleCoset σ (H : Set G) (H : Set G)\nlet L : G → Finset G := fun σ =>\n  H ∩ Finset.image (fun h => σ * h * σ⁻¹) H\nM 1 = M₀ ∧\nM b = M₁ ∧\n(∀ σ : G, M σ = M₀ ∨ M σ = M₁) ∧\n(∀ σ τ : G, M σ = M τ ↔ D σ = D τ) ∧\nL 1 = H ∧\nL b = {1} ∧\nSet.ncard (D 1) = 2 ∧\nSet.ncard (D b) = 4\n)"
+  },
+  {
+    "module": "Mathlib.GroupTheory.Perm.Finite",
+    "declaration": "Equiv.Perm.mem_range_ofSubtype_iff",
+    "source": "/home/lazyinspirit/Projects/kronecker-parabolic-lean/.lake/packages/TauCeti/.lake/packages/mathlib/Mathlib/GroupTheory/Perm/Finite.lean",
+    "line": 281,
+    "header": "theorem mem_range_ofSubtype_iff {p : α → Prop} [DecidablePred p] {g : Perm α} :\n    g ∈ (ofSubtype : Perm (Subtype p) →* Perm α).range ↔ (g.support : Set α) ⊆ Set.ofPred p"
+  },
+  {
+    "module": "Proofs.ExactEvaluatedDiagram",
+    "declaration": "ExactEvaluatedDiagram",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/ExactEvaluatedDiagram.lean",
+    "line": 11,
+    "header": "theorem ExactEvaluatedDiagram : (\nlet G := Equiv.Perm (Fin 3)\nlet a : G := Equiv.swap 0 1\nlet b : G := Equiv.swap 1 2\nlet c : G := Equiv.swap 0 2\nlet H : Subgroup G := Subgroup.zpowers a\nlet whole : Subgroup G := ⊤\nlet trivial : Subgroup G := ⊥\nletI : Fintype H := Fintype.ofFinite H\nletI : Fintype whole := Fintype.ofFinite whole\nlet i : MackeyDiagrams.ConjEmbedding H whole"
+  },
+  {
+    "module": "MackeyDiagrams.Dot",
+    "declaration": "MackeyDiagrams.Dot.ext",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/vendor/mackey-core/MackeyDiagrams/Dot.lean",
+    "line": 24,
+    "header": "@[ext] theorem ext {d e : Dot a b} (h : d.element = e.element) : d = e"
+  },
+  {
+    "module": "Proofs.TwoEdgeErasureGraphProperties",
+    "declaration": "TwoEdgeErasureGraphProperties",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/TwoEdgeErasureGraphProperties.lean",
+    "line": 229,
+    "header": "theorem TwoEdgeErasureGraphProperties : (\nlet Vertex := Sum (Fin 2) (Fin 2 × Fin 3)\nlet Edge := Sum (Fin 3 × Fin 3) (Fin 2 × Fin 2)\nlet L : Vertex := Sum.inl 0\nlet R : Vertex := Sum.inl 1\nlet src : Edge → Vertex := fun e =>\n  match e with\n  | Sum.inl (x, y) =>\n      if x = 0 then L\n      else if x = 1 then Sum.inr (0, y)\n      else Sum.inr (1, y)\n  | Sum.inr (x, y) => Sum.inr (x, Fin.castSucc y)\nlet tgt : Edge → Vertex := fun e =>\n  match e with\n  | Sum.inl (x, y) =>\n      if x = 0 then Sum.inr (0, y)\n      else if x = 1 then Sum.inr (1, y)\n      else R\n  | Sum.inr (x, y) => Sum.inr (x, Fin.succ y)\nlet graph : Finset Edge → SimpleGraph Vertex := fun T =>\n  SimpleGraph.fromRel (fun u v => ∃ e ∈ T, src e = u ∧ tgt e = v)\n∀ S : Finset Edge, Finset.card S ≤ 2 →\n  SimpleGraph.Connected (graph (Finset.univ \\ S)) ∧\n  ¬ SimpleGraph.Reachable (graph S) L R\n)"
+  },
+  {
+    "module": "Proofs.UniqueFlatPotentialReconstruction",
+    "declaration": "FlatPotentialReconstruction.z_injective",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/UniqueFlatPotentialReconstruction.lean",
+    "line": 120,
+    "header": "theorem z_injective : Function.Injective (@z G _)"
+  },
+  {
+    "module": "Proofs.EndpointOrbitSizesAndAmplitudes",
+    "declaration": "OrbitSizes13.VG_amplitude",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/EndpointOrbitSizesAndAmplitudes.lean",
+    "line": 183,
+    "header": "lemma VG_amplitude (g : G) (w : Configuration) (hw : w ∈ (VG g).support) :\n    VG g w = (1 / 216 : ℂ)"
+  },
+  {
+    "module": "Proofs.EndpointOrbitSizesAndAmplitudes",
+    "declaration": "OrbitSizes13.VG_card",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/EndpointOrbitSizesAndAmplitudes.lean",
+    "line": 180,
+    "header": "lemma VG_card (g : G) : (VG g).support.card = 6 ^ 6"
+  },
+  {
+    "module": "Proofs.RightCosetPartitionAndPhasePreservingBranch",
+    "declaration": "RightCosetPartitionAndPhasePreservingBranch",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/RightCosetPartitionAndPhasePreservingBranch.lean",
+    "line": 11,
+    "header": "theorem RightCosetPartitionAndPhasePreservingBranch : (\nlet G := Equiv.Perm (Fin 3)\nlet a : G := Equiv.swap 0 1\nlet b : G := Equiv.swap 1 2\nlet c : G := Equiv.swap 0 2\nlet H : Finset G := {1, a}\nlet R : Finset G := {1, b, c}\nlet rightCoset : G → Finset G := fun r => Finset.image (fun h => h * r) H\nlet eH : {g : G // g ∈ H} := ⟨1, Finset.mem_insert_self 1 {a}⟩\nlet aH : {g : G // g ∈ H}"
+  },
+  {
+    "module": "Proofs.QutritCosetReadoutIsUnitary",
+    "declaration": "QCR.instrument",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/QutritCosetReadoutIsUnitary.lean",
+    "line": 20,
+    "header": "theorem instrument {ι : Type} [Fintype ι] [DecidableEq ι]\n    (C : ι → Finset ι) (S : Finset ι) (f : ι → ZMod 3)\n    (hf : ∀ x s : ι, s ∈ S → (f x = f s ↔ x ∈ C s)) :\nlet Q : ι → LinearMap (RingHom.id Complex)\n    (EuclideanSpace Complex ι) (EuclideanSpace Complex ι) := fun s =>\n  Matrix.toEuclideanLin (fun x y : ι =>\n    if x = y ∧ x ∈ C s then (1 : Complex) else 0)\nlet prepare : LinearMap (RingHom.id Complex)\n    (EuclideanSpace Complex ι) (EuclideanSpace Complex (ι × ZMod 3))"
+  },
+  {
+    "module": "Proofs.RowOnlyHolonomyEncodingHasWeightOneLogicalTranslation",
+    "declaration": "RowWitness.hol_last",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/RowOnlyHolonomyEncodingHasWeightOneLogicalTranslation.lean",
+    "line": 62,
+    "header": "lemma hol_last (n : ℕ) (x : Fin (n+1) → Q) :\n    hol x = hol (fun i : Fin n => x i.castSucc) * x (Fin.last n)"
+  },
+  {
+    "module": "Proofs.FullPrefixMeasurementConcentratesUnknownState",
+    "declaration": "PrefixWitness.insert_isometry",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/FullPrefixMeasurementConcentratesUnknownState.lean",
+    "line": 157,
+    "header": "lemma insert_isometry (n : ℕ) (x : Fin n → Q) :\n    (insert n x).conjTranspose * insert n x = (1 : Matrix Q Q ℂ)"
+  },
+  {
+    "module": "Proofs.FullPrefixMeasurementConcentratesUnknownState",
+    "declaration": "PrefixWitness.amp_square",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/FullPrefixMeasurementConcentratesUnknownState.lean",
+    "line": 187,
+    "header": "lemma amp_square (n : ℕ) :\n    star (RowWitness.amplitude (Q := Q) n) * RowWitness.amplitude (Q := Q) n =\n      ((Fintype.card Q : ℂ)^n)⁻¹"
+  },
+  {
+    "module": "Proofs.LocalOperatorSupport",
+    "declaration": "LocalOperatorSupport",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/LocalOperatorSupport.lean",
+    "line": 278,
+    "header": "noncomputable def LocalOperatorSupport : (\n∀ (n : Nat) (H : Fin n → Type)\n  [factorNorm : ∀ j, NormedAddCommGroup (H j)]\n  [factorInner : ∀ j, InnerProductSpace Complex (H j)]\n  [factorFinite : ∀ j, FiniteDimensional Complex (H j)],\nlet factors := fun (σ : Equiv.Perm (Fin n)) (j : Fin n) => H (σ.symm j)\nlet physical := fun σ : Equiv.Perm (Fin n) => PiTensorProduct Complex (factors σ)\nlet selected := fun (σ : Equiv.Perm (Fin n)) (S : Finset (Fin n)) =>\n  PiTensorProduct Complex (fun j : {j : Fin n // j ∈ S} => factors σ j.val)\nlet complement := fun (σ : Equiv.Perm (Fin n)) (S : Finset (Fin n)) =>\n  PiTensorProduct Complex (fun j : {j : Fin n // j ∉ S} => factors σ j.val)\nlet wire : (σ : Equiv.Perm (Fin n)) →\n    LinearEquiv (RingHom.id Complex) (physical (Equiv.refl (Fin n))) (physical σ)"
+  },
+  {
+    "module": "Proofs.QuantumCodeDistance",
+    "declaration": "QuantumCodeDistance_properties",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/QuantumCodeDistance.lean",
+    "line": 176,
+    "header": "theorem QuantumCodeDistance_properties :\n∀ (n : Nat) (hn : 1 ≤ n) (H : Fin n → Type)\n  [factorNorm : ∀ j, NormedAddCommGroup (H j)]\n  [factorInner : ∀ j, InnerProductSpace Complex (H j)]\n  [factorFinite : ∀ j, FiniteDimensional Complex (H j)]\n  (HP : Type) [physicalNorm : NormedAddCommGroup HP]\n  [physicalInner : InnerProductSpace Complex HP]\n  (register : LinearEquiv (RingHom.id Complex) (PiTensorProduct Complex H) HP),\nletI : FiniteDimensional Complex HP"
+  },
+  {
+    "module": "Proofs.FiniteKrausRepresentation",
+    "declaration": "FiniteKrausRepresentation",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/FiniteKrausRepresentation.lean",
+    "line": 10,
+    "header": "noncomputable def FiniteKrausRepresentation : (\n∀ (H K : Type)\n      [NormedAddCommGroup H] [InnerProductSpace Complex H]\n      [FiniteDimensional Complex H]\n      [NormedAddCommGroup K] [InnerProductSpace Complex K]\n      [FiniteDimensional Complex K]\n      (A : Type) [Fintype A]\n      (_Φ : (H →ₗ[Complex] H) →ₗ[Complex] (K →ₗ[Complex] K)), Type\n)"
+  },
+  {
+    "module": "Proofs.KnillLaflammeSyndromeRecovery",
+    "declaration": "KLTask4.endpoint_operator_identities",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/KnillLaflammeSyndromeRecovery.lean",
+    "line": 890,
+    "header": "lemma endpoint_operator_identities [Nontrivial HL] {m : ℕ}\n    (V : HL →ₗᵢ[ℂ] HP)\n    (N : (HP →ₗ[ℂ] HP) →ₗ[ℂ] (HO →ₗ[ℂ] HO))\n    (errorKraus : FiniteKrausRepresentation HP HO (Fin m) N)\n    (channelNormalization :\n      ∑ a, (errorKraus.val a).adjoint.comp (errorKraus.val a) = LinearMap.id)\n    (C : Matrix (Fin m) (Fin m) ℂ)\n    (scalarCompression : ∀ a b,\n      ((V.toLinearMap.comp V.toLinearMap.adjoint).comp\n        (errorKraus.val a).adjoint |>.comp (errorKraus.val b)).comp\n          (V.toLinearMap.comp V.toLinearMap.adjoint) =\n        C a b • (V.toLinearMap.comp V.toLinearMap.adjoint))\n    (u : Matrix (Fin m) (Fin m) ℂ) (eig : Fin m → ℝ)\n    (hu : u * u.conjTranspose = 1)\n    (hd : u.conjTranspose * C * u = Matrix.diagonal (fun i => (eig i : ℂ)))\n    (heig : ∀ i, 0 ≤ eig i)\n    (W : Fin m → HL →ₗ[ℂ] HO)\n    (hnorm : ∀ i, 0 < eig i → (W i).adjoint.comp (W i) = LinearMap.id)\n    (horth : ∀ i j, i ≠ j → (W i).adjoint.comp (W j) = 0)\n    (hmix : ∀ i,\n      ∑ a, u a i • (errorKraus.val a |>.comp V.toLinearMap) =\n        (Real.sqrt (eig i) : ℂ) • W i)\n    (R : (HO →ₗ[ℂ] HO) →ₗ[ℂ] (HL →ₗ[ℂ] HL))\n    (D : HL →ₗ[ℂ] HL)\n    (hR : ∀ Y, R Y =\n      (∑ k, ((W k).adjoint.comp Y).comp (W k)) +\n      LinearMap.trace ℂ HO\n        ((LinearMap.id - ∑ k, (W k).comp (W k).adjoint).comp Y) • D) :\n    (∀ X : HL →ₗ[ℂ] HL,\n      R (N ((V.toLinearMap.comp X).comp V.toLinearMap.adjoint)) = X) ∧"
+  },
+  {
+    "module": "Proofs.KnillLaflammeSyndromeRecovery",
+    "declaration": "KLSyndromeRecovery.full_output_recovery",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/KnillLaflammeSyndromeRecovery.lean",
+    "line": 615,
+    "header": "theorem full_output_recovery [Nontrivial HL] {m : ℕ}\n    (W : Fin m → HL →ₗ[ℂ] HO) (Q : HO →ₗ[ℂ] HO)\n    (hQ : ∑ i, (W i).comp (W i).adjoint = Q)\n    (hself : Q.adjoint = Q) (hid : Q.comp Q = Q) :\n    ∃ (R : (HO →ₗ[ℂ] HO) →ₗ[ℂ] (HL →ₗ[ℂ] HL)) (k : ℕ)\n      (recoveryKraus : FiniteKrausRepresentation HO HL (Fin k) R) (ψ : HL),\n      (∑ j, (recoveryKraus.val j).adjoint.comp (recoveryKraus.val j) =\n        LinearMap.id) ∧ ‖ψ‖ = 1 ∧\n      ∀ Y : HO →ₗ[ℂ] HO,\n        R Y = (∑ i, ((W i).adjoint.comp Y).comp (W i)) +\n          LinearMap.trace ℂ HO ((LinearMap.id - Q).comp Y) •\n            (InnerProductSpace.rankOne ℂ ψ ψ).toLinearMap"
+  },
+  {
+    "module": "Proofs.KnillLaflammeSyndromeRecovery",
+    "declaration": "KLSyndromeRecovery.recoveryFamily_normalization",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/KnillLaflammeSyndromeRecovery.lean",
+    "line": 588,
+    "header": "lemma recoveryFamily_normalization {m n : ℕ} (W : Fin m → HL →ₗ[ℂ] HO)\n    (ψ : HL) (hψ : ‖ψ‖ = 1) (q : Fin n → HO) (Q : HO →ₗ[ℂ] HO)\n    (hQ : ∑ i, (W i).comp (W i).adjoint = Q)\n    (hq : ∑ s, ketbra (q s) (q s) = LinearMap.id - Q) :\n    ∑ j, (recoveryFamily W ψ q j).adjoint.comp (recoveryFamily W ψ q j) =\n      LinearMap.id"
+  },
+  {
+    "module": "Mathlib.Analysis.Matrix.PosDef",
+    "declaration": "Matrix.PosSemidef.eigenvalues_nonneg",
+    "source": "/home/lazyinspirit/Projects/kronecker-parabolic-lean/.lake/packages/TauCeti/.lake/packages/mathlib/Mathlib/Analysis/Matrix/PosDef.lean",
+    "line": 41,
+    "header": "lemma eigenvalues_nonneg [DecidableEq n] (hA : A.PosSemidef) (i : n) : 0 ≤ hA.1.eigenvalues i"
+  },
+  {
+    "module": "Mathlib.Analysis.Matrix.Spectrum",
+    "declaration": "Matrix.IsHermitian.conjStarAlgAut_star_eigenvectorUnitary",
+    "source": "/home/lazyinspirit/Projects/kronecker-parabolic-lean/.lake/packages/TauCeti/.lake/packages/mathlib/Mathlib/Analysis/Matrix/Spectrum.lean",
+    "line": 127,
+    "header": "theorem conjStarAlgAut_star_eigenvectorUnitary :\n    conjStarAlgAut 𝕜 _ (star hA.eigenvectorUnitary) A =\n      diagonal (RCLike.ofReal ∘ hA.eigenvalues)"
+  },
+  {
+    "module": "Proofs.FiniteQuantumInstrument",
+    "declaration": "FiniteQuantumInstrument",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/FiniteQuantumInstrument.lean",
+    "line": 11,
+    "header": "noncomputable def FiniteQuantumInstrument : (\n∀ (H K : Type)\n  [NormedAddCommGroup H] [InnerProductSpace Complex H]\n  [FiniteDimensional Complex H] [Nontrivial H]\n  [NormedAddCommGroup K] [InnerProductSpace Complex K]\n  [FiniteDimensional Complex K]\n  (Ω : Type) [Fintype Ω] [Nonempty Ω],\nletI : PartialOrder Complex := Complex.partialOrder\nlet EndH := LinearMap (RingHom.id Complex) H H\nlet EndK := LinearMap (RingHom.id Complex) K K\nlet bH := stdOrthonormalBasis Complex H\nlet bK := stdOrthonormalBasis Complex K\nlet blockH := fun (n : Nat) (X : Matrix (Fin n) (Fin n) EndH)\n    (p q : Fin n × Fin (Module.finrank Complex H)) =>\n  LinearMap.toMatrix bH.toBasis bH.toBasis (X p.1 q.1) p.2 q.2\nlet blockK := fun (n : Nat) (Y : Matrix (Fin n) (Fin n) EndK)\n    (p q : Fin n × Fin (Module.finrank Complex K)) =>\n  LinearMap.toMatrix bK.toBasis bK.toBasis (Y p.1 q.1) p.2 q.2\nlet Instrument"
+  },
+  {
+    "module": "Proofs.ParabolicCellStabilizerEvaluation",
+    "declaration": "ParabolicCellStabilizerEvaluation",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/ParabolicCellStabilizerEvaluation.lean",
+    "line": 13,
+    "header": "theorem ParabolicCellStabilizerEvaluation : (\nlet G := Equiv.Perm (Fin 3)\nlet a : G := Equiv.swap 0 1\nlet b : G := Equiv.swap 1 2\nlet A : Fin 2 → Finset (Fin 3) := fun i => if i = 0 then {0, 1} else {2}\nlet cell : G → Fin 2 → Fin 2 → Finset (Fin 3)"
+  },
+  {
+    "module": "Proofs.EvaluatedMackeyInclusionAndProjectionMaps",
+    "declaration": "EvaluatedMackeyBinary.completeness",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/EvaluatedMackeyInclusionAndProjectionMaps.lean",
+    "line": 710,
+    "header": "theorem completeness :\n    (I0 f0 eq0 (R := R)).comp (P0 f0 eq0 fin0) +\n      (I1 f1 eq1).comp (P1 f1 eq1 fin1) = LinearMap.id"
+  },
+  {
+    "module": "Proofs.EvaluatedMackeyInclusionAndProjectionMaps",
+    "declaration": "EvaluatedMackeyBinary.bisetAssembly",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/EvaluatedMackeyInclusionAndProjectionMaps.lean",
+    "line": 835,
+    "header": "theorem bisetAssembly {X0 X1 Y : Biset K H}\n    (f0 : X0.carrier → Y.carrier) (f1 : X1.carrier → Y.carrier)\n    (eq0 : ∀ g x, f0 (X0.act g x) = Y.act g (f0 x))\n    (eq1 : ∀ g x, f1 (X1.act g x) = Y.act g (f1 x))\n    (fin0 : ∀ y, Set.Finite {x | f0 x = y})\n    (fin1 : ∀ y, Set.Finite {x | f1 x = y})\n    (inj0 : Function.Injective f0) (inj1 : Function.Injective f1)\n    (disj : Disjoint (Set.range f0) (Set.range f1))\n    (cover : ∀ y, y ∈ Set.range f0 ∨ y ∈ Set.range f1)\n    {Z : Type (max u v)} [AddCommMonoid Z] [Module R Z]\n    (A : (Y.carrier →₀ R) ≃ₗ[R] Z) :\n    let j0 := A.toLinearMap.comp (I0 f0 eq0)\n    let j1 := A.toLinearMap.comp (I1 f1 eq1)\n    let q0 := (P0 f0 eq0 fin0).comp A.symm.toLinearMap\n    let q1 := (P1 f1 eq1 fin1).comp A.symm.toLinearMap\n    q0.comp j0 = LinearMap.id ∧ q1.comp j1 = LinearMap.id ∧\n    q0.comp j1 = 0 ∧ q1.comp j0 = 0 ∧\n    j0.comp q0 + j1.comp q1 = LinearMap.id ∧\n    (∃ E : Z ≃ₗ[R] ((X0.carrier →₀ R) × (X1.carrier →₀ R)),\n      (∀ x, E x = (q0 x, q1 x)) ∧\n      (∀ x0 x1, E.symm (x0, x1) = j0 x0 + j1 x1))"
+  },
+  {
+    "module": "MackeyDiagrams.Biset",
+    "declaration": "MackeyDiagrams.Biset.pair_balance",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/vendor/mackey-core/MackeyDiagrams/Biset.lean",
+    "line": 117,
+    "header": "theorem pair_balance (X : Biset K H) (Y : Biset H J)\n    (h : H) (x : X.carrier) (y : Y.carrier) :\n    pair X Y (X.act (1,h⁻¹) x) y = pair X Y x (Y.act (h,1) y)"
+  },
+  {
+    "module": "MackeyDiagrams.Linear",
+    "declaration": "MackeyDiagrams.Biset.Hom.ofFunction_single",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/vendor/mackey-core/MackeyDiagrams/Linear.lean",
+    "line": 84,
+    "header": "@[simp] theorem ofFunction_single (f : X.carrier → Y.carrier)\n    (hf : ∀ g x, f (X.act g x) = Y.act g (f x)) (x : X.carrier) (r : R) :\n    (ofFunction f hf : Hom R X Y).toLinearMap (Finsupp.single x r) = Finsupp.single (f x) r"
+  },
+  {
+    "module": "MackeyDiagrams.MackeyDirectSum",
+    "declaration": "MackeyDiagrams.orthogonalDirectSum",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/vendor/mackey-core/MackeyDiagrams/MackeyDirectSum.lean",
+    "line": 75,
+    "header": "noncomputable def orthogonalDirectSum : V ≃ₗ[R] (Π₀ j, W j)"
+  },
+  {
+    "module": "MackeyDiagrams.MackeyDirectSum",
+    "declaration": "MackeyDiagrams.orthogonalDirectSum_apply",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/vendor/mackey-core/MackeyDiagrams/MackeyDirectSum.lean",
+    "line": 106,
+    "header": "theorem orthogonalDirectSum_apply (x : V) (j : J) :\n    (orthogonalDirectSum inc proj finite sum diagonal offDiagonal x) j = proj j x"
+  },
+  {
+    "module": "MackeyDiagrams.MackeyOrthogonality",
+    "declaration": "MackeyDiagrams.Biset.Hom.inclusion_projection",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/vendor/mackey-core/MackeyDiagrams/MackeyOrthogonality.lean",
+    "line": 40,
+    "header": "theorem inclusion_projection (f : X.carrier → Y.carrier)\n    (equivariant : ∀ g x, f (X.act g x) = Y.act g (f x))\n    (finite : ∀ y, Set.Finite {x | f x = y}) (injective : Function.Injective f) :\n    ((ofFunction f equivariant : Hom R X Y).vertical (transfer R f equivariant finite)) =\n      id X"
+  },
+  {
+    "module": "MackeyDiagrams.MackeyOrthogonality",
+    "declaration": "MackeyDiagrams.Biset.Hom.projection_between_disjoint",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/vendor/mackey-core/MackeyDiagrams/MackeyOrthogonality.lean",
+    "line": 52,
+    "header": "theorem projection_between_disjoint (f : X.carrier → Y.carrier)\n    (equivariant : ∀ g x, f (X.act g x) = Y.act g (f x))\n    (finite : ∀ y, Set.Finite {x | f x = y}) {Z : Biset K H}\n    (g : Z.carrier → Y.carrier)\n    (equivariantG : ∀ s z, g (Z.act s z) = Y.act s (g z))\n    (disjoint : Disjoint (Set.range f) (Set.range g)) :\n    ((ofFunction g equivariantG : Hom R Z Y).vertical (transfer R f equivariant finite)) =\n      zero"
+  },
+  {
+    "module": "MackeyDiagrams.MackeyOrthogonality",
+    "declaration": "MackeyDiagrams.Biset.Hom.sum_partition_projections",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/vendor/mackey-core/MackeyDiagrams/MackeyOrthogonality.lean",
+    "line": 83,
+    "header": "theorem sum_partition_projections\n    (injective : ∀ i, Function.Injective (f i))\n    (partition : ∀ y, ∃! i, y ∈ Set.range (f i)) (x : Y.carrier →₀ R) :\n    let term := fun i : J =>\n      ((transfer R (f i) (equivariant i) (finite i)).vertical\n        (ofFunction (f i) (equivariant i))).toLinearMap x\n    ∃ h : Set.Finite (Function.support term), x = ∑ i ∈ h.toFinset, term i"
+  },
+  {
+    "module": "MackeyDiagrams.MackeySummand",
+    "declaration": "MackeyDiagrams.Generator.injective_mixedMultiplicationBasis",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/vendor/mackey-core/MackeyDiagrams/MackeySummand.lean",
+    "line": 14,
+    "header": "theorem injective_mixedMultiplicationBasis\n    (intersection : ∀ (k : K) (h : H),\n      a.toHom k = d.element * b.toHom h * d.element⁻¹ → k ∈ l.toHom.range) :\n    Function.Injective (mixedMultiplicationBasis a b l r d)"
+  },
+  {
+    "module": "MackeyDiagrams.MackeySummand",
+    "declaration": "MackeyDiagrams.Generator.mixedRange_eq_doubleCoset",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/vendor/mackey-core/MackeyDiagrams/MackeySummand.lean",
+    "line": 57,
+    "header": "theorem mixedRange_eq_doubleCoset (g : G) :\n    Generator.mixedPair a b g ∈ Set.range (mixedMultiplicationBasis a b l r d) ↔\n      ∃ (k : K) (h : H), g = a.toHom k * d.element * b.toHom h"
+  },
+  {
+    "module": "MackeyDiagrams.Mixed",
+    "declaration": "MackeyDiagrams.Generator.mixedEquiv",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/vendor/mackey-core/MackeyDiagrams/Mixed.lean",
+    "line": 44,
+    "header": "def mixedEquiv : ((Biset.restriction a).tensor (Biset.induction b)).carrier ≃ G"
+  },
+  {
+    "module": "MackeyDiagrams.Mixed",
+    "declaration": "MackeyDiagrams.Generator.mixedMultiplicationBasis",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/vendor/mackey-core/MackeyDiagrams/Mixed.lean",
+    "line": 53,
+    "header": "def mixedMultiplicationBasis :\n    ((Biset.induction l).tensor (Biset.restriction r)).carrier →\n      ((Biset.restriction a).tensor (Biset.induction b)).carrier"
+  },
+  {
+    "module": "MackeyDiagrams.Mixed",
+    "declaration": "MackeyDiagrams.Generator.mixedMultiplication_equivariant",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/vendor/mackey-core/MackeyDiagrams/Mixed.lean",
+    "line": 72,
+    "header": "theorem mixedMultiplication_equivariant (k : K × H)\n    (w : ((Biset.induction l).tensor (Biset.restriction r)).carrier) :\n    mixedMultiplicationBasis a b l r d (((Biset.induction l).tensor (Biset.restriction r)).act k w) =\n      ((Biset.restriction a).tensor (Biset.induction b)).act k (mixedMultiplicationBasis a b l r d w)"
+  },
+  {
+    "module": "MackeyDiagrams.Mixed",
+    "declaration": "MackeyDiagrams.Generator.mixedPair_mixedProduct",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/vendor/mackey-core/MackeyDiagrams/Mixed.lean",
+    "line": 36,
+    "header": "@[simp] theorem mixedPair_mixedProduct (z : ((Biset.restriction a).tensor (Biset.induction b)).carrier) :\n    mixedPair a b (mixedProduct a b z) = z"
+  },
+  {
+    "module": "MackeyDiagrams.Mixed",
+    "declaration": "MackeyDiagrams.Generator.mixedProduct_mixedPair",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/vendor/mackey-core/MackeyDiagrams/Mixed.lean",
+    "line": 32,
+    "header": "@[simp] theorem mixedProduct_mixedPair (x : G) : mixedProduct a b (mixedPair a b x) = x"
+  },
+  {
+    "module": "MackeyDiagrams.Mixed",
+    "declaration": "MackeyDiagrams.Generator.mixedProjection",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/vendor/mackey-core/MackeyDiagrams/Mixed.lean",
+    "line": 92,
+    "header": "def mixedProjection\n    (finite : ∀ z, Set.Finite {w | mixedMultiplicationBasis a b l r d w = z}) :\n    Biset.Hom R ((Biset.restriction a).tensor (Biset.induction b))\n      ((Biset.induction l).tensor (Biset.restriction r))"
+  },
+  {
+    "module": "MackeyDiagrams.MixedIdentities",
+    "declaration": "MackeyDiagrams.Biset.Hom.transfer_single",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/vendor/mackey-core/MackeyDiagrams/MixedIdentities.lean",
+    "line": 29,
+    "header": "@[simp] theorem transfer_single (f : X.carrier → Y.carrier)\n    (hf : ∀ g x, f (X.act g x) = Y.act g (f x))\n    (finite : ∀ y, Set.Finite {x | f x = y}) (y : Y.carrier) (r : R) :\n    (transfer R f hf finite).toLinearMap (Finsupp.single y r) =\n      r • transferBasis R f finite y"
+  },
+  {
+    "module": "MackeyDiagrams.Transfer",
+    "declaration": "MackeyDiagrams.Biset.Hom.transferBasis_apply",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/vendor/mackey-core/MackeyDiagrams/Transfer.lean",
+    "line": 41,
+    "header": "theorem transferBasis_apply (f : X.carrier → Y.carrier)\n    (finite : ∀ y, Set.Finite {x | f x = y}) (y : Y.carrier) (x : X.carrier)\n    [Decidable (f x = y)] :\n    transferBasis R f finite y x = if f x = y then 1 else 0"
+  },
+  {
+    "module": "Proofs.EndpointOrbitSizesAndAmplitudes",
+    "declaration": "OrbitSizes13.card_Q",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/EndpointOrbitSizesAndAmplitudes.lean",
+    "line": 109,
+    "header": "lemma card_Q : Fintype.card Q = 6 ^ 6"
+  },
+  {
+    "module": "Proofs.EndpointOrbitSizesAndAmplitudes",
+    "declaration": "OrbitSizes13.inv_mem_H",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/EndpointOrbitSizesAndAmplitudes.lean",
+    "line": 202,
+    "header": "lemma inv_mem_H {g : G} (hg : g ∈ H) : g⁻¹ ∈ H"
+  },
+  {
+    "module": "Proofs.TopVertexPotentialUpdate",
+    "declaration": "TopVertexPotentialUpdate",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/TopVertexPotentialUpdate.lean",
+    "line": 13,
+    "header": "theorem TopVertexPotentialUpdate : (\nlet G := Equiv.Perm (Fin 3)\nlet a : G := Equiv.swap 0 1\nlet H : Set G := {1, a}\nlet Q := Fin 2 × Fin 3 → G\nlet C := (Fin 3 × Fin 3 → G) × (Fin 2 × Fin 2 → G)\nlet z : G → Q → C := fun g q =>\n  (fun p =>\n    if p.1 = 0 then g * (q (0, p.2))⁻¹\n    else if p.1 = 1 then q (0, p.2) * (q (1, p.2))⁻¹\n    else q (1, p.2),\n   fun p => q (p.1, Fin.castSucc p.2) * (q (p.1, Fin.succ p.2))⁻¹)\nlet A : G → C → C := fun s w =>\n  (fun p =>\n    if p = (0, 2) then w.1 p * s⁻¹\n    else if p = (1, 2) then s * w.1 p\n    else w.1 p,\n   fun p => if p = (0, 1) then w.2 p * s⁻¹ else w.2 p)\n(∀ (g : G) (q : Q) (s : G),\n  z g (Function.update q (0, 2) (s * q (0, 2))) = A s (z g q)) ∧\n(∀ (s : G), s ∈ H → ∀ (w : C),\n  ((A s w).1 (0, 2) ∈ H ↔ w.1 (0, 2) ∈ H) ∧\n  ((A s w).1 (1, 2) ∈ H ↔ w.1 (1, 2) ∈ H))\n)"
+  },
+  {
+    "module": "Proofs.UniqueFlatPotentialReconstruction",
+    "declaration": "FlatPotentialReconstruction.flat_z",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/UniqueFlatPotentialReconstruction.lean",
+    "line": 47,
+    "header": "theorem flat_z (p : G × Potential G) : flat (z p)"
+  },
+  {
+    "module": "Proofs.VertexGaugePotentialActionAndEndpointOrbits",
+    "declaration": "VertexOrbits13.VG_isometry",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/VertexGaugePotentialActionAndEndpointOrbits.lean",
+    "line": 809,
+    "header": "lemma VG_isometry (f k : G → ℂ) :\n    innerC (VG f) (VG k) = ∑ g : G, star (f g) * k g"
+  },
+  {
+    "module": "Proofs.VertexGaugePotentialActionAndEndpointOrbits",
+    "declaration": "VertexOrbits13.VM_isometry",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/VertexGaugePotentialActionAndEndpointOrbits.lean",
+    "line": 814,
+    "header": "lemma VM_isometry (f k : M → ℂ) :\n    innerC (VM f) (VM k) = ∑ h : M, star (f h) * k h"
+  },
+  {
+    "module": "Proofs.EndpointOrbitSizesAndAmplitudes",
+    "declaration": "OrbitSizes13.mem_mixedTuples",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/EndpointOrbitSizesAndAmplitudes.lean",
+    "line": 197,
+    "header": "lemma mem_mixedTuples (q : Q) : q ∈ mixedTuples ↔ ∀ x : Fin 2, q x 2 ∈ H"
+  },
+  {
+    "module": "Proofs.RightBoundaryTranslationOfPotentials",
+    "declaration": "RightBoundaryTranslationOfPotentials",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/RightBoundaryTranslationOfPotentials.lean",
+    "line": 13,
+    "header": "theorem RightBoundaryTranslationOfPotentials : (\nlet G"
+  },
+  {
+    "module": "Proofs.FixedRecordSelectedTupleBijection",
+    "declaration": "FixedTuple13.W0_z",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/FixedRecordSelectedTupleBijection.lean",
+    "line": 127,
+    "header": "lemma W0_z (s g : G) (q : Q) :\n    W 0 s (z g q) = z g (Function.update q (0, 2) (s * q (0, 2)))"
+  },
+  {
+    "module": "Proofs.FixedRecordSelectedTupleBijection",
+    "declaration": "FixedTuple13.W1_z",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/FixedRecordSelectedTupleBijection.lean",
+    "line": 133,
+    "header": "lemma W1_z (s g : G) (q : Q) :\n    W 1 s (z g q) = z g (Function.update q (1, 2) (s * q (1, 2)))"
+  },
+  {
+    "module": "Proofs.EvaluatedMackeyInclusionAndProjectionMaps",
+    "declaration": "EvaluatedMackeyInclusionAndProjectionMaps",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/EvaluatedMackeyInclusionAndProjectionMaps.lean",
+    "line": 1000,
+    "header": "theorem EvaluatedMackeyInclusionAndProjectionMaps : (\nlet G := Equiv.Perm (Fin 3)\nlet a : G := Equiv.swap 0 1\nlet b : G := Equiv.swap 1 2\nlet H : Subgroup G := Subgroup.zpowers a\nlet T : Subgroup G := ⊤\nlet inc : MackeyDiagrams.ConjEmbedding H T"
+  },
+  {
+    "module": "Proofs.FullSixVectorMackeyEvaluation",
+    "declaration": "SixVectorLocal.adjoint_single",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/FullSixVectorMackeyEvaluation.lean",
+    "line": 15,
+    "header": "theorem adjoint_single {ι κ : Type} [Fintype ι] [Fintype κ]\n    [DecidableEq ι] [DecidableEq κ] (f : ι → κ) (g : κ) (j : ι) :\n    (Matrix.toEuclideanLin (fun (k : κ) (i : ι) =>\n      if k = f i then (1 : Complex) else 0)).adjoint\n      (EuclideanSpace.single g (1 : Complex)) j =\n      if g = f j then 1 else 0"
+  },
+  {
+    "module": "Proofs.FullSixVectorMackeyEvaluation",
+    "declaration": "SixVectorLocal.slices",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/FullSixVectorMackeyEvaluation.lean",
+    "line": 31,
+    "header": "theorem slices {ι W : Type} [Fintype ι] [AddCommGroup W] [Module Complex W]\n    (E : W ≃ₗ[Complex] (ι × ι →₀ Complex)) (x y : ι)\n    (hxy : x ≠ y) (hall : ∀ i : ι, i = x ∨ i = y)\n    (v : ι → ι → W)\n    (hv : ∀ i j, E (v i j) = Finsupp.single (i,j) 1) :\n    Module.finrank Complex W = 4 ∧\n    Module.finrank Complex (Submodule.span Complex ({v x x, v y x} : Set W)) = 2 ∧\n    Module.finrank Complex (Submodule.span Complex ({v x y, v y y} : Set W)) = 2 ∧\n    Disjoint (Submodule.span Complex ({v x x, v y x} : Set W))\n      (Submodule.span Complex ({v x y, v y y} : Set W)) ∧\n    Submodule.span Complex ({v x x, v y x} : Set W) ⊔\n      Submodule.span Complex ({v x y, v y y} : Set W) = ⊤"
+  },
+  {
+    "module": "Mathlib.LinearAlgebra.Dimension.StrongRankCondition",
+    "declaration": "Module.finrank_eq_card_basis",
+    "source": "/home/lazyinspirit/Projects/kronecker-parabolic-lean/.lake/packages/TauCeti/.lake/packages/mathlib/Mathlib/LinearAlgebra/Dimension/StrongRankCondition.lean",
+    "line": 438,
+    "header": "theorem finrank_eq_card_basis {ι : Type w} [Fintype ι] (h : Basis ι R M) :\n    finrank R M = Fintype.card ι"
+  },
+  {
+    "module": "Proofs.EvaluatedMackeyInclusionAndProjectionMaps",
+    "declaration": "EvaluatedMackeyRanges.f0_injective",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/EvaluatedMackeyInclusionAndProjectionMaps.lean",
+    "line": 257,
+    "header": "theorem f0_injective : Function.Injective f0"
+  },
+  {
+    "module": "Proofs.EvaluatedMackeyInclusionAndProjectionMaps",
+    "declaration": "EvaluatedMackeyRanges.f1_injective",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/EvaluatedMackeyInclusionAndProjectionMaps.lean",
+    "line": 260,
+    "header": "theorem f1_injective : Function.Injective f1"
+  },
+  {
+    "module": "Proofs.BalancedSummandHilbertIsometries",
+    "declaration": "BalancedHilbert.matrix_isometry",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/BalancedSummandHilbertIsometries.lean",
+    "line": 117,
+    "header": "lemma matrix_isometry {V W : Type*} [Fintype V] [Fintype W] [DecidableEq W]\n    (A : Matrix V W Complex) (hA : A.conjTranspose * A = 1) :\n    Isometry (Matrix.toEuclideanLin A)"
+  },
+  {
+    "module": "Proofs.BalancedSummandHilbertIsometries",
+    "declaration": "BalancedHilbert.cogram",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/BalancedSummandHilbertIsometries.lean",
+    "line": 102,
+    "header": "lemma cogram {V W : Type*} [Fintype W] [DecidableEq V]\n    (f : W → V) (hf : Function.Bijective f) :\n    basisMatrix f * (basisMatrix f).conjTranspose = 1"
+  },
+  {
+    "module": "Proofs.EvaluatedMackeyInclusionAndProjectionMaps",
+    "declaration": "EvaluatedMackeyLocal.balancedIdentityLinearEquiv_single",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/EvaluatedMackeyInclusionAndProjectionMaps.lean",
+    "line": 95,
+    "header": "@[simp] theorem balancedIdentityLinearEquiv_single {U : Type} [Group U]\n    (H : Subgroup U) (k h : H) (c : Complex) :\n    balancedIdentityLinearEquiv H (Finsupp.single\n      ((Biset.induction (ConjEmbedding.id H)).pair\n        (Biset.restriction (ConjEmbedding.id H)) k h) c) =\n      Finsupp.single (k * h) c"
+  },
+  {
+    "module": "Proofs.EvaluatedMackeyInclusionAndProjectionMaps",
+    "declaration": "EvaluatedMackeyLocal.balancedTrivialLinearEquiv_single",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/EvaluatedMackeyInclusionAndProjectionMaps.lean",
+    "line": 109,
+    "header": "@[simp] theorem balancedTrivialLinearEquiv_single {U : Type} [Group U]\n    {H : Subgroup U} (tr : ConjEmbedding (⊥ : Subgroup U) H) (k h : H) (c : Complex) :\n    balancedTrivialLinearEquiv tr (Finsupp.single\n      ((Biset.induction tr).pair (Biset.restriction tr) k h) c) =\n      Finsupp.single (k,h) c"
+  },
+  {
+    "module": "Proofs.RefinementToTheDesiredInstrument",
+    "declaration": "RefinedInstrument.rows_complete",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/RefinementToTheDesiredInstrument.lean",
+    "line": 90,
+    "header": "theorem rows_complete (f : (R × H) ≃ G) :\n    ∑ r, (row f r).conjTranspose * row f r = (1 : Matrix G G Complex)"
+  },
+  {
+    "module": "Proofs.RefinementToTheDesiredInstrument",
+    "declaration": "RefinedInstrument.Q_adjoint",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/RefinementToTheDesiredInstrument.lean",
+    "line": 98,
+    "header": "theorem Q_adjoint (r : R) : (Q (H := H) r).conjTranspose = Q (H := H) r"
+  },
+  {
+    "module": "Mathlib.LinearAlgebra.Matrix.ConjTranspose",
+    "declaration": "Matrix.conjTranspose_mul",
+    "source": "/home/lazyinspirit/Projects/kronecker-parabolic-lean/.lake/packages/TauCeti/.lake/packages/mathlib/Mathlib/LinearAlgebra/Matrix/ConjTranspose.lean",
+    "line": 348,
+    "header": "theorem conjTranspose_mul [Fintype n] [NonUnitalNonAssocSemiring α] [StarRing α] (M : Matrix m n α)\n    (N : Matrix n l α) : (M * N)ᴴ = Nᴴ * Mᴴ"
+  },
+  {
+    "module": "Proofs.VertexGaugePotentialActionAndEndpointOrbits",
+    "declaration": "VertexOrbits13.action_inv",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/VertexGaugePotentialActionAndEndpointOrbits.lean",
+    "line": 372,
+    "header": "lemma action_inv (v : V) (s : G) (c : C) : A v s⁻¹ (A v s c) = c"
+  },
+  {
+    "module": "Proofs.VertexGaugePotentialActionAndEndpointOrbits",
+    "declaration": "VertexOrbits13.allowed_inv",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/VertexGaugePotentialActionAndEndpointOrbits.lean",
+    "line": 379,
+    "header": "lemma allowed_inv {v : V} {s : G} (hs : allowed v s) : allowed v s⁻¹"
+  },
+  {
+    "module": "Proofs.LocalChecksSpecifyExactlyTheEndpointCodes",
+    "declaration": "LocalChecks13.endpoint",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/LocalChecksSpecifyExactlyTheEndpointCodes.lean",
+    "line": 649,
+    "header": "lemma endpoint :\n    (∀ i : I, Matrix.conjTranspose (inputChecks i) = inputChecks i ∧\n      inputChecks i * inputChecks i = inputChecks i) ∧\n    (∀ i j : I, inputChecks i * inputChecks j = inputChecks j * inputChecks i) ∧\n    (∀ i : O, Matrix.conjTranspose (outputChecks i) = outputChecks i ∧\n      outputChecks i * outputChecks i = outputChecks i) ∧\n    (∀ i j : O, outputChecks i * outputChecks j = outputChecks j * outputChecks i) ∧\n    (∀ ψ : C → ℂ, (∀ i : I, ψ ∈ Set.range (Matrix.mulVec (inputChecks i))) ↔\n      ψ ∈ Set.range (Matrix.mulVec VG)) ∧\n    (∀ ψ : C → ℂ, (∀ i : O, ψ ∈ Set.range (Matrix.mulVec (outputChecks i))) ↔\n      ψ ∈ Set.range (Matrix.mulVec VM)) ∧\n    Matrix.conjTranspose VG * VG = (1 : Matrix G G ℂ) ∧\n    Matrix.conjTranspose VM * VM = (1 : Matrix M M ℂ)"
+  },
+  {
+    "module": "Proofs.LocalChecksSpecifyExactlyTheEndpointCodes",
+    "declaration": "LocalChecks13.BB_commute",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/LocalChecksSpecifyExactlyTheEndpointCodes.lean",
+    "line": 550,
+    "header": "lemma BB_commute (p q : F) : B p * B q = B q * B p"
+  },
+  {
+    "module": "Proofs.FullSixVectorMackeyEvaluation",
+    "declaration": "FullSixVectorMackeyEvaluation",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/FullSixVectorMackeyEvaluation.lean",
+    "line": 96,
+    "header": "theorem FullSixVectorMackeyEvaluation : (\nlet G := Equiv.Perm (Fin 3)\nlet a : G := Equiv.swap 0 1\nlet b : G := Equiv.swap 1 2\nlet c : G := Equiv.swap 0 2\nlet H : Subgroup G := Subgroup.zpowers a\nlet T : Subgroup G := ⊤\nlet inc : MackeyDiagrams.ConjEmbedding H T"
+  },
+  {
+    "module": "Proofs.RefinementToTheDesiredInstrument",
+    "declaration": "RefinedMackeyCoordinates.ite_classical",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/RefinementToTheDesiredInstrument.lean",
+    "line": 240,
+    "header": "theorem ite_classical {A : Sort*} (P : Prop) (x y : A) (d : Decidable P) :\n    @ite A P d x y = @ite A P (Classical.propDecidable P) x y"
+  },
+  {
+    "module": "Proofs.EvaluatedMackeyInclusionAndProjectionMaps",
+    "declaration": "EvaluatedMackeyLocal.s3_memH",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/EvaluatedMackeyInclusionAndProjectionMaps.lean",
+    "line": 206,
+    "header": "theorem s3_memH :\n    ∀ g : Equiv.Perm (Fin 3),\n      g ∈ Subgroup.zpowers (Equiv.swap 0 1) ↔ g = 1 ∨ g = Equiv.swap 0 1"
+  },
+  {
+    "module": "Proofs.UndecoratedKrausSumIsNotTheCosetUnitary",
+    "declaration": "UndecoratedInstanceAdapters.representative_card",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/UndecoratedKrausSumIsNotTheCosetUnitary.lean",
+    "line": 62,
+    "header": "theorem representative_card :\n    Fintype.card {r : ActualCosetCoordinates.G // r ∈ ActualCosetCoordinates.Rset} = 3"
+  },
+  {
+    "module": "Proofs.UndecoratedKrausSumIsNotTheCosetUnitary",
+    "declaration": "UndecoratedInstanceAdapters.swap_eq",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/UndecoratedKrausSumIsNotTheCosetUnitary.lean",
+    "line": 56,
+    "header": "theorem swap_eq {α : Type*} (i j : DecidableEq α) (x y : α) :\n    @Equiv.swap α i x y = @Equiv.swap α j x y"
+  },
+  {
+    "module": "Proofs.EndpointOrbitSizesAndAmplitudes",
+    "declaration": "OrbitSizes13.card_G",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/EndpointOrbitSizesAndAmplitudes.lean",
+    "line": 107,
+    "header": "lemma card_G : Fintype.card G = 6"
+  },
+  {
+    "module": "Proofs.LocalChecksSpecifyExactlyTheEndpointCodes",
+    "declaration": "LocalChecks13.VG_column",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/LocalChecksSpecifyExactlyTheEndpointCodes.lean",
+    "line": 183,
+    "header": "lemma VG_column (g : G) (c : C) : VG c g = VertexOrbits13.bG g c"
+  },
+  {
+    "module": "Proofs.LocalChecksSpecifyExactlyTheEndpointCodes",
+    "declaration": "LocalChecks13.VM_column",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/LocalChecksSpecifyExactlyTheEndpointCodes.lean",
+    "line": 185,
+    "header": "lemma VM_column (h : M) (c : C) : VM c h = VertexOrbits13.bM h c"
+  },
+  {
+    "module": "Proofs.VertexGaugePotentialActionAndEndpointOrbits",
+    "declaration": "VertexOrbits13.bG_other",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/VertexGaugePotentialActionAndEndpointOrbits.lean",
+    "line": 611,
+    "header": "lemma bG_other (g k : G) (q : Q) :\n    bG k (z g q) = if k = g then 1/216 else 0"
+  },
+  {
+    "module": "Proofs.VertexGaugePotentialActionAndEndpointOrbits",
+    "declaration": "VertexOrbits13.bG_sum",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/VertexGaugePotentialActionAndEndpointOrbits.lean",
+    "line": 743,
+    "header": "lemma bG_sum (g : G) (F : C → ℂ) :\n    (∑ c : C, bG g c * F c) = (1/216) * ∑ q : Q, F (z g q)"
+  },
+  {
+    "module": "Proofs.TopEdgeProjectorScalarCompression",
+    "declaration": "TopCompression13.endpoint",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/TopEdgeProjectorScalarCompression.lean",
+    "line": 265,
+    "header": "lemma endpoint : ∀ x : Fin 3,\n    Matrix.conjTranspose LocalChecks13.VG * (P x * LocalChecks13.VG) =\n      (1/6 : ℂ) • (1 : Matrix G G ℂ) ∧\n    Matrix.conjTranspose LocalChecks13.VM * (P x * LocalChecks13.VM) =\n      (1/2 : ℂ) • (1 : Matrix M M ℂ)"
+  },
+  {
+    "module": "Proofs.TopEdgeProjectorScalarCompression",
+    "declaration": "TopCompression13.P_mulG",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/TopEdgeProjectorScalarCompression.lean",
+    "line": 196,
+    "header": "lemma P_mulG (x : Fin 3) (c : C) (g : G) :\n    (P x * LocalChecks13.VG) c g =\n      if c (Sum.inl (x,2)) = 1 then VertexOrbits13.bG g c else 0"
+  },
+  {
+    "module": "Proofs.KnillLaflammeSyndromeRecovery",
+    "declaration": "KnillLaflammeSyndromeRecovery",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/KnillLaflammeSyndromeRecovery.lean",
+    "line": 938,
+    "header": "theorem KnillLaflammeSyndromeRecovery : (\n∀ (HL HP HO : Type)\n  [NormedAddCommGroup HL] [InnerProductSpace Complex HL]\n  [FiniteDimensional Complex HL] [Nontrivial HL]\n  [NormedAddCommGroup HP] [InnerProductSpace Complex HP]\n  [FiniteDimensional Complex HP]\n  [NormedAddCommGroup HO] [InnerProductSpace Complex HO]\n  [FiniteDimensional Complex HO]\n  (V : LinearIsometry (RingHom.id Complex) HL HP)\n  (m : Nat)\n  (N : LinearMap (RingHom.id Complex)\n    (LinearMap (RingHom.id Complex) HP HP)\n    (LinearMap (RingHom.id Complex) HO HO))\n  (errorKraus : FiniteKrausRepresentation HP HO (Fin m) N),\n  let E"
+  },
+  {
+    "module": "Proofs.KnillLaflammeSyndromeRecovery",
+    "declaration": "KLTask4.comp_sum",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/KnillLaflammeSyndromeRecovery.lean",
+    "line": 674,
+    "header": "lemma comp_sum {ι : Type} (s : Finset ι) (A : ι → HL →ₗ[ℂ] HO)\n    {M : Type} [AddCommMonoid M] [Module ℂ M] (B : HO →ₗ[ℂ] M) :\n    B.comp (∑ i ∈ s, A i) = ∑ i ∈ s, B.comp (A i)"
+  },
+  {
+    "module": "Proofs.LocalChecksSpecifyExactlyTheEndpointCodes",
+    "declaration": "LocalChecks13.VG_gram",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/LocalChecksSpecifyExactlyTheEndpointCodes.lean",
+    "line": 199,
+    "header": "lemma VG_gram : Matrix.conjTranspose VG * VG = (1 : Matrix G G ℂ)"
+  },
+  {
+    "module": "Proofs.LocalChecksSpecifyExactlyTheEndpointCodes",
+    "declaration": "LocalChecks13.VM_gram",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/LocalChecksSpecifyExactlyTheEndpointCodes.lean",
+    "line": 205,
+    "header": "lemma VM_gram : Matrix.conjTranspose VM * VM = (1 : Matrix M M ℂ)"
+  },
+  {
+    "module": "Proofs.TwoEdgeErasureGraphProperties",
+    "declaration": "Erasure13.small_no_path",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/TwoEdgeErasureGraphProperties.lean",
+    "line": 218,
+    "header": "lemma small_no_path (S : Finset Edge) (hs : S.card ≤ 2) :\n    ¬ (graph S).Reachable L R"
+  },
+  {
+    "module": "Proofs.VertexGaugePotentialActionAndEndpointOrbits",
+    "declaration": "VertexOrbits13.inv_mem_H",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/VertexGaugePotentialActionAndEndpointOrbits.lean",
+    "line": 303,
+    "header": "lemma inv_mem_H {g : G} (hg : g ∈ H) : g⁻¹ ∈ H"
+  },
+  {
+    "module": "Proofs.VertexGaugePotentialActionAndEndpointOrbits",
+    "declaration": "VertexOrbits13.mul_mem_H",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/VertexGaugePotentialActionAndEndpointOrbits.lean",
+    "line": 300,
+    "header": "lemma mul_mem_H {g k : G} (hg : g ∈ H) (hk : k ∈ H) : g * k ∈ H"
+  },
+  {
+    "module": "Proofs.WeightThreeLogicalSignOperator",
+    "declaration": "WeightThreeSign13.H_supplier",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/WeightThreeLogicalSignOperator.lean",
+    "line": 369,
+    "header": "lemma H_supplier : H = VertexOrbits13.H"
+  },
+  {
+    "module": "Proofs.WeightThreeLogicalSignOperator",
+    "declaration": "WeightThreeSign13.VG_matrix_connection",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/WeightThreeLogicalSignOperator.lean",
+    "line": 407,
+    "header": "lemma VG_matrix_connection (g : G) (c : C) :\n    VG g c = LocalChecks13.VG c g"
+  },
+  {
+    "module": "Proofs.BothEndpointCodesHaveQuantumDistanceThree",
+    "declaration": "EndpointDistance13.exact_scalar_endpoint",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/BothEndpointCodesHaveQuantumDistanceThree.lean",
+    "line": 506,
+    "header": "theorem EndpointDistance13.exact_scalar_endpoint : (\nletI : (p : Prop) → Decidable p := Classical.propDecidable\nlet G := Equiv.Perm (Fin 3)\nlet a : G := Equiv.swap 0 1\nlet H : Finset G := {1, a}\nlet M := {h : G // h ∈ H}\nlet Potential := Fin 2 × Fin 3 → G\nlet Edge := Sum (Fin 3 × Fin 3) (Fin 2 × Fin 2)\nlet Configuration := Edge → G\nlet Operator := Matrix Configuration Configuration Complex\nlet z : G → Potential → Configuration := fun g q edge =>\n  match edge with\n  | Sum.inl (x, y) =>\n    if x = 0 then g * (q (0, y))⁻¹\n    else if x = 1 then q (0, y) * (q (1, y))⁻¹\n    else q (1, y)\n  | Sum.inr (x, y) =>\n    q (x, Fin.castSucc y) * (q (x, Fin.succ y))⁻¹\nlet mixedTuples : Finset Potential"
+  },
+  {
+    "module": "Proofs.BothEndpointCodesHaveQuantumDistanceThree",
+    "declaration": "EndpointDistance13.exact_recovery_endpoint",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/BothEndpointCodesHaveQuantumDistanceThree.lean",
+    "line": 1716,
+    "header": "theorem EndpointDistance13.exact_recovery_endpoint : (\nletI : (p : Prop) → Decidable p := Classical.propDecidable\nlet G := Equiv.Perm (Fin 3)\nlet a : G := Equiv.swap 0 1\nlet H : Finset G := {1, a}\nlet M := {h : G // h ∈ H}\nlet Potential := Fin 2 × Fin 3 → G\nlet Edge := Sum (Fin 3 × Fin 3) (Fin 2 × Fin 2)\nlet Configuration := Edge → G\nlet Operator := Matrix Configuration Configuration Complex\nlet z : G → Potential → Configuration := fun g q edge =>\n  match edge with\n  | Sum.inl (x, y) =>\n    if x = 0 then g * (q (0, y))⁻¹\n    else if x = 1 then q (0, y) * (q (1, y))⁻¹\n    else q (1, y)\n  | Sum.inr (x, y) =>\n    q (x, Fin.castSucc y) * (q (x, Fin.succ y))⁻¹\nlet mixedTuples : Finset Potential"
+  },
+  {
+    "module": "Proofs.BothEndpointCodesHaveQuantumDistanceThree",
+    "declaration": "EndpointDistance13.exact_distance_endpoint",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/BothEndpointCodesHaveQuantumDistanceThree.lean",
+    "line": 1566,
+    "header": "theorem EndpointDistance13.exact_distance_endpoint : (\nletI : (p : Prop) → Decidable p := Classical.propDecidable\nlet G := Equiv.Perm (Fin 3)\nlet a : G := Equiv.swap 0 1\nlet H : Finset G := {1, a}\nlet M := {h : G // h ∈ H}\nlet Potential := Fin 2 × Fin 3 → G\nlet Edge := Sum (Fin 3 × Fin 3) (Fin 2 × Fin 2)\nlet Configuration := Edge → G\nlet Operator := Matrix Configuration Configuration Complex\nlet z : G → Potential → Configuration := fun g q edge =>\n  match edge with\n  | Sum.inl (x, y) =>\n    if x = 0 then g * (q (0, y))⁻¹\n    else if x = 1 then q (0, y) * (q (1, y))⁻¹\n    else q (1, y)\n  | Sum.inr (x, y) =>\n    q (x, Fin.castSucc y) * (q (x, Fin.succ y))⁻¹\nlet mixedTuples : Finset Potential"
+  },
+  {
+    "module": "Mathlib.LinearAlgebra.Matrix.Trace",
+    "declaration": "Matrix.trace_mul_cycle",
+    "source": "/home/lazyinspirit/Projects/kronecker-parabolic-lean/.lake/packages/TauCeti/.lake/packages/mathlib/Mathlib/LinearAlgebra/Matrix/Trace.lean",
+    "line": 158,
+    "header": "theorem trace_mul_cycle [NonUnitalCommSemiring R] (A : Matrix m n R) (B : Matrix n p R)\n    (C : Matrix p m R) : trace (A * B * C) = trace (C * A * B)"
+  },
+  {
+    "module": "Proofs.EndpointOrbitSizesAndAmplitudes",
+    "declaration": "OrbitSizes13.b_not_H",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/EndpointOrbitSizesAndAmplitudes.lean",
+    "line": 251,
+    "header": "lemma b_not_H : b ∉ H"
+  },
+  {
+    "module": "Proofs.LocalChecksSpecifyExactlyTheEndpointCodes",
+    "declaration": "LocalChecks13.ite_decider",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/LocalChecksSpecifyExactlyTheEndpointCodes.lean",
+    "line": 607,
+    "header": "lemma ite_decider {α : Sort*} (P : Prop) (x y : α) (d : Decidable P) :\n    @ite α P d x y = @ite α P (Classical.propDecidable P) x y"
+  },
+  {
+    "module": "Proofs.VertexGaugePotentialActionAndEndpointOrbits",
+    "declaration": "VertexOrbits13.filter_decider",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/VertexGaugePotentialActionAndEndpointOrbits.lean",
+    "line": 123,
+    "header": "lemma filter_decider {α : Type*} (S : Finset α) (P : α → Prop) (d : DecidablePred P) :\n    @Finset.filter α P d S =\n      @Finset.filter α P (fun x => Classical.propDecidable (P x)) S"
+  },
+  {
+    "module": "Proofs.CorrelatedTwoEdgeMarginalDoesNotRevealTheQubit",
+    "declaration": "Correlated13.endpoint",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/CorrelatedTwoEdgeMarginalDoesNotRevealTheQubit.lean",
+    "line": 283,
+    "header": "lemma endpoint :\n    mixedTuples.card = 5184 ∧ allowed.card = 12 ∧\n    (∀ h : G, h ∈ H → ∀ q ∈ mixedTuples,\n      (labels h q).1 * (labels h q).2 = h * (q (0,2))⁻¹ ∧\n        (labels h q).1 * (labels h q).2 ∈ H) ∧\n    (∀ h : G, h ∈ H → ∀ p : P,\n      (mixedTuples.filter (fun q => labels h q = p)).card =\n        if p.1 * p.2 ∈ H then 432 else 0) ∧\n    (∀ h : G, h ∈ H → rho h = marginal) ∧\n    (∀ h h' : G, h ∈ H → h' ∈ H → rho h = rho h') ∧\n    marginal ≠ productMixed"
+  },
+  {
+    "module": "Proofs.CorrelatedTwoEdgeMarginalDoesNotRevealTheQubit",
+    "declaration": "Correlated13.allowed_card",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/CorrelatedTwoEdgeMarginalDoesNotRevealTheQubit.lean",
+    "line": 157,
+    "header": "lemma allowed_card : allowed.card = 12"
+  },
+  {
+    "module": "Proofs.QutritCosetReadoutIsUnitary",
+    "declaration": "QutritCosetReadoutIsUnitary",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/QutritCosetReadoutIsUnitary.lean",
+    "line": 100,
+    "header": "theorem QutritCosetReadoutIsUnitary : (\nlet G := Equiv.Perm (Fin 3)\nlet a : G := Equiv.swap 0 1\nlet b : G := Equiv.swap 1 2\nlet c : G := Equiv.swap 0 2\nlet H : Finset G := {1, a}\nlet R : Finset G := {1, b, c}\nlet rightCoset : G → Finset G := fun r => Finset.image (fun h => h * r) H\nlet labelsCosets : (G → ZMod 3) → Prop := fun f =>\n  ∀ x y : G, f x = f y ↔ rightCoset x = rightCoset y\nlet Q : G → LinearMap (RingHom.id Complex)\n    (EuclideanSpace Complex G) (EuclideanSpace Complex G) := fun s =>\n  Matrix.toEuclideanLin (fun x y : G =>\n    if x = y ∧ x ∈ rightCoset s then (1 : Complex) else 0)\nlet prepare : LinearMap (RingHom.id Complex)\n    (EuclideanSpace Complex G) (EuclideanSpace Complex (G × ZMod 3))"
+  },
+  {
+    "module": "Proofs.CoarseCosetReadoutPreservesPhase",
+    "declaration": "CoarsePhase.biUnion_decider",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/CoarseCosetReadoutPreservesPhase.lean",
+    "line": 327,
+    "header": "lemma biUnion_decider {α β : Type*} (s : Finset α) (f : α → Finset β)\n    (d : DecidableEq β) :\n    @Finset.biUnion α β d s f = @Finset.biUnion α β (Classical.decEq β) s f"
+  },
+  {
+    "module": "Proofs.CoarseCosetReadoutPreservesPhase",
+    "declaration": "CoarsePhase.canonical",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/CoarseCosetReadoutPreservesPhase.lean",
+    "line": 148,
+    "header": "theorem CoarsePhase.canonical : (\nlet G := Equiv.Perm (Fin 3)\nlet a : G := Equiv.swap 0 1\nlet b : G := Equiv.swap 1 2\nlet c : G := Equiv.swap 0 2\nlet H : Finset G := {1, a}\nlet R : Finset G := {1, b, c}\nlet M := {h : G // h ∈ H}\nlet rightCoset : G → Finset G := fun r => Finset.image (fun h => h * r) H\nlet J : G → Matrix G M Complex := fun r g h =>\n  if g = Subtype.val h * r then 1 else 0\nlet K : G → Matrix M G Complex := fun r => Matrix.conjTranspose (J r)\nlet ket : G → G → Complex := fun g x => if x = g then 1 else 0\nlet jointKet : (G × ZMod 3) → (G × ZMod 3) → Complex"
+  },
+  {
+    "module": "Proofs.FixedRecordSelectedTupleBijection",
+    "declaration": "FixedTuple13.bijOn",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/FixedRecordSelectedTupleBijection.lean",
+    "line": 205,
+    "header": "lemma bijOn (s₁ s₂ r g : G) (hg : g ∈ coset r) :\n    Set.BijOn (forward s₁ s₂ r) (↑(selected s₁ s₂ r g) : Set Q) (↑output : Set Q)"
+  },
+  {
+    "module": "Proofs.FixedRecordSelectedTupleBijection",
+    "declaration": "FixedTuple13.configuration_eq",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/FixedRecordSelectedTupleBijection.lean",
+    "line": 213,
+    "header": "lemma configuration_eq (s₁ s₂ r g : G)\n    (hr : r ∈ ({1, Equiv.swap 1 2, Equiv.swap 0 2} : Finset G)) (q : Q) :\n    branchConfiguration s₁ s₂ r g q = z (g * r⁻¹) (forward s₁ s₂ r q)"
+  },
+  {
+    "module": "Proofs.VertexGaugePotentialActionAndEndpointOrbits",
+    "declaration": "VertexOrbits13.pack_unpack",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/VertexGaugePotentialActionAndEndpointOrbits.lean",
+    "line": 192,
+    "header": "lemma pack_unpack (c : C) : pack (unpack c) = c"
+  },
+  {
+    "module": "Proofs.ExactFullLatticeBranchIdentity",
+    "declaration": "ActualBranchTransport.branch_column",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/ExactFullLatticeBranchIdentity.lean",
+    "line": 354,
+    "header": "theorem branch_column (s₁ s₂ r g : G) (out : C) :\n    (Bop s₁ s₂ r * VG) out g = (1/216 : Complex) *\n      ∑ q ∈ FixedTuple13.selected s₁ s₂ r g,\n        if out = branch s₁ s₂ r g q then 1 else 0"
+  },
+  {
+    "module": "Proofs.ExactFullLatticeBranchIdentity",
+    "declaration": "ActualBranchTransport.branch_identity",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/ExactFullLatticeBranchIdentity.lean",
+    "line": 379,
+    "header": "theorem branch_identity (s₁ s₂ r : G)\n    (hr : r ∈ ({1, Equiv.swap 1 2, Equiv.swap 0 2} : Finset G)) :\n    Bop s₁ s₂ r * VG = (1/3 : Complex) • (VM * K r)"
+  },
+  {
+    "module": "Proofs.KnownInputRetryCostAndWidthDependentYield",
+    "declaration": "WidthRetryAssembly.closed_endpoint",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/KnownInputRetryCostAndWidthDependentYield.lean",
+    "line": 1414,
+    "header": "lemma closed_endpoint : ReviewedEndpoint := conditional_endpoint proved_width_law\n\nend\nend WidthRetryAssembly\n\n\ntheorem KnownInputRetryCostAndWidthDependentYield : (\nletI : (p : Prop) → Decidable p := Classical.propDecidable\nletI : PartialOrder Complex := Complex.partialOrder\nlet G := Equiv.Perm (Fin 3)\nlet a : G := Equiv.swap 0 1\nlet b : G := Equiv.swap 1 2\nlet c : G := Equiv.swap 0 2\nlet H : Finset G := {1, a}\nlet representatives : Finset G := {1, b, c}\nlet R := {r : G // r ∈ representatives}\nlet Edge : Nat → Type := fun n =>\n  Sum (Fin (n + 1) × Fin 3) (Fin n × Fin 2)\nlet Configuration : Nat → Type := fun n => Edge n → G\nlet Potential : Nat → Type := fun n => Fin n × Fin 3 → G\nlet vertexPotential : (n : Nat) → G → Potential n → Fin (n + 2) → Fin 3 → G"
+  },
+  {
+    "module": "Proofs.KnownInputRetryCostAndWidthDependentYield",
+    "declaration": "WidthRetryAssembly.proved_width_law",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/KnownInputRetryCostAndWidthDependentYield.lean",
+    "line": 1408,
+    "header": "lemma proved_width_law : WidthProbabilityLaw"
+  },
+  {
+    "module": "Proofs.KnownInputRetryCostAndWidthDependentYield",
+    "declaration": "WidthRetry.retry_mean_nine",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/KnownInputRetryCostAndWidthDependentYield.lean",
+    "line": 373,
+    "header": "lemma retry_mean_nine {Ω : Type*} [MeasurableSpace Ω]\n    (μ : Measure Ω) [IsProbabilityMeasure μ]\n    (trial : ℕ → Ω → Bool) (hm : ∀ k, Measurable (trial k))\n    (hi : iIndepFun trial μ)\n    (hp : ∀ k, μ {ω | trial k ω = true} = ENNReal.ofReal ((3 : Real)^2)⁻¹) :\n    (∫⁻ ω, ∑' k : ℕ, if ∀ j : Fin k, trial j.val ω = false\n      then (1 : ENNReal) else 0 ∂μ) = 9"
+  },
+  {
+    "module": "Mathlib.MeasureTheory.Integral.Lebesgue.Add",
+    "declaration": "MeasureTheory.lintegral_tsum",
+    "source": "/home/lazyinspirit/Projects/kronecker-parabolic-lean/.lake/packages/TauCeti/.lake/packages/mathlib/Mathlib/MeasureTheory/Integral/Lebesgue/Add.lean",
+    "line": 362,
+    "header": "theorem lintegral_tsum [Countable β] {f : β → α → ℝ≥0∞} (hf : ∀ i, AEMeasurable (f i) μ) :\n    ∫⁻ a, ∑' i, f i a ∂μ = ∑' i, ∫⁻ a, f i a ∂μ"
+  },
+  {
+    "module": "Mathlib.Analysis.SpecificLimits.Basic",
+    "declaration": "ENNReal.tsum_geometric",
+    "source": "/home/lazyinspirit/Projects/kronecker-parabolic-lean/.lake/packages/TauCeti/.lake/packages/mathlib/Mathlib/Analysis/SpecificLimits/Basic.lean",
+    "line": 400,
+    "header": "theorem ENNReal.tsum_geometric (r : ℝ≥0∞) : ∑' n : ℕ, r ^ n = (1 - r)⁻¹"
+  },
+  {
+    "module": "Mathlib.LinearAlgebra.Matrix.Kronecker",
+    "declaration": "Matrix.mul_kronecker_mul",
+    "source": "/home/lazyinspirit/Projects/kronecker-parabolic-lean/.lake/packages/TauCeti/.lake/packages/mathlib/Mathlib/LinearAlgebra/Matrix/Kronecker.lean",
+    "line": 381,
+    "header": "theorem mul_kronecker_mul [Fintype m] [Fintype m'] [CommSemiring α] (A : Matrix l m α)\n    (B : Matrix m n α) (A' : Matrix l' m' α) (B' : Matrix m' n' α) :\n    (A * B) ⊗ₖ (A' * B') = A ⊗ₖ A' * B ⊗ₖ B'"
+  },
+  {
+    "module": "Proofs.LocalChecksSpecifyExactlyTheEndpointCodes",
+    "declaration": "LocalChecks13.output_common_range",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/LocalChecksSpecifyExactlyTheEndpointCodes.lean",
+    "line": 350,
+    "header": "lemma output_common_range (hid : ∀ i : O, outputChecks i * outputChecks i = outputChecks i)\n    (ψ : C → ℂ) :\n    (∀ i : O, ψ ∈ Set.range (Matrix.mulVec (outputChecks i))) ↔\n      ψ ∈ Set.range (Matrix.mulVec VM)"
+  },
+  {
+    "module": "Proofs.VertexGaugePotentialActionAndEndpointOrbits",
+    "declaration": "VertexOrbits13.A",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/VertexGaugePotentialActionAndEndpointOrbits.lean",
+    "line": 147,
+    "header": "def A : V → G → C → C"
+  },
+  {
+    "module": "Proofs.BinaryAbortRetainsNonidentityCosetCoherence",
+    "declaration": "BinaryAbort13.checkOrder_complete",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/BinaryAbortRetainsNonidentityCosetCoherence.lean",
+    "line": 519,
+    "header": "lemma checkOrder_complete (i : LocalChecks13.O) : i ∈ checkOrder"
+  },
+  {
+    "module": "Proofs.BinaryAbortRetainsNonidentityCosetCoherence",
+    "declaration": "BinaryAbort13.endpoint",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/BinaryAbortRetainsNonidentityCosetCoherence.lean",
+    "line": 564,
+    "header": "lemma endpoint : conclusion"
+  },
+  {
+    "module": "Proofs.VertexGaugePotentialActionAndEndpointOrbits",
+    "declaration": "VertexOrbits13.bM_other",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/VertexGaugePotentialActionAndEndpointOrbits.lean",
+    "line": 619,
+    "header": "lemma bM_other (h k : M) (q : Q) (hq : permitted q) :\n    bM k (z h.val q) = if k = h then 1/72 else 0"
+  },
+  {
+    "module": "Proofs.VertexGaugePotentialActionAndEndpointOrbits",
+    "declaration": "VertexOrbits13.bM_value",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/VertexGaugePotentialActionAndEndpointOrbits.lean",
+    "line": 544,
+    "header": "lemma bM_value (h : M) (c : C) :\n    bM h c = if ∃ q, permitted q ∧ z h.val q = c then 1/72 else 0"
+  },
+  {
+    "module": "Proofs.DedicatedAncillaFaultAndExcludedCommonControl",
+    "declaration": "DedicatedAncilla13.endpoint",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/DedicatedAncillaFaultAndExcludedCommonControl.lean",
+    "line": 358,
+    "header": "lemma endpoint : conclusion"
+  },
+  {
+    "module": "Proofs.DedicatedAncillaFaultAndExcludedCommonControl",
+    "declaration": "DedicatedAncilla13.P_bM",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/DedicatedAncillaFaultAndExcludedCommonControl.lean",
+    "line": 257,
+    "header": "lemma P_bM (k : M) : P (bM k) = bM k"
+  },
+  {
+    "module": "Proofs.LocalChecksSpecifyExactlyTheEndpointCodes",
+    "declaration": "LocalChecks13.insert_decider",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/LocalChecksSpecifyExactlyTheEndpointCodes.lean",
+    "line": 612,
+    "header": "lemma insert_decider {α : Type*} (a : α) (S : Finset α) (d : DecidableEq α) :\n    (letI : DecidableEq α := d; insert a S) =\n      (letI : DecidableEq α := Classical.decEq α; insert a S)"
+  },
+  {
+    "module": "Proofs.VertexGaugePotentialActionAndEndpointOrbits",
+    "declaration": "VertexOrbits13.bG_nonflat",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/VertexGaugePotentialActionAndEndpointOrbits.lean",
+    "line": 634,
+    "header": "lemma bG_nonflat (g : G) (c : C) (hc : ¬ flat c) : bG g c = 0"
+  },
+  {
+    "module": "Proofs.VertexGaugePotentialActionAndEndpointOrbits",
+    "declaration": "VertexOrbits13.bM_nonflat",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/VertexGaugePotentialActionAndEndpointOrbits.lean",
+    "line": 638,
+    "header": "lemma bM_nonflat (h : M) (c : C) (hc : ¬ flat c) : bM h c = 0"
+  },
+  {
+    "module": "Proofs.OffDiagonalFaultTermsAreRejected",
+    "declaration": "OffDiagonal13.endpoint",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/OffDiagonalFaultTermsAreRejected.lean",
+    "line": 664,
+    "header": "lemma endpoint (fast : Bool) (s₁ s₂ r : RecordSymbol)\n    (σ₁ σ₂ σR σM : Equiv.Perm (Fin 3)) (u v : G) (huv : u ≠ v) :\n    let ops := schedule fast s₁ s₂ r σ₁ σ₂ σR σM\n    (∀ (before after : List Operation) (e : E) (φ : G → Complex),\n      ops = before ++ after →\n      rawProject (run after (onEdge e (matrixUnit u v) (run before (rawVG φ)))) = 0) ∧\n    (∀ (before after : List Operation) (e : E) (m : LocalMatrix) (φ : G → Complex),\n      ops = before ++ [(e, (true, m))] ++ after →\n      rawProject (run after (onEdge e (matrixUnit u v) (run before (rawVG φ)))) = 0)"
+  },
+  {
+    "module": "Proofs.OffDiagonalFaultTermsAreRejected",
+    "declaration": "OffDiagonal13.VG_nonflat",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/OffDiagonalFaultTermsAreRejected.lean",
+    "line": 167,
+    "header": "lemma VG_nonflat (φ : G → Complex) (d : C) (hd : ¬ flat d) :\n    VG φ d = 0"
+  },
+  {
+    "module": "Proofs.VertexGaugePotentialActionAndEndpointOrbits",
+    "declaration": "VertexOrbits13.top_iff",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/VertexGaugePotentialActionAndEndpointOrbits.lean",
+    "line": 310,
+    "header": "lemma top_iff (g : G) (q : Q) : top (z g q) ↔ g ∈ H ∧ permitted q"
+  },
+  {
+    "module": "Proofs.TerminalMembershipRestoresMissingSelections",
+    "declaration": "sequentialFirstConjunct",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/TerminalMembershipRestoresMissingSelections.lean",
+    "line": 260,
+    "header": "theorem sequentialFirstConjunct : (\nletI : (p : Prop) → Decidable p"
+  },
+  {
+    "module": "Proofs.TerminalMembershipRestoresMissingSelections",
+    "declaration": "TerminalParallel.parallel_reviewed_conjunct",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/TerminalMembershipRestoresMissingSelections.lean",
+    "line": 481,
+    "header": "theorem parallel_reviewed_conjunct : (\nletI : (p : Prop) → Decidable p"
+  },
+  {
+    "module": "Proofs.LocalChecksSpecifyExactlyTheEndpointCodes",
+    "declaration": "LocalChecks13.mulVec_fintype",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/LocalChecksSpecifyExactlyTheEndpointCodes.lean",
+    "line": 631,
+    "header": "lemma mulVec_fintype {α β : Type*} [Finite β]\n    (P : Matrix α β ℂ) (d : Fintype β) :\n    (letI : Fintype β := d; Matrix.mulVec P) =\n      (letI : Fintype β := Fintype.ofFinite β; Matrix.mulVec P)"
+  },
+  {
+    "module": "Proofs.SharedClassicalControlCanInvalidateTheCertificate",
+    "declaration": "SharedControl13.endpoint",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/SharedClassicalControlCanInvalidateTheCertificate.lean",
+    "line": 245,
+    "header": "lemma endpoint : conclusion"
+  },
+  {
+    "module": "Proofs.SharedClassicalControlCanInvalidateTheCertificate",
+    "declaration": "SharedControl13.VM_boundary",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/SharedClassicalControlCanInvalidateTheCertificate.lean",
+    "line": 170,
+    "header": "lemma VM_boundary (c : C) (h : M) : VM (boundary c) h = VM c (flip h)"
+  },
+  {
+    "module": "Proofs.TriangularFluxAncillaExtraction",
+    "declaration": "TriangleFlux.graph_unitary",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/TriangularFluxAncillaExtraction.lean",
+    "line": 49,
+    "header": "lemma graph_unitary {X : Type*} [Fintype X] [DecidableEq X] (e : X ≃ X) :\n    Matrix.conjTranspose (graph e) * graph e = 1 ∧\n    graph e * Matrix.conjTranspose (graph e) = 1"
+  },
+  {
+    "module": "Proofs.TriangularFluxAncillaExtraction",
+    "declaration": "TriangleFlux.graph_comp",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/TriangularFluxAncillaExtraction.lean",
+    "line": 26,
+    "header": "lemma graph_comp {X Y Z : Type*} [Fintype Y] [DecidableEq Y] [DecidableEq Z] (g : Y → Z) (f : X → Y) :\n    graph g * graph f = graph (g ∘ f)"
+  },
+  {
+    "module": "Proofs.LocalCheckExtractionAndResourceCount",
+    "declaration": "LCE63.proved",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/LocalCheckExtractionAndResourceCount.lean",
+    "line": 1164,
+    "header": "lemma proved : conclusion"
+  },
+  {
+    "module": "Proofs.LocalCheckExtractionAndResourceCount",
+    "declaration": "LCE63.H_inv_mem",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/LocalCheckExtractionAndResourceCount.lean",
+    "line": 679,
+    "header": "lemma H_inv_mem {s : G} (hs : s ∈ H) : s⁻¹ ∈ H"
+  },
+  {
+    "module": "Proofs.ExactFullLatticeBranchIdentity",
+    "declaration": "ExactFullLatticeBranchIdentity",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/ExactFullLatticeBranchIdentity.lean",
+    "line": 498,
+    "header": "theorem ExactFullLatticeBranchIdentity : (\nletI : ∀ p : Prop, Decidable p := Classical.propDecidable\nlet G := Equiv.Perm (Fin 3)\nlet a : G := Equiv.swap 0 1\nlet b : G := Equiv.swap 1 2\nlet c : G := Equiv.swap 0 2\nlet H : Finset G := {1, a}\nlet representatives : Finset G := {1, b, c}\nlet R := {r : G // r ∈ representatives}\nlet M := {h : G // h ∈ H}\nlet Edge := Sum (Fin 3 × Fin 3) (Fin 2 × Fin 2)\nlet Configuration := Edge → G\nlet Potential := Fin 2 × Fin 3 → G\nlet Operator := Matrix Configuration Configuration Complex\nlet rightCoset : G → Finset G := fun r =>\n  Finset.image (fun h => h * r) H\nlet z : G → Potential → Configuration := fun g q edge =>\n  match edge with\n  | Sum.inl (x, y) =>\n    if x = 0 then g * (q (0, y))⁻¹\n    else if x = 1 then q (0, y) * (q (1, y))⁻¹\n    else q (1, y)\n  | Sum.inr (x, y) =>\n    q (x, Fin.castSucc y) * (q (x, Fin.succ y))⁻¹\nlet mixedTuples : Finset Potential"
+  },
+  {
+    "module": "Proofs.LocalChecksSpecifyExactlyTheEndpointCodes",
+    "declaration": "LocalChecksSpecifyExactlyTheEndpointCodes",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/LocalChecksSpecifyExactlyTheEndpointCodes.lean",
+    "line": 686,
+    "header": "theorem LocalChecksSpecifyExactlyTheEndpointCodes : (\nletI : ∀ p : Prop, Decidable p"
+  },
+  {
+    "module": "Proofs.SequentialMicroscopicWorkedBranch",
+    "declaration": "WorkedBranch.norm_two",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/SequentialMicroscopicWorkedBranch.lean",
+    "line": 105,
+    "header": "theorem norm_two {M : Type*} [Fintype M] [DecidableEq M]\n    (e a : M) (hne : e ≠ a) (α β : Complex) :\n    (∑ h : M, Complex.normSq\n      ((α • Pi.single e (1 : Complex) + β • Pi.single a (1 : Complex) : M → Complex) h)) =\n      Complex.normSq α + Complex.normSq β"
+  },
+  {
+    "module": "Proofs.SequentialMicroscopicWorkedBranch",
+    "declaration": "WorkedBranch.probability_gram",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/SequentialMicroscopicWorkedBranch.lean",
+    "line": 91,
+    "header": "theorem probability_gram {C M : Type*} [Fintype C] [Fintype M] [DecidableEq M]\n    (A : Matrix C M Complex) (hA : A.conjTranspose * A = 1) (v : M → Complex) :\n    ∑ c, Complex.normSq (A.mulVec v c) = ∑ h, Complex.normSq (v h)"
+  },
+  {
+    "module": "Proofs.ExactFullLatticeBranchIdentity",
+    "declaration": "FullBranchAdapters.swap_eq",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/ExactFullLatticeBranchIdentity.lean",
+    "line": 431,
+    "header": "theorem swap_eq {α : Type*} (i j : DecidableEq α) (x y : α) :\n    @Equiv.swap α i x y = @Equiv.swap α j x y"
+  },
+  {
+    "module": "Proofs.FixedRecordSelectedTupleBijection",
+    "declaration": "FixedTuple13.mem_coset",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/FixedRecordSelectedTupleBijection.lean",
+    "line": 117,
+    "header": "lemma mem_coset (g r : G) : g ∈ coset r ↔ g * r⁻¹ ∈ H"
+  },
+  {
+    "module": "Proofs.VertexGaugePotentialActionAndEndpointOrbits",
+    "declaration": "VertexOrbits13.inner_bM",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/VertexGaugePotentialActionAndEndpointOrbits.lean",
+    "line": 769,
+    "header": "lemma inner_bM (h k : M) : innerC (bM h) (bM k) = if h = k then 1 else 0"
+  },
+  {
+    "module": "Proofs.VertexGaugePotentialActionAndEndpointOrbits",
+    "declaration": "VertexOrbits13.orthonormal_linear",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/VertexGaugePotentialActionAndEndpointOrbits.lean",
+    "line": 784,
+    "header": "lemma orthonormal_linear {ι β : Type*} [Fintype ι] [Fintype β] [DecidableEq ι]\n    (B : ι → β → ℂ)\n    (hB : ∀ i j, (∑ b : β, star (B i b) * B j b) = if i = j then 1 else 0)\n    (f k : ι → ℂ) :\n    (∑ b : β, star (∑ i : ι, f i * B i b) * (∑ j : ι, k j * B j b)) =\n      ∑ i : ι, star (f i) * k i"
+  },
+  {
+    "module": "Proofs.ParallelAcceptedComponentForAnUnknownQubit",
+    "declaration": "UnknownParallel.D_linear",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/ParallelAcceptedComponentForAnUnknownQubit.lean",
+    "line": 159,
+    "header": "lemma D_linear (r : G) (α β : ℂ) (ψ φ : C → ℂ) :\n    D r (α • ψ + β • φ) = α • D r ψ + β • D r φ"
+  },
+  {
+    "module": "Proofs.ParallelAcceptedComponentForAnUnknownQubit",
+    "declaration": "UnknownParallel.H_fixed",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/ParallelAcceptedComponentForAnUnknownQubit.lean",
+    "line": 123,
+    "header": "lemma H_fixed : H = FixedTuple13.H"
+  },
+  {
+    "module": "Proofs.ExactFullLatticeBranchIdentity",
+    "declaration": "FullBranchAdapters.encoded_branch",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/ExactFullLatticeBranchIdentity.lean",
+    "line": 473,
+    "header": "theorem encoded_branch {C G M : Type*} [Fintype C] [Fintype G] [Fintype M]\n    (D : Matrix C C Complex) (VG : Matrix C G Complex)\n    (VM : Matrix C M Complex) (K : Matrix M G Complex)\n    (hbranch : D * VG = (1 / 3 : Complex) • (VM * K))\n    (ρ : Matrix G G Complex) :\n    D * (VG * ρ * VG.conjTranspose) * D.conjTranspose =\n      (1 / 9 : Complex) •\n        (VM * (K * ρ * K.conjTranspose) * VM.conjTranspose)"
+  },
+  {
+    "module": "Proofs.ParallelProtectedEndpointPrototypeWithHonestCost",
+    "declaration": "ParallelEndpoint13.amplify_complete",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/ParallelProtectedEndpointPrototypeWithHonestCost.lean",
+    "line": 169,
+    "header": "lemma amplify_complete (n : ℕ) (K : R → Matrix M L ℂ)\n    (h : ∑ r, (K r).conjTranspose * K r = 1) :\n    (∑ r, (kronecker (1 : Matrix (Fin n) (Fin n) ℂ) (K r)).conjTranspose *\n      kronecker (1 : Matrix (Fin n) (Fin n) ℂ) (K r)) = 1"
+  },
+  {
+    "module": "Proofs.ParallelProtectedEndpointPrototypeWithHonestCost",
+    "declaration": "ParallelEndpoint13.amplify_isometry",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/ParallelProtectedEndpointPrototypeWithHonestCost.lean",
+    "line": 162,
+    "header": "lemma amplify_isometry (n : ℕ) (W : Matrix C M ℂ)\n    (h : W.conjTranspose * W = 1) :\n    (kronecker (1 : Matrix (Fin n) (Fin n) ℂ) W).conjTranspose * kronecker (1 : Matrix (Fin n) (Fin n) ℂ) W = 1"
+  },
+  {
+    "module": "Mathlib.LinearAlgebra.Matrix.Trace",
+    "declaration": "Matrix.trace_mul_comm",
+    "source": "/home/lazyinspirit/Projects/kronecker-parabolic-lean/.lake/packages/TauCeti/.lake/packages/mathlib/Mathlib/LinearAlgebra/Matrix/Trace.lean",
+    "line": 155,
+    "header": "theorem trace_mul_comm [AddCommMonoid R] [CommMagma R] (A : Matrix m n R) (B : Matrix n m R) :\n    trace (A * B) = trace (B * A)"
+  },
+  {
+    "module": "Proofs.OffDiagonalFaultTermsAreRejected",
+    "declaration": "OffDiagonal13.flat_eq_of_agree_off",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/OffDiagonalFaultTermsAreRejected.lean",
+    "line": 120,
+    "header": "lemma flat_eq_of_agree_off (d c : C) (hd : flat d) (hc : flat c) (e : E)\n    (heq : ∀ f, f ≠ e → d f = c f) : d = c"
+  },
+  {
+    "module": "Proofs.OffDiagonalFaultTermsAreRejected",
+    "declaration": "OffDiagonal13.project_zero_of_flat_zero",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/OffDiagonalFaultTermsAreRejected.lean",
+    "line": 154,
+    "header": "lemma project_zero_of_flat_zero (ψ : C → Complex)\n    (hψ : ∀ c, flat c → ψ c = 0) : project ψ = 0"
+  },
+  {
+    "module": "Proofs.VertexGaugePotentialActionAndEndpointOrbits",
+    "declaration": "VertexOrbits13.flat_z",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/VertexGaugePotentialActionAndEndpointOrbits.lean",
+    "line": 215,
+    "header": "lemma flat_z (g : G) (q : Q) : flat (z g q)"
+  },
+  {
+    "module": "Proofs.OneRightmostEdgeChangeIsRejected",
+    "declaration": "RightEdge13.endpoint",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/OneRightmostEdgeChangeIsRejected.lean",
+    "line": 243,
+    "header": "theorem endpoint : conclusion"
+  },
+  {
+    "module": "Proofs.OneRightmostEdgeChangeIsRejected",
+    "declaration": "RightEdge13.a_ne_one",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/OneRightmostEdgeChangeIsRejected.lean",
+    "line": 110,
+    "header": "lemma a_ne_one : a ≠ (1 : G)"
+  },
+  {
+    "module": "Proofs.BothEndpointCodesHaveQuantumDistanceThree",
+    "declaration": "EndpointDistance13.VM_scalar",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/BothEndpointCodesHaveQuantumDistanceThree.lean",
+    "line": 480,
+    "header": "lemma VM_scalar (S : Finset Erasure13.Edge) (hs : S.card ≤ 2)\n    (O : Matrix C C ℂ) (hO : supported S O) :\n    ∃ c : ℂ, LocalChecks13.VM.conjTranspose * O * LocalChecks13.VM =\n      c • (1 : Matrix M M ℂ)"
+  },
+  {
+    "module": "Proofs.ExactFullLatticeBranchIdentity",
+    "declaration": "ActualBranchTransport.topAction_eq",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/ExactFullLatticeBranchIdentity.lean",
+    "line": 298,
+    "header": "theorem topAction_eq (j : Fin 2) (s : G) (cfg : C) :\n    topAction j s cfg = VertexOrbits13.A (j,2) s cfg"
+  },
+  {
+    "module": "Proofs.LocalChecksSpecifyExactlyTheEndpointCodes",
+    "declaration": "LocalChecks13.VG_mulVec",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/LocalChecksSpecifyExactlyTheEndpointCodes.lean",
+    "line": 192,
+    "header": "lemma VG_mulVec (f : G → ℂ) : Matrix.mulVec VG f = VertexOrbits13.VG f"
+  },
+  {
+    "module": "Proofs.OffDiagonalFaultTermsAreRejected",
+    "declaration": "OffDiagonal13.evolve_append",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/OffDiagonalFaultTermsAreRejected.lean",
+    "line": 212,
+    "header": "lemma evolve_append (ss ts : List Step) (c : C) :\n    evolve (ss ++ ts) c = evolve ts (evolve ss c)"
+  },
+  {
+    "module": "Proofs.TwoEdgeErasureGraphProperties",
+    "declaration": "Erasure13.Edge",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/TwoEdgeErasureGraphProperties.lean",
+    "line": 41,
+    "header": "abbrev Edge := Sum (Fin 3 × Fin 3) (Fin 2 × Fin 2)\ndef L : Vertex := Sum.inl 0\ndef R : Vertex := Sum.inl 1\ndef src : Edge → Vertex := fun e =>\n  match e with\n  | Sum.inl (x, y) =>\n      if x = 0 then L\n      else if x = 1 then Sum.inr (0, y)\n      else Sum.inr (1, y)\n  | Sum.inr (x, y) => Sum.inr (x, Fin.castSucc y)\ndef tgt : Edge → Vertex := fun e =>\n  match e with\n  | Sum.inl (x, y) =>\n      if x = 0 then Sum.inr (0, y)\n      else if x = 1 then Sum.inr (1, y)\n      else R\n  | Sum.inr (x, y) => Sum.inr (x, Fin.succ y)\ndef graph (T : Finset Edge) : SimpleGraph Vertex"
+  },
+  {
+    "module": "Proofs.VertexGaugePotentialActionAndEndpointOrbits",
+    "declaration": "VertexOrbits13.bM_zero",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/VertexGaugePotentialActionAndEndpointOrbits.lean",
+    "line": 530,
+    "header": "lemma bM_zero (h : M) (c : C)\n    (hc : ¬ ∃ q, permitted q ∧ z h.val q = c) : bM h c = 0"
+  },
+  {
+    "module": "Proofs.HeraldedCoherentCorrectnessUnderOneFault",
+    "declaration": "HeraldedAssembly13.reviewed_endpoint",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/HeraldedCoherentCorrectnessUnderOneFault.lean",
+    "line": 1171,
+    "header": "theorem reviewed_endpoint (diagonalInsertion : InsertedDiagonal)\n    (diagonalReplacement : ReplacedDiagonal) : (\nletI : ∀ p : Prop, Decidable p := Classical.propDecidable\nlet G := Equiv.Perm (Fin 3)\nlet a : G := Equiv.swap 0 1\nlet b : G := Equiv.swap 1 2\nlet c : G := Equiv.swap 0 2\nlet H : Finset G := {1, a}\nlet representatives : Finset G := {1, b, c}\nlet RecordSymbol := {r : G // r ∈ representatives}\nlet Logical := {h : G // h ∈ H}\nlet Edge := Sum (Fin 3 × Fin 3) (Fin 2 × Fin 2)\nlet Configuration := Edge → G\nlet Potential := Fin 2 × Fin 3 → G\nlet Operator := Matrix Configuration Configuration Complex\nlet LocalMatrix := Matrix G G Complex\nlet Operation := Edge × (Bool × LocalMatrix)\nlet top : Fin 3 → Edge := fun x => Sum.inl (x, 2)\nlet z : G → Potential → Configuration := fun g q e =>\n  match e with\n  | Sum.inl (x, y) =>\n    if x = 0 then g * (q (0, y))⁻¹\n    else if x = 1 then q (0, y) * (q (1, y))⁻¹\n    else q (1, y)\n  | Sum.inr (x, y) =>\n    q (x, Fin.castSucc y) * (q (x, Fin.succ y))⁻¹\nlet mixedTuples : Finset Potential"
+  },
+  {
+    "module": "Proofs.HeraldedCoherentCorrectnessUnderOneFault",
+    "declaration": "HeraldedFinal13.diagonalInsertion",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/HeraldedCoherentCorrectnessUnderOneFault.lean",
+    "line": 1341,
+    "header": "lemma diagonalInsertion : HeraldedAssembly13.InsertedDiagonal"
+  },
+  {
+    "module": "Proofs.HeraldedCoherentCorrectnessUnderOneFault",
+    "declaration": "HeraldedFinal13.diagonalReplacement",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/HeraldedCoherentCorrectnessUnderOneFault.lean",
+    "line": 1346,
+    "header": "lemma diagonalReplacement : HeraldedAssembly13.ReplacedDiagonal"
+  },
+  {
+    "module": "Mathlib.LinearAlgebra.TensorProduct.Map",
+    "declaration": "LinearMap.rTensor_comp",
+    "source": "/home/lazyinspirit/Projects/kronecker-parabolic-lean/.lake/packages/TauCeti/.lake/packages/mathlib/Mathlib/LinearAlgebra/TensorProduct/Map.lean",
+    "line": 474,
+    "header": "theorem rTensor_comp : (g.comp f).rTensor M = (g.rTensor M).comp (f.rTensor M)"
+  },
+  {
+    "module": "Mathlib.LinearAlgebra.TensorProduct.Map",
+    "declaration": "LinearMap.rTensor_smul",
+    "source": "/home/lazyinspirit/Projects/kronecker-parabolic-lean/.lake/packages/TauCeti/.lake/packages/mathlib/Mathlib/LinearAlgebra/TensorProduct/Map.lean",
+    "line": 464,
+    "header": "theorem rTensor_smul (r : R) (f : N →ₗ[R] P) : (r • f).rTensor M = r • f.rTensor M"
+  },
+  {
+    "module": "Proofs.SingleFaultCertificateForTheParallelFastPath",
+    "declaration": "FastCertificate13.K_mulVec",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/SingleFaultCertificateForTheParallelFastPath.lean",
+    "line": 1123,
+    "header": "lemma K_mulVec (r : OffDiagonal13.RecordSymbol) (φ : G → Complex) :\n    (Kraw r).mulVec φ = fun h => φ (h.val * r.val)"
+  },
+  {
+    "module": "Proofs.SingleFaultCertificateForTheParallelFastPath",
+    "declaration": "FastCertificate13.W_one",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/SingleFaultCertificateForTheParallelFastPath.lean",
+    "line": 834,
+    "header": "lemma W_one (j : Fin 2) : ActualBranchTransport.Wop j 1 = 1"
+  },
+  {
+    "module": "Proofs.SharedClassicalControlCanInvalidateTheCertificate",
+    "declaration": "SharedControl13.aa",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/SharedClassicalControlCanInvalidateTheCertificate.lean",
+    "line": 112,
+    "header": "lemma aa : a * a = 1 := Equiv.swap_mul_self (0 : Fin 3) 1\nlemma ai : a⁻¹ = a := Equiv.swap_inv (0 : Fin 3) 1\n\ndef shift (q : Q) : Q := fun v => q v * a\ndef boundary (c : C) : C := fun e =>\n  match e with\n  | Sum.inl (x, _) => if x = 2 then c e * a⁻¹ else c e\n  | Sum.inr _ => c e\n\ndef flip (h : M) : M := ⟨h.val * a, VertexOrbits13.mul_mem_H h.property\n  (by simp [H])⟩\n\ndef fault : Matrix C C ℂ := fun out inp => if out = boundary inp then 1 else 0\ndef logical : Matrix M M ℂ := fun out inp => if out.val = inp.val * a then 1 else 0\n\nlemma shift_shift (q : Q) : shift (shift q) = q"
+  },
+  {
+    "module": "Proofs.CommonControllerUndetectedBellStateFlip",
+    "declaration": "Bell13.endpoint",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/CommonControllerUndetectedBellStateFlip.lean",
+    "line": 238,
+    "header": "lemma endpoint : conclusion"
+  },
+  {
+    "module": "Proofs.CommonControllerUndetectedBellStateFlip",
+    "declaration": "Bell13.P_col",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/CommonControllerUndetectedBellStateFlip.lean",
+    "line": 185,
+    "header": "lemma P_col (h : Fin 2) : P (fun d => VM d h) = fun d => VM d h"
+  },
+  {
+    "module": "Proofs.LocalCheckExtractionAndResourceCount",
+    "declaration": "LCE63.a_ne_one",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/LocalCheckExtractionAndResourceCount.lean",
+    "line": 950,
+    "header": "lemma a_ne_one : a ≠ 1"
+  },
+  {
+    "module": "Proofs.LocalCheckExtractionAndResourceCount",
+    "declaration": "LCE63.controlled_sandwich",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/LocalCheckExtractionAndResourceCount.lean",
+    "line": 1039,
+    "header": "lemma controlled_sandwich {D A : Type*} [Fintype D] [DecidableEq D]\n    [Fintype A] [DecidableEq A] (u : A → Complex) (f : A → D → D) :\n    let P : Matrix (D × A) D Complex := fun out inp =>\n      if out.1 = inp then u out.2 else 0\n    let U := TriangleFlux.graph (fun p : D × A => (f p.2 p.1, p.2))\n    ∀ c d, (Matrix.conjTranspose P * (U * P)) c d =\n      ∑ s : A, star (u s) * u s * (if c = f s d then 1 else 0)"
+  },
+  {
+    "module": "Proofs.TriangularFluxAncillaExtraction",
+    "declaration": "TriangleFlux.diag_mulVec",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/TriangularFluxAncillaExtraction.lean",
+    "line": 107,
+    "header": "lemma diag_mulVec {D : Type*} [Fintype D] [DecidableEq D]\n    (P : D → Prop) [DecidablePred P] (ψ : D → Complex) :\n    Matrix.mulVec (fun p q : D => if p = q ∧ P q then (1 : Complex) else 0) ψ =\n      fun q => if P q then ψ q else 0"
+  },
+  {
+    "module": "Proofs.ExplicitVertexAndFluxAcceptedExtraction",
+    "declaration": "EV64.proved",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/ExplicitVertexAndFluxAcceptedExtraction.lean",
+    "line": 201,
+    "header": "lemma proved : conclusion"
+  },
+  {
+    "module": "Proofs.ExplicitVertexAndFluxAcceptedExtraction",
+    "declaration": "EV64.H_card",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/ExplicitVertexAndFluxAcceptedExtraction.lean",
+    "line": 110,
+    "header": "lemma H_card : H.card = 2"
+  },
+  {
+    "module": "Proofs.EndpointOrbitSizesAndAmplitudes",
+    "declaration": "OrbitSizes13.joint_injective",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/EndpointOrbitSizesAndAmplitudes.lean",
+    "line": 93,
+    "header": "lemma joint_injective : Function.Injective (fun p : G × Q => z p.1 p.2)"
+  },
+  {
+    "module": "Proofs.SharedClassicalControlCanInvalidateTheCertificate",
+    "declaration": "SharedControl13.boundary_z",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/SharedClassicalControlCanInvalidateTheCertificate.lean",
+    "line": 147,
+    "header": "lemma boundary_z (g : G) (q : Q) :\n    boundary (z g q) = z (g * a) (shift q)"
+  },
+  {
+    "module": "Proofs.SharedClassicalControlCanInvalidateTheCertificate",
+    "declaration": "SharedControl13.shift_mem",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/SharedClassicalControlCanInvalidateTheCertificate.lean",
+    "line": 139,
+    "header": "lemma shift_mem (q : Q) (hq : q ∈ mixedTuples) : shift q ∈ mixedTuples"
+  },
+  {
+    "module": "Proofs.ExactFiniteConfigurationAudit",
+    "declaration": "FiniteAudit13.exact_assemble",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/ExactFiniteConfigurationAudit.lean",
+    "line": 598,
+    "header": "theorem FiniteAudit13.exact_assemble : (FiniteAudit13.SequentialCounts → FiniteAudit13.MarginalEquality →\n  FiniteAudit13.ReadoutAudit → FiniteAudit13.ParallelCounts → (\nletI : ∀ p : Prop, Decidable p"
+  },
+  {
+    "module": "Proofs.ExactFiniteConfigurationAudit",
+    "declaration": "FiniteAudit13.sequential_counts",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/ExactFiniteConfigurationAudit.lean",
+    "line": 926,
+    "header": "lemma sequential_counts : SequentialCounts"
+  },
+  {
+    "module": "Proofs.ExactFiniteConfigurationAudit",
+    "declaration": "FiniteAudit13.parallel_counts",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/ExactFiniteConfigurationAudit.lean",
+    "line": 1274,
+    "header": "lemma parallel_counts : ParallelCounts"
+  },
+  {
+    "module": "Proofs.ParallelProtectedEndpointPrototypeWithHonestCost",
+    "declaration": "ParallelProtectedEndpointPrototypeWithHonestCost",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/ParallelProtectedEndpointPrototypeWithHonestCost.lean",
+    "line": 203,
+    "header": "theorem ParallelProtectedEndpointPrototypeWithHonestCost : (\nletI : (p : Prop) → Decidable p := Classical.propDecidable\nletI : PartialOrder Complex := Complex.partialOrder\nlet G := Equiv.Perm (Fin 3)\nlet a : G := Equiv.swap 0 1\nlet b : G := Equiv.swap 1 2\nlet c : G := Equiv.swap 0 2\nlet H : Finset G := {1, a}\nlet representatives : Finset G := {1, b, c}\nlet R := {r : G // r ∈ representatives}\nlet M := {h : G // h ∈ H}\nlet Edge := Sum (Fin 3 × Fin 3) (Fin 2 × Fin 2)\nlet Configuration := Edge → G\nlet Potential := Fin 2 × Fin 3 → G\nlet Operator := Matrix Configuration Configuration Complex\nlet z : G → Potential → Configuration := fun g q edge =>\n  match edge with\n  | Sum.inl (x, y) =>\n    if x = 0 then g * (q (0, y))⁻¹\n    else if x = 1 then q (0, y) * (q (1, y))⁻¹\n    else q (1, y)\n  | Sum.inr (x, y) =>\n    q (x, Fin.castSucc y) * (q (x, Fin.succ y))⁻¹\nlet mixedTuples : Finset Potential"
+  },
+  {
+    "module": "Proofs.ReferenceEntangledParallelBranch",
+    "declaration": "ReferenceBranch13.ent_not_product",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/ReferenceEntangledParallelBranch.lean",
+    "line": 199,
+    "header": "lemma ent_not_product (W : Matrix C M ℂ) (hw : W.conjTranspose * W = 1)\n    (f : M → G) (hf : Function.Injective f) (t : ℂ) (ht : t ≠ 0)\n    (h k : M) (hk : h ≠ k) :\n    ¬ ∃ (u : G → ℂ) (v : C → ℂ), ent W f t = fun x => u x.1 * v x.2"
+  },
+  {
+    "module": "Proofs.ReferenceEntangledParallelBranch",
+    "declaration": "ReferenceBranch13.ent_norm",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/ReferenceEntangledParallelBranch.lean",
+    "line": 134,
+    "header": "lemma ent_norm (W : Matrix C M ℂ) (hw : W.conjTranspose * W = 1)\n    (f : M → G) (t : ℂ) : normSq (ent W f t) =\n      Fintype.card M * Complex.normSq t"
+  },
+  {
+    "module": "Proofs.LocalChecksSpecifyExactlyTheEndpointCodes",
+    "declaration": "LocalChecks13.TT_commute",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/LocalChecksSpecifyExactlyTheEndpointCodes.lean",
+    "line": 556,
+    "header": "lemma TT_commute (x y : Fin 3) :\n    membership x * membership y = membership y * membership x"
+  },
+  {
+    "module": "Proofs.RefinementToTheDesiredInstrument",
+    "declaration": "ActualCosetCoordinates.G",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/RefinementToTheDesiredInstrument.lean",
+    "line": 158,
+    "header": "abbrev G := Equiv.Perm (Fin 3)\nabbrev a : G := Equiv.swap 0 1\nabbrev b : G := Equiv.swap 1 2\nabbrev c : G := Equiv.swap 0 2\nabbrev H : Subgroup G := Subgroup.zpowers a\nabbrev aH : H := ⟨a, Subgroup.mem_zpowers a⟩\ndef Rset : Finset G := {1, b, c}\nabbrev R := {r : G // r ∈ Rset}\nabbrev r0 : R := ⟨1, by simp [Rset]⟩\nabbrev rb : R := ⟨b, by simp [Rset]⟩\nabbrev rc : R := ⟨c, by simp [Rset]⟩\n\nnoncomputable instance : Fintype H := Fintype.ofFinite H\nnoncomputable instance : Fintype R := Fintype.ofFinite R\n\ntheorem H_cases (h : H) : h = 1 ∨ h = aH"
+  },
+  {
+    "module": "Proofs.CompletePhysicalQuantumInstrument",
+    "declaration": "CompleteInstrument13.reviewedCompleteness",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/CompletePhysicalQuantumInstrument.lean",
+    "line": 669,
+    "header": "theorem CompleteInstrument13.reviewedCompleteness : (\nletI : ∀ p : Prop, Decidable p"
+  },
+  {
+    "module": "Proofs.CompletePhysicalQuantumInstrument",
+    "declaration": "CompleteInstrument13.reviewedAccepted",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/CompletePhysicalQuantumInstrument.lean",
+    "line": 512,
+    "header": "theorem CompleteInstrument13.reviewedAccepted : (\nletI : ∀ p : Prop, Decidable p"
+  },
+  {
+    "module": "Proofs.HeraldedCoherentCorrectnessUnderOneFault",
+    "declaration": "HeraldedAssembly13.assemble",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/HeraldedCoherentCorrectnessUnderOneFault.lean",
+    "line": 1091,
+    "header": "lemma assemble (diagonalInsertion : InsertedDiagonal)\n    (diagonalReplacement : ReplacedDiagonal)\n    (s₁ s₂ r : OffDiagonal13.RecordSymbol) (σ₁ σ₂ σR : Equiv.Perm (Fin 3))\n    (before after : List OffDiagonal13.Operation) (e : E) (m : Matrix G G Complex)\n    (hcut : (OffDiagonal13.schedule false s₁ s₂ r σ₁ σ₂ σR 1 = before ++ after) ∨\n      ∃ ideal : Matrix G G Complex,\n        OffDiagonal13.schedule false s₁ s₂ r σ₁ σ₂ σR 1 =\n          before ++ [(e, (true, ideal))] ++ after) :\n    ∃ scalar : Complex,\n      Praw * runMatrix after (onEdge e m * runMatrix before 1) * LocalChecks13.VG =\n        scalar • (LocalChecks13.VM * Kraw r)"
+  },
+  {
+    "module": "Proofs.HeraldedCoherentCorrectnessUnderOneFault",
+    "declaration": "HeraldedConnections13.diagonal_onEdge_mulVec",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/HeraldedCoherentCorrectnessUnderOneFault.lean",
+    "line": 948,
+    "header": "lemma diagonal_onEdge_mulVec (e : E) (d : G → Complex) (ψ : C → Complex) :\n    (onEdge e (Matrix.diagonal d)).mulVec ψ = diagonal e d ψ"
+  },
+  {
+    "module": "Proofs.OffDiagonalFaultTermsAreRejected",
+    "declaration": "OffDiagonal13.execute_support",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/OffDiagonalFaultTermsAreRejected.lean",
+    "line": 238,
+    "header": "lemma execute_support (ss : List Step) (ψ : Vector) (d : C)\n    (h : execute ss ψ d ≠ 0) :\n    ∃ c : C, ψ c ≠ 0 ∧ d = evolve ss c"
+  },
+  {
+    "module": "Proofs.OffDiagonalFaultTermsAreRejected",
+    "declaration": "OffDiagonal13.schedule_forget",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/OffDiagonalFaultTermsAreRejected.lean",
+    "line": 655,
+    "header": "lemma schedule_forget (fast : Bool) (s₁ s₂ r : RecordSymbol)\n    (σ₁ σ₂ σR σM : Equiv.Perm (Fin 3)) :\n    (richSchedule fast s₁ s₂ r σ₁ σ₂ σR σM).map Step.forget =\n      schedule fast s₁ s₂ r σ₁ σ₂ σR σM"
+  },
+  {
+    "module": "Proofs.WrongReadoutRejectionAndScalarAcceptedPhase",
+    "declaration": "WrongPhase13.branch_nonzero",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/WrongReadoutRejectionAndScalarAcceptedPhase.lean",
+    "line": 312,
+    "header": "lemma branch_nonzero : LocalChecks13.VM * K r₀ ≠ 0"
+  },
+  {
+    "module": "Proofs.WrongReadoutRejectionAndScalarAcceptedPhase",
+    "declaration": "WrongPhase13.cosets_disjoint",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/WrongReadoutRejectionAndScalarAcceptedPhase.lean",
+    "line": 128,
+    "header": "lemma cosets_disjoint (x : G) (hx : x ∈ H) :\n    x * (Equiv.swap (0 : Fin 3) 2)⁻¹ ∉ H"
+  },
+  {
+    "module": "Proofs.OffDiagonalFaultTermsAreRejected",
+    "declaration": "OffDiagonal13.evolve_agree_off",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/OffDiagonalFaultTermsAreRejected.lean",
+    "line": 266,
+    "header": "lemma evolve_agree_off (ss : List Step) (d c : C) (e : E)\n    (h : ∀ f, f ≠ e → d f = c f) :\n    ∀ f, f ≠ e → evolve ss d f = evolve ss c f"
+  },
+  {
+    "module": "Proofs.SingleFaultCertificateForTheParallelFastPath",
+    "declaration": "FastCertificate13.certificate",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/SingleFaultCertificateForTheParallelFastPath.lean",
+    "line": 1167,
+    "header": "lemma certificate : conclusion"
+  },
+  {
+    "module": "Proofs.FaultyBinaryAcceptReportIsFilteredByTerminalChecks",
+    "declaration": "FaultyBinary13.endpoint",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/FaultyBinaryAcceptReportIsFilteredByTerminalChecks.lean",
+    "line": 313,
+    "header": "lemma endpoint : conclusion"
+  },
+  {
+    "module": "Proofs.FaultyBinaryAcceptReportIsFilteredByTerminalChecks",
+    "declaration": "FaultyBinary13.branch_execute",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/FaultyBinaryAcceptReportIsFilteredByTerminalChecks.lean",
+    "line": 189,
+    "header": "lemma branch_execute (r : RecordSymbol) (m : LocalMatrix) (ψ : Vector) :\n    reportedPassBranch r m ψ =\n      OffDiagonal13.execute (suffix r) (onEdge (top 0) m ψ)"
+  },
+  {
+    "module": "Proofs.RefinementToTheDesiredInstrument",
+    "declaration": "ActualCosetCoordinates.H_cases",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/RefinementToTheDesiredInstrument.lean",
+    "line": 173,
+    "header": "theorem H_cases (h : H) : h = 1 ∨ h = aH"
+  },
+  {
+    "module": "Proofs.RefinementToTheDesiredInstrument",
+    "declaration": "ActualCosetCoordinates.R_cases",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/RefinementToTheDesiredInstrument.lean",
+    "line": 179,
+    "header": "theorem R_cases (r : R) : r = r0 ∨ r = rb ∨ r = rc"
+  },
+  {
+    "module": "Proofs.CompletelyEvaluatedNonstabilizerOutput",
+    "declaration": "FourierExample.endpoint",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/CompletelyEvaluatedNonstabilizerOutput.lean",
+    "line": 702,
+    "header": "lemma endpoint : conclusion"
+  },
+  {
+    "module": "Proofs.CompletelyEvaluatedNonstabilizerOutput",
+    "declaration": "PureStateGram.normSq_mulVec",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/CompletelyEvaluatedNonstabilizerOutput.lean",
+    "line": 127,
+    "header": "theorem normSq_mulVec (V : Matrix C L Complex)\n    (hV : V.conjTranspose * V = 1) (v : L → Complex) :\n    (∑ c, Complex.normSq (Matrix.mulVec V v c)) = ∑ i, Complex.normSq (v i)"
+  },
+  {
+    "module": "Proofs.CompletelyEvaluatedNonstabilizerOutput",
+    "declaration": "FreshInputRetry.expected_attempts_five_over_fiftyfour",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/CompletelyEvaluatedNonstabilizerOutput.lean",
+    "line": 231,
+    "header": "theorem expected_attempts_five_over_fiftyfour\n    (hs : ∀ k, μ {ω | trial k ω = true} = (5/54 : ℝ≥0∞)) :\n    (∫⁻ ω, ∑' k : Nat,\n      if ∀ j : Fin k, trial j.val ω = false then (1 : ℝ≥0∞) else 0 ∂μ) =\n        (54/5 : ℝ≥0∞)"
+  },
+  {
+    "module": "Proofs.CompletePhysicalQuantumInstrument",
+    "declaration": "CompletePhysicalQuantumInstrument",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/CompletePhysicalQuantumInstrument.lean",
+    "line": 897,
+    "header": "theorem CompletePhysicalQuantumInstrument : (\nletI : ∀ p : Prop, Decidable p"
+  },
+  {
+    "module": "Proofs.ParallelProtectedEndpointPrototypeWithHonestCost",
+    "declaration": "ParallelEndpoint13.trace_fintype",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/ParallelProtectedEndpointPrototypeWithHonestCost.lean",
+    "line": 193,
+    "header": "lemma trace_fintype {A : Type*} [Finite A] (X : Matrix A A ℂ) (d : Fintype A) :\n    (letI : Fintype A := d; Matrix.trace X) =\n      (letI : Fintype A := Fintype.ofFinite A; Matrix.trace X)"
+  },
+  {
+    "module": "Proofs.CompleteInstrumentRecordTree",
+    "declaration": "RootRecordTree.accepted_card",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/CompleteInstrumentRecordTree.lean",
+    "line": 51,
+    "header": "lemma accepted_card (t0 : T) :\n    (Finset.univ.filter (fun l : Sum (A × R) (R × T) =>\n      match l with | .inl _ => False | .inr p => p.2 = t0)).card = Fintype.card R"
+  },
+  {
+    "module": "Proofs.CompleteInstrumentRecordTree",
+    "declaration": "RootRecordTree.card_fintype",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/CompleteInstrumentRecordTree.lean",
+    "line": 21,
+    "header": "lemma card_fintype {α : Type*} [Finite α] (d : Fintype α) :\n    @Fintype.card α d = @Fintype.card α (Fintype.ofFinite α)"
+  },
+  {
+    "module": "Proofs.CompletePhysicalQuantumInstrument",
+    "declaration": "CompleteInstrument13.bit_effect_sum",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/CompletePhysicalQuantumInstrument.lean",
+    "line": 113,
+    "header": "lemma bit_effect_sum (P : Matrix X X ℂ)\n    (hsa : P.conjTranspose = P) (hid : P * P = P) :\n    ∑ b : Fin 2, (bit P b).conjTranspose * bit P b = 1"
+  },
+  {
+    "module": "Proofs.CompletePhysicalQuantumInstrument",
+    "declaration": "CompleteInstrument13.seq_effect_complete",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/CompletePhysicalQuantumInstrument.lean",
+    "line": 134,
+    "header": "lemma seq_effect_complete (n : ℕ) (P : Fin n → Matrix X X ℂ)\n    (hsa : ∀ i, (P i).conjTranspose = P i)\n    (hid : ∀ i, P i * P i = P i) :\n    ∑ κ : Fin n → Fin 2, (seq P κ).conjTranspose * seq P κ = 1"
+  },
+  {
+    "module": "Proofs.LocalCheckExtractionAndResourceCount",
+    "declaration": "LocalCheckExtractionAndResourceCount",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/LocalCheckExtractionAndResourceCount.lean",
+    "line": 1189,
+    "header": "theorem LocalCheckExtractionAndResourceCount : (\nletI : ∀ p : Prop, Decidable p"
+  },
+  {
+    "module": "Proofs.LocalCheckExtractionAndResourceCount",
+    "declaration": "LCE63.accepted_flux",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/LocalCheckExtractionAndResourceCount.lean",
+    "line": 916,
+    "header": "lemma accepted_flux (p : F) : accepted (Sum.inl (Sum.inl p)) = B p"
+  },
+  {
+    "module": "Proofs.LocalChecksSpecifyExactlyTheEndpointCodes",
+    "declaration": "LocalChecks13.output_idempotent",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/LocalChecksSpecifyExactlyTheEndpointCodes.lean",
+    "line": 406,
+    "header": "lemma output_idempotent (i : O) : outputChecks i * outputChecks i = outputChecks i"
+  },
+  {
+    "module": "Proofs.LocalChecksSpecifyExactlyTheEndpointCodes",
+    "declaration": "LocalChecks13.output_selfAdjoint",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/LocalChecksSpecifyExactlyTheEndpointCodes.lean",
+    "line": 435,
+    "header": "lemma output_selfAdjoint (i : O) : Matrix.conjTranspose (outputChecks i) = outputChecks i"
+  },
+  {
+    "module": "Proofs.BinaryLudersVerifierAndCompletionDistinction",
+    "declaration": "FreshExactReviewedFirstCheck",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/BinaryLudersVerifierAndCompletionDistinction.lean",
+    "line": 2138,
+    "header": "theorem FreshExactReviewedFirstCheck : (\nletI : ∀ p : Prop, Decidable p"
+  },
+  {
+    "module": "Proofs.BinaryLudersVerifierAndCompletionDistinction",
+    "declaration": "NativeSubgroupSecond",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/BinaryLudersVerifierAndCompletionDistinction.lean",
+    "line": 2556,
+    "header": "theorem NativeSubgroupSecond :\nletI : ∀ p : Prop, Decidable p"
+  },
+  {
+    "module": "Proofs.BinaryLudersVerifierAndCompletionDistinction",
+    "declaration": "NativeSG.proved",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/BinaryLudersVerifierAndCompletionDistinction.lean",
+    "line": 2542,
+    "header": "lemma proved : conclusion"
+  },
+  {
+    "module": "Mathlib.LinearAlgebra.Matrix.DotProduct",
+    "declaration": "Matrix.conjTranspose_mul_self_eq_zero",
+    "source": "/home/lazyinspirit/Projects/kronecker-parabolic-lean/.lake/packages/TauCeti/.lake/packages/mathlib/Mathlib/LinearAlgebra/Matrix/DotProduct.lean",
+    "line": 111,
+    "header": "lemma conjTranspose_mul_self_eq_zero {n} {A : Matrix m n R} : Aᴴ * A = 0 ↔ A = 0"
+  },
+  {
+    "module": "Mathlib.Logic.Equiv.Basic",
+    "declaration": "Equiv.piCongrLeft_symm_apply",
+    "source": "/home/lazyinspirit/Projects/kronecker-parabolic-lean/.lake/packages/TauCeti/.lake/packages/mathlib/Mathlib/Logic/Equiv/Basic.lean",
+    "line": 857,
+    "header": "lemma piCongrLeft_symm_apply (g : ∀ b, P b) (a : α) :\n    (piCongrLeft P e).symm g a = g (e a)"
+  },
+  {
+    "module": "Proofs.CoarseCosetReadoutPreservesPhase",
+    "declaration": "CoarseCosetReadoutPreservesPhase",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/CoarseCosetReadoutPreservesPhase.lean",
+    "line": 360,
+    "header": "theorem CoarseCosetReadoutPreservesPhase : (\nletI : (p : Prop) → Decidable p := Classical.propDecidable\nlet G := Equiv.Perm (Fin 3)\nlet a : G := Equiv.swap 0 1\nlet b : G := Equiv.swap 1 2\nlet c : G := Equiv.swap 0 2\nlet H : Finset G := {1, a}\nlet R : Finset G := {1, b, c}\nlet M := {h : G // h ∈ H}\nlet rightCoset : G → Finset G := fun r => Finset.image (fun h => h * r) H\nlet J : G → Matrix G M Complex := fun r g h =>\n  if g = Subtype.val h * r then 1 else 0\nlet K : G → Matrix M G Complex := fun r => Matrix.conjTranspose (J r)\nlet ket : G → G → Complex := fun g x => if x = g then 1 else 0\nlet jointKet : (G × ZMod 3) → (G × ZMod 3) → Complex"
+  },
+  {
+    "module": "Proofs.FiniteKrausQuantumOperations",
+    "declaration": "FiniteKrausQuantumOperations",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/FiniteKrausQuantumOperations.lean",
+    "line": 6,
+    "header": "theorem FiniteKrausQuantumOperations : (\nletI : PartialOrder Complex := Complex.partialOrder\n∀ (A B I : Type) [Fintype A] [Fintype B] [Fintype I],\n  letI : DecidableEq A := Classical.typeDecidableEq A\n  ∀ (M : I → Matrix B A Complex),\n    Finset.sum Finset.univ (fun i => Matrix.conjTranspose (M i) * M i) =\n      (1 : Matrix A A Complex) →\n    let Φ := S3PhysicslibCompat.ofKraus M M\n    S3PhysicslibCompat.IsCompletelyPositive Φ ∧\n    S3PhysicslibCompat.IsTracePreserving Φ ∧\n    (∀ ρ : Matrix A A Complex,\n      Matrix.PosSemidef ρ → Matrix.trace ρ = 1 →\n      (Matrix.PosSemidef (Φ ρ) ∧ Matrix.trace (Φ ρ) = 1) ∧\n      (∀ i : I, 0 ≤ Complex.re\n        (Matrix.trace (M i * ρ * Matrix.conjTranspose (M i)))) ∧\n      Finset.sum Finset.univ (fun i => Complex.re\n        (Matrix.trace (M i * ρ * Matrix.conjTranspose (M i)))) = 1)\n)"
+  },
+  {
+    "module": "Proofs.PhysicalInstrumentQuantumMechanicsConnection",
+    "declaration": "PhysicalDensityBridge.encoded_branch_weight",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/PhysicalInstrumentQuantumMechanicsConnection.lean",
+    "line": 141,
+    "header": "theorem encoded_branch_weight\n    (D : Matrix C C Complex) (VG : Matrix C G Complex)\n    (VM : Matrix C M Complex) (K : Matrix M G Complex)\n    (hbranch : D * VG = (1 / 3 : Complex) • (VM * K))\n    (hVM : VM.conjTranspose * VM = 1) (ρ : Matrix G G Complex) :\n    (Matrix.trace (D * (VG * ρ * VG.conjTranspose) * D.conjTranspose)).re =\n      (Matrix.trace (K * ρ * K.conjTranspose)).re / 9"
+  },
+  {
+    "module": "Proofs.PhysicalInstrumentQuantumMechanicsConnection",
+    "declaration": "PhysicalDensityBridge.total_accepted_weight",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/PhysicalInstrumentQuantumMechanicsConnection.lean",
+    "line": 152,
+    "header": "theorem total_accepted_weight\n    (D : R → Matrix C C Complex) (VG : Matrix C G Complex)\n    (VM : Matrix C M Complex) (K : R → Matrix M G Complex)\n    (hbranch : ∀ r, D r * VG = (1 / 3 : Complex) • (VM * K r))\n    (hVM : VM.conjTranspose * VM = 1)\n    (hK : ∑ r, (K r).conjTranspose * K r = 1)\n    (ρ : Matrix G G Complex) (hρ : ρ.PosSemidef) (htrace : ρ.trace = 1) :\n    ∑ r, (Matrix.trace (D r * (VG * ρ * VG.conjTranspose) *\n      (D r).conjTranspose)).re = (1 / 9 : Real)"
+  },
+  {
+    "module": "Proofs.PhysicalInstrumentQuantumMechanicsConnection",
+    "declaration": "PhysicalDensityBridge.rejected_weight",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/PhysicalInstrumentQuantumMechanicsConnection.lean",
+    "line": 168,
+    "header": "theorem rejected_weight {Record : Type*} [Fintype Record]\n    (accepted : R → Record) (haccepted : Function.Injective accepted)\n    (weight : Record → Real) (htotal : ∑ rec, weight rec = 1)\n    (hpass : ∑ r, weight (accepted r) = (1 / 9 : Real)) :\n    ∑ rec ∈ Finset.univ.filter (fun rec => rec ∉ Set.range accepted),\n      weight rec = (8 / 9 : Real)"
+  },
+  {
+    "module": "Mathlib.LinearAlgebra.Matrix.PosDef",
+    "declaration": "Matrix.PosSemidef.mul_mul_conjTranspose_same",
+    "source": "/home/lazyinspirit/Projects/kronecker-parabolic-lean/.lake/packages/TauCeti/.lake/packages/mathlib/Mathlib/LinearAlgebra/Matrix/PosDef.lean",
+    "line": 361,
+    "header": "lemma mul_mul_conjTranspose_same {A : Matrix n n R} (hA : PosSemidef A) (B : Matrix m n R) :\n    PosSemidef (B * A * Bᴴ)"
+  }
+]

@@ -1,12 +1,12 @@
 {
   "authority": "Auxiliary root checkpoint only; revalidate against native state, receipts, lock and current files.",
-  "objective": "Finish QEC construction English PDF, all69 native endpoints/actual-link graph, fresh closed-type audit, final editorial badge/citations and public push. Task active; latest user said Continue.",
+  "objective": "Requested QEC construction, English PDF and native endpoint/dependency verification completed; final staged checks and authorized public push remain.",
   "directory": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean",
   "public_repo": "https://github.com/Alphabeta-Math/s3-young-boundary-recovery-lean",
-  "last_public_commit": "6a0df2e",
+  "last_public_commit": "c421748",
   "registered": 69,
   "remaining": [],
-  "controller_exec_session": 41490,
+  "controller_exec_session": null,
   "coordinator": "01a23d59-36df-7813-b34f-31685a8b1864",
   "external_helper": "/root/binary_export",
   "leased_native_slot": null,
@@ -17,11 +17,11 @@
     "physical": "research/physical-endpoint-connection/verification.json (native now registered)",
     "magic": "research/magic-endpoint-connection/verification.json (native now registered)"
   },
-  "binary_status": "Full exact endpoint native registered. All69 isolated fresh literal @ type checks exited0/standard3 via tools/run-type-audit.py, actualexec41961; receipt evidence/final-endpoint-type-audit-result.json. Aggregate import attempt failed duplicate helper names and is archived; no unified build claim.",
-  "paper": "Still current frozen19p/no tick; wait native same coordinator graphverified and controller41490 exit/lockrelease. Then tools/finalize-paper.py prepare, build twice, inspect/bind, final source integrity report, staged bindings and public push.",
+  "binary_status": "All69 native proofs and fresh isolated exact @ type checks passed. Same coordinator actual-link graph accepted after metadata-only correction. Controller37560 exited0; no active native/external workers or lock.",
+  "paper": "Final20p PDF rebuilt twice, sampledvisualchecked includingdisclaimer/citations/tick/diagrams/foundations, allsource/PDFhashesbound via evidence/english-current.json and final-editorial-update.json. Runtime verifyguidance removed. Finalcommit/push pending.",
   "final_checks": "Native all69 current hashes and same coordinator actual-link graph; tools/prepare-type-audit.py then actual bounded compiler/axiom result; native controller exit/lock release; final editorial-only transforms, rebuild twice/inspect PDF, source integrity report, staged-source/receipt checks, commit+push. Native complete=false is expected deferCloseout; no overall Step5 claim.",
   "source_findings": "Unused Preskill repeatability counterexample in source/quantum-foundation-reference-check.md must be linked in final report. Generated-only missing-U Lean translation was repaired and independently reviewed; English already correct, no paper theorem change.",
   "scope": "Finite heralded 13-sextit S3-to-H Young boundary prototype with d3, p1/9, trusted terminal checks. No general noisy-QEC/threshold solution or worldwide priority. Physicslib exact compatibility port+postulates; no site action in this run.",
-  "last_revalidated": "2026-12-05T02:12:57.164776+00:00",
+  "last_revalidated": "2026-12-05T02:34:44.501403+00:00",
   "external_helper_status": "completed; no active independent assistants"
 }

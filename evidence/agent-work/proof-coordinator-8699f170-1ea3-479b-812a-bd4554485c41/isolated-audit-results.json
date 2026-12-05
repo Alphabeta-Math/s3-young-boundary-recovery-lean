@@ -1,0 +1,485 @@
+[
+  {
+    "id": "YoungSubgroupHasNoSubnormalChain",
+    "code": 1,
+    "seconds": 1.57,
+    "data": false,
+    "error": "isolated-audits/YoungSubgroupHasNoSubnormalChain.lean:38:2: error: Type mismatch\n  liftIO (IO.println (\"AUDIT \" ++ j.compress))\nhas type\n  CommandElabM Unit\nbut is expected to have type\n  TermElabM ?m.2\n"
+  },
+  {
+    "id": "RightCosetPartitionAndPhasePreservingBranch",
+    "code": 1,
+    "seconds": 3.15,
+    "data": false,
+    "error": "isolated-audits/RightCosetPartitionAndPhasePreservingBranch.lean:38:2: error: Type mismatch\n  liftIO (IO.println (\"AUDIT \" ++ j.compress))\nhas type\n  CommandElabM Unit\nbut is expected to have type\n  TermElabM ?m.2\n"
+  },
+  {
+    "id": "ActualParabolicSpecialization",
+    "code": 1,
+    "seconds": 4.36,
+    "data": false,
+    "error": "isolated-audits/ActualParabolicSpecialization.lean:38:2: error: Type mismatch\n  liftIO (IO.println (\"AUDIT \" ++ j.compress))\nhas type\n  CommandElabM Unit\nbut is expected to have type\n  TermElabM ?m.2\n"
+  },
+  {
+    "id": "ParabolicCellStabilizerEvaluation",
+    "code": 1,
+    "seconds": 3.98,
+    "data": false,
+    "error": "isolated-audits/ParabolicCellStabilizerEvaluation.lean:38:2: error: Type mismatch\n  liftIO (IO.println (\"AUDIT \" ++ j.compress))\nhas type\n  CommandElabM Unit\nbut is expected to have type\n  TermElabM ?m.2\n"
+  },
+  {
+    "id": "EvaluatedMackeyInclusionAndProjectionMaps",
+    "code": 1,
+    "seconds": 3.61,
+    "data": false,
+    "error": "isolated-audits/EvaluatedMackeyInclusionAndProjectionMaps.lean:38:2: error: Type mismatch\n  liftIO (IO.println (\"AUDIT \" ++ j.compress))\nhas type\n  CommandElabM Unit\nbut is expected to have type\n  TermElabM ?m.2\n"
+  },
+  {
+    "id": "FullSixVectorMackeyEvaluation",
+    "code": 1,
+    "seconds": 3.52,
+    "data": false,
+    "error": "isolated-audits/FullSixVectorMackeyEvaluation.lean:38:2: error: Type mismatch\n  liftIO (IO.println (\"AUDIT \" ++ j.compress))\nhas type\n  CommandElabM Unit\nbut is expected to have type\n  TermElabM ?m.2\n"
+  },
+  {
+    "id": "IdentitySectorOrbitNormalization",
+    "code": 1,
+    "seconds": 3.47,
+    "data": false,
+    "error": "isolated-audits/IdentitySectorOrbitNormalization.lean:38:2: error: Type mismatch\n  liftIO (IO.println (\"AUDIT \" ++ j.compress))\nhas type\n  CommandElabM Unit\nbut is expected to have type\n  TermElabM ?m.2\n"
+  },
+  {
+    "id": "BalancedSummandHilbertIsometries",
+    "code": 1,
+    "seconds": 3.47,
+    "data": false,
+    "error": "isolated-audits/BalancedSummandHilbertIsometries.lean:38:2: error: Type mismatch\n  liftIO (IO.println (\"AUDIT \" ++ j.compress))\nhas type\n  CommandElabM Unit\nbut is expected to have type\n  TermElabM ?m.2\n"
+  },
+  {
+    "id": "RefinementToTheDesiredInstrument",
+    "code": 1,
+    "seconds": 7.37,
+    "data": false,
+    "error": "isolated-audits/RefinementToTheDesiredInstrument.lean:38:2: error: Type mismatch\n  liftIO (IO.println (\"AUDIT \" ++ j.compress))\nhas type\n  CommandElabM Unit\nbut is expected to have type\n  TermElabM ?m.2\n"
+  },
+  {
+    "id": "NecessaryCosetFrameCorrection",
+    "code": 1,
+    "seconds": 10.45,
+    "data": false,
+    "error": "isolated-audits/NecessaryCosetFrameCorrection.lean:38:2: error: Type mismatch\n  liftIO (IO.println (\"AUDIT \" ++ j.compress))\nhas type\n  CommandElabM Unit\nbut is expected to have type\n  TermElabM ?m.2\n"
+  },
+  {
+    "id": "UndecoratedKrausSumIsNotTheCosetUnitary",
+    "code": 1,
+    "seconds": 13.68,
+    "data": false,
+    "error": "isolated-audits/UndecoratedKrausSumIsNotTheCosetUnitary.lean:38:2: error: Type mismatch\n  liftIO (IO.println (\"AUDIT \" ++ j.compress))\nhas type\n  CommandElabM Unit\nbut is expected to have type\n  TermElabM ?m.2\n"
+  },
+  {
+    "id": "EligibleTrivialSourceDotAndIneligibleSubgroupDot",
+    "code": 1,
+    "seconds": 11.43,
+    "data": false,
+    "error": "isolated-audits/EligibleTrivialSourceDotAndIneligibleSubgroupDot.lean:38:2: error: Type mismatch\n  liftIO (IO.println (\"AUDIT \" ++ j.compress))\nhas type\n  CommandElabM Unit\nbut is expected to have type\n  TermElabM ?m.2\n"
+  },
+  {
+    "id": "ExactEvaluatedDiagram",
+    "code": 1,
+    "seconds": 9.81,
+    "data": false,
+    "error": "isolated-audits/ExactEvaluatedDiagram.lean:38:2: error: Type mismatch\n  liftIO (IO.println (\"AUDIT \" ++ j.compress))\nhas type\n  CommandElabM Unit\nbut is expected to have type\n  TermElabM ?m.2\n"
+  },
+  {
+    "id": "EvaluatedTraceCompositeOnTheCosetC",
+    "code": 1,
+    "seconds": 8.5,
+    "data": false,
+    "error": "isolated-audits/EvaluatedTraceCompositeOnTheCosetC.lean:38:2: error: Type mismatch\n  liftIO (IO.println (\"AUDIT \" ++ j.compress))\nhas type\n  CommandElabM Unit\nbut is expected to have type\n  TermElabM ?m.2\n"
+  },
+  {
+    "id": "DiagramDualAndHilbertAdjointDifferForComplexDots",
+    "code": 1,
+    "seconds": 8.6,
+    "data": false,
+    "error": "isolated-audits/DiagramDualAndHilbertAdjointDifferForComplexDots.lean:38:2: error: Type mismatch\n  liftIO (IO.println (\"AUDIT \" ++ j.compress))\nhas type\n  CommandElabM Unit\nbut is expected to have type\n  TermElabM ?m.2\n"
+  },
+  {
+    "id": "ExplicitFlatBasisConfiguration",
+    "code": 1,
+    "seconds": 9.67,
+    "data": false,
+    "error": "isolated-audits/ExplicitFlatBasisConfiguration.lean:38:2: error: Type mismatch\n  liftIO (IO.println (\"AUDIT \" ++ j.compress))\nhas type\n  CommandElabM Unit\nbut is expected to have type\n  TermElabM ?m.2\n"
+  },
+  {
+    "id": "EndpointOrbitSizesAndAmplitudes",
+    "code": 1,
+    "seconds": 9.82,
+    "data": false,
+    "error": "isolated-audits/EndpointOrbitSizesAndAmplitudes.lean:38:2: error: Type mismatch\n  liftIO (IO.println (\"AUDIT \" ++ j.compress))\nhas type\n  CommandElabM Unit\nbut is expected to have type\n  TermElabM ?m.2\n"
+  },
+  {
+    "id": "UniqueFlatPotentialReconstruction",
+    "code": 1,
+    "seconds": 6.73,
+    "data": false,
+    "error": "isolated-audits/UniqueFlatPotentialReconstruction.lean:38:2: error: Type mismatch\n  liftIO (IO.println (\"AUDIT \" ++ j.compress))\nhas type\n  CommandElabM Unit\nbut is expected to have type\n  TermElabM ?m.2\n"
+  },
+  {
+    "id": "LocalChecksSpecifyExactlyTheEndpointCodes",
+    "code": 1,
+    "seconds": 24.05,
+    "data": false,
+    "error": "isolated-audits/LocalChecksSpecifyExactlyTheEndpointCodes.lean:38:2: error: Type mismatch\n  liftIO (IO.println (\"AUDIT \" ++ j.compress))\nhas type\n  CommandElabM Unit\nbut is expected to have type\n  TermElabM ?m.2\n"
+  },
+  {
+    "id": "TopVertexPotentialUpdate",
+    "code": 1,
+    "seconds": 26.36,
+    "data": false,
+    "error": "isolated-audits/TopVertexPotentialUpdate.lean:38:2: error: Type mismatch\n  liftIO (IO.println (\"AUDIT \" ++ j.compress))\nhas type\n  CommandElabM Unit\nbut is expected to have type\n  TermElabM ?m.2\n"
+  },
+  {
+    "id": "VertexGaugePotentialActionAndEndpointOrbits",
+    "code": 1,
+    "seconds": 19.0,
+    "data": false,
+    "error": "isolated-audits/VertexGaugePotentialActionAndEndpointOrbits.lean:38:2: error: Type mismatch\n  liftIO (IO.println (\"AUDIT \" ++ j.compress))\nhas type\n  CommandElabM Unit\nbut is expected to have type\n  TermElabM ?m.2\n"
+  },
+  {
+    "id": "TopEdgeProjectorScalarCompression",
+    "code": 1,
+    "seconds": 16.89,
+    "data": false,
+    "error": "isolated-audits/TopEdgeProjectorScalarCompression.lean:38:2: error: Type mismatch\n  liftIO (IO.println (\"AUDIT \" ++ j.compress))\nhas type\n  CommandElabM Unit\nbut is expected to have type\n  TermElabM ?m.2\n"
+  },
+  {
+    "id": "BothEndpointCodesHaveQuantumDistanceThree",
+    "code": 0,
+    "seconds": 17.4,
+    "data": true,
+    "error": ""
+  },
+  {
+    "id": "CorrelatedTwoEdgeMarginalDoesNotRevealTheQubit",
+    "code": 0,
+    "seconds": 18.42,
+    "data": true,
+    "error": ""
+  },
+  {
+    "id": "TwoEdgeErasureGraphProperties",
+    "code": 0,
+    "seconds": 12.34,
+    "data": true,
+    "error": ""
+  },
+  {
+    "id": "WeightThreeLogicalSignOperator",
+    "code": 0,
+    "seconds": 11.31,
+    "data": true,
+    "error": ""
+  },
+  {
+    "id": "QutritCosetReadoutIsUnitary",
+    "code": 0,
+    "seconds": 10.04,
+    "data": true,
+    "error": ""
+  },
+  {
+    "id": "CoarseCosetReadoutPreservesPhase",
+    "code": 0,
+    "seconds": 11.56,
+    "data": true,
+    "error": ""
+  },
+  {
+    "id": "ExactFullLatticeBranchIdentity",
+    "code": 0,
+    "seconds": 9.96,
+    "data": true,
+    "error": ""
+  },
+  {
+    "id": "SequentialMicroscopicWorkedBranch",
+    "code": 0,
+    "seconds": 12.85,
+    "data": true,
+    "error": ""
+  },
+  {
+    "id": "RightBoundaryTranslationOfPotentials",
+    "code": 0,
+    "seconds": 13.14,
+    "data": true,
+    "error": ""
+  },
+  {
+    "id": "FixedRecordSelectedTupleBijection",
+    "code": 0,
+    "seconds": 13.19,
+    "data": true,
+    "error": ""
+  },
+  {
+    "id": "ParallelAcceptedComponentForAnUnknownQubit",
+    "code": 0,
+    "seconds": 11.59,
+    "data": true,
+    "error": ""
+  },
+  {
+    "id": "ParallelProtectedEndpointPrototypeWithHonestCost",
+    "code": 0,
+    "seconds": 13.12,
+    "data": true,
+    "error": ""
+  },
+  {
+    "id": "ReferenceEntangledParallelBranch",
+    "code": 0,
+    "seconds": 13.52,
+    "data": true,
+    "error": ""
+  },
+  {
+    "id": "ParallelAndSequentialPreverificationResourceCounts",
+    "code": 0,
+    "seconds": 13.69,
+    "data": true,
+    "error": ""
+  },
+  {
+    "id": "KnownInputRetryCostAndWidthDependentYield",
+    "code": 0,
+    "seconds": 13.37,
+    "data": true,
+    "error": ""
+  },
+  {
+    "id": "BinaryAbortRetainsNonidentityCosetCoherence",
+    "code": 0,
+    "seconds": 14.48,
+    "data": true,
+    "error": ""
+  },
+  {
+    "id": "CompletePhysicalQuantumInstrument",
+    "code": 0,
+    "seconds": 14.31,
+    "data": true,
+    "error": ""
+  },
+  {
+    "id": "CompleteInstrumentRecordTree",
+    "code": 0,
+    "seconds": 13.15,
+    "data": true,
+    "error": ""
+  },
+  {
+    "id": "DedicatedAncillaFaultAndExcludedCommonControl",
+    "code": 0,
+    "seconds": 13.18,
+    "data": true,
+    "error": ""
+  },
+  {
+    "id": "OffDiagonalFaultTermsAreRejected",
+    "code": 0,
+    "seconds": 15.3,
+    "data": true,
+    "error": ""
+  },
+  {
+    "id": "OneRightmostEdgeChangeIsRejected",
+    "code": 0,
+    "seconds": 16.36,
+    "data": true,
+    "error": ""
+  },
+  {
+    "id": "HeraldedCoherentCorrectnessUnderOneFault",
+    "code": 0,
+    "seconds": 14.99,
+    "data": true,
+    "error": ""
+  },
+  {
+    "id": "WrongReadoutRejectionAndScalarAcceptedPhase",
+    "code": 0,
+    "seconds": 14.68,
+    "data": true,
+    "error": ""
+  },
+  {
+    "id": "TerminalMembershipRestoresMissingSelections",
+    "code": 0,
+    "seconds": 15.18,
+    "data": true,
+    "error": ""
+  },
+  {
+    "id": "SingleFaultCertificateForTheParallelFastPath",
+    "code": 0,
+    "seconds": 16.54,
+    "data": true,
+    "error": ""
+  },
+  {
+    "id": "FaultyBinaryAcceptReportIsFilteredByTerminalChecks",
+    "code": 0,
+    "seconds": 16.47,
+    "data": true,
+    "error": ""
+  },
+  {
+    "id": "SharedClassicalControlCanInvalidateTheCertificate",
+    "code": 0,
+    "seconds": 16.26,
+    "data": true,
+    "error": ""
+  },
+  {
+    "id": "CommonControllerUndetectedBellStateFlip",
+    "code": 0,
+    "seconds": 16.16,
+    "data": true,
+    "error": ""
+  },
+  {
+    "id": "TriangularFluxAncillaExtraction",
+    "code": 0,
+    "seconds": 15.87,
+    "data": true,
+    "error": ""
+  },
+  {
+    "id": "LocalCheckExtractionAndResourceCount",
+    "code": 0,
+    "seconds": 15.99,
+    "data": true,
+    "error": ""
+  },
+  {
+    "id": "ExplicitVertexAndFluxAcceptedExtraction",
+    "code": 0,
+    "seconds": 16.12,
+    "data": true,
+    "error": ""
+  },
+  {
+    "id": "TerminalFineRecordStorageCount",
+    "code": 0,
+    "seconds": 16.12,
+    "data": true,
+    "error": ""
+  },
+  {
+    "id": "BinaryLudersVerifierAndCompletionDistinction",
+    "code": 0,
+    "seconds": 15.83,
+    "data": true,
+    "error": ""
+  },
+  {
+    "id": "CompletelyEvaluatedNonstabilizerOutput",
+    "code": 0,
+    "seconds": 15.84,
+    "data": true,
+    "error": ""
+  },
+  {
+    "id": "ExactFiniteConfigurationAudit",
+    "code": 0,
+    "seconds": 16.31,
+    "data": true,
+    "error": ""
+  },
+  {
+    "id": "RowOnlyHolonomyEncodingHasWeightOneLogicalTranslation",
+    "code": 0,
+    "seconds": 16.54,
+    "data": true,
+    "error": ""
+  },
+  {
+    "id": "FullPrefixMeasurementConcentratesUnknownState",
+    "code": 0,
+    "seconds": 15.84,
+    "data": true,
+    "error": ""
+  },
+  {
+    "id": "QuantumCodeEncoding",
+    "code": 0,
+    "seconds": 16.34,
+    "data": true,
+    "error": ""
+  },
+  {
+    "id": "LocalOperatorSupport",
+    "code": 0,
+    "seconds": 17.44,
+    "data": true,
+    "error": ""
+  },
+  {
+    "id": "QuantumCodeDistance",
+    "code": 0,
+    "seconds": 18.41,
+    "data": true,
+    "error": ""
+  },
+  {
+    "id": "FiniteKrausRepresentation",
+    "code": 0,
+    "seconds": 19.59,
+    "data": true,
+    "error": ""
+  },
+  {
+    "id": "KnillLaflammeSyndromeRecovery",
+    "code": 0,
+    "seconds": 19.05,
+    "data": true,
+    "error": ""
+  },
+  {
+    "id": "FiniteProjectiveMeasurement",
+    "code": 0,
+    "seconds": 21.33,
+    "data": true,
+    "error": ""
+  },
+  {
+    "id": "FiniteQuantumInstrument",
+    "code": 0,
+    "seconds": 19.06,
+    "data": true,
+    "error": ""
+  },
+  {
+    "id": "HeraldedVerificationContract",
+    "code": 0,
+    "seconds": 18.13,
+    "data": true,
+    "error": ""
+  },
+  {
+    "id": "FiniteKrausQuantumOperations",
+    "code": 0,
+    "seconds": 16.07,
+    "data": true,
+    "error": ""
+  },
+  {
+    "id": "PhysicalInstrumentQuantumMechanicsConnection",
+    "code": 0,
+    "seconds": 16.47,
+    "data": true,
+    "error": ""
+  }
+]

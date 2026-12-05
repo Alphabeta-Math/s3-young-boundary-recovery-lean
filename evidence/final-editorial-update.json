@@ -1,0 +1,78 @@
+{
+  "prepared_at": "2026-12-05T02:31:49.961792+00:00",
+  "status": "Final editorial source/PDF hashes bound; actual visual inspection evidence recorded separately.",
+  "scope": "Plain verified tick, two verified source citations and bibliography entries, precise source-status wording, and current README status. Mathematical statements, assumptions and proof arguments unchanged.",
+  "changes": {
+    "english/s3-young-boundary-recovery.tex": {
+      "before_sha256": "6c6780f4fdf5b52ac7a5d00484187ece6db97cbe33c015bc8985129cb38af593",
+      "after_sha256": "3402abd52ca9c164325e67b1f3a4317949428d23a08f6919417eabeca6412df4",
+      "exact_replacements": [
+        [
+          "\n\\section{Objective and relation to the open problem}",
+          "\n\\par\\smallskip\\noindent$\\checkmark$ \\textbf{Lean verified.}\n\n\\section{Objective and relation to the open problem}"
+        ],
+        [
+          "No confirmed error in consulted literature was established.",
+          "No confirmed error was found in the research articles used for the construction."
+        ],
+        [
+          "\\end{thebibliography}",
+          "\\bibitem{KnillLaflamme} Emanuel Knill and Raymond Laflamme,\n\\emph{Theory of quantum error-correcting codes},\nPhysical Review A \\textbf{55}, 900 (1997),\n\\url{https://doi.org/10.1103/PhysRevA.55.900}.\n\\bibitem{PreskillFoundations} John Preskill,\n\\emph{Lecture Notes for Ph219/CS219: Quantum Information},\nChapter 2, Sections 2.1 and 2.3.1 (July 2015),\n\\url{https://www.preskill.caltech.edu/ph219/chap2_15.pdf};\nChapter 3, Sections 3.1.2, 3.2.4 and 3.2.6 (October 2018),\n\\url{https://www.preskill.caltech.edu/ph219/chap3_15.pdf}.\n\\end{thebibliography}"
+        ]
+      ]
+    },
+    "english/physical-construction.tex": {
+      "before_sha256": "4f8073dfba3f9512165e78ea31a04db1f4204bfa4f0cec31f5bdbf8aefbb9280",
+      "after_sha256": "f23f843142f6c125bf1e7a04f08152e0f7f2f638563747a3af07a8f805365069",
+      "exact_replacements": [
+        [
+          "Knill--Laflamme conditions for this error family",
+          "Knill--Laflamme conditions~\\cite{KnillLaflamme} for this error family"
+        ]
+      ]
+    },
+    "english/quantum-foundations.tex": {
+      "before_sha256": "da55c25d97720946b827d1004f806c51dafae7feca0b14bf25bb7202c6d9bfbe",
+      "after_sha256": "a06c4abf5b3286bdaa7cac0531d953ccdb306508ef2808855bb35d4a3d21e026",
+      "exact_replacements": [
+        [
+          "We adopt the standard finite-dimensional model of quantum mechanics.",
+          "We adopt the standard finite-dimensional model of quantum mechanics~\\cite{PreskillFoundations}."
+        ]
+      ]
+    },
+    "README-introduction.md": {
+      "before_sha256": "7b951888f5ea9e0518626541f6fe581f8dd97ba1e0b0e452bcd66e2670888f76",
+      "after_sha256": "f85b254e8d6d5fb084530c9f041a47374cf08578c2867369cf05c35f2a580bba",
+      "exact_replacements": [
+        [
+          "\n## Paper and quantum foundations",
+          "\n\u2713 **Lean verified.**\n\n## Paper and quantum foundations"
+        ],
+        [
+          "The article's remaining proofs are undergoing formal verification.",
+          "Every reviewed result has passed independent Lean compilation and the standard-axiom audit. The repository retains the checked dependencies and source receipts. See the [verification and source audit](source/final-verification-and-integrity.md) for the exact scope and import-composition limitation."
+        ]
+      ]
+    },
+    "README.md": {
+      "before_sha256": "6d2864072a9c0cf4025c92e1092887a7c1af5e4041999935d89a9bf3808d794f",
+      "after_sha256": "5b1cafc7796478d9e17e264c6e0a7b7d707103b842b38cc0fdb90f6b00119ae7",
+      "operation": "Replace exactly the existing introduction with the updated introduction."
+    }
+  },
+  "baseline": "evidence/english-current-before-final.json",
+  "bound_at": "2026-12-05T02:34:20.894086+00:00",
+  "pages": 20,
+  "final_inputs": {
+    "english/complete-instrument.tex": "964eb6967c8ab57a2db2e373e65654f51f19fd43a055a77c2b973953c1e94db1",
+    "english/diagram-maps.tex": "c0549cf225a3e8d86a4178569d4fe324287e805d5ced6c2cce2ed8087950b256",
+    "english/fault-certificate.tex": "403c1fee84243d5ec2c7b51f7e9ba9aed0ceebd516eeb45d153928ac98a53d37",
+    "english/fourier-application.tex": "9ded2074b158b813778cc0467e615b03e440aa9369f79fe75c74cdaa020a3864",
+    "english/physical-construction.tex": "f23f843142f6c125bf1e7a04f08152e0f7f2f638563747a3af07a8f805365069",
+    "english/quantum-foundations.tex": "a06c4abf5b3286bdaa7cac0531d953ccdb306508ef2808855bb35d4a3d21e026",
+    "english/s3-young-boundary-recovery.tex": "3402abd52ca9c164325e67b1f3a4317949428d23a08f6919417eabeca6412df4",
+    "english/trusted-verifier.tex": "018f0f7e4672867894bdc70143ac81826b80a45c33fa030e3b6a93b302e68679",
+    "english/s3-young-boundary-recovery.pdf": "09ccf0c5714c93ed93217a4964ee8ebf7bfbf622c99d8076482dab586c80268a"
+  }
+}

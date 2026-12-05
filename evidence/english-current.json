@@ -1,22 +1,23 @@
 {
-  "time": "2026-12-03T17:42:43.227155+00:00",
-  "reason": "Owner requested explicit quantum-mechanics postulates and relevant physicslib use.",
+  "time": "2026-12-05T02:34:20.894086+00:00",
+  "reason": "Plain verified tick, two verified source citations and bibliography entries, precise source-status wording, and current README status. Mathematical statements, assumptions and proof arguments unchanged.",
   "original_core_revision": "7d66f623ff4fb45163f11ce7e13ab5f98733b3d1",
   "original_freeze": "evidence/english-freeze.json",
-  "pages": 19,
+  "pages": 20,
   "inputs": {
     "english/complete-instrument.tex": "964eb6967c8ab57a2db2e373e65654f51f19fd43a055a77c2b973953c1e94db1",
     "english/diagram-maps.tex": "c0549cf225a3e8d86a4178569d4fe324287e805d5ced6c2cce2ed8087950b256",
     "english/fault-certificate.tex": "403c1fee84243d5ec2c7b51f7e9ba9aed0ceebd516eeb45d153928ac98a53d37",
     "english/fourier-application.tex": "9ded2074b158b813778cc0467e615b03e440aa9369f79fe75c74cdaa020a3864",
-    "english/physical-construction.tex": "4f8073dfba3f9512165e78ea31a04db1f4204bfa4f0cec31f5bdbf8aefbb9280",
-    "english/quantum-foundations.tex": "da55c25d97720946b827d1004f806c51dafae7feca0b14bf25bb7202c6d9bfbe",
-    "english/s3-young-boundary-recovery.tex": "6c6780f4fdf5b52ac7a5d00484187ece6db97cbe33c015bc8985129cb38af593",
+    "english/physical-construction.tex": "f23f843142f6c125bf1e7a04f08152e0f7f2f638563747a3af07a8f805365069",
+    "english/quantum-foundations.tex": "a06c4abf5b3286bdaa7cac0531d953ccdb306508ef2808855bb35d4a3d21e026",
+    "english/s3-young-boundary-recovery.tex": "3402abd52ca9c164325e67b1f3a4317949428d23a08f6919417eabeca6412df4",
     "english/trusted-verifier.tex": "018f0f7e4672867894bdc70143ac81826b80a45c33fa030e3b6a93b302e68679",
-    "english/s3-young-boundary-recovery.pdf": "4d54bd712558e2e97f8333baf36cae5c9d1f00522d5ccd60341d1c445f05b4ee"
+    "english/s3-young-boundary-recovery.pdf": "09ccf0c5714c93ed93217a4964ee8ebf7bfbf622c99d8076482dab586c80268a"
   },
-  "unchanged": "All six included original mathematical sections and all main article body text before the bibliography are byte-identical to the original core. Changes are bibliography layout/Physlib citation and AppendixA.",
-  "native_scope": "The original59 article mains and8 prerequisites remain unchanged. AppendixA TheoremA.1 and ExampleA.2 were admitted through native append-article-results after all67 original statements passed both reviews, before any proof authoring. The active inventory is now61 article mains+8 prerequisites. The two added statements still require independent endpoint reviews, compiled proofs, axiom checks, and the continuing coordinator's actual-link audit. No overall Lean verified claim yet.",
+  "unchanged": "Mathematical statements, assumptions and proof arguments retained. Exact editorial replacements and the preceding source/PDF hashes are recorded in the final editorial record; no byte-identity claim is made for the edited passages.",
+  "native_scope": "All reviewed article endpoints and prerequisites compiled and axiom checked; continuing coordinator actual-link verification and fresh closed-type audit passed. No aggregate repository closeout claim.",
   "native_admission_evidence": "evidence/owner-quantum-foundations-checkpoint.json",
-  "native_admission_recorded_at": "2026-12-03T19:21:43.021615+00:00"
+  "native_admission_recorded_at": "2026-12-03T19:21:43.021615+00:00",
+  "final_editorial_record": "evidence/final-editorial-update.json"
 }

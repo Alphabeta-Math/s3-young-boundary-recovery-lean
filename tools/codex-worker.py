@@ -82,7 +82,19 @@ with log.open('a') as output:
     fcntl.flock(output, fcntl.LOCK_EX)
     output.write(json.dumps(record) + '\n')
     output.flush()
-child = subprocess.Popen([real_codex, *args])
+# An optional project-local note is a supervisor prompt, never a graph rewrite.
+# It is scoped to the continuing coordinator's final verification phase.
+guidance = None
+if '--cd' in args:
+    task_directory = Path(args[args.index('--cd') + 1])
+    context_path = task_directory / 'context.json'
+    note_path = root / '.lake' / 'coordinator-verification-guidance.txt'
+    if context_path.exists() and note_path.exists():
+        context = json.loads(context_path.read_text())
+        if context.get('phase') == 'verify' and context.get('input', {}).get('directory') == str(root):
+            guidance = note_path.read_bytes()
+payload = (sys.stdin.buffer.read() + b'\n\n' + guidance) if guidance is not None else None
+child = subprocess.Popen([real_codex, *args], stdin=subprocess.PIPE if payload is not None else None)
 
 def forward(signum, _frame):
     if child.poll() is None:
@@ -91,6 +103,9 @@ def forward(signum, _frame):
 signal.signal(signal.SIGTERM, forward)
 signal.signal(signal.SIGINT, forward)
 try:
+    if payload is not None:
+        child.stdin.write(payload)
+        child.stdin.close()
     sys.exit(child.wait())
 finally:
     handle.close()

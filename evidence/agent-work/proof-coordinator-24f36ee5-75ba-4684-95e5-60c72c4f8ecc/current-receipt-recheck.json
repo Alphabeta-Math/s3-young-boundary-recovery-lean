@@ -1,0 +1,1106 @@
+{
+  "YoungSubgroupHasNoSubnormalChain": {
+    "checks": {
+      "source": true,
+      "olean": true,
+      "literal": true,
+      "success": true,
+      "axioms": true
+    },
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sourceHash": "50e4746f79ee3a1cc4319e6291cb5291e83b00db5346fd793ee086fde9705c54",
+    "receiptHash": "78ba33d07f8e4313a0eeef58cd865cf0b33fccd4b3b57d2cbae35f90aeb7d24f"
+  },
+  "RightCosetPartitionAndPhasePreservingBranch": {
+    "checks": {
+      "source": true,
+      "olean": true,
+      "literal": true,
+      "success": true,
+      "axioms": true
+    },
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sourceHash": "315339b001ff36da621318ffa93906ee75a75c5f738933b6fe79a2b1a5117e11",
+    "receiptHash": "75063808ee2ae2d998f845ce5d682d2b96e8a63e902286ef3d91d29f1ce26505"
+  },
+  "ActualParabolicSpecialization": {
+    "checks": {
+      "source": true,
+      "olean": true,
+      "literal": true,
+      "success": true,
+      "axioms": true
+    },
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sourceHash": "c1416fae2dd2eb35fe1237862d9d1980df6cc51b28a52ec177d8ddf176c64f48",
+    "receiptHash": "1a5aa6676939718909c6af9db304fd21d27093893e51de5f94b2eb017a680a04"
+  },
+  "ParabolicCellStabilizerEvaluation": {
+    "checks": {
+      "source": true,
+      "olean": true,
+      "literal": true,
+      "success": true,
+      "axioms": true
+    },
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sourceHash": "b543f5005ac61133f2279f6bb2c45bf851e443591a71414f2b60d1c1f3e1c4d3",
+    "receiptHash": "9c2ebb5ca69a5896d01252310508a444d5c8505c2e6a59385797700caaf14744"
+  },
+  "EvaluatedMackeyInclusionAndProjectionMaps": {
+    "checks": {
+      "source": true,
+      "olean": true,
+      "literal": true,
+      "success": true,
+      "axioms": true
+    },
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sourceHash": "6c9fc00e82fb256dce171f76e04779cf630839d265e268325f9946f6c59014ad",
+    "receiptHash": "08f35aa89a3adc492d3bf033b74eab9f52e243380eebc4e6f2917da60a96e71f"
+  },
+  "FullSixVectorMackeyEvaluation": {
+    "checks": {
+      "source": true,
+      "olean": true,
+      "literal": true,
+      "success": true,
+      "axioms": true
+    },
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sourceHash": "5e27df8bcb9b32a30e1595babd366cb044aa55243fb99834858e82fdf8e31889",
+    "receiptHash": "31097b1e1f0446dee104479a769f442444d4bfccd8715264ffee1562569e9ded"
+  },
+  "IdentitySectorOrbitNormalization": {
+    "checks": {
+      "source": true,
+      "olean": true,
+      "literal": true,
+      "success": true,
+      "axioms": true
+    },
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sourceHash": "7cc91076898e178170d6f0ce497b42f005c33f62b743616a4a5bb22f713f4323",
+    "receiptHash": "0d02657a266cd095c722cb5d4dd7ed1c2aab231690d004716a923fe7e6222e41"
+  },
+  "BalancedSummandHilbertIsometries": {
+    "checks": {
+      "source": true,
+      "olean": true,
+      "literal": true,
+      "success": true,
+      "axioms": true
+    },
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sourceHash": "7a71b1bf653f34e8584987b93111f07e66bbac33157f46d1c8454b16505587fe",
+    "receiptHash": "9844d6555a5eb137591ad18af8816290eab7b58565b231053a839a868338da3e"
+  },
+  "RefinementToTheDesiredInstrument": {
+    "checks": {
+      "source": true,
+      "olean": true,
+      "literal": true,
+      "success": true,
+      "axioms": true
+    },
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sourceHash": "471c3f76bdbc32a9f31b23d100b607ad7b94a0dd0d64dc84026f483e3d27ac24",
+    "receiptHash": "de32d789d7f657634e02061a8c859da981f9dbb7ec90e9678dc8ed4ec07e1678"
+  },
+  "NecessaryCosetFrameCorrection": {
+    "checks": {
+      "source": true,
+      "olean": true,
+      "literal": true,
+      "success": true,
+      "axioms": true
+    },
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sourceHash": "b15bfc3c139c89e805c38310af0b77c86e8a43c56b46ca00f66eef889542b2d0",
+    "receiptHash": "9bb1fcdba0daa58767f80c55dc6120f186d594fe7e3e27b697ca19e6afc75fb2"
+  },
+  "UndecoratedKrausSumIsNotTheCosetUnitary": {
+    "checks": {
+      "source": true,
+      "olean": true,
+      "literal": true,
+      "success": true,
+      "axioms": true
+    },
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sourceHash": "fae26122a263241a1333a412292e44f52617e1f594fca0437c667789de8bebf2",
+    "receiptHash": "397ac24b93af1b62839420eb7c76c2ac365cdb552c9e5af967d153ee9c1fed0d"
+  },
+  "EligibleTrivialSourceDotAndIneligibleSubgroupDot": {
+    "checks": {
+      "source": true,
+      "olean": true,
+      "literal": true,
+      "success": true,
+      "axioms": true
+    },
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sourceHash": "b2559f52327559bd7fbebc4a85c2cec503e700d6fc03a6021bbea6396952546b",
+    "receiptHash": "2487676285a044d84021d783241f5840ae5a0cb40c5edb9d921597cd67406592"
+  },
+  "ExactEvaluatedDiagram": {
+    "checks": {
+      "source": true,
+      "olean": true,
+      "literal": true,
+      "success": true,
+      "axioms": true
+    },
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sourceHash": "250462b6c2e09d59d0fdfeb2cdec399cac6d80d5c42b783cb0d09fe9427480da",
+    "receiptHash": "f4ba0d946dfc431aa657485c310046d9f3c15dac50f8f3f4abdebb5d0704d0b1"
+  },
+  "EvaluatedTraceCompositeOnTheCosetC": {
+    "checks": {
+      "source": true,
+      "olean": true,
+      "literal": true,
+      "success": true,
+      "axioms": true
+    },
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sourceHash": "87ef1f2a8642670879bba0bc089c11dcfac8b58441d9c7424370a8d75cccebfc",
+    "receiptHash": "79d636fb161ccfaa0855c81fa5e0d5e04bc0c0ad66c9a1ba65842e715c25eb06"
+  },
+  "DiagramDualAndHilbertAdjointDifferForComplexDots": {
+    "checks": {
+      "source": true,
+      "olean": true,
+      "literal": true,
+      "success": true,
+      "axioms": true
+    },
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sourceHash": "e4079288adf4ffe00bf7594abb0286196157123356d7867238e67edc8b639c82",
+    "receiptHash": "0b609205c8ed8887a26eb582445d4eeea53f401d5e2d82af9c55d1d96b783f63"
+  },
+  "ExplicitFlatBasisConfiguration": {
+    "checks": {
+      "source": true,
+      "olean": true,
+      "literal": true,
+      "success": true,
+      "axioms": true
+    },
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sourceHash": "c67e04cacd4da4f3f719287457b2119c8046998cbfaaa8e7a54505ca10c08c3a",
+    "receiptHash": "87818b017314b61f84a34bc146073207cc5508d65651752b96b3a03453fd0cf0"
+  },
+  "EndpointOrbitSizesAndAmplitudes": {
+    "checks": {
+      "source": true,
+      "olean": true,
+      "literal": true,
+      "success": true,
+      "axioms": true
+    },
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sourceHash": "9e650860f16ccf8786a8c2ae2982384a9df9bb1a2d8f72a4ba36199a3766bb81",
+    "receiptHash": "d2c82f1ac66c83278c0045068b74a16278304454103065fea0797f4d010ffec0"
+  },
+  "LocalChecksSpecifyExactlyTheEndpointCodes": {
+    "checks": {
+      "source": true,
+      "olean": true,
+      "literal": true,
+      "success": true,
+      "axioms": true
+    },
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sourceHash": "7cdc83f36e7dde0a13de90b907f4a6f3f4ecaaffb3478373d9516885cb51c60a",
+    "receiptHash": "07cda2375dd0725d4aca988b46753ac00701e1029b9592d849aaa8ecb68a0084"
+  },
+  "TopVertexPotentialUpdate": {
+    "checks": {
+      "source": true,
+      "olean": true,
+      "literal": true,
+      "success": true,
+      "axioms": true
+    },
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sourceHash": "c67572d0361a2bfe2312d559302cdc0d5ae06e5e101122d486365ec4f75abfb9",
+    "receiptHash": "ddaf88e7778dd4d6d2ed1dc6c7cf9d4e63120d6fec80d983854affd04101071d"
+  },
+  "UniqueFlatPotentialReconstruction": {
+    "checks": {
+      "source": true,
+      "olean": true,
+      "literal": true,
+      "success": true,
+      "axioms": true
+    },
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sourceHash": "11425c217aec6e6936240566b1b49d62b923fc81abcdbd98ed41e6ae786d7d60",
+    "receiptHash": "40f27e6f773625b4be2a9efd73735efeb3e680063826ef81c964601967c1a030"
+  },
+  "VertexGaugePotentialActionAndEndpointOrbits": {
+    "checks": {
+      "source": true,
+      "olean": true,
+      "literal": true,
+      "success": true,
+      "axioms": true
+    },
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sourceHash": "f04939601baff1f45ffa63464ab3f5814fb785922223c688a7f11cea9bf20c64",
+    "receiptHash": "90db62d3ed1a4ab2ecede6784f35a699e12b5c853427afd98ae63a19294e3a1b"
+  },
+  "TopEdgeProjectorScalarCompression": {
+    "checks": {
+      "source": true,
+      "olean": true,
+      "literal": true,
+      "success": true,
+      "axioms": true
+    },
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sourceHash": "d8e0f9a6862719904f53929dac4aa62da0f5943f5068808d065ff9672ecc73a9",
+    "receiptHash": "3c4600966213729c9c0badf343a423bba61690fca105f42722f1479ee4ef54cd"
+  },
+  "BothEndpointCodesHaveQuantumDistanceThree": {
+    "checks": {
+      "source": true,
+      "olean": true,
+      "literal": true,
+      "success": true,
+      "axioms": true
+    },
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sourceHash": "e58e6d12807efaf7924e5928955d0cfc3f9291db92a339841b5a14f3385fa9dc",
+    "receiptHash": "dbad6196706a4de6ca79a8f8185a361aad78c413642c175ce05a20145c2d9243"
+  },
+  "CorrelatedTwoEdgeMarginalDoesNotRevealTheQubit": {
+    "checks": {
+      "source": true,
+      "olean": true,
+      "literal": true,
+      "success": true,
+      "axioms": true
+    },
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sourceHash": "982fe97510f30f838d18b2a320199273b1f28421a4bd007f59b4d06b1cc83e08",
+    "receiptHash": "bd46df2dcbf97e8ee53a952683973940100c88780e6c0f73b5f4faa1a2870105"
+  },
+  "TwoEdgeErasureGraphProperties": {
+    "checks": {
+      "source": true,
+      "olean": true,
+      "literal": true,
+      "success": true,
+      "axioms": true
+    },
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sourceHash": "3f3e691973e5a6836fe7fee6eae34846f439eb0b79ba0f7b81310e448d795fdf",
+    "receiptHash": "831ce530a38319b6993a1eef381de8c738b27858cadc546f5af7eae305c7a9d0"
+  },
+  "WeightThreeLogicalSignOperator": {
+    "checks": {
+      "source": true,
+      "olean": true,
+      "literal": true,
+      "success": true,
+      "axioms": true
+    },
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sourceHash": "a7801dfb125e9d886f28b71e62b79da01d2c976167b76e93eb8f3807c0933919",
+    "receiptHash": "f9707bbf508f3543440287b972b8b54629657ead829dcb96a2587fe61ad23329"
+  },
+  "QutritCosetReadoutIsUnitary": {
+    "checks": {
+      "source": true,
+      "olean": true,
+      "literal": true,
+      "success": true,
+      "axioms": true
+    },
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sourceHash": "644b22ccf1e6241490affa3f61cf88be52d66a73c475105be169ca63afb5a24e",
+    "receiptHash": "5950aea07df3f8b7e58ca82c207716bb5e238129904feecac073d9913396b42b"
+  },
+  "CoarseCosetReadoutPreservesPhase": {
+    "checks": {
+      "source": true,
+      "olean": true,
+      "literal": true,
+      "success": true,
+      "axioms": true
+    },
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sourceHash": "1e00e70f3cdcf04012fb4d3ea9e6803fd6c51864334207d28c0ef3feb62a202e",
+    "receiptHash": "f4d23ddb3533f4cca8f5d7c77e8bebf9c73b1fd0cf7b13de005c91a8cf52bac6"
+  },
+  "ExactFullLatticeBranchIdentity": {
+    "checks": {
+      "source": true,
+      "olean": true,
+      "literal": true,
+      "success": true,
+      "axioms": true
+    },
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sourceHash": "58551d1ce129888e58678bb1a70d1fde74efbb5e8264b2a171582274e6f9e6b0",
+    "receiptHash": "5f1520f4ad9a9c5f4e1db1c1e4a91c82ca7e1044e8962d13ff58260f174713e2"
+  },
+  "SequentialMicroscopicWorkedBranch": {
+    "checks": {
+      "source": true,
+      "olean": true,
+      "literal": true,
+      "success": true,
+      "axioms": true
+    },
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sourceHash": "ab7458a8e3baf3e4d4d8d9dfeb9682e86033211279358c82f2fdc756236606c8",
+    "receiptHash": "ad32a3bd08d69c94da180a2d4003347b3911df23fb6713237fa09ebbf3f1cc4e"
+  },
+  "RightBoundaryTranslationOfPotentials": {
+    "checks": {
+      "source": true,
+      "olean": true,
+      "literal": true,
+      "success": true,
+      "axioms": true
+    },
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sourceHash": "0d0bead6d501bf5318e2bbe5f9d6f87cf5e5946eb82941bdd0c6a79d526cfe25",
+    "receiptHash": "56d183e63506290a01602b5699b0b9df4c29fad1ccf7f0850b4bd46e1e54a11e"
+  },
+  "FixedRecordSelectedTupleBijection": {
+    "checks": {
+      "source": true,
+      "olean": true,
+      "literal": true,
+      "success": true,
+      "axioms": true
+    },
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sourceHash": "3cfdbd7f9e87cc32d108018562e758583ceb6041fa03fff4c6d584591b383776",
+    "receiptHash": "6cf12250e3ad2b640d64e72f5e8fd276e7fdea3c300da82e8302aff5689ac4f5"
+  },
+  "ParallelAcceptedComponentForAnUnknownQubit": {
+    "checks": {
+      "source": true,
+      "olean": true,
+      "literal": true,
+      "success": true,
+      "axioms": true
+    },
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sourceHash": "845fd1603be33e4bad52373e0e97143a26d6719cdf3f209106904c5394bec702",
+    "receiptHash": "b4c2e9149cd7258671d1c4d5eba2ee05cecda6fb8abb1fed2a9110f4c088e34a"
+  },
+  "ParallelProtectedEndpointPrototypeWithHonestCost": {
+    "checks": {
+      "source": true,
+      "olean": true,
+      "literal": true,
+      "success": true,
+      "axioms": true
+    },
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sourceHash": "a521eb7bb25786086eb0503273e18ecfb13d1a6a486bfc8cdf4624b748faa4fe",
+    "receiptHash": "a718bce881397008efdadc01c01bc8021da0b520eb32a0b104195686886abc36"
+  },
+  "ReferenceEntangledParallelBranch": {
+    "checks": {
+      "source": true,
+      "olean": true,
+      "literal": true,
+      "success": true,
+      "axioms": true
+    },
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sourceHash": "f167700872bc3bf577752e38b2be9efa420fa3a063b1412dcdd20363237912c2",
+    "receiptHash": "f696c873975e13b96149f2978ba7ced2ae6eea152fbf42fe3306ac0a49943f83"
+  },
+  "ParallelAndSequentialPreverificationResourceCounts": {
+    "checks": {
+      "source": true,
+      "olean": true,
+      "literal": true,
+      "success": true,
+      "axioms": true
+    },
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sourceHash": "e196aea7c5be1df13c437343030b8cd39497c87ddf2c43b1ace073dea6c5c3bc",
+    "receiptHash": "56272f46aceb486ff2f20daf2f141f1cc177c9a148196518b01c885554fd39ce"
+  },
+  "KnownInputRetryCostAndWidthDependentYield": {
+    "checks": {
+      "source": true,
+      "olean": true,
+      "literal": true,
+      "success": true,
+      "axioms": true
+    },
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sourceHash": "2c23c799272e0bc30229b86970e91365e5c008afbe37d5a3059ca01558d158a6",
+    "receiptHash": "3fd4f3409570d1f4c9e9c3c9f41a779ff47d5e74b10d5427bfbffb69b3f473a4"
+  },
+  "BinaryAbortRetainsNonidentityCosetCoherence": {
+    "checks": {
+      "source": true,
+      "olean": true,
+      "literal": true,
+      "success": true,
+      "axioms": true
+    },
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sourceHash": "e0d6e4e6a9c7d226680fd5594c6cbf2fcb245146152b8b3edba349a4883ec5d6",
+    "receiptHash": "a21a010cff000ec656726635a004018ff76110fbcfc7b5bec9fcb8b2fab69861"
+  },
+  "CompletePhysicalQuantumInstrument": {
+    "checks": {
+      "source": true,
+      "olean": true,
+      "literal": true,
+      "success": true,
+      "axioms": true
+    },
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sourceHash": "9dd1ea66a13757ace11ad1ade8f3bb2b15a11fc06ec81ed04622014d2e0067f2",
+    "receiptHash": "f98c56667fc1e184bf737199faf719d91b41cc8f120c5ec0c7aa9b111ed1fd03"
+  },
+  "CompleteInstrumentRecordTree": {
+    "checks": {
+      "source": true,
+      "olean": true,
+      "literal": true,
+      "success": true,
+      "axioms": true
+    },
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sourceHash": "672f92459f220cce7c6f8fe577d144dc538e12de21d4529a8d699c45a015f56c",
+    "receiptHash": "d537caf4bcafdb40c7b57dfb226dd164c0ec4bf398b957f01fee25a24863c44a"
+  },
+  "DedicatedAncillaFaultAndExcludedCommonControl": {
+    "checks": {
+      "source": true,
+      "olean": true,
+      "literal": true,
+      "success": true,
+      "axioms": true
+    },
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sourceHash": "40a30cabd95e07a9893ae84d3c8d773130af34ac3132c0ccf20d195fdb3c471f",
+    "receiptHash": "c7460b7ecdcf18a93d5ca8fddc18f5facad1c7ef0e293a11abc01a559bd9b525"
+  },
+  "OffDiagonalFaultTermsAreRejected": {
+    "checks": {
+      "source": true,
+      "olean": true,
+      "literal": true,
+      "success": true,
+      "axioms": true
+    },
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sourceHash": "ef15742c471a286afdcc04b9cc4147dc12af419210af69fcab4a5948f02c8abb",
+    "receiptHash": "e9a2159cf9e2d0361861ddf023ca8728339e6493305a909fa4d144f9cdb8573d"
+  },
+  "OneRightmostEdgeChangeIsRejected": {
+    "checks": {
+      "source": true,
+      "olean": true,
+      "literal": true,
+      "success": true,
+      "axioms": true
+    },
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sourceHash": "e2899a313dcde9991b379b9a79c9c333b3173db6ebc6107cbdca10372beaf326",
+    "receiptHash": "f9007f11c988d818d2699e74d830808d2c4755e1ac8b89cb033ce95ec12367e2"
+  },
+  "HeraldedCoherentCorrectnessUnderOneFault": {
+    "checks": {
+      "source": true,
+      "olean": true,
+      "literal": true,
+      "success": true,
+      "axioms": true
+    },
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sourceHash": "784c2bb4bc2a9735321088165f98f95025abe60b08aae257a12784a63056fec3",
+    "receiptHash": "9336b0339af136dae296bc86cf223cbcebbe813c56d06f06d698facff8424ad8"
+  },
+  "WrongReadoutRejectionAndScalarAcceptedPhase": {
+    "checks": {
+      "source": true,
+      "olean": true,
+      "literal": true,
+      "success": true,
+      "axioms": true
+    },
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sourceHash": "f07a265c86c1e9ca7c8b4c778093d2cc6a25e93b67fda6c5fde99782d03863a1",
+    "receiptHash": "27d6b2e257d53dc5ba52a09e840bbb872de75efc490a708a8be4d0bdabb0c1e1"
+  },
+  "TerminalMembershipRestoresMissingSelections": {
+    "checks": {
+      "source": true,
+      "olean": true,
+      "literal": true,
+      "success": true,
+      "axioms": true
+    },
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sourceHash": "9e830bce1a2f600eb679c0315e4ed1cff738caaa42d891b4b148a191f752e414",
+    "receiptHash": "5bc39875a7d57d230a0b71259fb7209b5f35fc07f534587893d935bdcccdbf58"
+  },
+  "SingleFaultCertificateForTheParallelFastPath": {
+    "checks": {
+      "source": true,
+      "olean": true,
+      "literal": true,
+      "success": true,
+      "axioms": true
+    },
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sourceHash": "9b1e2e3c813ebb14f05792a7e68caed105735d7114167b58d016f031d3a5f13f",
+    "receiptHash": "7557633cbcb6e8a98eb450f64269c84643c420e5152352f8b47edaa509ab4784"
+  },
+  "FaultyBinaryAcceptReportIsFilteredByTerminalChecks": {
+    "checks": {
+      "source": true,
+      "olean": true,
+      "literal": true,
+      "success": true,
+      "axioms": true
+    },
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sourceHash": "6bee7a9014326175e3b039cd32e029a2e89fe59d8a7d17b3da07ff77283892db",
+    "receiptHash": "41eb5928bc8d18ba2256785826b1b6060682f92f9907454f31fa7c0eed4584c7"
+  },
+  "SharedClassicalControlCanInvalidateTheCertificate": {
+    "checks": {
+      "source": true,
+      "olean": true,
+      "literal": true,
+      "success": true,
+      "axioms": true
+    },
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sourceHash": "2d49ff33130be2c788fe60356797334677e2add52d782ef3066d9e0419c6632e",
+    "receiptHash": "05c699ae13da102e2690e669f1ad1c5e0af7fd884fdba71127ae019abf3a705c"
+  },
+  "CommonControllerUndetectedBellStateFlip": {
+    "checks": {
+      "source": true,
+      "olean": true,
+      "literal": true,
+      "success": true,
+      "axioms": true
+    },
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sourceHash": "3b91489755393c1980c31941fd57c0f61e4f8a7703a779a07bea96518c1ee866",
+    "receiptHash": "a6814eeb9deaf3d8d5fa20c986fa0d917a48609c24943aa1b7086d5ac8ab0b4a"
+  },
+  "TriangularFluxAncillaExtraction": {
+    "checks": {
+      "source": true,
+      "olean": true,
+      "literal": true,
+      "success": true,
+      "axioms": true
+    },
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sourceHash": "24d7c650a57a1de3ceb6d8a202af59622f53cf67c1565a3d4bf1361c135f2717",
+    "receiptHash": "4e3c7b35c6cd4ffab5b322b63d7e5d3ff99e542b6a2bcc89a7983e2333f5109e"
+  },
+  "LocalCheckExtractionAndResourceCount": {
+    "checks": {
+      "source": true,
+      "olean": true,
+      "literal": true,
+      "success": true,
+      "axioms": true
+    },
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sourceHash": "8cffc16d401f7b414c4dc267da4f211f5a5266fba56a6eb4d725218d12a6fef6",
+    "receiptHash": "b75d4e169b4956e14e175437c8ae60af0a757ecf41759e795d515abce6e945e0"
+  },
+  "ExplicitVertexAndFluxAcceptedExtraction": {
+    "checks": {
+      "source": true,
+      "olean": true,
+      "literal": true,
+      "success": true,
+      "axioms": true
+    },
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sourceHash": "a0a8d2c9cacbe4ad07eb7587c3d7292e63a6aef7bf072ca0d67b311ff6a69869",
+    "receiptHash": "a61d800d267b89fb427127758d6859e0fbedfc2b1d27cd498b27b943449543e2"
+  },
+  "TerminalFineRecordStorageCount": {
+    "checks": {
+      "source": true,
+      "olean": true,
+      "literal": true,
+      "success": true,
+      "axioms": true
+    },
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sourceHash": "d855fbc6f852939832c9bdfe28847a0adc082f95a4eb6ae33b5d49b4a7e6399e",
+    "receiptHash": "706942d468d72cd49f91bb668a8fa3709be9b61f099f146cb215072da70643ba"
+  },
+  "BinaryLudersVerifierAndCompletionDistinction": {
+    "checks": {
+      "source": true,
+      "olean": true,
+      "literal": true,
+      "success": true,
+      "axioms": true
+    },
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sourceHash": "aa03399743001f3ea40828a625bad16991becc93fb7a6dc2229f1cd67d547f8b",
+    "receiptHash": "d3177ee1c892018c6c648ab997943356795bbccad74054a3f0fe492649ad618a"
+  },
+  "CompletelyEvaluatedNonstabilizerOutput": {
+    "checks": {
+      "source": true,
+      "olean": true,
+      "literal": true,
+      "success": true,
+      "axioms": true
+    },
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sourceHash": "a703a5e884c3e4c75f08b7020ad1bbf539bbb992f1c4114c0ab1658ba55ec2f7",
+    "receiptHash": "c637a067ef2dfed218e522a2fbbc2ad561b3c1515cccc33e5ea2281f0ab4fe8c"
+  },
+  "ExactFiniteConfigurationAudit": {
+    "checks": {
+      "source": true,
+      "olean": true,
+      "literal": true,
+      "success": true,
+      "axioms": true
+    },
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sourceHash": "772173717779295c43b58374cedbdec4ae8f1ab8699bb4b3eec41708c4edf444",
+    "receiptHash": "b5c1a3a5579fd0441dc394e261b56d6559cdf914e3b273ebac0ce136719cf46e"
+  },
+  "RowOnlyHolonomyEncodingHasWeightOneLogicalTranslation": {
+    "checks": {
+      "source": true,
+      "olean": true,
+      "literal": true,
+      "success": true,
+      "axioms": true
+    },
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sourceHash": "3afc56890e464b70b0e1a0605bf2e68ea4a3fb4b66d6da46a6c058bb9b1c9ed2",
+    "receiptHash": "4935f81ac17b5f3e74d55a14f7f5653333a5b200189059e7baa77e11dee54238"
+  },
+  "FullPrefixMeasurementConcentratesUnknownState": {
+    "checks": {
+      "source": true,
+      "olean": true,
+      "literal": true,
+      "success": true,
+      "axioms": true
+    },
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sourceHash": "f4c56ac819a3acf80a263fd27dc841ee10a5c0c29acc98fae96635d33d1c70e7",
+    "receiptHash": "eb63adec27bd702df9fa5f81097d4e73d5212186262c9d58c68123340a1f78b3"
+  },
+  "QuantumCodeEncoding": {
+    "checks": {
+      "source": true,
+      "olean": true,
+      "literal": true,
+      "success": true,
+      "axioms": true
+    },
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sourceHash": "c2912a8d31571caf1252cdc562c104084b47d2509d24719c6212945d62551f29",
+    "receiptHash": "b2a733d8061d8351755239b1d99e5d4a9a7c2003a0ab844b6909745780530074"
+  },
+  "LocalOperatorSupport": {
+    "checks": {
+      "source": true,
+      "olean": true,
+      "literal": true,
+      "success": true,
+      "axioms": true
+    },
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sourceHash": "05c92b385ce08cf10a22d8a42f84d87fabaa1923e2119fcf74046f52cee75b42",
+    "receiptHash": "7d48ecb192fdcfe8f475f3adb1acc7362f76723a23d992b4b3837cca56c2570b"
+  },
+  "QuantumCodeDistance": {
+    "checks": {
+      "source": true,
+      "olean": true,
+      "literal": true,
+      "success": true,
+      "axioms": true
+    },
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sourceHash": "4450df4d2166c1636f1513513d68046816a58726eacc95030b9bf9ce7e53c47a",
+    "receiptHash": "703e526d227d40c7fc5b1a460a23b124d750911071d82360493f890acd5fb01c"
+  },
+  "FiniteKrausRepresentation": {
+    "checks": {
+      "source": true,
+      "olean": true,
+      "literal": true,
+      "success": true,
+      "axioms": true
+    },
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sourceHash": "20b6f8e8da39a0e99804e977d1656bf02712f2821a23e93c5a3eda800500e6de",
+    "receiptHash": "e39d5d0ed4feb561f77afe174ec6e51e02c1e02c9fa798eb6f1484b28ad50ce3"
+  },
+  "KnillLaflammeSyndromeRecovery": {
+    "checks": {
+      "source": true,
+      "olean": true,
+      "literal": true,
+      "success": true,
+      "axioms": true
+    },
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sourceHash": "7c2dff290d0e2890cf2e136495cb052fb16a01e580ea56194e4f30d41e2349a4",
+    "receiptHash": "0ee200d082972560fd5c3af04414f40fa4872f24df6263d06aec6a8606002142"
+  },
+  "FiniteProjectiveMeasurement": {
+    "checks": {
+      "source": true,
+      "olean": true,
+      "literal": true,
+      "success": true,
+      "axioms": true
+    },
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sourceHash": "2faedc99cad24417d9e4ae862a94fae2a9bb4c69a78afed226578fe098b6f868",
+    "receiptHash": "38fb3c535a06d7b90bbfc13fc0e1c7233d203fbb3b66dd8a4fa597b97aef8078"
+  },
+  "FiniteQuantumInstrument": {
+    "checks": {
+      "source": true,
+      "olean": true,
+      "literal": true,
+      "success": true,
+      "axioms": true
+    },
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sourceHash": "5b9d3cc4168c78402728f7a9d08c6e6f5ea6138a1d21afe794dc4149c53bcfe0",
+    "receiptHash": "79403ea4eabf2fb04f2d49dfdd76e4f080f8d2ba2326cf7436453561d4868477"
+  },
+  "HeraldedVerificationContract": {
+    "checks": {
+      "source": true,
+      "olean": true,
+      "literal": true,
+      "success": true,
+      "axioms": true
+    },
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sourceHash": "e2be97f59ced5ff64334724670b96a6e983f848dc58f6c5781fb56ebff177cd4",
+    "receiptHash": "eef6152a029a0353ac71c8f664e1d34bf337e4e6273d5754a8e4b9b204e62cf2"
+  },
+  "FiniteKrausQuantumOperations": {
+    "checks": {
+      "source": true,
+      "olean": true,
+      "literal": true,
+      "success": true,
+      "axioms": true
+    },
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sourceHash": "09ff69481144d84a0353d21760faf047244d0568724c7cbcd2db8dcc2cf824fa",
+    "receiptHash": "5a3ad8231ee21b171fed73521b1f641b071f3d01be62575a20d39acd873f87f0"
+  },
+  "PhysicalInstrumentQuantumMechanicsConnection": {
+    "checks": {
+      "source": true,
+      "olean": true,
+      "literal": true,
+      "success": true,
+      "axioms": true
+    },
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sourceHash": "2d15be967fdc8f16df6b199cda294ee3c459049ce23111d3528cb0c248d44f22",
+    "receiptHash": "7482a4edca46d0557bd9421cbc0367b978adb2d64b3a17f3a05b920d5705ea9a"
+  }
+}

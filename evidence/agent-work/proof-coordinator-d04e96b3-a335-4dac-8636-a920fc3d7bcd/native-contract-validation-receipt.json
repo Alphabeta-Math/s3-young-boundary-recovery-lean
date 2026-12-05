@@ -1,0 +1,11 @@
+{
+  "command": "node /home/lazyinspirit/Projects/workflow-engines/tools/tsx-run.mjs /home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/research/graph-metadata-correction/validate-contract.mts proposal.json .",
+  "exitCode": 0,
+  "candidateSHA256": "09a58316edec932ce4312c91bffa7fbdeb2166905f24d2eaf502243981444296",
+  "validationLogSHA256": "3b84daf05bdac0bd6646796e0bf9dcfd15628af3d830a6ef8633ac095180ef85",
+  "actualGraphSHA256": "dd69275305420896fc9a216ba0de3dbec7814e93fe59718c7cc623a22c30c7f4",
+  "routes": 69,
+  "availableDeclarations": 1518,
+  "unchangedProofsRecompiled": false,
+  "stateModified": false
+}

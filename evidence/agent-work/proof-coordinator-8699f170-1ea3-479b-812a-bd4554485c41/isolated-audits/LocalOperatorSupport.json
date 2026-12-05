@@ -1,0 +1,1411 @@
+{
+  "hasValue": true,
+  "id": "LocalOperatorSupport",
+  "locals": [
+    "LocalSupportHelper.split_wire",
+    "LocalSupportHelper.complEquiv",
+    "LocalSupportHelper.subsetEquiv._proof_4",
+    "LocalSupportHelper.selWire",
+    "LocalSupportHelper.unitEquiv",
+    "LocalOperatorSupport._proof_6",
+    "LocalSupportHelper.tensor_factor_of_unit",
+    "LocalOperatorSupport._proof_3",
+    "LocalSupportHelper.split._proof_1",
+    "LocalSupportHelper.subsetEquiv",
+    "LocalSupportHelper.complEquiv._proof_1",
+    "LocalSupportHelper.Supported",
+    "LocalOperatorSupport._proof_5",
+    "LocalSupportHelper.Supported._proof_2",
+    "LocalSupportHelper.supported_univ",
+    "LocalSupportHelper.unit_map",
+    "LocalSupportHelper.weight_le",
+    "LocalSupportHelper.weight_scalar",
+    "LocalOperatorSupport._proof_4",
+    "LocalSupportHelper.split._proof_3",
+    "LocalSupportHelper.Supported.congr_simp",
+    "LocalSupportHelper.unitEquiv._proof_1",
+    "LocalSupportHelper.supported_scalar",
+    "LocalOperatorSupport_properties",
+    "LocalSupportHelper.restWire",
+    "LocalOperatorSupport._proof_1",
+    "LocalSupportHelper.split_conj_wire",
+    "LocalSupportHelper.subsetEquiv._proof_6",
+    "LocalOperatorSupport._proof_2",
+    "LocalOperatorSupport._proof_7",
+    "LocalSupportHelper.weight_wire",
+    "LocalSupportHelper.tensor_conj",
+    "LocalSupportHelper.split_tprod",
+    "LocalSupportHelper.complEquiv._proof_6",
+    "LocalSupportHelper.weight_attained",
+    "LocalOperatorSupport._proof_12",
+    "LocalSupportHelper.Reg",
+    "LocalSupportHelper.complEquiv._proof_4",
+    "LocalSupportHelper.Rest",
+    "LocalSupportHelper.split._proof_2",
+    "LocalSupportHelper.weight",
+    "LocalSupportHelper.supported_wire",
+    "LocalSupportHelper.split",
+    "LocalSupportHelper.Supported._proof_1",
+    "LocalSupportHelper.complEquiv._proof_2",
+    "LocalSupportHelper.Sel",
+    "LocalSupportHelper.subsetEquiv._proof_2",
+    "LocalSupportHelper.subsetEquiv._proof_1"
+  ],
+  "module": "Proofs.LocalOperatorSupport",
+  "proofRefs": [
+    {
+      "declaration": "PiTensorProduct.instModule",
+      "module": "Mathlib.LinearAlgebra.PiTensorProduct.Basic"
+    },
+    {
+      "declaration": "TensorProduct.instDistribMulAction",
+      "module": "Mathlib.LinearAlgebra.TensorProduct.Defs"
+    },
+    {
+      "declaration": "Iff.mpr",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "LinearMap.id",
+      "module": "Mathlib.Algebra.Module.LinearMap.Defs"
+    },
+    {
+      "declaration": "Set.ext",
+      "module": "Mathlib.Data.Set.Defs"
+    },
+    {
+      "declaration": "Finset.mem_univ",
+      "module": "Mathlib.Data.Fintype.Defs"
+    },
+    {
+      "declaration": "Eq.mpr",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "PiTensorProduct.isEmptyEquiv_apply_tprod",
+      "module": "Mathlib.LinearAlgebra.PiTensorProduct.Basic"
+    },
+    {
+      "declaration": "InnerProductSpace.toNormedSpace",
+      "module": "Mathlib.Analysis.InnerProductSpace.Defs"
+    },
+    {
+      "declaration": "Nat.instMulZeroClass",
+      "module": "Mathlib.Algebra.GroupWithZero.Nat"
+    },
+    {
+      "declaration": "LinearEquiv.symm",
+      "module": "Mathlib.Algebra.Module.Equiv.Defs"
+    },
+    {
+      "declaration": "Equiv.apply_symm_apply",
+      "module": "Mathlib.Logic.Equiv.Defs"
+    },
+    {
+      "declaration": "Algebra.to_smulCommClass",
+      "module": "Mathlib.Algebra.Algebra.Basic"
+    },
+    {
+      "declaration": "instHSMul",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Semiring.toModule",
+      "module": "Mathlib.Algebra.Module.Defs"
+    },
+    {
+      "declaration": "SemilinearMapClass.toMulActionSemiHomClass",
+      "module": "Mathlib.Algebra.Module.LinearMap.Defs"
+    },
+    {
+      "declaration": "Finset.mem_map_mk._simp_1",
+      "module": "Mathlib.Data.Finset.Image"
+    },
+    {
+      "declaration": "instSubsingletonDecidable",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "Equiv.instEquivLike",
+      "module": "Mathlib.Logic.Equiv.Defs"
+    },
+    {
+      "declaration": "LinearOrderedCommMonoidWithZero.toIsBotZeroClass",
+      "module": "Mathlib.Algebra.Order.GroupWithZero.Canonical"
+    },
+    {
+      "declaration": "Finset.univ",
+      "module": "Mathlib.Data.Fintype.Defs"
+    },
+    {
+      "declaration": "SemilinearMapClass.distribMulActionSemiHomClass",
+      "module": "Mathlib.Algebra.Module.LinearMap.Defs"
+    },
+    {
+      "declaration": "Complex.commRing",
+      "module": "Mathlib.Basic.Complex.Basic"
+    },
+    {
+      "declaration": "TensorProduct.rid",
+      "module": "Mathlib.LinearAlgebra.TensorProduct.Associator"
+    },
+    {
+      "declaration": "LinearMap.ext",
+      "module": "Mathlib.Algebra.Module.LinearMap.Defs"
+    },
+    {
+      "declaration": "congrArg",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Equiv.symm_apply_apply",
+      "module": "Mathlib.Logic.Equiv.Defs"
+    },
+    {
+      "declaration": "CommSemiring.toSemiring",
+      "module": "Mathlib.Algebra.Ring.Defs"
+    },
+    {
+      "declaration": "Set.ofPred",
+      "module": "Mathlib.Data.Set.Defs"
+    },
+    {
+      "declaration": "PiTensorProduct.isEmptyEquiv",
+      "module": "Mathlib.LinearAlgebra.PiTensorProduct.Basic"
+    },
+    {
+      "declaration": "DistribMulAction.toDistribSMul",
+      "module": "Mathlib.Algebra.GroupWithZero.Action.Defs"
+    },
+    {
+      "declaration": "AddCommGroup.toAddCommMonoid",
+      "module": "Mathlib.Algebra.Group.Defs"
+    },
+    {
+      "declaration": "Finset",
+      "module": "Mathlib.Data.Finset.Defs"
+    },
+    {
+      "declaration": "TensorProduct.addMonoid",
+      "module": "Mathlib.LinearAlgebra.TensorProduct.Defs"
+    },
+    {
+      "declaration": "TensorProduct.addCommMonoid",
+      "module": "Mathlib.LinearAlgebra.TensorProduct.Defs"
+    },
+    {
+      "declaration": "NormedSpace.toModule",
+      "module": "Mathlib.Analysis.Normed.Module.Basic"
+    },
+    {
+      "declaration": "Iff.rfl",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "AddMonoid.toAddZeroClass",
+      "module": "Mathlib.Algebra.Group.Monoid"
+    },
+    {
+      "declaration": "instDecidableEqFin",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Finset.card_map",
+      "module": "Mathlib.Data.Finset.Card"
+    },
+    {
+      "declaration": "Complex.instNormedField",
+      "module": "Mathlib.Analysis.Complex.Basic"
+    },
+    {
+      "declaration": "LinearMap.instFunLike",
+      "module": "Mathlib.Algebra.Module.LinearMap.Defs"
+    },
+    {
+      "declaration": "PiTensorProduct.instSMulCommClass",
+      "module": "Mathlib.LinearAlgebra.PiTensorProduct.Basic"
+    },
+    {
+      "declaration": "Decidable",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Finset.ext",
+      "module": "Mathlib.Data.Finset.Defs"
+    },
+    {
+      "declaration": "AddCommGroup.toAddGroup",
+      "module": "Mathlib.Algebra.Group.Defs"
+    },
+    {
+      "declaration": "RingHom",
+      "module": "Mathlib.Algebra.Ring.Hom.Defs"
+    },
+    {
+      "declaration": "Finset.map",
+      "module": "Mathlib.Data.Finset.Image"
+    },
+    {
+      "declaration": "Algebra.toSMul",
+      "module": "Mathlib.Algebra.Algebra.Defs"
+    },
+    {
+      "declaration": "Nat.sInf_mem",
+      "module": "Mathlib.Order.Lattice.Nat"
+    },
+    {
+      "declaration": "Membership.mem",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Exists",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "Function.Embedding.mk",
+      "module": "Mathlib.Logic.Embedding.Basic"
+    },
+    {
+      "declaration": "Field.toDivisionRing",
+      "module": "Mathlib.Algebra.Field.Defs"
+    },
+    {
+      "declaration": "PiTensorProduct.reindex_tprod",
+      "module": "Mathlib.LinearAlgebra.PiTensorProduct.Basic"
+    },
+    {
+      "declaration": "Eq.rec",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "AddZeroClass.toAddZero",
+      "module": "Mathlib.Algebra.Group.Monoid"
+    },
+    {
+      "declaration": "Equiv.mk",
+      "module": "Mathlib.Logic.Equiv.Defs"
+    },
+    {
+      "declaration": "map_zero",
+      "module": "Mathlib.Algebra.Group.Hom.Defs"
+    },
+    {
+      "declaration": "SetLike.coe_mem._simp_1",
+      "module": "Mathlib.Basic.SetLike.Basic"
+    },
+    {
+      "declaration": "AddCommGroup",
+      "module": "Mathlib.Algebra.Group.Defs"
+    },
+    {
+      "declaration": "csInf_le'",
+      "module": "Mathlib.Order.ConditionallyCompleteLattice.Basic"
+    },
+    {
+      "declaration": "SemilinearEquivClass.instSemilinearMapClass",
+      "module": "Mathlib.Algebra.Module.Equiv.Defs"
+    },
+    {
+      "declaration": "Eq.mp",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "Algebra.id",
+      "module": "Mathlib.Algebra.Algebra.Defs"
+    },
+    {
+      "declaration": "InfSet",
+      "module": "Mathlib.Order.Bounds.Defs"
+    },
+    {
+      "declaration": "Sum",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "map_add",
+      "module": "Mathlib.Algebra.Group.Hom.Defs"
+    },
+    {
+      "declaration": "LinearEquiv.symm_apply_apply",
+      "module": "Mathlib.Algebra.Module.Equiv.Defs"
+    },
+    {
+      "declaration": "id",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Equiv",
+      "module": "Mathlib.Logic.Equiv.Defs"
+    },
+    {
+      "declaration": "Subtype",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "DistribSMul.toSMulZeroClass",
+      "module": "Mathlib.Algebra.GroupWithZero.Action.Defs"
+    },
+    {
+      "declaration": "LinearEquiv.toLinearMap_injective",
+      "module": "Mathlib.Algebra.Module.Equiv.Defs"
+    },
+    {
+      "declaration": "LinearMap.semilinearMapClass",
+      "module": "Mathlib.Algebra.Module.LinearMap.Defs"
+    },
+    {
+      "declaration": "Pi.instSubsingleton",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "TensorProduct.congr",
+      "module": "Mathlib.LinearAlgebra.TensorProduct.Map"
+    },
+    {
+      "declaration": "SubtractionMonoid.toSubNegZeroMonoid",
+      "module": "Mathlib.Algebra.Group.Basic"
+    },
+    {
+      "declaration": "instOfNatNat",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Sum.inl",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "Complex.instRCLike",
+      "module": "Mathlib.Analysis.Complex.Basic"
+    },
+    {
+      "declaration": "LE.le",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "PiTensorProduct.reindex",
+      "module": "Mathlib.LinearAlgebra.PiTensorProduct.Basic"
+    },
+    {
+      "declaration": "Finset.mem_map_equiv._simp_1",
+      "module": "Mathlib.Data.Finset.Image"
+    },
+    {
+      "declaration": "PiTensorProduct.instAddCommMonoid",
+      "module": "Mathlib.LinearAlgebra.PiTensorProduct.Basic"
+    },
+    {
+      "declaration": "instLENat",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "SubNegZeroMonoid.toNegZeroClass",
+      "module": "Mathlib.Algebra.Group.DivInvMonoid"
+    },
+    {
+      "declaration": "LinearMap.module",
+      "module": "Mathlib.Algebra.Module.LinearMap.Defs"
+    },
+    {
+      "declaration": "PiTensorProduct.instAddCommGroup",
+      "module": "Mathlib.LinearAlgebra.PiTensorProduct.Basic"
+    },
+    {
+      "declaration": "IsEmpty.mk",
+      "module": "Mathlib.Basic.IsEmpty.Defs"
+    },
+    {
+      "declaration": "SubtractionCommMonoid.toSubtractionMonoid",
+      "module": "Mathlib.Algebra.Group.DivInvMonoid"
+    },
+    {
+      "declaration": "TensorProduct.map",
+      "module": "Mathlib.LinearAlgebra.TensorProduct.Map"
+    },
+    {
+      "declaration": "TensorProduct.AlgebraTensorModule.curry_apply",
+      "module": "Mathlib.LinearAlgebra.TensorProduct.Tower"
+    },
+    {
+      "declaration": "LinearMap",
+      "module": "Mathlib.Algebra.Module.LinearMap.Defs"
+    },
+    {
+      "declaration": "Finset.instEmptyCollection",
+      "module": "Mathlib.Data.Finset.Empty"
+    },
+    {
+      "declaration": "MultilinearMap",
+      "module": "Mathlib.LinearAlgebra.Multilinear.Basic"
+    },
+    {
+      "declaration": "PiTensorProduct.tprod",
+      "module": "Mathlib.LinearAlgebra.PiTensorProduct.Basic"
+    },
+    {
+      "declaration": "IsScalarTower.left",
+      "module": "Mathlib.Algebra.Group.Action.Defs"
+    },
+    {
+      "declaration": "Nat.instInfSet",
+      "module": "Mathlib.Order.Lattice.Nat"
+    },
+    {
+      "declaration": "smulCommClass_self",
+      "module": "Mathlib.Algebra.Group.Action.Defs"
+    },
+    {
+      "declaration": "Fin.fintype",
+      "module": "Mathlib.Data.Fintype.Basic"
+    },
+    {
+      "declaration": "Subtype.mk",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "And.casesOn",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "iff_self",
+      "module": "Init.SimpLemmas"
+    },
+    {
+      "declaration": "Finset.notMem_empty",
+      "module": "Mathlib.Data.Finset.Empty"
+    },
+    {
+      "declaration": "PiTensorProduct.tmulEquivDep_symm_apply",
+      "module": "Mathlib.LinearAlgebra.PiTensorProduct.Basic"
+    },
+    {
+      "declaration": "AddZero.toZero",
+      "module": "Mathlib.Algebra.Group.Monoid"
+    },
+    {
+      "declaration": "LinearMap.comp",
+      "module": "Mathlib.Algebra.Module.LinearMap.Defs"
+    },
+    {
+      "declaration": "instHAdd",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "And",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "LinearEquiv.conj_conj_symm",
+      "module": "Mathlib.Algebra.Module.Equiv.Basic"
+    },
+    {
+      "declaration": "Iff",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "Set.Nonempty",
+      "module": "Mathlib.Data.Set.Defs"
+    },
+    {
+      "declaration": "FiniteDimensional",
+      "module": "Mathlib.LinearAlgebra.FiniteDimensional.Defs"
+    },
+    {
+      "declaration": "RingHom.instFunLike",
+      "module": "Mathlib.Algebra.Ring.Hom.Defs"
+    },
+    {
+      "declaration": "Exists.casesOn",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "Fintype",
+      "module": "Mathlib.Data.Fintype.Defs"
+    },
+    {
+      "declaration": "LinearEquiv.toLinearMap",
+      "module": "Mathlib.Algebra.Module.Equiv.Defs"
+    },
+    {
+      "declaration": "AddGroup.toSubNegMonoid",
+      "module": "Mathlib.Algebra.Group.Defs"
+    },
+    {
+      "declaration": "LinearMap.instSMul",
+      "module": "Mathlib.Algebra.Module.LinearMap.Defs"
+    },
+    {
+      "declaration": "Finset.instSetLike",
+      "module": "Mathlib.Data.Finset.Defs"
+    },
+    {
+      "declaration": "HAdd.hAdd",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Equiv.toEmbedding",
+      "module": "Mathlib.Logic.Embedding.Basic"
+    },
+    {
+      "declaration": "CommMonoid.toMonoid",
+      "module": "Mathlib.Algebra.Group.Monoid"
+    },
+    {
+      "declaration": "Sum.inr",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "Equiv.Perm",
+      "module": "Mathlib.Logic.Equiv.Defs"
+    },
+    {
+      "declaration": "IsScalarTower.to_smulCommClass",
+      "module": "Mathlib.Algebra.Algebra.Basic"
+    },
+    {
+      "declaration": "Complex.instCommSemiring",
+      "module": "Mathlib.Basic.Complex.Basic"
+    },
+    {
+      "declaration": "TensorProduct.instSMul._proof_1",
+      "module": "Mathlib.LinearAlgebra.TensorProduct.Defs"
+    },
+    {
+      "declaration": "Nat",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "nonpos_iff_eq_zero._simp_1",
+      "module": "Mathlib.Algebra.Order.IsBotOne"
+    },
+    {
+      "declaration": "MultilinearMap.instFunLikeForall",
+      "module": "Mathlib.LinearAlgebra.Multilinear.Basic"
+    },
+    {
+      "declaration": "RingHomInvPair.ids",
+      "module": "Mathlib.Algebra.Ring.CompTypeclasses"
+    },
+    {
+      "declaration": "MultilinearMap.ext",
+      "module": "Mathlib.LinearAlgebra.Multilinear.Basic"
+    },
+    {
+      "declaration": "And.intro",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "congr",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "True",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "LinearMap.addCommMonoid",
+      "module": "Mathlib.Algebra.Module.LinearMap.Defs"
+    },
+    {
+      "declaration": "CommSemiring.toCommMonoid",
+      "module": "Mathlib.Algebra.Ring.Defs"
+    },
+    {
+      "declaration": "LinearEquiv",
+      "module": "Mathlib.Algebra.Module.Equiv.Defs"
+    },
+    {
+      "declaration": "Iff.intro",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "LinearEquiv.apply_symm_apply",
+      "module": "Mathlib.Algebra.Module.Equiv.Defs"
+    },
+    {
+      "declaration": "eq_self",
+      "module": "Init.SimpLemmas"
+    },
+    {
+      "declaration": "LinearEquiv.conj_id",
+      "module": "Mathlib.Algebra.Module.Equiv.Basic"
+    },
+    {
+      "declaration": "TensorProduct.induction_on",
+      "module": "Mathlib.LinearAlgebra.TensorProduct.Defs"
+    },
+    {
+      "declaration": "Semiring.toMonoid",
+      "module": "Mathlib.Algebra.Ring.Defs"
+    },
+    {
+      "declaration": "Exists.intro",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "Iff.mp",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "Equiv.sumCompl",
+      "module": "Mathlib.Logic.Equiv.Sum"
+    },
+    {
+      "declaration": "Nat.instPartialOrder",
+      "module": "Mathlib.Data.Nat.Basic"
+    },
+    {
+      "declaration": "PSigma.mk",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "Finset.card",
+      "module": "Mathlib.Data.Finset.Card"
+    },
+    {
+      "declaration": "of_eq_true",
+      "module": "Init.SimpLemmas"
+    },
+    {
+      "declaration": "Eq.ndrec",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "LinearEquiv.instEquivLike",
+      "module": "Mathlib.Algebra.Module.Equiv.Defs"
+    },
+    {
+      "declaration": "One.toOfNat1",
+      "module": "Init.Data.Zero"
+    },
+    {
+      "declaration": "Zero.toOfNat0",
+      "module": "Init.Data.Zero"
+    },
+    {
+      "declaration": "TensorProduct",
+      "module": "Mathlib.LinearAlgebra.TensorProduct.Defs"
+    },
+    {
+      "declaration": "NormedAddCommGroup.toAddCommGroup",
+      "module": "Mathlib.Analysis.Normed.Group.Defs"
+    },
+    {
+      "declaration": "Eq.refl",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "HSMul.hSMul",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Module.toDistribMulAction",
+      "module": "Mathlib.Algebra.Module.Defs"
+    },
+    {
+      "declaration": "SMulZeroClass.toSMul",
+      "module": "Mathlib.Algebra.GroupWithZero.Action.Defs"
+    },
+    {
+      "declaration": "LinearEquiv.refl",
+      "module": "Mathlib.Algebra.Module.Equiv.Defs"
+    },
+    {
+      "declaration": "congrFun'",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "AddCommMonoid.toAddMonoid",
+      "module": "Mathlib.Algebra.Group.Monoid"
+    },
+    {
+      "declaration": "TensorProduct.AlgebraTensorModule.curry_injective",
+      "module": "Mathlib.LinearAlgebra.TensorProduct.Tower"
+    },
+    {
+      "declaration": "Equiv.injective",
+      "module": "Mathlib.Logic.Equiv.Defs"
+    },
+    {
+      "declaration": "AddCommSemigroup.toAddCommMagma",
+      "module": "Mathlib.Algebra.Group.Semigroup"
+    },
+    {
+      "declaration": "instZeroTensorProduct",
+      "module": "Mathlib.LinearAlgebra.TensorProduct.Defs"
+    },
+    {
+      "declaration": "TensorProduct.tmul",
+      "module": "Mathlib.LinearAlgebra.TensorProduct.Defs"
+    },
+    {
+      "declaration": "TensorProduct.AlgebraTensorModule.curry._proof_1",
+      "module": "Mathlib.LinearAlgebra.TensorProduct.Tower"
+    },
+    {
+      "declaration": "AddMonoidHomClass.toZeroHomClass",
+      "module": "Mathlib.Algebra.Group.Hom.Defs"
+    },
+    {
+      "declaration": "Nat.instLinearOrderedCommMonoidWithZero",
+      "module": "Mathlib.Algebra.Order.Ring.Nat"
+    },
+    {
+      "declaration": "TensorProduct.map_smul_left",
+      "module": "Mathlib.LinearAlgebra.TensorProduct.Map"
+    },
+    {
+      "declaration": "SubNegMonoid.toAddMonoid",
+      "module": "Mathlib.Algebra.Group.DivInvMonoid"
+    },
+    {
+      "declaration": "DFinsupp.instEquivLikeLinearEquiv",
+      "module": "Mathlib.LinearAlgebra.DFinsupp"
+    },
+    {
+      "declaration": "Module.End",
+      "module": "Mathlib.Algebra.Module.LinearMap.End"
+    },
+    {
+      "declaration": "EmptyCollection.emptyCollection",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "PiTensorProduct",
+      "module": "Mathlib.LinearAlgebra.PiTensorProduct.Basic"
+    },
+    {
+      "declaration": "Complex",
+      "module": "Mathlib.Basic.Complex.Basic"
+    },
+    {
+      "declaration": "Module",
+      "module": "Mathlib.Algebra.Module.Defs"
+    },
+    {
+      "declaration": "LinearEquiv.injective",
+      "module": "Mathlib.Algebra.Module.Equiv.Defs"
+    },
+    {
+      "declaration": "Equiv.symm",
+      "module": "Mathlib.Logic.Equiv.Defs"
+    },
+    {
+      "declaration": "AddCommGroup.toDivisionAddCommMonoid",
+      "module": "Mathlib.Algebra.Group.Defs"
+    },
+    {
+      "declaration": "TensorProduct.curry",
+      "module": "Mathlib.LinearAlgebra.TensorProduct.Basic"
+    },
+    {
+      "declaration": "Subsingleton.elim",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "Finset.decidableMem",
+      "module": "Mathlib.Data.Finset.Defs"
+    },
+    {
+      "declaration": "OfNat.ofNat",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Eq.symm",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "AddCommMonoid.toAddCommSemigroup",
+      "module": "Mathlib.Algebra.Group.Monoid"
+    },
+    {
+      "declaration": "PiTensorProduct.distribMulAction'",
+      "module": "Mathlib.LinearAlgebra.PiTensorProduct.Basic"
+    },
+    {
+      "declaration": "Fin",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Subtype.val",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "PiTensorProduct.tmulEquivDep",
+      "module": "Mathlib.LinearAlgebra.PiTensorProduct.Basic"
+    },
+    {
+      "declaration": "NormedAddCommGroup.toSeminormedAddCommGroup",
+      "module": "Mathlib.Analysis.Normed.Group.Defs"
+    },
+    {
+      "declaration": "RingHom.id",
+      "module": "Mathlib.Algebra.Ring.Hom.Defs"
+    },
+    {
+      "declaration": "Equiv.refl",
+      "module": "Mathlib.Logic.Equiv.Defs"
+    },
+    {
+      "declaration": "NegZeroClass.toZero",
+      "module": "Mathlib.Algebra.Group.DivInvMonoid"
+    },
+    {
+      "declaration": "RingHomCompTriple.ids",
+      "module": "Mathlib.Algebra.Ring.CompTypeclasses"
+    },
+    {
+      "declaration": "LinearEquiv.trans",
+      "module": "Mathlib.Algebra.Module.Equiv.Defs"
+    },
+    {
+      "declaration": "PSigma",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "Semiring.toNonAssocSemiring",
+      "module": "Mathlib.Algebra.Ring.Defs"
+    },
+    {
+      "declaration": "LinearEquiv.instSemilinearEquivClass",
+      "module": "Mathlib.Algebra.Module.Equiv.Defs"
+    },
+    {
+      "declaration": "Eq",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "TensorProduct.AlgebraTensorModule.curry",
+      "module": "Mathlib.LinearAlgebra.TensorProduct.Tower"
+    },
+    {
+      "declaration": "Set.instMembership",
+      "module": "Mathlib.Data.Set.Defs"
+    },
+    {
+      "declaration": "DFunLike.coe",
+      "module": "Mathlib.Basic.FunLike.Basic"
+    },
+    {
+      "declaration": "InnerProductSpace",
+      "module": "Mathlib.Analysis.InnerProductSpace.Defs"
+    },
+    {
+      "declaration": "Not",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Complex.instOne",
+      "module": "Mathlib.Basic.Complex.Basic"
+    },
+    {
+      "declaration": "Complex.instAddCommMonoid",
+      "module": "Mathlib.Basic.Complex.Basic"
+    },
+    {
+      "declaration": "SetLike.instMembership",
+      "module": "Mathlib.Basic.SetLike.Basic"
+    },
+    {
+      "declaration": "LinearMap.compMultilinearMap",
+      "module": "Mathlib.LinearAlgebra.Multilinear.Basic"
+    },
+    {
+      "declaration": "InfSet.sInf",
+      "module": "Mathlib.Order.Bounds.Defs"
+    },
+    {
+      "declaration": "TensorProduct.map_id",
+      "module": "Mathlib.LinearAlgebra.TensorProduct.Map"
+    },
+    {
+      "declaration": "TensorProduct.isScalarTower",
+      "module": "Mathlib.LinearAlgebra.TensorProduct.Defs"
+    },
+    {
+      "declaration": "PiTensorProduct.ext",
+      "module": "Mathlib.LinearAlgebra.PiTensorProduct.Basic"
+    },
+    {
+      "declaration": "rfl",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Nat.eq_zero_of_le_zero",
+      "module": "Init.Data.Nat.Basic"
+    },
+    {
+      "declaration": "Eq.trans",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Complex.instField",
+      "module": "Mathlib.Basic.Complex.Basic"
+    },
+    {
+      "declaration": "NormedAddCommGroup",
+      "module": "Mathlib.Analysis.Normed.Group.Defs"
+    },
+    {
+      "declaration": "MulZeroClass.toZero",
+      "module": "Mathlib.Algebra.GroupWithZero.Defs"
+    },
+    {
+      "declaration": "SemilinearMapClass.toAddHomClass",
+      "module": "Mathlib.Algebra.Module.LinearMap.Defs"
+    },
+    {
+      "declaration": "AddCommMagma.toAdd",
+      "module": "Mathlib.Algebra.Group.Semigroup"
+    },
+    {
+      "declaration": "EquivLike.toFunLike",
+      "module": "Mathlib.Basic.FunLike.Equiv"
+    },
+    {
+      "declaration": "DistribMulActionSemiHomClass.toAddMonoidHomClass",
+      "module": "Mathlib.GroupTheory.GroupAction.Hom"
+    },
+    {
+      "declaration": "map_smul",
+      "module": "Mathlib.GroupTheory.GroupAction.Hom"
+    },
+    {
+      "declaration": "Subtype.property",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "instAddTensorProduct",
+      "module": "Mathlib.LinearAlgebra.TensorProduct.Defs"
+    },
+    {
+      "declaration": "TensorProduct.instModule",
+      "module": "Mathlib.LinearAlgebra.TensorProduct.Defs"
+    },
+    {
+      "declaration": "DistribMulAction.toMulAction",
+      "module": "Mathlib.Algebra.GroupWithZero.Action.Defs"
+    },
+    {
+      "declaration": "Complex.instSemiring",
+      "module": "Mathlib.Basic.Complex.Basic"
+    },
+    {
+      "declaration": "TensorProduct.smulCommClass_left",
+      "module": "Mathlib.LinearAlgebra.TensorProduct.Defs"
+    },
+    {
+      "declaration": "Subtype.ext",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "Nat.instConditionallyCompleteLinearOrderBot",
+      "module": "Mathlib.Order.Lattice.Nat"
+    },
+    {
+      "declaration": "DecidableEq",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "LinearEquiv.conj",
+      "module": "Mathlib.Algebra.Module.Equiv.Basic"
+    },
+    {
+      "declaration": "Set",
+      "module": "Mathlib.Data.Set.Defs"
+    }
+  ],
+  "statementRefs": [
+    {
+      "declaration": "PiTensorProduct.instModule",
+      "module": "Mathlib.LinearAlgebra.PiTensorProduct.Basic"
+    },
+    {
+      "declaration": "LinearMap.id",
+      "module": "Mathlib.Algebra.Module.LinearMap.Defs"
+    },
+    {
+      "declaration": "InnerProductSpace.toNormedSpace",
+      "module": "Mathlib.Analysis.InnerProductSpace.Defs"
+    },
+    {
+      "declaration": "Algebra.to_smulCommClass",
+      "module": "Mathlib.Algebra.Algebra.Basic"
+    },
+    {
+      "declaration": "instHSMul",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Semiring.toModule",
+      "module": "Mathlib.Algebra.Module.Defs"
+    },
+    {
+      "declaration": "Equiv.instEquivLike",
+      "module": "Mathlib.Logic.Equiv.Defs"
+    },
+    {
+      "declaration": "Finset.univ",
+      "module": "Mathlib.Data.Fintype.Defs"
+    },
+    {
+      "declaration": "Complex.commRing",
+      "module": "Mathlib.Basic.Complex.Basic"
+    },
+    {
+      "declaration": "CommSemiring.toSemiring",
+      "module": "Mathlib.Algebra.Ring.Defs"
+    },
+    {
+      "declaration": "Set.ofPred",
+      "module": "Mathlib.Data.Set.Defs"
+    },
+    {
+      "declaration": "DistribMulAction.toDistribSMul",
+      "module": "Mathlib.Algebra.GroupWithZero.Action.Defs"
+    },
+    {
+      "declaration": "AddCommGroup.toAddCommMonoid",
+      "module": "Mathlib.Algebra.Group.Defs"
+    },
+    {
+      "declaration": "Finset",
+      "module": "Mathlib.Data.Finset.Defs"
+    },
+    {
+      "declaration": "TensorProduct.addCommMonoid",
+      "module": "Mathlib.LinearAlgebra.TensorProduct.Defs"
+    },
+    {
+      "declaration": "NormedSpace.toModule",
+      "module": "Mathlib.Analysis.Normed.Module.Basic"
+    },
+    {
+      "declaration": "Complex.instNormedField",
+      "module": "Mathlib.Analysis.Complex.Basic"
+    },
+    {
+      "declaration": "PiTensorProduct.instSMulCommClass",
+      "module": "Mathlib.LinearAlgebra.PiTensorProduct.Basic"
+    },
+    {
+      "declaration": "AddCommGroup.toAddGroup",
+      "module": "Mathlib.Algebra.Group.Defs"
+    },
+    {
+      "declaration": "Finset.map",
+      "module": "Mathlib.Data.Finset.Image"
+    },
+    {
+      "declaration": "Membership.mem",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Exists",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "Field.toDivisionRing",
+      "module": "Mathlib.Algebra.Field.Defs"
+    },
+    {
+      "declaration": "Algebra.id",
+      "module": "Mathlib.Algebra.Algebra.Defs"
+    },
+    {
+      "declaration": "Equiv",
+      "module": "Mathlib.Logic.Equiv.Defs"
+    },
+    {
+      "declaration": "Subtype",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "instOfNatNat",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Complex.instRCLike",
+      "module": "Mathlib.Analysis.Complex.Basic"
+    },
+    {
+      "declaration": "LE.le",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "PiTensorProduct.reindex",
+      "module": "Mathlib.LinearAlgebra.PiTensorProduct.Basic"
+    },
+    {
+      "declaration": "PiTensorProduct.instAddCommMonoid",
+      "module": "Mathlib.LinearAlgebra.PiTensorProduct.Basic"
+    },
+    {
+      "declaration": "instLENat",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "LinearMap.module",
+      "module": "Mathlib.Algebra.Module.LinearMap.Defs"
+    },
+    {
+      "declaration": "PiTensorProduct.instAddCommGroup",
+      "module": "Mathlib.LinearAlgebra.PiTensorProduct.Basic"
+    },
+    {
+      "declaration": "TensorProduct.map",
+      "module": "Mathlib.LinearAlgebra.TensorProduct.Map"
+    },
+    {
+      "declaration": "LinearMap",
+      "module": "Mathlib.Algebra.Module.LinearMap.Defs"
+    },
+    {
+      "declaration": "Finset.instEmptyCollection",
+      "module": "Mathlib.Data.Finset.Empty"
+    },
+    {
+      "declaration": "MultilinearMap",
+      "module": "Mathlib.LinearAlgebra.Multilinear.Basic"
+    },
+    {
+      "declaration": "PiTensorProduct.tprod",
+      "module": "Mathlib.LinearAlgebra.PiTensorProduct.Basic"
+    },
+    {
+      "declaration": "Nat.instInfSet",
+      "module": "Mathlib.Order.Lattice.Nat"
+    },
+    {
+      "declaration": "smulCommClass_self",
+      "module": "Mathlib.Algebra.Group.Action.Defs"
+    },
+    {
+      "declaration": "Fin.fintype",
+      "module": "Mathlib.Data.Fintype.Basic"
+    },
+    {
+      "declaration": "And",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Iff",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "FiniteDimensional",
+      "module": "Mathlib.LinearAlgebra.FiniteDimensional.Defs"
+    },
+    {
+      "declaration": "AddGroup.toSubNegMonoid",
+      "module": "Mathlib.Algebra.Group.Defs"
+    },
+    {
+      "declaration": "LinearMap.instSMul",
+      "module": "Mathlib.Algebra.Module.LinearMap.Defs"
+    },
+    {
+      "declaration": "Finset.instSetLike",
+      "module": "Mathlib.Data.Finset.Defs"
+    },
+    {
+      "declaration": "Equiv.toEmbedding",
+      "module": "Mathlib.Logic.Embedding.Basic"
+    },
+    {
+      "declaration": "CommMonoid.toMonoid",
+      "module": "Mathlib.Algebra.Group.Monoid"
+    },
+    {
+      "declaration": "Equiv.Perm",
+      "module": "Mathlib.Logic.Equiv.Defs"
+    },
+    {
+      "declaration": "Complex.instCommSemiring",
+      "module": "Mathlib.Basic.Complex.Basic"
+    },
+    {
+      "declaration": "Nat",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "MultilinearMap.instFunLikeForall",
+      "module": "Mathlib.LinearAlgebra.Multilinear.Basic"
+    },
+    {
+      "declaration": "RingHomInvPair.ids",
+      "module": "Mathlib.Algebra.Ring.CompTypeclasses"
+    },
+    {
+      "declaration": "LinearMap.addCommMonoid",
+      "module": "Mathlib.Algebra.Module.LinearMap.Defs"
+    },
+    {
+      "declaration": "CommSemiring.toCommMonoid",
+      "module": "Mathlib.Algebra.Ring.Defs"
+    },
+    {
+      "declaration": "LinearEquiv",
+      "module": "Mathlib.Algebra.Module.Equiv.Defs"
+    },
+    {
+      "declaration": "Semiring.toMonoid",
+      "module": "Mathlib.Algebra.Ring.Defs"
+    },
+    {
+      "declaration": "Finset.card",
+      "module": "Mathlib.Data.Finset.Card"
+    },
+    {
+      "declaration": "One.toOfNat1",
+      "module": "Init.Data.Zero"
+    },
+    {
+      "declaration": "TensorProduct",
+      "module": "Mathlib.LinearAlgebra.TensorProduct.Defs"
+    },
+    {
+      "declaration": "NormedAddCommGroup.toAddCommGroup",
+      "module": "Mathlib.Analysis.Normed.Group.Defs"
+    },
+    {
+      "declaration": "HSMul.hSMul",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Module.toDistribMulAction",
+      "module": "Mathlib.Algebra.Module.Defs"
+    },
+    {
+      "declaration": "AddCommMonoid.toAddMonoid",
+      "module": "Mathlib.Algebra.Group.Monoid"
+    },
+    {
+      "declaration": "TensorProduct.tmul",
+      "module": "Mathlib.LinearAlgebra.TensorProduct.Defs"
+    },
+    {
+      "declaration": "SubNegMonoid.toAddMonoid",
+      "module": "Mathlib.Algebra.Group.DivInvMonoid"
+    },
+    {
+      "declaration": "DFinsupp.instEquivLikeLinearEquiv",
+      "module": "Mathlib.LinearAlgebra.DFinsupp"
+    },
+    {
+      "declaration": "Module.End",
+      "module": "Mathlib.Algebra.Module.LinearMap.End"
+    },
+    {
+      "declaration": "EmptyCollection.emptyCollection",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "PiTensorProduct",
+      "module": "Mathlib.LinearAlgebra.PiTensorProduct.Basic"
+    },
+    {
+      "declaration": "Complex",
+      "module": "Mathlib.Basic.Complex.Basic"
+    },
+    {
+      "declaration": "Equiv.symm",
+      "module": "Mathlib.Logic.Equiv.Defs"
+    },
+    {
+      "declaration": "OfNat.ofNat",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "PiTensorProduct.distribMulAction'",
+      "module": "Mathlib.LinearAlgebra.PiTensorProduct.Basic"
+    },
+    {
+      "declaration": "Fin",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Subtype.val",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "NormedAddCommGroup.toSeminormedAddCommGroup",
+      "module": "Mathlib.Analysis.Normed.Group.Defs"
+    },
+    {
+      "declaration": "RingHom.id",
+      "module": "Mathlib.Algebra.Ring.Hom.Defs"
+    },
+    {
+      "declaration": "Equiv.refl",
+      "module": "Mathlib.Logic.Equiv.Defs"
+    },
+    {
+      "declaration": "PSigma",
+      "module": "Init.Core"
+    },
+    {
+      "declaration": "Semiring.toNonAssocSemiring",
+      "module": "Mathlib.Algebra.Ring.Defs"
+    },
+    {
+      "declaration": "Eq",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "DFunLike.coe",
+      "module": "Mathlib.Basic.FunLike.Basic"
+    },
+    {
+      "declaration": "InnerProductSpace",
+      "module": "Mathlib.Analysis.InnerProductSpace.Defs"
+    },
+    {
+      "declaration": "Not",
+      "module": "Init.Prelude"
+    },
+    {
+      "declaration": "Complex.instOne",
+      "module": "Mathlib.Basic.Complex.Basic"
+    },
+    {
+      "declaration": "Complex.instAddCommMonoid",
+      "module": "Mathlib.Basic.Complex.Basic"
+    },
+    {
+      "declaration": "SetLike.instMembership",
+      "module": "Mathlib.Basic.SetLike.Basic"
+    },
+    {
+      "declaration": "InfSet.sInf",
+      "module": "Mathlib.Order.Bounds.Defs"
+    },
+    {
+      "declaration": "Complex.instField",
+      "module": "Mathlib.Basic.Complex.Basic"
+    },
+    {
+      "declaration": "NormedAddCommGroup",
+      "module": "Mathlib.Analysis.Normed.Group.Defs"
+    },
+    {
+      "declaration": "EquivLike.toFunLike",
+      "module": "Mathlib.Basic.FunLike.Equiv"
+    },
+    {
+      "declaration": "TensorProduct.instModule",
+      "module": "Mathlib.LinearAlgebra.TensorProduct.Defs"
+    },
+    {
+      "declaration": "DistribMulAction.toMulAction",
+      "module": "Mathlib.Algebra.GroupWithZero.Action.Defs"
+    },
+    {
+      "declaration": "Complex.instSemiring",
+      "module": "Mathlib.Basic.Complex.Basic"
+    },
+    {
+      "declaration": "LinearEquiv.conj",
+      "module": "Mathlib.Algebra.Module.Equiv.Basic"
+    }
+  ]
+}

@@ -10,13 +10,15 @@ All proof ideas are generated with the assistance of Codex and GPT-6.1 Sol, usin
 
 Theory and Lean source: [Ian Xiao, *Bimodule String Diagrams and the Generalized Mackey Decomposition*](https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean).
 
+✓ **Lean verified.**
+
 ## Paper and quantum foundations
 
 [English PDF](english/s3-young-boundary-recovery.pdf) · [LaTeX source](english/s3-young-boundary-recovery.tex).
 
 Appendix A states the adopted finite-dimensional quantum-mechanical postulates: tensor composition, positive trace-one density operators, unitary evolution with ancillas, and the Born/Kraus measurement rule. It proves the channel and outcome-normalization consequences and connects them to the constructed physical instrument.
 
-The project reuses a [source-attributed Physicslib compatibility port](vendor/physlib-compat/README.md). Its [Kraus proofs](Proofs/PhyslibCompat/Kraus.lean) and the article's [finite quantum-operations theorem](Proofs/FiniteKrausQuantumOperations.lean) have passed Lean compilation and standard-axiom checks. The complete upstream Physicslib package uses a different toolchain; the exact adaptation and checks are recorded in the repository. The article's remaining proofs are undergoing formal verification.
+The project reuses a [source-attributed Physicslib compatibility port](vendor/physlib-compat/README.md). Its [Kraus proofs](Proofs/PhyslibCompat/Kraus.lean) and the article's [finite quantum-operations theorem](Proofs/FiniteKrausQuantumOperations.lean) have passed Lean compilation and standard-axiom checks. The complete upstream Physicslib package uses a different toolchain; the exact adaptation and checks are recorded in the repository. Every reviewed result has passed independent Lean compilation and the standard-axiom audit. The repository retains the checked dependencies and source receipts. See the [verification and source audit](source/final-verification-and-integrity.md) for the exact scope and import-composition limitation.
 
 Formal verification in progress.
 
@@ -28,19 +30,19 @@ Formal verification in progress.
 
 ```mermaid
 graph TD
-  RightCosetPartitionAndPhasePreservingBranch["Example 2.2: Right cosets and<br/>retained relative phase"]
-  ActualParabolicSpecialization["Proposition 2.3: Actual parabolic<br/>specialization"]
-  ParabolicCellStabilizerEvaluation["Example 2.4: Parabolic cell<br/>stabilizers for the two<br/>representatives"]
-  EvaluatedMackeyInclusionAndProjectionMaps["Theorem 2.5: Evaluated Mackey<br/>inclusion and projection maps"]
-  FullSixVectorMackeyEvaluation["Example 2.6: The full six-vector<br/>evaluation"]
-  BalancedSummandHilbertIsometries["Balanced-summand inclusion<br/>isometries and unitary Mackey<br/>decomposition"]
   RefinementToTheDesiredInstrument["Theorem 2.9: Refinement to the<br/>desired instrument"]
   EndpointOrbitSizesAndAmplitudes["Example 3.4: Endpoint orbit<br/>sizes, amplitudes, and mixed-code<br/>interpretation"]
   LocalChecksSpecifyExactlyTheEndpointCodes["Theorem 3.5: The local checks<br/>specify exactly the endpoint<br/>codes"]
   TopVertexPotentialUpdate["Example 3.6: Top-vertex physical<br/>actions and their potential<br/>update"]
   UniqueFlatPotentialReconstruction["Every flat configuration has<br/>unique logical and gauge<br/>potentials"]
   VertexGaugePotentialActionAndEndpointOrbits["Vertex gauge actions update one<br/>potential and give the stated<br/>free transitive endpoint orbits"]
+  BothEndpointCodesHaveQuantumDistanceThree["Theorem 3.9: Both endpoint codes<br/>have quantum distance three"]
   TwoEdgeErasureGraphProperties["Deleting at most two edges leaves<br/>the patch connected and removes<br/>no two-edge logical path"]
+  WeightThreeLogicalSignOperator["A non-scalar weight-three logical<br/>sign operator on both endpoint<br/>codes"]
+  ExactFullLatticeBranchIdentity["Theorem 3.13: Exact full-lattice<br/>branch identity"]
+  RightBoundaryTranslationOfPotentials["The right-boundary correction<br/>translates all potentials on the<br/>right"]
+  FixedRecordSelectedTupleBijection["The fixed-record selected input<br/>tuples are in bijection with the<br/>output orbit"]
+  ParallelProtectedEndpointPrototypeWithHonestCost["Theorem 3.17: Parallel<br/>protected-endpoint prototype with<br/>honest cost"]
   QuantumCodeEncoding["Quantum code as an isometric<br/>encoding and its code projector"]
   LocalOperatorSupport["Support and weight of an operator<br/>on a finite register"]
   QuantumCodeDistance["Detectable operators and distance<br/>of a finite-register quantum code"]
@@ -48,25 +50,22 @@ graph TD
   FiniteProjectiveMeasurement["Finite projective measurements"]
   FiniteQuantumInstrument["Finite instruments and<br/>conditional states"]
   HeraldedVerificationContract["Heralded success and conditional<br/>verification contract"]
-  RightCosetPartitionAndPhasePreservingBranch --> ActualParabolicSpecialization
-  ActualParabolicSpecialization --> ParabolicCellStabilizerEvaluation
-  ParabolicCellStabilizerEvaluation --> EvaluatedMackeyInclusionAndProjectionMaps
-  EvaluatedMackeyInclusionAndProjectionMaps --> FullSixVectorMackeyEvaluation
-  EvaluatedMackeyInclusionAndProjectionMaps --> BalancedSummandHilbertIsometries
-  FullSixVectorMackeyEvaluation --> RefinementToTheDesiredInstrument
-  BalancedSummandHilbertIsometries --> RefinementToTheDesiredInstrument
-  FiniteKrausRepresentation --> RefinementToTheDesiredInstrument
-  FiniteProjectiveMeasurement --> RefinementToTheDesiredInstrument
   UniqueFlatPotentialReconstruction --> EndpointOrbitSizesAndAmplitudes
   TwoEdgeErasureGraphProperties --> EndpointOrbitSizesAndAmplitudes
   VertexGaugePotentialActionAndEndpointOrbits --> LocalChecksSpecifyExactlyTheEndpointCodes
-  QuantumCodeEncoding --> LocalChecksSpecifyExactlyTheEndpointCodes
-  FiniteProjectiveMeasurement --> LocalChecksSpecifyExactlyTheEndpointCodes
   EndpointOrbitSizesAndAmplitudes --> VertexGaugePotentialActionAndEndpointOrbits
   TopVertexPotentialUpdate --> VertexGaugePotentialActionAndEndpointOrbits
-  QuantumCodeEncoding --> LocalOperatorSupport
+  LocalChecksSpecifyExactlyTheEndpointCodes --> BothEndpointCodesHaveQuantumDistanceThree
+  WeightThreeLogicalSignOperator --> BothEndpointCodesHaveQuantumDistanceThree
+  FiniteKrausRepresentation --> BothEndpointCodesHaveQuantumDistanceThree
+  RefinementToTheDesiredInstrument --> ExactFullLatticeBranchIdentity
+  FixedRecordSelectedTupleBijection --> ExactFullLatticeBranchIdentity
+  EndpointOrbitSizesAndAmplitudes --> FixedRecordSelectedTupleBijection
+  TopVertexPotentialUpdate --> FixedRecordSelectedTupleBijection
+  RightBoundaryTranslationOfPotentials --> FixedRecordSelectedTupleBijection
+  BothEndpointCodesHaveQuantumDistanceThree --> ParallelProtectedEndpointPrototypeWithHonestCost
+  ExactFullLatticeBranchIdentity --> ParallelProtectedEndpointPrototypeWithHonestCost
   LocalOperatorSupport --> QuantumCodeDistance
-  FiniteKrausRepresentation --> FiniteQuantumInstrument
   FiniteQuantumInstrument --> HeraldedVerificationContract
 ```
 

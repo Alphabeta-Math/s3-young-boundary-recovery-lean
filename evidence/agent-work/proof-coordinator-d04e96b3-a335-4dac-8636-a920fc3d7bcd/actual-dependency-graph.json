@@ -1,0 +1,330 @@
+{
+  "deps": {
+    "YoungSubgroupHasNoSubnormalChain": [],
+    "RightCosetPartitionAndPhasePreservingBranch": [],
+    "ActualParabolicSpecialization": [],
+    "ParabolicCellStabilizerEvaluation": [
+      "ActualParabolicSpecialization"
+    ],
+    "EvaluatedMackeyInclusionAndProjectionMaps": [
+      "ActualParabolicSpecialization",
+      "ParabolicCellStabilizerEvaluation"
+    ],
+    "FullSixVectorMackeyEvaluation": [
+      "EvaluatedMackeyInclusionAndProjectionMaps"
+    ],
+    "IdentitySectorOrbitNormalization": [],
+    "BalancedSummandHilbertIsometries": [
+      "EvaluatedMackeyInclusionAndProjectionMaps"
+    ],
+    "RefinementToTheDesiredInstrument": [
+      "EvaluatedMackeyInclusionAndProjectionMaps"
+    ],
+    "NecessaryCosetFrameCorrection": [
+      "FullSixVectorMackeyEvaluation",
+      "RefinementToTheDesiredInstrument"
+    ],
+    "UndecoratedKrausSumIsNotTheCosetUnitary": [
+      "EvaluatedMackeyInclusionAndProjectionMaps",
+      "RefinementToTheDesiredInstrument"
+    ],
+    "EligibleTrivialSourceDotAndIneligibleSubgroupDot": [
+      "ActualParabolicSpecialization"
+    ],
+    "ExactEvaluatedDiagram": [],
+    "EvaluatedTraceCompositeOnTheCosetC": [
+      "ExactEvaluatedDiagram"
+    ],
+    "DiagramDualAndHilbertAdjointDifferForComplexDots": [],
+    "ExplicitFlatBasisConfiguration": [],
+    "EndpointOrbitSizesAndAmplitudes": [
+      "TwoEdgeErasureGraphProperties",
+      "UniqueFlatPotentialReconstruction"
+    ],
+    "LocalChecksSpecifyExactlyTheEndpointCodes": [
+      "VertexGaugePotentialActionAndEndpointOrbits"
+    ],
+    "TopVertexPotentialUpdate": [],
+    "UniqueFlatPotentialReconstruction": [],
+    "VertexGaugePotentialActionAndEndpointOrbits": [
+      "EndpointOrbitSizesAndAmplitudes",
+      "TopVertexPotentialUpdate",
+      "UniqueFlatPotentialReconstruction"
+    ],
+    "TopEdgeProjectorScalarCompression": [
+      "EndpointOrbitSizesAndAmplitudes",
+      "LocalChecksSpecifyExactlyTheEndpointCodes",
+      "VertexGaugePotentialActionAndEndpointOrbits"
+    ],
+    "BothEndpointCodesHaveQuantumDistanceThree": [
+      "FiniteKrausRepresentation",
+      "KnillLaflammeSyndromeRecovery",
+      "LocalChecksSpecifyExactlyTheEndpointCodes",
+      "TwoEdgeErasureGraphProperties",
+      "VertexGaugePotentialActionAndEndpointOrbits",
+      "WeightThreeLogicalSignOperator"
+    ],
+    "CorrelatedTwoEdgeMarginalDoesNotRevealTheQubit": [
+      "EndpointOrbitSizesAndAmplitudes",
+      "LocalChecksSpecifyExactlyTheEndpointCodes",
+      "VertexGaugePotentialActionAndEndpointOrbits"
+    ],
+    "TwoEdgeErasureGraphProperties": [],
+    "WeightThreeLogicalSignOperator": [],
+    "QutritCosetReadoutIsUnitary": [
+      "RightCosetPartitionAndPhasePreservingBranch"
+    ],
+    "CoarseCosetReadoutPreservesPhase": [
+      "EvaluatedMackeyInclusionAndProjectionMaps",
+      "QutritCosetReadoutIsUnitary",
+      "RefinementToTheDesiredInstrument"
+    ],
+    "ExactFullLatticeBranchIdentity": [
+      "FixedRecordSelectedTupleBijection",
+      "RefinementToTheDesiredInstrument",
+      "VertexGaugePotentialActionAndEndpointOrbits"
+    ],
+    "SequentialMicroscopicWorkedBranch": [
+      "ExactFullLatticeBranchIdentity",
+      "LocalChecksSpecifyExactlyTheEndpointCodes",
+      "RefinementToTheDesiredInstrument"
+    ],
+    "RightBoundaryTranslationOfPotentials": [],
+    "FixedRecordSelectedTupleBijection": [
+      "EndpointOrbitSizesAndAmplitudes",
+      "RightBoundaryTranslationOfPotentials",
+      "TopVertexPotentialUpdate"
+    ],
+    "ParallelAcceptedComponentForAnUnknownQubit": [
+      "ExactFullLatticeBranchIdentity",
+      "FixedRecordSelectedTupleBijection",
+      "RefinementToTheDesiredInstrument",
+      "VertexGaugePotentialActionAndEndpointOrbits"
+    ],
+    "ParallelProtectedEndpointPrototypeWithHonestCost": [
+      "BothEndpointCodesHaveQuantumDistanceThree",
+      "EvaluatedMackeyInclusionAndProjectionMaps",
+      "ExactFullLatticeBranchIdentity",
+      "LocalChecksSpecifyExactlyTheEndpointCodes",
+      "RefinementToTheDesiredInstrument",
+      "VertexGaugePotentialActionAndEndpointOrbits"
+    ],
+    "ReferenceEntangledParallelBranch": [
+      "LocalChecksSpecifyExactlyTheEndpointCodes",
+      "ParallelProtectedEndpointPrototypeWithHonestCost",
+      "VertexGaugePotentialActionAndEndpointOrbits"
+    ],
+    "ParallelAndSequentialPreverificationResourceCounts": [],
+    "KnownInputRetryCostAndWidthDependentYield": [
+      "EvaluatedMackeyInclusionAndProjectionMaps",
+      "RefinementToTheDesiredInstrument"
+    ],
+    "BinaryAbortRetainsNonidentityCosetCoherence": [
+      "LocalChecksSpecifyExactlyTheEndpointCodes",
+      "RightCosetPartitionAndPhasePreservingBranch",
+      "VertexGaugePotentialActionAndEndpointOrbits"
+    ],
+    "CompletePhysicalQuantumInstrument": [
+      "EvaluatedMackeyInclusionAndProjectionMaps",
+      "LocalChecksSpecifyExactlyTheEndpointCodes",
+      "ParallelProtectedEndpointPrototypeWithHonestCost",
+      "RefinementToTheDesiredInstrument",
+      "VertexGaugePotentialActionAndEndpointOrbits"
+    ],
+    "CompleteInstrumentRecordTree": [
+      "CompletePhysicalQuantumInstrument",
+      "LocalChecksSpecifyExactlyTheEndpointCodes",
+      "ParallelProtectedEndpointPrototypeWithHonestCost"
+    ],
+    "DedicatedAncillaFaultAndExcludedCommonControl": [
+      "LocalChecksSpecifyExactlyTheEndpointCodes",
+      "VertexGaugePotentialActionAndEndpointOrbits"
+    ],
+    "OffDiagonalFaultTermsAreRejected": [
+      "LocalChecksSpecifyExactlyTheEndpointCodes",
+      "RightBoundaryTranslationOfPotentials",
+      "TwoEdgeErasureGraphProperties",
+      "VertexGaugePotentialActionAndEndpointOrbits"
+    ],
+    "OneRightmostEdgeChangeIsRejected": [
+      "LocalChecksSpecifyExactlyTheEndpointCodes",
+      "OffDiagonalFaultTermsAreRejected",
+      "VertexGaugePotentialActionAndEndpointOrbits"
+    ],
+    "HeraldedCoherentCorrectnessUnderOneFault": [
+      "BothEndpointCodesHaveQuantumDistanceThree",
+      "ExactFullLatticeBranchIdentity",
+      "FixedRecordSelectedTupleBijection",
+      "LocalChecksSpecifyExactlyTheEndpointCodes",
+      "OffDiagonalFaultTermsAreRejected",
+      "RefinementToTheDesiredInstrument",
+      "TwoEdgeErasureGraphProperties",
+      "VertexGaugePotentialActionAndEndpointOrbits"
+    ],
+    "WrongReadoutRejectionAndScalarAcceptedPhase": [
+      "HeraldedCoherentCorrectnessUnderOneFault",
+      "LocalChecksSpecifyExactlyTheEndpointCodes",
+      "OffDiagonalFaultTermsAreRejected",
+      "TopEdgeProjectorScalarCompression",
+      "VertexGaugePotentialActionAndEndpointOrbits"
+    ],
+    "TerminalMembershipRestoresMissingSelections": [
+      "LocalChecksSpecifyExactlyTheEndpointCodes",
+      "VertexGaugePotentialActionAndEndpointOrbits"
+    ],
+    "SingleFaultCertificateForTheParallelFastPath": [
+      "BothEndpointCodesHaveQuantumDistanceThree",
+      "ExactFullLatticeBranchIdentity",
+      "FixedRecordSelectedTupleBijection",
+      "LocalChecksSpecifyExactlyTheEndpointCodes",
+      "OffDiagonalFaultTermsAreRejected",
+      "RefinementToTheDesiredInstrument",
+      "TwoEdgeErasureGraphProperties",
+      "VertexGaugePotentialActionAndEndpointOrbits"
+    ],
+    "FaultyBinaryAcceptReportIsFilteredByTerminalChecks": [
+      "LocalChecksSpecifyExactlyTheEndpointCodes",
+      "OffDiagonalFaultTermsAreRejected",
+      "SingleFaultCertificateForTheParallelFastPath",
+      "VertexGaugePotentialActionAndEndpointOrbits"
+    ],
+    "SharedClassicalControlCanInvalidateTheCertificate": [
+      "LocalChecksSpecifyExactlyTheEndpointCodes",
+      "VertexGaugePotentialActionAndEndpointOrbits"
+    ],
+    "CommonControllerUndetectedBellStateFlip": [
+      "LocalChecksSpecifyExactlyTheEndpointCodes",
+      "SharedClassicalControlCanInvalidateTheCertificate",
+      "VertexGaugePotentialActionAndEndpointOrbits"
+    ],
+    "TriangularFluxAncillaExtraction": [],
+    "LocalCheckExtractionAndResourceCount": [
+      "LocalChecksSpecifyExactlyTheEndpointCodes",
+      "TriangularFluxAncillaExtraction",
+      "VertexGaugePotentialActionAndEndpointOrbits"
+    ],
+    "ExplicitVertexAndFluxAcceptedExtraction": [
+      "LocalCheckExtractionAndResourceCount",
+      "LocalChecksSpecifyExactlyTheEndpointCodes",
+      "TriangularFluxAncillaExtraction"
+    ],
+    "TerminalFineRecordStorageCount": [],
+    "BinaryLudersVerifierAndCompletionDistinction": [
+      "CompletePhysicalQuantumInstrument",
+      "LocalCheckExtractionAndResourceCount",
+      "LocalChecksSpecifyExactlyTheEndpointCodes",
+      "TriangularFluxAncillaExtraction",
+      "VertexGaugePotentialActionAndEndpointOrbits"
+    ],
+    "CompletelyEvaluatedNonstabilizerOutput": [
+      "LocalChecksSpecifyExactlyTheEndpointCodes",
+      "ParallelProtectedEndpointPrototypeWithHonestCost",
+      "RefinementToTheDesiredInstrument",
+      "VertexGaugePotentialActionAndEndpointOrbits"
+    ],
+    "ExactFiniteConfigurationAudit": [
+      "EndpointOrbitSizesAndAmplitudes",
+      "FixedRecordSelectedTupleBijection",
+      "LocalChecksSpecifyExactlyTheEndpointCodes",
+      "SharedClassicalControlCanInvalidateTheCertificate",
+      "TwoEdgeErasureGraphProperties",
+      "VertexGaugePotentialActionAndEndpointOrbits"
+    ],
+    "RowOnlyHolonomyEncodingHasWeightOneLogicalTranslation": [],
+    "FullPrefixMeasurementConcentratesUnknownState": [
+      "RowOnlyHolonomyEncodingHasWeightOneLogicalTranslation"
+    ],
+    "QuantumCodeEncoding": [],
+    "LocalOperatorSupport": [],
+    "QuantumCodeDistance": [
+      "LocalOperatorSupport"
+    ],
+    "FiniteKrausRepresentation": [],
+    "KnillLaflammeSyndromeRecovery": [
+      "FiniteKrausRepresentation"
+    ],
+    "FiniteProjectiveMeasurement": [],
+    "FiniteQuantumInstrument": [],
+    "HeraldedVerificationContract": [
+      "FiniteQuantumInstrument"
+    ],
+    "FiniteKrausQuantumOperations": [],
+    "PhysicalInstrumentQuantumMechanicsConnection": [
+      "CoarseCosetReadoutPreservesPhase",
+      "CompletePhysicalQuantumInstrument",
+      "FiniteKrausQuantumOperations",
+      "LocalChecksSpecifyExactlyTheEndpointCodes"
+    ]
+  },
+  "order": [
+    "YoungSubgroupHasNoSubnormalChain",
+    "RightCosetPartitionAndPhasePreservingBranch",
+    "ActualParabolicSpecialization",
+    "IdentitySectorOrbitNormalization",
+    "ExactEvaluatedDiagram",
+    "DiagramDualAndHilbertAdjointDifferForComplexDots",
+    "ExplicitFlatBasisConfiguration",
+    "TopVertexPotentialUpdate",
+    "UniqueFlatPotentialReconstruction",
+    "TwoEdgeErasureGraphProperties",
+    "WeightThreeLogicalSignOperator",
+    "RightBoundaryTranslationOfPotentials",
+    "ParallelAndSequentialPreverificationResourceCounts",
+    "TriangularFluxAncillaExtraction",
+    "TerminalFineRecordStorageCount",
+    "RowOnlyHolonomyEncodingHasWeightOneLogicalTranslation",
+    "QuantumCodeEncoding",
+    "LocalOperatorSupport",
+    "FiniteKrausRepresentation",
+    "FiniteProjectiveMeasurement",
+    "FiniteQuantumInstrument",
+    "FiniteKrausQuantumOperations",
+    "ParabolicCellStabilizerEvaluation",
+    "EligibleTrivialSourceDotAndIneligibleSubgroupDot",
+    "EvaluatedTraceCompositeOnTheCosetC",
+    "EndpointOrbitSizesAndAmplitudes",
+    "QutritCosetReadoutIsUnitary",
+    "FullPrefixMeasurementConcentratesUnknownState",
+    "QuantumCodeDistance",
+    "KnillLaflammeSyndromeRecovery",
+    "HeraldedVerificationContract",
+    "EvaluatedMackeyInclusionAndProjectionMaps",
+    "VertexGaugePotentialActionAndEndpointOrbits",
+    "FixedRecordSelectedTupleBijection",
+    "FullSixVectorMackeyEvaluation",
+    "BalancedSummandHilbertIsometries",
+    "RefinementToTheDesiredInstrument",
+    "LocalChecksSpecifyExactlyTheEndpointCodes",
+    "NecessaryCosetFrameCorrection",
+    "UndecoratedKrausSumIsNotTheCosetUnitary",
+    "TopEdgeProjectorScalarCompression",
+    "BothEndpointCodesHaveQuantumDistanceThree",
+    "CorrelatedTwoEdgeMarginalDoesNotRevealTheQubit",
+    "CoarseCosetReadoutPreservesPhase",
+    "ExactFullLatticeBranchIdentity",
+    "KnownInputRetryCostAndWidthDependentYield",
+    "BinaryAbortRetainsNonidentityCosetCoherence",
+    "DedicatedAncillaFaultAndExcludedCommonControl",
+    "OffDiagonalFaultTermsAreRejected",
+    "TerminalMembershipRestoresMissingSelections",
+    "SharedClassicalControlCanInvalidateTheCertificate",
+    "LocalCheckExtractionAndResourceCount",
+    "SequentialMicroscopicWorkedBranch",
+    "ParallelAcceptedComponentForAnUnknownQubit",
+    "ParallelProtectedEndpointPrototypeWithHonestCost",
+    "OneRightmostEdgeChangeIsRejected",
+    "HeraldedCoherentCorrectnessUnderOneFault",
+    "SingleFaultCertificateForTheParallelFastPath",
+    "CommonControllerUndetectedBellStateFlip",
+    "ExplicitVertexAndFluxAcceptedExtraction",
+    "ExactFiniteConfigurationAudit",
+    "ReferenceEntangledParallelBranch",
+    "CompletePhysicalQuantumInstrument",
+    "WrongReadoutRejectionAndScalarAcceptedPhase",
+    "FaultyBinaryAcceptReportIsFilteredByTerminalChecks",
+    "CompletelyEvaluatedNonstabilizerOutput",
+    "CompleteInstrumentRecordTree",
+    "BinaryLudersVerifierAndCompletionDistinction",
+    "PhysicalInstrumentQuantumMechanicsConnection"
+  ]
+}

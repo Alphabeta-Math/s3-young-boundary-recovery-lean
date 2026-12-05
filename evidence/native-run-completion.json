@@ -1,0 +1,12 @@
+{
+  "time": "2026-12-05T02:31:49.830176+00:00",
+  "actual_exec_session": 37560,
+  "exit_code": 0,
+  "registered_endpoint_count": 69,
+  "graph_verified": true,
+  "continuing_coordinator_session": "01a23d59-36df-7813-b34f-31685a8b1864",
+  "native_status": "evidence/native-status-final.json",
+  "accepted_coordinator_report": "evidence/proof-coordinator-7fcdd727-e651-4528-aea6-11edb42ce66b.json",
+  "scope": "Requested native per-endpoint proof and actual-link verification passed. deferCloseout remains true; no aggregate repository closeout is claimed.",
+  "input_hash": "a45f5838e0ef83fc5e943f515a114787798ada001ff40824a3de79063942cedb"
+}
