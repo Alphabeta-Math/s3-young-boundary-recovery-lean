@@ -1,0 +1,46 @@
+{
+  "verified_at_utc": "2026-12-05T04:03:51.140760+00:00",
+  "site_repository": "https://github.com/Alphabeta-Math/getcurious",
+  "site_commit": "6ebe6b90c57142b4f24cd4405db797e89af2e54b",
+  "research_repository": "https://github.com/Alphabeta-Math/s3-young-boundary-recovery-lean",
+  "research_repository_visibility": "public; confirmed by connected GitHub get_repo, already public, no visibility mutation needed",
+  "research_source_commit": "5f8586a",
+  "placement": "Existing homepage physics research card, one PDF/GitHub list entry, with plain ticked Lean verified label. No individual card added.",
+  "cloudflare_check": {
+    "id": 145536778190,
+    "name": "Cloudflare Pages",
+    "status": "completed",
+    "conclusion": "success",
+    "details_url": "https://dash.cloudflare.com/?to=/614c120e77bc4a7e375a309430847d83/pages/view/getcurious/f1c93add-2ef0-44ce-8cbc-975dd0fe5c39",
+    "completed_at": "2026-12-05T04:01:39Z"
+  },
+  "live_files": [
+    {
+      "url": "https://getcurious.cc/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 16167,
+      "sha256": "d50503959af914524946f06979174fc7be5849c993fa5f97e1bcdbc480435d88",
+      "matches_local_bytes": false,
+      "matches_local_except_cloudflare_analytics_and_whitespace": true
+    },
+    {
+      "url": "https://getcurious.cc/downloads/s3-young-boundary-recovery.pdf",
+      "status": 200,
+      "content_type": "application/pdf",
+      "bytes": 459914,
+      "sha256": "09ccf0c5714c93ed93217a4964ee8ebf7bfbf622c99d8076482dab586c80268a",
+      "matches_local_bytes": true
+    },
+    {
+      "url": "https://getcurious.cc/pagefind/pagefind-entry.json",
+      "status": 200,
+      "content_type": "application/json",
+      "bytes": 172,
+      "sha256": "0c8b6f97167fe423648e4dd8aea3e30d402b4b2ed131ba7be61cc4f3dbd0f9f5",
+      "matches_local_bytes": true
+    }
+  ],
+  "live_link_pair_verified": true,
+  "scope": "Exact final20-page PDF, matching English-current source binding; no mathematical change."
+}
