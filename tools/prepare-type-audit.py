@@ -15,7 +15,7 @@ if state['input'].get('proofWorkspaces'):
     raise SystemExit('Use each assigned workspace for this audit; do not mix toolchains.')
 
 module_root = state['input'].get('moduleRoot', 'Proofs')
-checks = []
+checks = {}
 snapshots = {}
 for item in items:
     name = item['id']
@@ -33,19 +33,27 @@ for item in items:
         raise SystemExit(f'Source or native compiler receipt changed: {name}')
     snapshots[name] = {'source_sha256': digest,
                        'reviewed_type_sha256': hashlib.sha256(statement['type'].encode()).hexdigest()}
-    checks.append('noncomputable def checked_' + name + ' : (\n'
+    checks[name] = ('noncomputable def checked_' + name + ' : (\n'
                   + statement['type'] + '\n) := @' + name + '\n'
                   + '#print axioms checked_' + name + '\n')
 
-text = '\n'.join('import ' + module_root + '.' + item['id'] for item in items)
-text += '\n\nopen scoped TensorProduct Kronecker Matrix ComplexOrder\n'
-text += 'set_option maxHeartbeats 2000000\nset_option maxRecDepth 8192\n\nnamespace EndpointTypeAudit\n\n'
-text += '\n'.join(checks) + '\nend EndpointTypeAudit\n'
+primary = items[-1]['id']
+directory = root / 'evidence/endpoint-type-audits'
+directory.mkdir(exist_ok=True)
+for item in items:
+    name = item['id']
+    output = (root / 'evidence/final-endpoint-type-audit.lean' if name == primary
+              else directory / (name + '.lean'))
+    text = 'import ' + module_root + '.' + name + '\n'
+    text += 'set_option maxHeartbeats 2000000\nset_option maxRecDepth 8192\n\nnamespace EndpointTypeAudit\n\n'
+    text += checks[name] + '\nend EndpointTypeAudit\n'
+    output.write_text(text)
+    snapshots[name].update({'audit_file': str(output.relative_to(root)),
+                            'audit_sha256': hashlib.sha256(output.read_bytes()).hexdigest()})
 output = root / 'evidence/final-endpoint-type-audit.lean'
-output.write_text(text)
 metadata = {'status': 'Generated only; compiler execution and its result must be recorded separately.',
-            'method': 'Fresh imports, no support parameters, exact reviewed type annotations and explicit @ constants.',
+            'method': 'One isolated fresh import per endpoint, no support parameters, exact reviewed type annotations and explicit @ constants. Separate modules reuse global helper names, so an aggregate import is not asserted.',
             'item_count': len(items), 'snapshots': snapshots,
             'audit_source_sha256': hashlib.sha256(output.read_bytes()).hexdigest()}
 (root / 'evidence/final-endpoint-type-audit-inputs.json').write_text(json.dumps(metadata, indent=2) + '\n')
-print(f'Prepared {len(items)} closed-type checks in {output}')
+print(f'Prepared {len(items)} isolated closed-type checks; primary file: {output}')

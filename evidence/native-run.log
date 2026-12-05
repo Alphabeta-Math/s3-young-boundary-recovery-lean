@@ -8039,3 +8039,91 @@ lean-workflow: 2026-12-05T01:38:04.783Z running proof-helper-4 BinaryLudersVerif
 lean-workflow: 2026-12-05T01:38:32.682Z retaining 20 files for proof-helper-1 BinaryLudersVerifierAndCompletionDistinction
 lean-workflow: 2026-12-05T01:38:32.773Z finish proof-helper-1 BinaryLudersVerifierAndCompletionDistinction
 lean-workflow: 2026-12-05T01:38:34.784Z running proof-helper-4 BinaryLudersVerifierAndCompletionDistinction
+lean-workflow: 2026-12-05T01:39:04.784Z running proof-helper-4 BinaryLudersVerifierAndCompletionDistinction
+lean-workflow: 2026-12-05T01:39:34.783Z running proof-helper-4 BinaryLudersVerifierAndCompletionDistinction
+lean-workflow: 2026-12-05T01:40:04.784Z running proof-helper-4 BinaryLudersVerifierAndCompletionDistinction
+lean-workflow: 2026-12-05T01:40:34.784Z running proof-helper-4 BinaryLudersVerifierAndCompletionDistinction
+lean-workflow: 2026-12-05T01:41:04.784Z running proof-helper-4 BinaryLudersVerifierAndCompletionDistinction
+lean-workflow: 2026-12-05T01:41:34.786Z running proof-helper-4 BinaryLudersVerifierAndCompletionDistinction
+lean-workflow: 2026-12-05T01:42:04.787Z running proof-helper-4 BinaryLudersVerifierAndCompletionDistinction
+lean-workflow: 2026-12-05T01:42:34.788Z running proof-helper-4 BinaryLudersVerifierAndCompletionDistinction
+lean-workflow: 2026-12-05T01:43:04.789Z running proof-helper-4 BinaryLudersVerifierAndCompletionDistinction
+lean-workflow: 2026-12-05T01:43:34.790Z running proof-helper-4 BinaryLudersVerifierAndCompletionDistinction
+lean-workflow: 2026-12-05T01:44:04.791Z running proof-helper-4 BinaryLudersVerifierAndCompletionDistinction
+lean-workflow: 2026-12-05T01:44:34.791Z running proof-helper-4 BinaryLudersVerifierAndCompletionDistinction
+lean-workflow: 2026-12-05T01:45:04.792Z running proof-helper-4 BinaryLudersVerifierAndCompletionDistinction
+lean-workflow: 2026-12-05T01:45:34.794Z running proof-helper-4 BinaryLudersVerifierAndCompletionDistinction
+lean-workflow: 2026-12-05T01:46:04.794Z running proof-helper-4 BinaryLudersVerifierAndCompletionDistinction
+lean-workflow: 2026-12-05T01:46:34.795Z running proof-helper-4 BinaryLudersVerifierAndCompletionDistinction
+lean-workflow: 2026-12-05T01:47:04.795Z running proof-helper-4 BinaryLudersVerifierAndCompletionDistinction
+lean-workflow: 2026-12-05T01:47:30.294Z start proof-coordinator
+lean-workflow: 2026-12-05T01:47:34.796Z running proof-helper-4 BinaryLudersVerifierAndCompletionDistinction
+lean-workflow: 2026-12-05T01:48:00.295Z running proof-coordinator
+lean-workflow: 2026-12-05T01:48:04.796Z running proof-helper-4 BinaryLudersVerifierAndCompletionDistinction
+lean-workflow: 2026-12-05T01:48:30.295Z running proof-coordinator
+lean-workflow: 2026-12-05T01:48:34.797Z running proof-helper-4 BinaryLudersVerifierAndCompletionDistinction
+lean-workflow: 2026-12-05T01:49:00.295Z running proof-coordinator
+lean-workflow: 2026-12-05T01:49:04.798Z running proof-helper-4 BinaryLudersVerifierAndCompletionDistinction
+lean-workflow: 2026-12-05T01:49:30.295Z running proof-coordinator
+lean-workflow: 2026-12-05T01:49:34.799Z running proof-helper-4 BinaryLudersVerifierAndCompletionDistinction
+lean-workflow: 2026-12-05T01:50:00.295Z running proof-coordinator
+lean-workflow: 2026-12-05T01:50:04.799Z running proof-helper-4 BinaryLudersVerifierAndCompletionDistinction
+lean-workflow: 2026-12-05T01:50:30.296Z running proof-coordinator
+lean-workflow: 2026-12-05T01:50:34.800Z running proof-helper-4 BinaryLudersVerifierAndCompletionDistinction
+lean-workflow: 2026-12-05T01:51:00.296Z running proof-coordinator
+lean-workflow: 2026-12-05T01:51:04.800Z running proof-helper-4 BinaryLudersVerifierAndCompletionDistinction
+lean-workflow: 2026-12-05T01:51:30.297Z running proof-coordinator
+lean-workflow: 2026-12-05T01:51:34.801Z running proof-helper-4 BinaryLudersVerifierAndCompletionDistinction
+lean-workflow: 2026-12-05T01:52:00.298Z running proof-coordinator
+lean-workflow: 2026-12-05T01:52:04.802Z running proof-helper-4 BinaryLudersVerifierAndCompletionDistinction
+lean-workflow: 2026-12-05T01:52:30.299Z running proof-coordinator
+lean-workflow: 2026-12-05T01:52:34.803Z running proof-helper-4 BinaryLudersVerifierAndCompletionDistinction
+lean-workflow: 2026-12-05T01:53:00.300Z running proof-coordinator
+lean-workflow: 2026-12-05T01:53:04.804Z running proof-helper-4 BinaryLudersVerifierAndCompletionDistinction
+lean-workflow: 2026-12-05T01:53:30.300Z running proof-coordinator
+lean-workflow: 2026-12-05T01:53:34.805Z running proof-helper-4 BinaryLudersVerifierAndCompletionDistinction
+lean-workflow: 2026-12-05T01:53:40.365Z retaining 2 files for proof-coordinator
+lean-workflow: 2026-12-05T01:53:40.405Z finish proof-coordinator
+lean-workflow: 2026-12-05T01:54:04.806Z running proof-helper-4 BinaryLudersVerifierAndCompletionDistinction
+lean-workflow: 2026-12-05T01:54:34.807Z running proof-helper-4 BinaryLudersVerifierAndCompletionDistinction
+lean-workflow: 2026-12-05T01:55:04.807Z running proof-helper-4 BinaryLudersVerifierAndCompletionDistinction
+lean-workflow: 2026-12-05T01:55:34.808Z running proof-helper-4 BinaryLudersVerifierAndCompletionDistinction
+lean-workflow: 2026-12-05T01:56:04.809Z running proof-helper-4 BinaryLudersVerifierAndCompletionDistinction
+lean-workflow: 2026-12-05T01:56:34.810Z running proof-helper-4 BinaryLudersVerifierAndCompletionDistinction
+lean-workflow: 2026-12-05T01:57:04.811Z running proof-helper-4 BinaryLudersVerifierAndCompletionDistinction
+lean-workflow: 2026-12-05T01:57:34.812Z running proof-helper-4 BinaryLudersVerifierAndCompletionDistinction
+lean-workflow: 2026-12-05T01:58:04.813Z running proof-helper-4 BinaryLudersVerifierAndCompletionDistinction
+lean-workflow: 2026-12-05T01:58:34.814Z running proof-helper-4 BinaryLudersVerifierAndCompletionDistinction
+lean-workflow: 2026-12-05T01:59:04.814Z running proof-helper-4 BinaryLudersVerifierAndCompletionDistinction
+lean-workflow: 2026-12-05T01:59:10.869Z retaining 14 files for proof-helper-4 BinaryLudersVerifierAndCompletionDistinction
+lean-workflow: 2026-12-05T01:59:10.937Z finish proof-helper-4 BinaryLudersVerifierAndCompletionDistinction
+lean-workflow: 2026-12-05T01:59:11.081Z start proof-main BinaryLudersVerifierAndCompletionDistinction
+lean-workflow: 2026-12-05T01:59:41.082Z running proof-main BinaryLudersVerifierAndCompletionDistinction
+lean-workflow: 2026-12-05T02:00:11.083Z running proof-main BinaryLudersVerifierAndCompletionDistinction
+lean-workflow: 2026-12-05T02:00:41.084Z running proof-main BinaryLudersVerifierAndCompletionDistinction
+lean-workflow: 2026-12-05T02:01:11.085Z running proof-main BinaryLudersVerifierAndCompletionDistinction
+lean-workflow: 2026-12-05T02:01:41.086Z running proof-main BinaryLudersVerifierAndCompletionDistinction
+lean-workflow: 2026-12-05T02:01:59.428Z retaining 9 files for proof-main BinaryLudersVerifierAndCompletionDistinction
+lean-workflow: 2026-12-05T02:01:59.450Z finish proof-main BinaryLudersVerifierAndCompletionDistinction
+lean-workflow: 2026-12-05T02:02:34.066Z start proof-coordinator
+lean-workflow: 2026-12-05T02:03:04.066Z running proof-coordinator
+lean-workflow: 2026-12-05T02:03:34.067Z running proof-coordinator
+lean-workflow: 2026-12-05T02:04:04.068Z running proof-coordinator
+lean-workflow: 2026-12-05T02:04:34.069Z running proof-coordinator
+lean-workflow: 2026-12-05T02:05:04.069Z running proof-coordinator
+lean-workflow: 2026-12-05T02:05:34.069Z running proof-coordinator
+lean-workflow: 2026-12-05T02:06:04.069Z running proof-coordinator
+lean-workflow: 2026-12-05T02:06:34.070Z running proof-coordinator
+lean-workflow: 2026-12-05T02:07:04.071Z running proof-coordinator
+lean-workflow: 2026-12-05T02:07:34.072Z running proof-coordinator
+lean-workflow: 2026-12-05T02:08:04.072Z running proof-coordinator
+lean-workflow: 2026-12-05T02:08:34.073Z running proof-coordinator
+lean-workflow: 2026-12-05T02:09:04.073Z running proof-coordinator
+lean-workflow: 2026-12-05T02:09:34.073Z running proof-coordinator
+lean-workflow: 2026-12-05T02:10:04.074Z running proof-coordinator
+lean-workflow: 2026-12-05T02:10:34.074Z running proof-coordinator
+lean-workflow: 2026-12-05T02:11:04.074Z running proof-coordinator
+lean-workflow: 2026-12-05T02:11:34.075Z running proof-coordinator
+lean-workflow: 2026-12-05T02:12:04.075Z running proof-coordinator
+lean-workflow: 2026-12-05T02:12:34.075Z running proof-coordinator
+lean-workflow: 2026-12-05T02:13:04.075Z running proof-coordinator

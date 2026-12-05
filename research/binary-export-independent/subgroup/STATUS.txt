@@ -1,0 +1,5 @@
+STOPPED: parent reports native helper4 solved exact whole second conjunct and native main owns full integration. No further connection experiment was run.
+
+Our sole RewriteTransport trial completed with actual exit 1. Explicit target rewrites succeeded; the following instance-normalizing simpa timed out at the unchanged 2m-heartbeat budget. The source, original snapshots, compiler log, exit, and hashes are preserved. Error-generated fresh-check declarations are not evidence. No owned compiler is left running.
+
+Existing successful first-conjunct source and receipt are unchanged. See receipt.json for the separately reported native success paths; that success was not independently replayed by this helper.

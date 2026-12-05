@@ -1,0 +1,12 @@
+{
+  "nativeFailed10": {
+    "source": "/tmp/lean-agent-onwv5e/failed-10.lean",
+    "sha256": "490747d52a6f3154d67940b046957300bb961ffd63c14d7395fd123c5cb56e31"
+  },
+  "nativeCurrentSnapshot": {
+    "source": "/tmp/lean-agent-onwv5e/NativeSubgroup.lean",
+    "sha256": "731b910c68697fe681f1968500ec3832b49c6251575b7f3a03f490eb07065aa5"
+  },
+  "target": "exact whole second conjunct with full original let prefix; checked byte-for-byte against state.json translation type",
+  "fullReviewedTypeSha256": "19d36f1c6d72c1143d0bd7b85bff70917fae44a553bf4fc38662d354d66460b5"
+}

@@ -28,6 +28,20 @@ if (audit.get('exit_code') != 0 or not audit.get('standard_axioms_only')
     raise SystemExit('The actual closed-type audit has not passed for all items.')
 
 sha = lambda data: hashlib.sha256(data).hexdigest()
+audit_inputs_path = root / 'evidence/final-endpoint-type-audit-inputs.json'
+audit_inputs = json.loads(audit_inputs_path.read_text())
+audit_source_path = root / 'evidence/final-endpoint-type-audit.lean'
+if (sha(audit_source_path.read_bytes()) != audit_inputs['audit_source_sha256']
+        or audit_inputs.get('item_count') != len(items)):
+    raise SystemExit('The closed-type audit source or inventory changed.')
+for name, digest in audit.get('inputs', {}).items():
+    if sha((root / name).read_bytes()) != digest:
+        raise SystemExit(f'Closed-type audit evidence changed: {name}')
+for required in ('evidence/final-endpoint-type-audit.lean',
+                 'evidence/final-endpoint-type-audit-inputs.json',
+                 'evidence/final-endpoint-type-audit.log'):
+    if required not in audit.get('inputs', {}):
+        raise SystemExit(f'Missing hash-bound closed-type audit evidence: {required}')
 for item in items:
     name = item['id']
     source = root / state['input'].get('moduleRoot', 'Proofs').replace('.', '/') / (name + '.lean')
@@ -37,6 +51,20 @@ for item in items:
             or not receipt.get('ok') or receipt['build']['code'] != 0
             or receipt['axioms']['code'] != 0):
         raise SystemExit(f'Native source/receipt changed after verification: {name}')
+    snapshot = audit_inputs['snapshots'].get(name, {})
+    statement = state['translations'].get(name) or state.get('proofStatements', {}).get(name)
+    if (snapshot.get('source_sha256') != digest or not statement
+            or snapshot.get('reviewed_type_sha256') != sha(statement['type'].encode())):
+        raise SystemExit(f'Closed-type audit no longer binds the current endpoint: {name}')
+    audit_file = snapshot.get('audit_file')
+    result = audit.get('results', {}).get(name, {})
+    if (not audit_file or sha((root / audit_file).read_bytes()) != snapshot.get('audit_sha256')
+            or audit.get('inputs', {}).get(audit_file) != snapshot.get('audit_sha256')
+            or result.get('exit_code') != 0 or not result.get('passed')
+            or result.get('audit_source_sha256') != snapshot.get('audit_sha256')
+            or result.get('axioms') is None
+            or not set(result['axioms']) <= {'propext', 'Classical.choice', 'Quot.sound'}):
+        raise SystemExit(f'Missing current successful isolated endpoint audit: {name}')
 now = datetime.datetime.now(datetime.timezone.utc).isoformat()
 record_path = root / 'evidence/final-editorial-update.json'
 
@@ -92,7 +120,7 @@ Chapter 3, Sections 3.1.2, 3.2.4 and 3.2.6 (October 2018),
     edit('README-introduction.md', [
         ('\n## Paper and quantum foundations', '\n✓ **Lean verified.**\n\n## Paper and quantum foundations'),
         ("The article's remaining proofs are undergoing formal verification.",
-         "The article's reviewed results have passed Lean compilation and the standard-axiom audit; the checked proof dependencies and source-bound receipts are retained in this repository.")])
+         "Every reviewed result has passed independent Lean compilation and the standard-axiom audit. The repository retains the checked dependencies and source receipts. See the [verification and source audit](source/final-verification-and-integrity.md) for the exact scope and import-composition limitation.")])
     readme = root / 'README.md'
     old = readme.read_text()
     if old.count(old_intro.strip()) != 1:
@@ -130,6 +158,7 @@ else:
     record_path.write_text(json.dumps(record, indent=2) + '\n')
     baseline.update({'time': now, 'reason': record['scope'], 'pages': pages,
                      'inputs': record['final_inputs'], 'final_editorial_record': str(record_path.relative_to(root)),
+                     'unchanged': 'Mathematical statements, assumptions and proof arguments retained. Exact editorial replacements and the preceding source/PDF hashes are recorded in the final editorial record; no byte-identity claim is made for the edited passages.',
                      'native_scope': 'All reviewed article endpoints and prerequisites compiled and axiom checked; continuing coordinator actual-link verification and fresh closed-type audit passed. No aggregate repository closeout claim.'})
     (root / 'evidence/english-current.json').write_text(json.dumps(baseline, indent=2) + '\n')
     print(f'Bound the final {pages}-page PDF and exact editorial source hashes.')

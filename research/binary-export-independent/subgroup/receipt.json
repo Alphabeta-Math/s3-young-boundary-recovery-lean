@@ -1,0 +1,37 @@
+{
+  "status": "failed bounded wrapper trial; stopped after parent reported native helper4 solution",
+  "actualExit": 1,
+  "source": {
+    "path": "research/binary-export-independent/subgroup/RewriteTransport.lean",
+    "sha256": "61f8dbc21c654c31f89b691895bd08126f0dca4f30db7a05647f8dafd9bd0b2c"
+  },
+  "log": {
+    "path": "research/binary-export-independent/subgroup/rewrite.log",
+    "sha256": "6a1fa012c281d42c6c59dce61f5092714c3454ebcec61f92cb07b326742bdeeb"
+  },
+  "target": {
+    "path": "research/binary-export-independent/subgroup/reviewed-second-type.txt",
+    "sha256": "1863fc7ebd8676be719a049c75b1d118b0c9e47bd1d494c3b80303828d241322",
+    "matchesAuthoritativeReviewedPrefixAndWholeSecondConjunct": true
+  },
+  "result": "Explicit rw hU/hP/hi/hA/ho succeeded, but following mul_fintype/one_decider simpa exhausted the fixed 2,000,000-heartbeat limit. NativeSubgroupSecond and the fresh explicit check were not proved by this trial.",
+  "standardAxiomSuppliersObserved": [
+    "NativeSG.proved",
+    "NativeSG.native_zeroProjector_factor"
+  ],
+  "ownedCompiler": "completed with exit 1; session collected; no owned compiler left running",
+  "limits": {
+    "heartbeats": 2000000,
+    "timeoutSeconds": 180,
+    "sharedSlot": true,
+    "raised": false
+  },
+  "firstConjunctArtifact": "Unchanged; existing FirstExact.lean and successful receipt preserved.",
+  "parentReportedSuccess": {
+    "receipt": "evidence/proof-helper-4-3ef44fcb-d1fa-4e86-8bb4-5d908424c229.json",
+    "source": "evidence/agent-work/proof-helper-4-026964e6-1689-4a5f-85ea-878d5be82b57/NativeSubgroup.lean",
+    "reportedStatus": "actual exit 0, standard three axioms; native main integrating",
+    "independentReplayHere": false
+  },
+  "createdUtc": "2026-12-05T02:00:43.624600+00:00"
+}

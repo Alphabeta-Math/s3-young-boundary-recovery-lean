@@ -1,0 +1,635 @@
+{"item": "YoungSubgroupHasNoSubnormalChain", "command": ["systemd-run", "--user", "--scope", "--quiet", "--slice=leanworkflow-fbf3fbaca44fd3f4.slice", "bash", "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh", "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock", "timeout", "--kill-after=8s", "180s", "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lake", "env", "lean", "-j1", "evidence/endpoint-type-audits/YoungSubgroupHasNoSubnormalChain.lean"], "exit_code": 0}
+evidence/endpoint-type-audits/YoungSubgroupHasNoSubnormalChain.lean:7:0: warning: Definition `checked_YoungSubgroupHasNoSubnormalChain` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'EndpointTypeAudit.checked_YoungSubgroupHasNoSubnormalChain' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+{"item": "RightCosetPartitionAndPhasePreservingBranch", "command": ["systemd-run", "--user", "--scope", "--quiet", "--slice=leanworkflow-fbf3fbaca44fd3f4.slice", "bash", "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh", "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock", "timeout", "--kill-after=8s", "180s", "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lake", "env", "lean", "-j1", "evidence/endpoint-type-audits/RightCosetPartitionAndPhasePreservingBranch.lean"], "exit_code": 0}
+evidence/endpoint-type-audits/RightCosetPartitionAndPhasePreservingBranch.lean:7:0: warning: Definition `checked_RightCosetPartitionAndPhasePreservingBranch` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'EndpointTypeAudit.checked_RightCosetPartitionAndPhasePreservingBranch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+{"item": "ActualParabolicSpecialization", "command": ["systemd-run", "--user", "--scope", "--quiet", "--slice=leanworkflow-fbf3fbaca44fd3f4.slice", "bash", "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh", "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock", "timeout", "--kill-after=8s", "180s", "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lake", "env", "lean", "-j1", "evidence/endpoint-type-audits/ActualParabolicSpecialization.lean"], "exit_code": 0}
+evidence/endpoint-type-audits/ActualParabolicSpecialization.lean:7:0: warning: Definition `checked_ActualParabolicSpecialization` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'EndpointTypeAudit.checked_ActualParabolicSpecialization' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+{"item": "ParabolicCellStabilizerEvaluation", "command": ["systemd-run", "--user", "--scope", "--quiet", "--slice=leanworkflow-fbf3fbaca44fd3f4.slice", "bash", "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh", "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock", "timeout", "--kill-after=8s", "180s", "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lake", "env", "lean", "-j1", "evidence/endpoint-type-audits/ParabolicCellStabilizerEvaluation.lean"], "exit_code": 0}
+evidence/endpoint-type-audits/ParabolicCellStabilizerEvaluation.lean:7:0: warning: Definition `checked_ParabolicCellStabilizerEvaluation` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'EndpointTypeAudit.checked_ParabolicCellStabilizerEvaluation' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+{"item": "EvaluatedMackeyInclusionAndProjectionMaps", "command": ["systemd-run", "--user", "--scope", "--quiet", "--slice=leanworkflow-fbf3fbaca44fd3f4.slice", "bash", "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh", "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock", "timeout", "--kill-after=8s", "180s", "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lake", "env", "lean", "-j1", "evidence/endpoint-type-audits/EvaluatedMackeyInclusionAndProjectionMaps.lean"], "exit_code": 0}
+evidence/endpoint-type-audits/EvaluatedMackeyInclusionAndProjectionMaps.lean:7:0: warning: Definition `checked_EvaluatedMackeyInclusionAndProjectionMaps` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'EndpointTypeAudit.checked_EvaluatedMackeyInclusionAndProjectionMaps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+{"item": "FullSixVectorMackeyEvaluation", "command": ["systemd-run", "--user", "--scope", "--quiet", "--slice=leanworkflow-fbf3fbaca44fd3f4.slice", "bash", "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh", "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock", "timeout", "--kill-after=8s", "180s", "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lake", "env", "lean", "-j1", "evidence/endpoint-type-audits/FullSixVectorMackeyEvaluation.lean"], "exit_code": 0}
+evidence/endpoint-type-audits/FullSixVectorMackeyEvaluation.lean:7:0: warning: Definition `checked_FullSixVectorMackeyEvaluation` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'EndpointTypeAudit.checked_FullSixVectorMackeyEvaluation' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+{"item": "IdentitySectorOrbitNormalization", "command": ["systemd-run", "--user", "--scope", "--quiet", "--slice=leanworkflow-fbf3fbaca44fd3f4.slice", "bash", "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh", "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock", "timeout", "--kill-after=8s", "180s", "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lake", "env", "lean", "-j1", "evidence/endpoint-type-audits/IdentitySectorOrbitNormalization.lean"], "exit_code": 0}
+evidence/endpoint-type-audits/IdentitySectorOrbitNormalization.lean:7:0: warning: Definition `checked_IdentitySectorOrbitNormalization` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'EndpointTypeAudit.checked_IdentitySectorOrbitNormalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+{"item": "BalancedSummandHilbertIsometries", "command": ["systemd-run", "--user", "--scope", "--quiet", "--slice=leanworkflow-fbf3fbaca44fd3f4.slice", "bash", "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh", "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock", "timeout", "--kill-after=8s", "180s", "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lake", "env", "lean", "-j1", "evidence/endpoint-type-audits/BalancedSummandHilbertIsometries.lean"], "exit_code": 0}
+evidence/endpoint-type-audits/BalancedSummandHilbertIsometries.lean:7:0: warning: Definition `checked_BalancedSummandHilbertIsometries` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'EndpointTypeAudit.checked_BalancedSummandHilbertIsometries' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+{"item": "RefinementToTheDesiredInstrument", "command": ["systemd-run", "--user", "--scope", "--quiet", "--slice=leanworkflow-fbf3fbaca44fd3f4.slice", "bash", "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh", "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock", "timeout", "--kill-after=8s", "180s", "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lake", "env", "lean", "-j1", "evidence/endpoint-type-audits/RefinementToTheDesiredInstrument.lean"], "exit_code": 0}
+evidence/endpoint-type-audits/RefinementToTheDesiredInstrument.lean:7:0: warning: Definition `checked_RefinementToTheDesiredInstrument` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'EndpointTypeAudit.checked_RefinementToTheDesiredInstrument' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+{"item": "NecessaryCosetFrameCorrection", "command": ["systemd-run", "--user", "--scope", "--quiet", "--slice=leanworkflow-fbf3fbaca44fd3f4.slice", "bash", "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh", "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock", "timeout", "--kill-after=8s", "180s", "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lake", "env", "lean", "-j1", "evidence/endpoint-type-audits/NecessaryCosetFrameCorrection.lean"], "exit_code": 0}
+evidence/endpoint-type-audits/NecessaryCosetFrameCorrection.lean:7:0: warning: Definition `checked_NecessaryCosetFrameCorrection` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'EndpointTypeAudit.checked_NecessaryCosetFrameCorrection' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+{"item": "UndecoratedKrausSumIsNotTheCosetUnitary", "command": ["systemd-run", "--user", "--scope", "--quiet", "--slice=leanworkflow-fbf3fbaca44fd3f4.slice", "bash", "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh", "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock", "timeout", "--kill-after=8s", "180s", "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lake", "env", "lean", "-j1", "evidence/endpoint-type-audits/UndecoratedKrausSumIsNotTheCosetUnitary.lean"], "exit_code": 0}
+evidence/endpoint-type-audits/UndecoratedKrausSumIsNotTheCosetUnitary.lean:7:0: warning: Definition `checked_UndecoratedKrausSumIsNotTheCosetUnitary` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'EndpointTypeAudit.checked_UndecoratedKrausSumIsNotTheCosetUnitary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+{"item": "EligibleTrivialSourceDotAndIneligibleSubgroupDot", "command": ["systemd-run", "--user", "--scope", "--quiet", "--slice=leanworkflow-fbf3fbaca44fd3f4.slice", "bash", "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh", "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock", "timeout", "--kill-after=8s", "180s", "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lake", "env", "lean", "-j1", "evidence/endpoint-type-audits/EligibleTrivialSourceDotAndIneligibleSubgroupDot.lean"], "exit_code": 0}
+evidence/endpoint-type-audits/EligibleTrivialSourceDotAndIneligibleSubgroupDot.lean:15:6: warning: Variable name `S` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _S
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+evidence/endpoint-type-audits/EligibleTrivialSourceDotAndIneligibleSubgroupDot.lean:7:0: warning: Definition `checked_EligibleTrivialSourceDotAndIneligibleSubgroupDot` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'EndpointTypeAudit.checked_EligibleTrivialSourceDotAndIneligibleSubgroupDot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+{"item": "ExactEvaluatedDiagram", "command": ["systemd-run", "--user", "--scope", "--quiet", "--slice=leanworkflow-fbf3fbaca44fd3f4.slice", "bash", "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh", "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock", "timeout", "--kill-after=8s", "180s", "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lake", "env", "lean", "-j1", "evidence/endpoint-type-audits/ExactEvaluatedDiagram.lean"], "exit_code": 0}
+evidence/endpoint-type-audits/ExactEvaluatedDiagram.lean:7:0: warning: Definition `checked_ExactEvaluatedDiagram` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'EndpointTypeAudit.checked_ExactEvaluatedDiagram' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+{"item": "EvaluatedTraceCompositeOnTheCosetC", "command": ["systemd-run", "--user", "--scope", "--quiet", "--slice=leanworkflow-fbf3fbaca44fd3f4.slice", "bash", "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh", "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock", "timeout", "--kill-after=8s", "180s", "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lake", "env", "lean", "-j1", "evidence/endpoint-type-audits/EvaluatedTraceCompositeOnTheCosetC.lean"], "exit_code": 0}
+evidence/endpoint-type-audits/EvaluatedTraceCompositeOnTheCosetC.lean:7:0: warning: Definition `checked_EvaluatedTraceCompositeOnTheCosetC` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'EndpointTypeAudit.checked_EvaluatedTraceCompositeOnTheCosetC' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+{"item": "DiagramDualAndHilbertAdjointDifferForComplexDots", "command": ["systemd-run", "--user", "--scope", "--quiet", "--slice=leanworkflow-fbf3fbaca44fd3f4.slice", "bash", "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh", "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock", "timeout", "--kill-after=8s", "180s", "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lake", "env", "lean", "-j1", "evidence/endpoint-type-audits/DiagramDualAndHilbertAdjointDifferForComplexDots.lean"], "exit_code": 0}
+evidence/endpoint-type-audits/DiagramDualAndHilbertAdjointDifferForComplexDots.lean:7:0: warning: Definition `checked_DiagramDualAndHilbertAdjointDifferForComplexDots` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'EndpointTypeAudit.checked_DiagramDualAndHilbertAdjointDifferForComplexDots' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+{"item": "ExplicitFlatBasisConfiguration", "command": ["systemd-run", "--user", "--scope", "--quiet", "--slice=leanworkflow-fbf3fbaca44fd3f4.slice", "bash", "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh", "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock", "timeout", "--kill-after=8s", "180s", "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lake", "env", "lean", "-j1", "evidence/endpoint-type-audits/ExplicitFlatBasisConfiguration.lean"], "exit_code": 0}
+evidence/endpoint-type-audits/ExplicitFlatBasisConfiguration.lean:7:0: warning: Definition `checked_ExplicitFlatBasisConfiguration` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'EndpointTypeAudit.checked_ExplicitFlatBasisConfiguration' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+{"item": "EndpointOrbitSizesAndAmplitudes", "command": ["systemd-run", "--user", "--scope", "--quiet", "--slice=leanworkflow-fbf3fbaca44fd3f4.slice", "bash", "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh", "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock", "timeout", "--kill-after=8s", "180s", "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lake", "env", "lean", "-j1", "evidence/endpoint-type-audits/EndpointOrbitSizesAndAmplitudes.lean"], "exit_code": 0}
+evidence/endpoint-type-audits/EndpointOrbitSizesAndAmplitudes.lean:7:0: warning: Definition `checked_EndpointOrbitSizesAndAmplitudes` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'EndpointTypeAudit.checked_EndpointOrbitSizesAndAmplitudes' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+{"item": "LocalChecksSpecifyExactlyTheEndpointCodes", "command": ["systemd-run", "--user", "--scope", "--quiet", "--slice=leanworkflow-fbf3fbaca44fd3f4.slice", "bash", "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh", "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock", "timeout", "--kill-after=8s", "180s", "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lake", "env", "lean", "-j1", "evidence/endpoint-type-audits/LocalChecksSpecifyExactlyTheEndpointCodes.lean"], "exit_code": 0}
+evidence/endpoint-type-audits/LocalChecksSpecifyExactlyTheEndpointCodes.lean:7:0: warning: Definition `checked_LocalChecksSpecifyExactlyTheEndpointCodes` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'EndpointTypeAudit.checked_LocalChecksSpecifyExactlyTheEndpointCodes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+{"item": "TopVertexPotentialUpdate", "command": ["systemd-run", "--user", "--scope", "--quiet", "--slice=leanworkflow-fbf3fbaca44fd3f4.slice", "bash", "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh", "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock", "timeout", "--kill-after=8s", "180s", "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lake", "env", "lean", "-j1", "evidence/endpoint-type-audits/TopVertexPotentialUpdate.lean"], "exit_code": 0}
+evidence/endpoint-type-audits/TopVertexPotentialUpdate.lean:7:0: warning: Definition `checked_TopVertexPotentialUpdate` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'EndpointTypeAudit.checked_TopVertexPotentialUpdate' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+{"item": "UniqueFlatPotentialReconstruction", "command": ["systemd-run", "--user", "--scope", "--quiet", "--slice=leanworkflow-fbf3fbaca44fd3f4.slice", "bash", "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh", "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock", "timeout", "--kill-after=8s", "180s", "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lake", "env", "lean", "-j1", "evidence/endpoint-type-audits/UniqueFlatPotentialReconstruction.lean"], "exit_code": 0}
+evidence/endpoint-type-audits/UniqueFlatPotentialReconstruction.lean:7:0: warning: Definition `checked_UniqueFlatPotentialReconstruction` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'EndpointTypeAudit.checked_UniqueFlatPotentialReconstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+{"item": "VertexGaugePotentialActionAndEndpointOrbits", "command": ["systemd-run", "--user", "--scope", "--quiet", "--slice=leanworkflow-fbf3fbaca44fd3f4.slice", "bash", "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh", "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock", "timeout", "--kill-after=8s", "180s", "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lake", "env", "lean", "-j1", "evidence/endpoint-type-audits/VertexGaugePotentialActionAndEndpointOrbits.lean"], "exit_code": 0}
+evidence/endpoint-type-audits/VertexGaugePotentialActionAndEndpointOrbits.lean:7:0: warning: Definition `checked_VertexGaugePotentialActionAndEndpointOrbits` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'EndpointTypeAudit.checked_VertexGaugePotentialActionAndEndpointOrbits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+{"item": "TopEdgeProjectorScalarCompression", "command": ["systemd-run", "--user", "--scope", "--quiet", "--slice=leanworkflow-fbf3fbaca44fd3f4.slice", "bash", "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh", "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock", "timeout", "--kill-after=8s", "180s", "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lake", "env", "lean", "-j1", "evidence/endpoint-type-audits/TopEdgeProjectorScalarCompression.lean"], "exit_code": 0}
+evidence/endpoint-type-audits/TopEdgeProjectorScalarCompression.lean:7:0: warning: Definition `checked_TopEdgeProjectorScalarCompression` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'EndpointTypeAudit.checked_TopEdgeProjectorScalarCompression' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+{"item": "BothEndpointCodesHaveQuantumDistanceThree", "command": ["systemd-run", "--user", "--scope", "--quiet", "--slice=leanworkflow-fbf3fbaca44fd3f4.slice", "bash", "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh", "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock", "timeout", "--kill-after=8s", "180s", "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lake", "env", "lean", "-j1", "evidence/endpoint-type-audits/BothEndpointCodesHaveQuantumDistanceThree.lean"], "exit_code": 0}
+evidence/endpoint-type-audits/BothEndpointCodesHaveQuantumDistanceThree.lean:7:0: warning: Definition `checked_BothEndpointCodesHaveQuantumDistanceThree` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'EndpointTypeAudit.checked_BothEndpointCodesHaveQuantumDistanceThree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+{"item": "CorrelatedTwoEdgeMarginalDoesNotRevealTheQubit", "command": ["systemd-run", "--user", "--scope", "--quiet", "--slice=leanworkflow-fbf3fbaca44fd3f4.slice", "bash", "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh", "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock", "timeout", "--kill-after=8s", "180s", "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lake", "env", "lean", "-j1", "evidence/endpoint-type-audits/CorrelatedTwoEdgeMarginalDoesNotRevealTheQubit.lean"], "exit_code": 0}
+evidence/endpoint-type-audits/CorrelatedTwoEdgeMarginalDoesNotRevealTheQubit.lean:7:0: warning: Definition `checked_CorrelatedTwoEdgeMarginalDoesNotRevealTheQubit` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'EndpointTypeAudit.checked_CorrelatedTwoEdgeMarginalDoesNotRevealTheQubit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+{"item": "TwoEdgeErasureGraphProperties", "command": ["systemd-run", "--user", "--scope", "--quiet", "--slice=leanworkflow-fbf3fbaca44fd3f4.slice", "bash", "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh", "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock", "timeout", "--kill-after=8s", "180s", "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lake", "env", "lean", "-j1", "evidence/endpoint-type-audits/TwoEdgeErasureGraphProperties.lean"], "exit_code": 0}
+evidence/endpoint-type-audits/TwoEdgeErasureGraphProperties.lean:7:0: warning: Definition `checked_TwoEdgeErasureGraphProperties` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'EndpointTypeAudit.checked_TwoEdgeErasureGraphProperties' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+{"item": "WeightThreeLogicalSignOperator", "command": ["systemd-run", "--user", "--scope", "--quiet", "--slice=leanworkflow-fbf3fbaca44fd3f4.slice", "bash", "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh", "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock", "timeout", "--kill-after=8s", "180s", "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lake", "env", "lean", "-j1", "evidence/endpoint-type-audits/WeightThreeLogicalSignOperator.lean"], "exit_code": 0}
+evidence/endpoint-type-audits/WeightThreeLogicalSignOperator.lean:7:0: warning: Definition `checked_WeightThreeLogicalSignOperator` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'EndpointTypeAudit.checked_WeightThreeLogicalSignOperator' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+{"item": "QutritCosetReadoutIsUnitary", "command": ["systemd-run", "--user", "--scope", "--quiet", "--slice=leanworkflow-fbf3fbaca44fd3f4.slice", "bash", "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh", "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock", "timeout", "--kill-after=8s", "180s", "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lake", "env", "lean", "-j1", "evidence/endpoint-type-audits/QutritCosetReadoutIsUnitary.lean"], "exit_code": 0}
+evidence/endpoint-type-audits/QutritCosetReadoutIsUnitary.lean:7:0: warning: Definition `checked_QutritCosetReadoutIsUnitary` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'EndpointTypeAudit.checked_QutritCosetReadoutIsUnitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+{"item": "CoarseCosetReadoutPreservesPhase", "command": ["systemd-run", "--user", "--scope", "--quiet", "--slice=leanworkflow-fbf3fbaca44fd3f4.slice", "bash", "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh", "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock", "timeout", "--kill-after=8s", "180s", "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lake", "env", "lean", "-j1", "evidence/endpoint-type-audits/CoarseCosetReadoutPreservesPhase.lean"], "exit_code": 0}
+evidence/endpoint-type-audits/CoarseCosetReadoutPreservesPhase.lean:7:0: warning: Definition `checked_CoarseCosetReadoutPreservesPhase` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'EndpointTypeAudit.checked_CoarseCosetReadoutPreservesPhase' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+{"item": "ExactFullLatticeBranchIdentity", "command": ["systemd-run", "--user", "--scope", "--quiet", "--slice=leanworkflow-fbf3fbaca44fd3f4.slice", "bash", "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh", "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock", "timeout", "--kill-after=8s", "180s", "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lake", "env", "lean", "-j1", "evidence/endpoint-type-audits/ExactFullLatticeBranchIdentity.lean"], "exit_code": 0}
+evidence/endpoint-type-audits/ExactFullLatticeBranchIdentity.lean:7:0: warning: Definition `checked_ExactFullLatticeBranchIdentity` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'EndpointTypeAudit.checked_ExactFullLatticeBranchIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+{"item": "SequentialMicroscopicWorkedBranch", "command": ["systemd-run", "--user", "--scope", "--quiet", "--slice=leanworkflow-fbf3fbaca44fd3f4.slice", "bash", "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh", "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock", "timeout", "--kill-after=8s", "180s", "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lake", "env", "lean", "-j1", "evidence/endpoint-type-audits/SequentialMicroscopicWorkedBranch.lean"], "exit_code": 0}
+evidence/endpoint-type-audits/SequentialMicroscopicWorkedBranch.lean:7:0: warning: Definition `checked_SequentialMicroscopicWorkedBranch` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'EndpointTypeAudit.checked_SequentialMicroscopicWorkedBranch' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+{"item": "RightBoundaryTranslationOfPotentials", "command": ["systemd-run", "--user", "--scope", "--quiet", "--slice=leanworkflow-fbf3fbaca44fd3f4.slice", "bash", "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh", "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock", "timeout", "--kill-after=8s", "180s", "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lake", "env", "lean", "-j1", "evidence/endpoint-type-audits/RightBoundaryTranslationOfPotentials.lean"], "exit_code": 0}
+evidence/endpoint-type-audits/RightBoundaryTranslationOfPotentials.lean:7:0: warning: Definition `checked_RightBoundaryTranslationOfPotentials` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'EndpointTypeAudit.checked_RightBoundaryTranslationOfPotentials' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+{"item": "FixedRecordSelectedTupleBijection", "command": ["systemd-run", "--user", "--scope", "--quiet", "--slice=leanworkflow-fbf3fbaca44fd3f4.slice", "bash", "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh", "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock", "timeout", "--kill-after=8s", "180s", "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lake", "env", "lean", "-j1", "evidence/endpoint-type-audits/FixedRecordSelectedTupleBijection.lean"], "exit_code": 0}
+evidence/endpoint-type-audits/FixedRecordSelectedTupleBijection.lean:7:0: warning: Definition `checked_FixedRecordSelectedTupleBijection` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'EndpointTypeAudit.checked_FixedRecordSelectedTupleBijection' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+{"item": "ParallelAcceptedComponentForAnUnknownQubit", "command": ["systemd-run", "--user", "--scope", "--quiet", "--slice=leanworkflow-fbf3fbaca44fd3f4.slice", "bash", "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh", "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock", "timeout", "--kill-after=8s", "180s", "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lake", "env", "lean", "-j1", "evidence/endpoint-type-audits/ParallelAcceptedComponentForAnUnknownQubit.lean"], "exit_code": 0}
+evidence/endpoint-type-audits/ParallelAcceptedComponentForAnUnknownQubit.lean:7:0: warning: Definition `checked_ParallelAcceptedComponentForAnUnknownQubit` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'EndpointTypeAudit.checked_ParallelAcceptedComponentForAnUnknownQubit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+{"item": "ParallelProtectedEndpointPrototypeWithHonestCost", "command": ["systemd-run", "--user", "--scope", "--quiet", "--slice=leanworkflow-fbf3fbaca44fd3f4.slice", "bash", "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh", "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock", "timeout", "--kill-after=8s", "180s", "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lake", "env", "lean", "-j1", "evidence/endpoint-type-audits/ParallelProtectedEndpointPrototypeWithHonestCost.lean"], "exit_code": 0}
+evidence/endpoint-type-audits/ParallelProtectedEndpointPrototypeWithHonestCost.lean:7:0: warning: Definition `checked_ParallelProtectedEndpointPrototypeWithHonestCost` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'EndpointTypeAudit.checked_ParallelProtectedEndpointPrototypeWithHonestCost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+{"item": "ReferenceEntangledParallelBranch", "command": ["systemd-run", "--user", "--scope", "--quiet", "--slice=leanworkflow-fbf3fbaca44fd3f4.slice", "bash", "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh", "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock", "timeout", "--kill-after=8s", "180s", "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lake", "env", "lean", "-j1", "evidence/endpoint-type-audits/ReferenceEntangledParallelBranch.lean"], "exit_code": 0}
+evidence/endpoint-type-audits/ReferenceEntangledParallelBranch.lean:7:0: warning: Definition `checked_ReferenceEntangledParallelBranch` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'EndpointTypeAudit.checked_ReferenceEntangledParallelBranch' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+{"item": "ParallelAndSequentialPreverificationResourceCounts", "command": ["systemd-run", "--user", "--scope", "--quiet", "--slice=leanworkflow-fbf3fbaca44fd3f4.slice", "bash", "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh", "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock", "timeout", "--kill-after=8s", "180s", "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lake", "env", "lean", "-j1", "evidence/endpoint-type-audits/ParallelAndSequentialPreverificationResourceCounts.lean"], "exit_code": 0}
+evidence/endpoint-type-audits/ParallelAndSequentialPreverificationResourceCounts.lean:7:0: warning: Definition `checked_ParallelAndSequentialPreverificationResourceCounts` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'EndpointTypeAudit.checked_ParallelAndSequentialPreverificationResourceCounts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+{"item": "KnownInputRetryCostAndWidthDependentYield", "command": ["systemd-run", "--user", "--scope", "--quiet", "--slice=leanworkflow-fbf3fbaca44fd3f4.slice", "bash", "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh", "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock", "timeout", "--kill-after=8s", "180s", "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lake", "env", "lean", "-j1", "evidence/endpoint-type-audits/KnownInputRetryCostAndWidthDependentYield.lean"], "exit_code": 0}
+evidence/endpoint-type-audits/KnownInputRetryCostAndWidthDependentYield.lean:7:0: warning: Definition `checked_KnownInputRetryCostAndWidthDependentYield` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'EndpointTypeAudit.checked_KnownInputRetryCostAndWidthDependentYield' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+{"item": "BinaryAbortRetainsNonidentityCosetCoherence", "command": ["systemd-run", "--user", "--scope", "--quiet", "--slice=leanworkflow-fbf3fbaca44fd3f4.slice", "bash", "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh", "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock", "timeout", "--kill-after=8s", "180s", "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lake", "env", "lean", "-j1", "evidence/endpoint-type-audits/BinaryAbortRetainsNonidentityCosetCoherence.lean"], "exit_code": 0}
+evidence/endpoint-type-audits/BinaryAbortRetainsNonidentityCosetCoherence.lean:7:0: warning: Definition `checked_BinaryAbortRetainsNonidentityCosetCoherence` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'EndpointTypeAudit.checked_BinaryAbortRetainsNonidentityCosetCoherence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+{"item": "CompletePhysicalQuantumInstrument", "command": ["systemd-run", "--user", "--scope", "--quiet", "--slice=leanworkflow-fbf3fbaca44fd3f4.slice", "bash", "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh", "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock", "timeout", "--kill-after=8s", "180s", "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lake", "env", "lean", "-j1", "evidence/endpoint-type-audits/CompletePhysicalQuantumInstrument.lean"], "exit_code": 0}
+evidence/endpoint-type-audits/CompletePhysicalQuantumInstrument.lean:7:0: warning: Definition `checked_CompletePhysicalQuantumInstrument` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'EndpointTypeAudit.checked_CompletePhysicalQuantumInstrument' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+{"item": "CompleteInstrumentRecordTree", "command": ["systemd-run", "--user", "--scope", "--quiet", "--slice=leanworkflow-fbf3fbaca44fd3f4.slice", "bash", "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh", "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock", "timeout", "--kill-after=8s", "180s", "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lake", "env", "lean", "-j1", "evidence/endpoint-type-audits/CompleteInstrumentRecordTree.lean"], "exit_code": 0}
+evidence/endpoint-type-audits/CompleteInstrumentRecordTree.lean:7:0: warning: Definition `checked_CompleteInstrumentRecordTree` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'EndpointTypeAudit.checked_CompleteInstrumentRecordTree' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+{"item": "DedicatedAncillaFaultAndExcludedCommonControl", "command": ["systemd-run", "--user", "--scope", "--quiet", "--slice=leanworkflow-fbf3fbaca44fd3f4.slice", "bash", "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh", "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock", "timeout", "--kill-after=8s", "180s", "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lake", "env", "lean", "-j1", "evidence/endpoint-type-audits/DedicatedAncillaFaultAndExcludedCommonControl.lean"], "exit_code": 0}
+evidence/endpoint-type-audits/DedicatedAncillaFaultAndExcludedCommonControl.lean:7:0: warning: Definition `checked_DedicatedAncillaFaultAndExcludedCommonControl` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'EndpointTypeAudit.checked_DedicatedAncillaFaultAndExcludedCommonControl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+{"item": "OffDiagonalFaultTermsAreRejected", "command": ["systemd-run", "--user", "--scope", "--quiet", "--slice=leanworkflow-fbf3fbaca44fd3f4.slice", "bash", "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh", "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock", "timeout", "--kill-after=8s", "180s", "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lake", "env", "lean", "-j1", "evidence/endpoint-type-audits/OffDiagonalFaultTermsAreRejected.lean"], "exit_code": 0}
+evidence/endpoint-type-audits/OffDiagonalFaultTermsAreRejected.lean:7:0: warning: Definition `checked_OffDiagonalFaultTermsAreRejected` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'EndpointTypeAudit.checked_OffDiagonalFaultTermsAreRejected' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+{"item": "OneRightmostEdgeChangeIsRejected", "command": ["systemd-run", "--user", "--scope", "--quiet", "--slice=leanworkflow-fbf3fbaca44fd3f4.slice", "bash", "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh", "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock", "timeout", "--kill-after=8s", "180s", "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lake", "env", "lean", "-j1", "evidence/endpoint-type-audits/OneRightmostEdgeChangeIsRejected.lean"], "exit_code": 0}
+evidence/endpoint-type-audits/OneRightmostEdgeChangeIsRejected.lean:7:0: warning: Definition `checked_OneRightmostEdgeChangeIsRejected` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'EndpointTypeAudit.checked_OneRightmostEdgeChangeIsRejected' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+{"item": "HeraldedCoherentCorrectnessUnderOneFault", "command": ["systemd-run", "--user", "--scope", "--quiet", "--slice=leanworkflow-fbf3fbaca44fd3f4.slice", "bash", "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh", "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock", "timeout", "--kill-after=8s", "180s", "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lake", "env", "lean", "-j1", "evidence/endpoint-type-audits/HeraldedCoherentCorrectnessUnderOneFault.lean"], "exit_code": 0}
+evidence/endpoint-type-audits/HeraldedCoherentCorrectnessUnderOneFault.lean:7:0: warning: Definition `checked_HeraldedCoherentCorrectnessUnderOneFault` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'EndpointTypeAudit.checked_HeraldedCoherentCorrectnessUnderOneFault' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+{"item": "WrongReadoutRejectionAndScalarAcceptedPhase", "command": ["systemd-run", "--user", "--scope", "--quiet", "--slice=leanworkflow-fbf3fbaca44fd3f4.slice", "bash", "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh", "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock", "timeout", "--kill-after=8s", "180s", "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lake", "env", "lean", "-j1", "evidence/endpoint-type-audits/WrongReadoutRejectionAndScalarAcceptedPhase.lean"], "exit_code": 0}
+evidence/endpoint-type-audits/WrongReadoutRejectionAndScalarAcceptedPhase.lean:7:0: warning: Definition `checked_WrongReadoutRejectionAndScalarAcceptedPhase` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'EndpointTypeAudit.checked_WrongReadoutRejectionAndScalarAcceptedPhase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+{"item": "TerminalMembershipRestoresMissingSelections", "command": ["systemd-run", "--user", "--scope", "--quiet", "--slice=leanworkflow-fbf3fbaca44fd3f4.slice", "bash", "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh", "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock", "timeout", "--kill-after=8s", "180s", "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lake", "env", "lean", "-j1", "evidence/endpoint-type-audits/TerminalMembershipRestoresMissingSelections.lean"], "exit_code": 0}
+evidence/endpoint-type-audits/TerminalMembershipRestoresMissingSelections.lean:7:0: warning: Definition `checked_TerminalMembershipRestoresMissingSelections` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'EndpointTypeAudit.checked_TerminalMembershipRestoresMissingSelections' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+{"item": "SingleFaultCertificateForTheParallelFastPath", "command": ["systemd-run", "--user", "--scope", "--quiet", "--slice=leanworkflow-fbf3fbaca44fd3f4.slice", "bash", "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh", "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock", "timeout", "--kill-after=8s", "180s", "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lake", "env", "lean", "-j1", "evidence/endpoint-type-audits/SingleFaultCertificateForTheParallelFastPath.lean"], "exit_code": 0}
+evidence/endpoint-type-audits/SingleFaultCertificateForTheParallelFastPath.lean:7:0: warning: Definition `checked_SingleFaultCertificateForTheParallelFastPath` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'EndpointTypeAudit.checked_SingleFaultCertificateForTheParallelFastPath' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+{"item": "FaultyBinaryAcceptReportIsFilteredByTerminalChecks", "command": ["systemd-run", "--user", "--scope", "--quiet", "--slice=leanworkflow-fbf3fbaca44fd3f4.slice", "bash", "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh", "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock", "timeout", "--kill-after=8s", "180s", "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lake", "env", "lean", "-j1", "evidence/endpoint-type-audits/FaultyBinaryAcceptReportIsFilteredByTerminalChecks.lean"], "exit_code": 0}
+evidence/endpoint-type-audits/FaultyBinaryAcceptReportIsFilteredByTerminalChecks.lean:7:0: warning: Definition `checked_FaultyBinaryAcceptReportIsFilteredByTerminalChecks` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'EndpointTypeAudit.checked_FaultyBinaryAcceptReportIsFilteredByTerminalChecks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+{"item": "SharedClassicalControlCanInvalidateTheCertificate", "command": ["systemd-run", "--user", "--scope", "--quiet", "--slice=leanworkflow-fbf3fbaca44fd3f4.slice", "bash", "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh", "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock", "timeout", "--kill-after=8s", "180s", "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lake", "env", "lean", "-j1", "evidence/endpoint-type-audits/SharedClassicalControlCanInvalidateTheCertificate.lean"], "exit_code": 0}
+evidence/endpoint-type-audits/SharedClassicalControlCanInvalidateTheCertificate.lean:7:0: warning: Definition `checked_SharedClassicalControlCanInvalidateTheCertificate` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'EndpointTypeAudit.checked_SharedClassicalControlCanInvalidateTheCertificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+{"item": "CommonControllerUndetectedBellStateFlip", "command": ["systemd-run", "--user", "--scope", "--quiet", "--slice=leanworkflow-fbf3fbaca44fd3f4.slice", "bash", "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh", "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock", "timeout", "--kill-after=8s", "180s", "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lake", "env", "lean", "-j1", "evidence/endpoint-type-audits/CommonControllerUndetectedBellStateFlip.lean"], "exit_code": 0}
+evidence/endpoint-type-audits/CommonControllerUndetectedBellStateFlip.lean:7:0: warning: Definition `checked_CommonControllerUndetectedBellStateFlip` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'EndpointTypeAudit.checked_CommonControllerUndetectedBellStateFlip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+{"item": "TriangularFluxAncillaExtraction", "command": ["systemd-run", "--user", "--scope", "--quiet", "--slice=leanworkflow-fbf3fbaca44fd3f4.slice", "bash", "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh", "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock", "timeout", "--kill-after=8s", "180s", "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lake", "env", "lean", "-j1", "evidence/endpoint-type-audits/TriangularFluxAncillaExtraction.lean"], "exit_code": 0}
+evidence/endpoint-type-audits/TriangularFluxAncillaExtraction.lean:7:0: warning: Definition `checked_TriangularFluxAncillaExtraction` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'EndpointTypeAudit.checked_TriangularFluxAncillaExtraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+{"item": "LocalCheckExtractionAndResourceCount", "command": ["systemd-run", "--user", "--scope", "--quiet", "--slice=leanworkflow-fbf3fbaca44fd3f4.slice", "bash", "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh", "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock", "timeout", "--kill-after=8s", "180s", "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lake", "env", "lean", "-j1", "evidence/endpoint-type-audits/LocalCheckExtractionAndResourceCount.lean"], "exit_code": 0}
+evidence/endpoint-type-audits/LocalCheckExtractionAndResourceCount.lean:7:0: warning: Definition `checked_LocalCheckExtractionAndResourceCount` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'EndpointTypeAudit.checked_LocalCheckExtractionAndResourceCount' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+{"item": "ExplicitVertexAndFluxAcceptedExtraction", "command": ["systemd-run", "--user", "--scope", "--quiet", "--slice=leanworkflow-fbf3fbaca44fd3f4.slice", "bash", "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh", "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock", "timeout", "--kill-after=8s", "180s", "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lake", "env", "lean", "-j1", "evidence/endpoint-type-audits/ExplicitVertexAndFluxAcceptedExtraction.lean"], "exit_code": 0}
+evidence/endpoint-type-audits/ExplicitVertexAndFluxAcceptedExtraction.lean:7:0: warning: Definition `checked_ExplicitVertexAndFluxAcceptedExtraction` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'EndpointTypeAudit.checked_ExplicitVertexAndFluxAcceptedExtraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+{"item": "TerminalFineRecordStorageCount", "command": ["systemd-run", "--user", "--scope", "--quiet", "--slice=leanworkflow-fbf3fbaca44fd3f4.slice", "bash", "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh", "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock", "timeout", "--kill-after=8s", "180s", "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lake", "env", "lean", "-j1", "evidence/endpoint-type-audits/TerminalFineRecordStorageCount.lean"], "exit_code": 0}
+evidence/endpoint-type-audits/TerminalFineRecordStorageCount.lean:7:0: warning: Definition `checked_TerminalFineRecordStorageCount` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'EndpointTypeAudit.checked_TerminalFineRecordStorageCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+{"item": "BinaryLudersVerifierAndCompletionDistinction", "command": ["systemd-run", "--user", "--scope", "--quiet", "--slice=leanworkflow-fbf3fbaca44fd3f4.slice", "bash", "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh", "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock", "timeout", "--kill-after=8s", "180s", "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lake", "env", "lean", "-j1", "evidence/endpoint-type-audits/BinaryLudersVerifierAndCompletionDistinction.lean"], "exit_code": 0}
+evidence/endpoint-type-audits/BinaryLudersVerifierAndCompletionDistinction.lean:7:0: warning: Definition `checked_BinaryLudersVerifierAndCompletionDistinction` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'EndpointTypeAudit.checked_BinaryLudersVerifierAndCompletionDistinction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+{"item": "CompletelyEvaluatedNonstabilizerOutput", "command": ["systemd-run", "--user", "--scope", "--quiet", "--slice=leanworkflow-fbf3fbaca44fd3f4.slice", "bash", "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh", "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock", "timeout", "--kill-after=8s", "180s", "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lake", "env", "lean", "-j1", "evidence/endpoint-type-audits/CompletelyEvaluatedNonstabilizerOutput.lean"], "exit_code": 0}
+evidence/endpoint-type-audits/CompletelyEvaluatedNonstabilizerOutput.lean:7:0: warning: Definition `checked_CompletelyEvaluatedNonstabilizerOutput` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'EndpointTypeAudit.checked_CompletelyEvaluatedNonstabilizerOutput' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+{"item": "ExactFiniteConfigurationAudit", "command": ["systemd-run", "--user", "--scope", "--quiet", "--slice=leanworkflow-fbf3fbaca44fd3f4.slice", "bash", "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh", "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock", "timeout", "--kill-after=8s", "180s", "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lake", "env", "lean", "-j1", "evidence/endpoint-type-audits/ExactFiniteConfigurationAudit.lean"], "exit_code": 0}
+evidence/endpoint-type-audits/ExactFiniteConfigurationAudit.lean:7:0: warning: Definition `checked_ExactFiniteConfigurationAudit` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'EndpointTypeAudit.checked_ExactFiniteConfigurationAudit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+{"item": "RowOnlyHolonomyEncodingHasWeightOneLogicalTranslation", "command": ["systemd-run", "--user", "--scope", "--quiet", "--slice=leanworkflow-fbf3fbaca44fd3f4.slice", "bash", "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh", "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock", "timeout", "--kill-after=8s", "180s", "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lake", "env", "lean", "-j1", "evidence/endpoint-type-audits/RowOnlyHolonomyEncodingHasWeightOneLogicalTranslation.lean"], "exit_code": 0}
+evidence/endpoint-type-audits/RowOnlyHolonomyEncodingHasWeightOneLogicalTranslation.lean:7:0: warning: Definition `checked_RowOnlyHolonomyEncodingHasWeightOneLogicalTranslation` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'EndpointTypeAudit.checked_RowOnlyHolonomyEncodingHasWeightOneLogicalTranslation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+{"item": "FullPrefixMeasurementConcentratesUnknownState", "command": ["systemd-run", "--user", "--scope", "--quiet", "--slice=leanworkflow-fbf3fbaca44fd3f4.slice", "bash", "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh", "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock", "timeout", "--kill-after=8s", "180s", "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lake", "env", "lean", "-j1", "evidence/endpoint-type-audits/FullPrefixMeasurementConcentratesUnknownState.lean"], "exit_code": 0}
+evidence/endpoint-type-audits/FullPrefixMeasurementConcentratesUnknownState.lean:7:0: warning: Definition `checked_FullPrefixMeasurementConcentratesUnknownState` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'EndpointTypeAudit.checked_FullPrefixMeasurementConcentratesUnknownState' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+{"item": "QuantumCodeEncoding", "command": ["systemd-run", "--user", "--scope", "--quiet", "--slice=leanworkflow-fbf3fbaca44fd3f4.slice", "bash", "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh", "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock", "timeout", "--kill-after=8s", "180s", "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lake", "env", "lean", "-j1", "evidence/endpoint-type-audits/QuantumCodeEncoding.lean"], "exit_code": 0}
+evidence/endpoint-type-audits/QuantumCodeEncoding.lean:8:13: warning: Variable name `hn` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hn
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+evidence/endpoint-type-audits/QuantumCodeEncoding.lean:10:3: warning: Variable name `factorNorm` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _factorNorm
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+evidence/endpoint-type-audits/QuantumCodeEncoding.lean:11:3: warning: Variable name `factorInner` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _factorInner
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+evidence/endpoint-type-audits/QuantumCodeEncoding.lean:12:3: warning: Variable name `factorFinite` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _factorFinite
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+evidence/endpoint-type-audits/QuantumCodeEncoding.lean:13:15: warning: Variable name `physicalNorm` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _physicalNorm
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+evidence/endpoint-type-audits/QuantumCodeEncoding.lean:14:3: warning: Variable name `physicalInner` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _physicalInner
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+evidence/endpoint-type-audits/QuantumCodeEncoding.lean:17:5: warning: Variable name `registerInner` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _registerInner
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+evidence/endpoint-type-audits/QuantumCodeEncoding.lean:21:17: warning: Variable name `logicalNorm` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _logicalNorm
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+evidence/endpoint-type-audits/QuantumCodeEncoding.lean:22:5: warning: Variable name `logicalInner` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _logicalInner
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+evidence/endpoint-type-audits/QuantumCodeEncoding.lean:23:5: warning: Variable name `logicalFinite` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _logicalFinite
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+evidence/endpoint-type-audits/QuantumCodeEncoding.lean:24:5: warning: Variable name `hK` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hK
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+evidence/endpoint-type-audits/QuantumCodeEncoding.lean:29:7: warning: Variable name `qubitRegister` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _qubitRegister
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+evidence/endpoint-type-audits/QuantumCodeEncoding.lean:44:9: warning: Variable name `logicalQubits` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _logicalQubits
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'EndpointTypeAudit.checked_QuantumCodeEncoding' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+{"item": "LocalOperatorSupport", "command": ["systemd-run", "--user", "--scope", "--quiet", "--slice=leanworkflow-fbf3fbaca44fd3f4.slice", "bash", "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh", "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock", "timeout", "--kill-after=8s", "180s", "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lake", "env", "lean", "-j1", "evidence/endpoint-type-audits/LocalOperatorSupport.lean"], "exit_code": 0}
+evidence/endpoint-type-audits/LocalOperatorSupport.lean:9:3: warning: Variable name `factorNorm` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _factorNorm
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+evidence/endpoint-type-audits/LocalOperatorSupport.lean:10:3: warning: Variable name `factorInner` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _factorInner
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+evidence/endpoint-type-audits/LocalOperatorSupport.lean:11:3: warning: Variable name `factorFinite` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _factorFinite
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'EndpointTypeAudit.checked_LocalOperatorSupport' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+{"item": "QuantumCodeDistance", "command": ["systemd-run", "--user", "--scope", "--quiet", "--slice=leanworkflow-fbf3fbaca44fd3f4.slice", "bash", "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh", "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock", "timeout", "--kill-after=8s", "180s", "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lake", "env", "lean", "-j1", "evidence/endpoint-type-audits/QuantumCodeDistance.lean"], "exit_code": 0}
+evidence/endpoint-type-audits/QuantumCodeDistance.lean:8:13: warning: Variable name `hn` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hn
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+evidence/endpoint-type-audits/QuantumCodeDistance.lean:9:3: warning: Variable name `factorNorm` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _factorNorm
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+evidence/endpoint-type-audits/QuantumCodeDistance.lean:10:3: warning: Variable name `factorInner` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _factorInner
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+evidence/endpoint-type-audits/QuantumCodeDistance.lean:11:3: warning: Variable name `factorFinite` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _factorFinite
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+evidence/endpoint-type-audits/QuantumCodeDistance.lean:12:15: warning: Variable name `physicalNorm` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _physicalNorm
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+evidence/endpoint-type-audits/QuantumCodeDistance.lean:13:3: warning: Variable name `physicalInner` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _physicalInner
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+evidence/endpoint-type-audits/QuantumCodeDistance.lean:16:3: warning: Variable name `registerInner` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _registerInner
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+evidence/endpoint-type-audits/QuantumCodeDistance.lean:20:15: warning: Variable name `logicalNorm` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _logicalNorm
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+evidence/endpoint-type-audits/QuantumCodeDistance.lean:21:3: warning: Variable name `logicalInner` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _logicalInner
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+evidence/endpoint-type-audits/QuantumCodeDistance.lean:22:3: warning: Variable name `logicalFinite` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _logicalFinite
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+evidence/endpoint-type-audits/QuantumCodeDistance.lean:23:3: warning: Variable name `hK` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hK
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'EndpointTypeAudit.checked_QuantumCodeDistance' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+{"item": "FiniteKrausRepresentation", "command": ["systemd-run", "--user", "--scope", "--quiet", "--slice=leanworkflow-fbf3fbaca44fd3f4.slice", "bash", "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh", "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock", "timeout", "--kill-after=8s", "180s", "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lake", "env", "lean", "-j1", "evidence/endpoint-type-audits/FiniteKrausRepresentation.lean"], "exit_code": 0}
+'EndpointTypeAudit.checked_FiniteKrausRepresentation' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+{"item": "KnillLaflammeSyndromeRecovery", "command": ["systemd-run", "--user", "--scope", "--quiet", "--slice=leanworkflow-fbf3fbaca44fd3f4.slice", "bash", "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh", "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock", "timeout", "--kill-after=8s", "180s", "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lake", "env", "lean", "-j1", "evidence/endpoint-type-audits/KnillLaflammeSyndromeRecovery.lean"], "exit_code": 0}
+evidence/endpoint-type-audits/KnillLaflammeSyndromeRecovery.lean:25:5: warning: Variable name `channelNormalization` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _channelNormalization
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+evidence/endpoint-type-audits/KnillLaflammeSyndromeRecovery.lean:30:5: warning: Variable name `scalarCompression` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _scalarCompression
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+evidence/endpoint-type-audits/KnillLaflammeSyndromeRecovery.lean:7:0: warning: Definition `checked_KnillLaflammeSyndromeRecovery` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'EndpointTypeAudit.checked_KnillLaflammeSyndromeRecovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+{"item": "FiniteProjectiveMeasurement", "command": ["systemd-run", "--user", "--scope", "--quiet", "--slice=leanworkflow-fbf3fbaca44fd3f4.slice", "bash", "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh", "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock", "timeout", "--kill-after=8s", "180s", "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lake", "env", "lean", "-j1", "evidence/endpoint-type-audits/FiniteProjectiveMeasurement.lean"], "exit_code": 0}
+'EndpointTypeAudit.checked_FiniteProjectiveMeasurement' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+{"item": "FiniteQuantumInstrument", "command": ["systemd-run", "--user", "--scope", "--quiet", "--slice=leanworkflow-fbf3fbaca44fd3f4.slice", "bash", "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh", "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock", "timeout", "--kill-after=8s", "180s", "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lake", "env", "lean", "-j1", "evidence/endpoint-type-audits/FiniteQuantumInstrument.lean"], "exit_code": 0}
+'EndpointTypeAudit.checked_FiniteQuantumInstrument' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+{"item": "HeraldedVerificationContract", "command": ["systemd-run", "--user", "--scope", "--quiet", "--slice=leanworkflow-fbf3fbaca44fd3f4.slice", "bash", "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh", "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock", "timeout", "--kill-after=8s", "180s", "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lake", "env", "lean", "-j1", "evidence/endpoint-type-audits/HeraldedVerificationContract.lean"], "exit_code": 0}
+'EndpointTypeAudit.checked_HeraldedVerificationContract' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+{"item": "FiniteKrausQuantumOperations", "command": ["systemd-run", "--user", "--scope", "--quiet", "--slice=leanworkflow-fbf3fbaca44fd3f4.slice", "bash", "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh", "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock", "timeout", "--kill-after=8s", "180s", "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lake", "env", "lean", "-j1", "evidence/endpoint-type-audits/FiniteKrausQuantumOperations.lean"], "exit_code": 0}
+evidence/endpoint-type-audits/FiniteKrausQuantumOperations.lean:7:0: warning: Definition `checked_FiniteKrausQuantumOperations` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'EndpointTypeAudit.checked_FiniteKrausQuantumOperations' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+{"item": "PhysicalInstrumentQuantumMechanicsConnection", "command": ["systemd-run", "--user", "--scope", "--quiet", "--slice=leanworkflow-fbf3fbaca44fd3f4.slice", "bash", "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh", "/run/user/1000/leanworkflow-fbf3fbaca44fd3f4.compile.lock", "timeout", "--kill-after=8s", "180s", "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lake", "env", "lean", "-j1", "evidence/final-endpoint-type-audit.lean"], "exit_code": 0}
+evidence/final-endpoint-type-audit.lean:7:0: warning: Definition `checked_PhysicalInstrumentQuantumMechanicsConnection` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'EndpointTypeAudit.checked_PhysicalInstrumentQuantumMechanicsConnection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+

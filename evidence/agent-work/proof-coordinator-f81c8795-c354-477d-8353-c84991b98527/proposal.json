@@ -1,0 +1,188 @@
+{
+  "routes": [
+    {
+      "id": "BinaryLudersVerifierAndCompletionDistinction",
+      "deps": [
+        "LocalCheckExtractionAndResourceCount",
+        "CompletePhysicalQuantumInstrument",
+        "FiniteProjectiveMeasurement",
+        "LocalChecksSpecifyExactlyTheEndpointCodes",
+        "TriangularFluxAncillaExtraction",
+        "VertexGaugePotentialActionAndEndpointOrbits"
+      ],
+      "available": [
+        {
+          "module": "FirstExact",
+          "declaration": "ExactReviewedFirstConjunct",
+          "revision": "source sha256:9521919a7fd237d2d4f40bab63287f5a0ed86bd13231c58449f871de3cdc7fcc",
+          "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/research/binary-export-independent/FirstExact.lean",
+          "use": "Closed theorem of ReviewedFirstEndpoint: existence of valid bases and, for every valid basis, both exact all-pass identities plus complete FineRecord and BinaryRecord effect sums. Its definition and the fresh literal type match the authoritative reviewed first conjunct after deleting only unused subgroup lets. Same Lean rc2/mathlib pin; receipt.json, actual exit 0, source/import/log hashes and five standard-axiom reports inspected. Source supplier, not an installed native project module or full-endpoint credit. Copy/reuse its checked source and closure once in the consumer workspace."
+        },
+        {
+          "module": "FirstExact",
+          "declaration": "FreshExactReviewedFirstCheck",
+          "revision": "source sha256:9521919a7fd237d2d4f40bab63287f5a0ed86bd13231c58449f871de3cdc7fcc",
+          "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/research/binary-export-independent/FirstExact.lean",
+          "use": "Literal complete reviewed first-conjunct type, checked by explicit @ExactReviewedFirstConjunct outside sections/local parameters and attributes. This guards against an accidentally generalized conditional theorem. The current context full-type SHA256 is 19d36f1c6d72c1143d0bd7b85bff70917fae44a553bf4fc38662d354d66460b5; receipt first-type SHA256 is a3a19b150b22cf6b82bfd3a1470e63d2eb6ad97369345c43e526d5163a05e39d. Literal comparison passes, allowing the text file final-line-feed convention. Axiom report contains exactly the three standard axioms. Does not cover the second conjunct."
+        },
+        {
+          "module": "FirstExact",
+          "declaration": "native_basis_and_allPass",
+          "revision": "source sha256:9521919a7fd237d2d4f40bab63287f5a0ed86bd13231c58449f871de3cdc7fcc",
+          "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/research/binary-export-independent/FirstExact.lean",
+          "use": "Closed actual reviewed-prefix theorem: valid-basis existence and counted basis zero=P and joint zero=P for EVERY valid basis. Reuses LocalCheckExtractionAndResourceCount.1, the actual zero-column sandwich, and the exact chronological folds; no new preparation hypothesis or record-probability assumption. Both former all-pass integration gaps are discharged in this checked source."
+        },
+        {
+          "module": "NativeFineComplete",
+          "declaration": "native_fine_complete",
+          "revision": "source sha256:ec5ea65f8be4caa9fd3f8b3c3e00a0b7dc3a06071e286013a52502d90c2aac95",
+          "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/research/binary-export-independent/imports/NativeFineComplete.lean",
+          "use": "Closed actual reviewed-prefix theorem for every valid basis: sum over the entire dependent FineRecord of counted-adjoint times counted is I. Extracts the registered native gate theorem, transports its alphabet on the supplier side, proves pointwise read/lift/coherent and counted-fold matches, then uses fine_complete_counted. This discharges the former local-circuit/isometry, dependent-record enumeration and full fine-sum connection gaps. Copied source and original source/olean hashes match the FirstExact receipt. Import-only check loaded this exact copied closure and printed standard axioms."
+        },
+        {
+          "module": "FirstExact",
+          "declaration": "native_binary_complete",
+          "revision": "source sha256:9521919a7fd237d2d4f40bab63287f5a0ed86bd13231c58449f871de3cdc7fcc",
+          "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/research/binary-export-independent/FirstExact.lean",
+          "use": "Closed actual reviewed-prefix BinaryRecord normalization, with the literal Finset.toList univ chronological fold. Proves actual outputChecks=LocalChecks13.outputChecks by coefficient matches and applies NativeSequence.binary_complete with registered self-adjointness and idempotence. The binary record/order integration is already proved; do not reconstruct it."
+        },
+        {
+          "module": "CombinedSupport",
+          "declaration": "BLD.subgroup_basis_exists",
+          "revision": "source sha256:56828e9e41b1e4977225b460165c8a61e78a43b8919d040ce8456065dda2a460",
+          "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/research/binary-export-independent/imports/CombinedSupport.lean",
+          "use": "For every actual subgroup L of LCE63.G, returns B satisfying BLD.validSubgroupBasis L B, with no hypotheses. Reuses SubgroupLuders.uniform_basis_exists; uniform normalization and basis extension are proved. Exact CombinedSupport import, copied source SHA256 56828e9e41b1e4977225b460165c8a61e78a43b8919d040ce8456065dda2a460 and olean SHA256 0c105fcc0ae8bee7a87762a44bb6d22c719823f73a0cd68fd384c6e15569981b match originals. Same-pin import-only compiler check exited 0; relevant recursive axiom audits are standard only. This is named-definition support, not a checked literal reviewed second-conjunct export."
+        },
+        {
+          "module": "CombinedSupport",
+          "declaration": "BLD.subgroup_unitary",
+          "revision": "source sha256:56828e9e41b1e4977225b460165c8a61e78a43b8919d040ce8456065dda2a460",
+          "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/research/binary-export-independent/imports/CombinedSupport.lean",
+          "use": "For every L,B with exactly BLD.validSubgroupBasis L B and every actual vertex v, proves both unitary equations for BLD.subgroupCoherent L B v. The uniform column is part of the endpoint condition, not an extra circuit assumption. Exact CombinedSupport import, copied source SHA256 56828e9e41b1e4977225b460165c8a61e78a43b8919d040ce8456065dda2a460 and olean SHA256 0c105fcc0ae8bee7a87762a44bb6d22c719823f73a0cd68fd384c6e15569981b match originals. Same-pin import-only compiler check exited 0; relevant recursive axiom audits are standard only. This is named-definition support, not a checked literal reviewed second-conjunct export."
+        },
+        {
+          "module": "CombinedSupport",
+          "declaration": "BLD.subgroup_binary",
+          "revision": "source sha256:56828e9e41b1e4977225b460165c8a61e78a43b8919d040ce8456065dda2a460",
+          "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/research/binary-export-independent/imports/CombinedSupport.lean",
+          "use": "For every L,B satisfying exactly the endpoint-shaped valid basis condition, all v and b:Fin 2, proves coherent-adjoint * P_b * coherent * initialize = initialize * A_b. Includes the forward coherent factor. Actual isometry, compression, subgroup projection and zero-projector matches are already discharged. Exact CombinedSupport import, copied source SHA256 56828e9e41b1e4977225b460165c8a61e78a43b8919d040ce8456065dda2a460 and olean SHA256 0c105fcc0ae8bee7a87762a44bb6d22c719823f73a0cd68fd384c6e15569981b match originals. Same-pin import-only compiler check exited 0; relevant recursive axiom audits are standard only. This is named-definition support, not a checked literal reviewed second-conjunct export."
+        },
+        {
+          "module": "CombinedSupport",
+          "declaration": "BLD.binaryOutcome_eq",
+          "revision": "source sha256:56828e9e41b1e4977225b460165c8a61e78a43b8919d040ce8456065dda2a460",
+          "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/research/binary-export-independent/imports/CombinedSupport.lean",
+          "use": "Unconditional identity for every L,B,v,b identifying the explicit flag circuit with coherent-adjoint * P_b * coherent * initialize. Compose with BLD.subgroup_binary after the reviewed-to-BLD coefficient and instance bridges; do not assume the final circuit Kraus equation. Exact CombinedSupport import, copied source SHA256 56828e9e41b1e4977225b460165c8a61e78a43b8919d040ce8456065dda2a460 and olean SHA256 0c105fcc0ae8bee7a87762a44bb6d22c719823f73a0cd68fd384c6e15569981b match originals. Same-pin import-only compiler check exited 0; relevant recursive axiom audits are standard only. This is named-definition support, not a checked literal reviewed second-conjunct export."
+        },
+        {
+          "module": "CombinedSupport",
+          "declaration": "BLD.flagCircuit_eq",
+          "revision": "source sha256:56828e9e41b1e4977225b460165c8a61e78a43b8919d040ce8456065dda2a460",
+          "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/research/binary-export-independent/imports/CombinedSupport.lean",
+          "use": "For arbitrary U on the actual C times L, identifies flagRead * (liftFlag(U)-adjoint * copyIndicator * liftFlag(U)) * flagInitialize with U-adjoint * P_b * U * subgroupInitialize. Its proof supplies all five flag coefficient/projector adapters via FlagUncompute.flag_kraus; no unitarity premise is required. Exact CombinedSupport import, copied source SHA256 56828e9e41b1e4977225b460165c8a61e78a43b8919d040ce8456065dda2a460 and olean SHA256 0c105fcc0ae8bee7a87762a44bb6d22c719823f73a0cd68fd384c6e15569981b match originals. Same-pin import-only compiler check exited 0; relevant recursive axiom audits are standard only. This is named-definition support, not a checked literal reviewed second-conjunct export."
+        },
+        {
+          "module": "CombinedSupport",
+          "declaration": "BLD.subgroupZeroProjector_eq",
+          "revision": "source sha256:56828e9e41b1e4977225b460165c8a61e78a43b8919d040ce8456065dda2a460",
+          "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/research/binary-export-independent/imports/CombinedSupport.lean",
+          "use": "Identifies the actual zero-ancilla diagonal projector with SubgroupLuders.initial L * initial-adjoint. Already proved by symbolic coefficient calculation, including diagonal/complement cases; reuse rather than repeat the no-leakage premises. Exact CombinedSupport import, copied source SHA256 56828e9e41b1e4977225b460165c8a61e78a43b8919d040ce8456065dda2a460 and olean SHA256 0c105fcc0ae8bee7a87762a44bb6d22c719823f73a0cd68fd384c6e15569981b match originals. Same-pin import-only compiler check exited 0; relevant recursive axiom audits are standard only. This is named-definition support, not a checked literal reviewed second-conjunct export."
+        },
+        {
+          "module": "CombinedSupport",
+          "declaration": "SubgroupLuders.binary_no_leakage",
+          "revision": "source sha256:56828e9e41b1e4977225b460165c8a61e78a43b8919d040ce8456065dda2a460",
+          "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/research/binary-export-independent/imports/CombinedSupport.lean",
+          "use": "Underlying actual subgroup theorem: given exactly B-adjoint*B=I, B*B-adjoint=I and B s (zero L)=amplitude L for every s, proves the two binary no-leakage identities for all actual gauge vertices. Subgroup closure, cardinality, inverse action, initial isometry, coherent compression, and average self-adjointness/idempotence are proved internally. Used by BLD.subgroup_binary. Exact CombinedSupport import, copied source SHA256 56828e9e41b1e4977225b460165c8a61e78a43b8919d040ce8456065dda2a460 and olean SHA256 0c105fcc0ae8bee7a87762a44bb6d22c719823f73a0cd68fd384c6e15569981b match originals. Same-pin import-only compiler check exited 0; relevant recursive axiom audits are standard only. This is named-definition support, not a checked literal reviewed second-conjunct export."
+        },
+        {
+          "module": "CombinedSupport",
+          "declaration": "NativeRecord.complete",
+          "revision": "source sha256:56828e9e41b1e4977225b460165c8a61e78a43b8919d040ce8456065dda2a460",
+          "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/research/binary-export-independent/imports/CombinedSupport.lean",
+          "use": "For a nodup covering list l:List O, dependent finite outcomes A i and Kraus families K i, assumes each actual local effect sum is I and proves the entire dependent-record chronological-fold effect sum is I. Its exact List.get enumeration, dependent Pi transports and chronological adapter are proved internally. Used by both checked native normalization suppliers; its hypotheses are discharged there. Exact CombinedSupport import, copied source SHA256 56828e9e41b1e4977225b460165c8a61e78a43b8919d040ce8456065dda2a460 and olean SHA256 0c105fcc0ae8bee7a87762a44bb6d22c719823f73a0cd68fd384c6e15569981b match originals. Same-pin import-only compiler check exited 0; relevant recursive axiom audits are standard only. This is named-definition support, not a checked literal reviewed second-conjunct export."
+        },
+        {
+          "module": "CombinedSupport",
+          "declaration": "NativeFine.complete",
+          "revision": "source sha256:56828e9e41b1e4977225b460165c8a61e78a43b8919d040ce8456065dda2a460",
+          "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/research/binary-export-independent/imports/CombinedSupport.lean",
+          "use": "For symbolic finite data D, alphabet A, zero:A, B:A-by-A and U:(D times A)-by-(D times A), requires both unitary equations for B and U and proves full fine-readout normalization. Initial isometry and read-frame completeness are derived internally. Actual circuit conditions are discharged by native_fine_complete; this generic theorem alone would not establish them. Exact CombinedSupport import, copied source SHA256 56828e9e41b1e4977225b460165c8a61e78a43b8919d040ce8456065dda2a460 and olean SHA256 0c105fcc0ae8bee7a87762a44bb6d22c719823f73a0cd68fd384c6e15569981b match originals. Same-pin import-only compiler check exited 0; relevant recursive axiom audits are standard only. This is named-definition support, not a checked literal reviewed second-conjunct export."
+        },
+        {
+          "module": "NativeFineComplete",
+          "declaration": "NativeSequence.fine_complete_counted",
+          "revision": "source sha256:ec5ea65f8be4caa9fd3f8b3c3e00a0b7dc3a06071e286013a52502d90c2aac95",
+          "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/research/binary-export-independent/imports/NativeFineComplete.lean",
+          "use": "Opaque counted-family connector for actual dependent alphabet A:O→Type. Requires nodup/coverage, basis unitarity, unitarity only for gates in each actual controls list, and a pointwise W κ=the exact chronological fold. Concludes the whole record sum for W. Reuses NativeSequence.fine_complete; the closed native_fine_complete supplies every premise, including instance repairs. Preserve its small pointwise elaboration route rather than expanding the enormous record sum."
+        },
+        {
+          "module": "Proofs.LocalCheckExtractionAndResourceCount",
+          "declaration": "LocalCheckExtractionAndResourceCount",
+          "revision": "source sha256:8cffc16d401f7b414c4dc267da4f211f5a5266fba56a6eb4d725218d12a6fef6",
+          "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/LocalCheckExtractionAndResourceCount.lean",
+          "use": "Registered compiled native theorem. Its first conjunct supplies actual bases, uniform columns, flux/membership identity bases, actual listed-gate unitarity, allPass=jointCheck and allPass=VM*VM-adjoint. The checked closed all-pass/fine suppliers use this export with their reviewed instance conventions; do not replace it by an unchecked assertion that named Ancilla families are definitionally equal. Source hash rechecked against the prior registered revision."
+        },
+        {
+          "module": "Proofs.LocalChecksSpecifyExactlyTheEndpointCodes",
+          "declaration": "LocalChecks13.output_selfAdjoint",
+          "revision": "source sha256:7cdc83f36e7dde0a13de90b907f4a6f3f4ecaaffb3478373d9516885cb51c60a",
+          "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/LocalChecksSpecifyExactlyTheEndpointCodes.lean",
+          "use": "Every actual output check is self-adjoint; native_binary_complete supplies the exact coefficient equality to this check family. Existing registered compiled source; hash matches retained routing evidence."
+        },
+        {
+          "module": "Proofs.LocalChecksSpecifyExactlyTheEndpointCodes",
+          "declaration": "LocalChecks13.output_idempotent",
+          "revision": "source sha256:7cdc83f36e7dde0a13de90b907f4a6f3f4ecaaffb3478373d9516885cb51c60a",
+          "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/LocalChecksSpecifyExactlyTheEndpointCodes.lean",
+          "use": "Every actual output check squares to itself; native_binary_complete supplies the exact coefficient equality. Together these discharge local binary normalization, not rejected fine-branch identities. Existing registered compiled source; hash matches retained routing evidence."
+        },
+        {
+          "module": "Proofs.CompletePhysicalQuantumInstrument",
+          "declaration": "CompleteInstrument13.bit_effect_sum",
+          "revision": "source sha256:9dd1ea66a13757ace11ad1ade8f3bb2b15a11fc06ec81ed04622014d2e0067f2",
+          "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/CompletePhysicalQuantumInstrument.lean",
+          "use": "For any finite complex matrix P, requires P-adjoint=P and P*P=P, then proves the Fin 2 effect sum for P and I-P equals I. NativeSequence.binary_complete uses it with the actual registered local-check facts; no rejected-factor commutation. Existing registered compiled source, hash rechecked."
+        },
+        {
+          "module": "Proofs.TriangularFluxAncillaExtraction",
+          "declaration": "TriangleFlux.graph_unitary",
+          "revision": "source sha256:24d7c650a57a1de3ceb6d8a202af59622f53cf67c1565a3d4bf1361c135f2717",
+          "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/TriangularFluxAncillaExtraction.lean",
+          "use": "For arbitrary finite X and equivalence e:X≃X, the graph matrix has both unitary identities. Used by SubgroupLuders.controlled_unitary for the actual subgroup-controlled gauge equivalence. Existing compiled dependency retained unchanged; enclosing source hash rechecked."
+        },
+        {
+          "module": "Proofs.VertexGaugePotentialActionAndEndpointOrbits",
+          "declaration": "VertexOrbits13.action_inv",
+          "revision": "source sha256:f04939601baff1f45ffa63464ab3f5814fb785922223c688a7f11cea9bf20c64",
+          "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/VertexGaugePotentialActionAndEndpointOrbits.lean",
+          "use": "For the full actual incident-edge gauge action, A_v(s inverse)(A_v(s)c)=c. Used to construct the controlled gauge equivalence for every L, including incoming vertical edges. Existing compiled dependency retained unchanged; enclosing source hash rechecked."
+        },
+        {
+          "module": "Mathlib.Data.List.NodupEquivFin",
+          "declaration": "List.Nodup.getEquivOfForallMemList",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Data/List/NodupEquivFin.lean",
+          "use": "Requires a nodup list l and coverage ∀x,x∈l; returns Fin l.length≃O with forward map l.get. Materially used by NativeRecord.enumeration; the native normalization suppliers discharge nodup/coverage for Finset.toList univ. Exact source inspected at the pinned local checkout; Apache-2.0."
+        },
+        {
+          "module": "Mathlib.Logic.Equiv.Basic",
+          "declaration": "Equiv.piCongrLeft_symm_apply",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Logic/Equiv/Basic.lean",
+          "use": "For P:β→Sort and e:α≃β, states (piCongrLeft P e).symm g a=g(e a). Materially used by NativeRecord.complete to preserve each outcome value in the dependent-record sum reindexing; no unsafe definitional equality of dependent families. Exact source inspected at the pinned local checkout; Apache-2.0."
+        },
+        {
+          "module": "Mathlib.LinearAlgebra.Matrix.DotProduct",
+          "declaration": "Matrix.conjTranspose_mul_self_eq_zero",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/LinearAlgebra/Matrix/DotProduct.lean",
+          "use": "For a matrix over a proper ordered star ring, including complex matrices via ComplexOrder, A-adjoint*A=0 iff A=0. Materially used by ProjectionBlock to derive no leakage from the proved projection/compression identities. Those hypotheses are supplied by SubgroupLuders; this is not a conditional adapter proving its own assumptions. Exact source inspected at the pinned local checkout; Apache-2.0."
+        }
+      ],
+      "approach": "The item is already active; retain its six existing deps exactly. This update adds checked source suppliers to the running route, without redispatch, new plan items, changed statements or a hold. All six prerequisite source revisions match retained registered evidence. The context has no owner holds, stalls, blocker artifacts, queued connections or workspace blockers. No other route has a concrete dependency change.\n\nThe former first-conjunct integration gaps are now closed in the supplied source, not merely conditional on generic adapter assumptions. Reuse research/binary-export-independent/FirstExact.lean (SHA256 9521919a7fd237d2d4f40bab63287f5a0ed86bd13231c58449f871de3cdc7fcc), its ExactReviewedFirstConjunct and explicit FreshExactReviewedFirstCheck. I inspected its closed proofs, ReviewedFirstEndpoint, literal fresh type, successful exit and log, HANDOFF.txt, receipt.json and import closure. The context full-type hash matches the receipt; the extracted complete first conjunct matches both the retained type and fresh check (only final text-file newline convention differs). Source, log, both original and copied import source/olean hashes, copied native helper hashes, handoff, replay and retained failure-inventory hashes all match. The successful whole-file log reports only propext, Classical.choice and Quot.sound for all five audited constants. This is the exact current rc2 and mathlib pin, requiring no version port or upstream build.\n\nConnect this first-conjunct source once in the consumer workspace: retain/reuse CombinedSupport (source hash 56828e9e41b1e4977225b460165c8a61e78a43b8919d040ce8456065dda2a460), NativeFineComplete (ec5ea65f8be4caa9fd3f8b3c3e00a0b7dc3a06071e286013a52502d90c2aac95), then the two closed all-pass/binary declarations and first-conjunct assembly in FirstExact. If their namespaces are already present, use those definitions rather than embedding duplicates. The copied imports are same-pin evidence, not automatically installed project imports; the engine must compile the chosen source connection in this consumer workspace. Preserve all checked partial work. Do not re-author gate isometry, basis preparation, dependent-record enumeration, ordered fold transports, either normalization sum or either all-pass identity: the exact reviewed-prefix suppliers now include them. In particular native_fine_complete transports the supplier alphabet on the supplier side and connects an opaque counted family pointwise before entering its full sum. Keep that successful approach.\n\nFor the remaining second conjunct, use the native author's current partial work and the now inspected CombinedSupport declarations BLD.subgroup_basis_exists, BLD.subgroup_unitary, BLD.subgroup_binary and BLD.binaryOutcome_eq. A fresh import-only check through the mandatory shared slot, with a 180s timeout starting after slot acquisition, exited 0 and checked their explicit types and standard-only recursive axiom closures, along with BLD.flagCircuit_eq, BLD.proved and native_fine_complete. The BLD source already supplies the actual subgroup projection, coherent and flag coefficient adapters; reuse them. These are proofs about BLD's named definitions and fixed instances. Neither BLD.proved nor the exact-first receipt by itself connects the literal reviewed full endpoint; that remaining connection must actually compile.\n\nMake small symbolic bridges from the reviewed second-conjunct lets to BLD's named definitions. Start with the physical G,C,V, complete src/tgt action and subgroupZero/amplitude, then validSubgroupBasis, subgroupInitialize, subgroupLift, controlledGauge, subgroupCoherent and subgroupAverage. The second conjunct uses L itself, not the troublesome first-half Ancilla family, so avoid a global rewrite of that dependent family. Match subgroupZeroProjector and the explicit liftFlag/copyIndicator/flagInitialize/flagRead/binaryOutcome definitions, using coefficient/function equalities and the existing LocalChecks13 instance-normalization lemmas only where needed. BLD.subgroupZeroProjector_eq and BLD.flagCircuit_eq already prove the underlying initial*initial-adjoint projector and flag-indicator calculation. Under the actual endpoint validSubgroupBasis hypothesis, BLD.subgroup_unitary and BLD.subgroup_binary prove both unitary equations and U-adjoint*P_b*U*initialize=initialize*A_b for every v,b; BLD.binaryOutcome_eq followed by BLD.subgroup_binary proves the explicit circuit formula. The basis-existence declaration is unconditional for every subgroup. If a native helper has already checked any of these bridges, retain that proof. The concrete next new connection check is the literal reviewed second conjunct alone against these four BLD suppliers, with every let/instance bridge accounted for, followed by the full reviewed conjunction assembled from it and ExactReviewedFirstConjunct. Do not add unitary, compression, no-leakage, subgroup-closure or normalization premises to the endpoint. Preserve the reviewed forward U factor.\n\nThis replicates the English preparation/control/readout method and subgroup projector-compression plus compute/copy/uncompute argument in english/trusted-verifier.tex lines 39–66 and 86–102. The necessary formal departure is separating closed literal conjuncts and small instance/coordinate transports to keep elaboration bounded; record that reason and exact supplier hashes/receipts in proof comments. Retain the failed transport diagnostics rather than retrying monolithic dependent rewrites, expanded record sums or configuration enumeration. CombinedExact's recorded SIGTERM was a parent-directed stop, not a mathematical counterexample. Generic ProjectionBlock, SubgroupLuders, FlagUncompute, FineReadout and SequentialInstrument proofs already contained in CombinedSupport carry forward once. No Xiao/Physlib theorem use is established for this endpoint, and none is needed for the supplied finite-matrix route; no unavailable external supplier or owner decision remains.\n\nThe six deps are retained scheduling edges for the active proof, not a final claim that each appears directly in its eventual proof term. In particular the conceptual FiniteProjectiveMeasurement import must be assessed for actual material use in final verify; do not change active edges now. Full native proof registration and recursive axiom audit remain with the engine. No proofHash or full-endpoint credit is asserted in this update, and no verify-only repair is requested. Both instruments may have different rejected branches; the all-pass equality does not identify them, assign the extra binary circuit the 43-gate budget, or establish robustness to faulty verifier ancillas/readout/common controls."
+    }
+  ],
+  "repairs": [],
+  "holds": []
+}

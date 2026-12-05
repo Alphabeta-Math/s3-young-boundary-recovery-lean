@@ -1,0 +1,12 @@
+{
+  "time": "2026-12-05T02:05:08.410956+00:00",
+  "actual_exec_session": 54292,
+  "exit_code": 1,
+  "files": {
+    "final-endpoint-type-audit.lean": "7cd193192a491382daf7a2923d494c081810003ab227332651e7b8f8541cbf60",
+    "final-endpoint-type-audit-inputs.json": "33cbab1ed0db0b8c53cfe68adfa9f34e8a3853cfef8f5cf9a30e61bd4ee101fd",
+    "final-endpoint-type-audit.log": "f49fa097b7ea8071c877551c1229210c673c17f3f0650fd9241af741a4f8033e"
+  },
+  "finding": "All-import environment rejected duplicate global helper PhysicalModelBridges.subgroupLabelEquiv from separately compiled endpoint modules. This is an import-composition collision, not a failed theorem or mathematical counterexample.",
+  "disposition": "Perform one isolated fresh import and explicit @ check per reviewed endpoint, matching the requested native per-endpoint workflow; no aggregate repository build/closeout claim."
+}

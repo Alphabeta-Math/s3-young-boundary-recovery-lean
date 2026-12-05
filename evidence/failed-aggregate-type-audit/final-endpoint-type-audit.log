@@ -1,0 +1,1 @@
+evidence/final-endpoint-type-audit.lean:1:0: error: import Proofs.ExactFullLatticeBranchIdentity failed, environment already contains 'PhysicalModelBridges.subgroupLabelEquiv' from Proofs.UndecoratedKrausSumIsNotTheCosetUnitary

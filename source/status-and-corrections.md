@@ -4,7 +4,7 @@
 
 The starting question is how to implement coherent subgroup restriction for a non-normal Young-subgroup interface while retaining encoded quantum information. Ding–Chen–Huang, arXiv:2610.27556v1 (20 October 2026), gives sequential ideal correction for general finite-group interfaces in Appendix E.2, sufficient parallel conditions in Appendix E.1, and identifies fault tolerance/resource analysis as further work in Section VI. A construction specializing their known ideal operation is not a new solution of the full fault-tolerance/parallelization problem.
 
-The project is developing an explicit thirteen-edge microscopic model, a protected code-level instrument, exact operator checks and a scoped heralded fault-detection result. Terminal verifier noise and unrestricted classical fanout faults are separate obligations unless actually proved.
+The project constructs an explicit thirteen-edge microscopic model, a protected code-level instrument, exact operator checks and a scoped heralded fault-detection result. Terminal verifier noise and unrestricted classical fanout faults are separate obligations unless actually proved.
 
 ## Consulted primary sources
 
@@ -38,7 +38,7 @@ Full third-party article snapshots remain in ignored local cache, not redistribu
 
 ## Owner clarification on the quantum-mechanical foundation
 
-The owner requested explicit quantum-mechanics postulates and relevant physicslib use during formalization. See [quantum-foundations-direction.md](quantum-foundations-direction.md). A minimal compatibility port of established Physlib Kraus-channel proofs has now passed actual compilation and a separate seven-declaration standard-axiom import audit. It does not by itself grant proof credit for the article’s instrument, and the Born rule remains an adopted physical postulate. The planned paper clarification and its checked physical connection must be included in the final native inventory. No existing mathematical endpoint has been weakened or changed.
+The owner requested explicit quantum-mechanics postulates and relevant physicslib use during formalization. See [quantum-foundations-direction.md](quantum-foundations-direction.md). A minimal compatibility port of established Physlib Kraus-channel proofs passed actual compilation and a separate seven-declaration standard-axiom import audit. Appendix A states the adopted model and its two results were included in the reviewed inventory. Both the finite quantum-operations theorem and the actual physical-instrument connection have now passed individual Lean compilation and recursive standard-axiom checks; the corresponding source-bound receipts are in evidence/. The Born rule remains an adopted physical postulate. No existing mathematical endpoint was weakened or changed.
 
 The later [foundation-reference check](quantum-foundation-reference-check.md)
 records the standard source for these postulates, precise reading limits,

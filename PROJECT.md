@@ -11170,7 +11170,7 @@ Files: [reviewed translation](translations/TerminalFineRecordStorageCount.json),
 
 ## BinaryLudersVerifierAndCompletionDistinction: Exact binary Lüders extraction and the distinction between rejected completions
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
