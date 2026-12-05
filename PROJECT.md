@@ -11551,13 +11551,13 @@ Immediate internal dependencies: LocalCheckExtractionAndResourceCount, CompleteP
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: MathlibMatrixAdjointProduct (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: MathlibMatrixAdjointProduct, MathlibMatrixKroneckerComposition, MathlibMatrixKroneckerAdjoint, MathlibMatrixZeroAdjointSquare, MathlibListIndexEquivalence, MathlibDependentFunctionReindexing (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
 Files: [reviewed translation](translations/BinaryLudersVerifierAndCompletionDistinction.json), [proof](Proofs/BinaryLudersVerifierAndCompletionDistinction.lean), [compilation evidence](evidence/BinaryLudersVerifierAndCompletionDistinction-compile.json).
 
 ## CompletelyEvaluatedNonstabilizerOutput: Example 7.1: A completely evaluated nonstabilizer output
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -11922,7 +11922,7 @@ Immediate internal dependencies: RefinementToTheDesiredInstrument, ParallelProte
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: WidthRetryIndependentFiniteTails, WidthRetryLIntegralTsum, WidthRetryENNRealGeometricSeries, FourierCoordinateNormMatrixIdentities, FourierStabilizerOctahedronTriangle (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
 Files: [reviewed translation](translations/CompletelyEvaluatedNonstabilizerOutput.json), [proof](Proofs/CompletelyEvaluatedNonstabilizerOutput.lean), [compilation evidence](evidence/CompletelyEvaluatedNonstabilizerOutput-compile.json).
 
@@ -13801,7 +13801,7 @@ Files: [reviewed translation](translations/FiniteKrausQuantumOperations.json), [
 
 ## PhysicalInstrumentQuantumMechanicsConnection: The actual thirteen-edge instrument satisfies the quantum-mechanical channel and Born contracts
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -13988,6 +13988,6 @@ Immediate internal dependencies: FiniteKrausQuantumOperations, CompletePhysicalQ
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: MathlibMatrixTraceCyclicity, MathlibMatrixAdjointProduct (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: MathlibMatrixTraceCyclicity, MathlibMatrixAdjointProduct, MathlibMatrixPositiveCongruence, PhyslibCompatibleKrausPort (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
 Files: [reviewed translation](translations/PhysicalInstrumentQuantumMechanicsConnection.json), [proof](Proofs/PhysicalInstrumentQuantumMechanicsConnection.lean), [compilation evidence](evidence/PhysicalInstrumentQuantumMechanicsConnection-compile.json).

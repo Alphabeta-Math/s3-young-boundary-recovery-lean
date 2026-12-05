@@ -1,0 +1,226 @@
+FinalCheck.lean:154:0: warning: automatically included section variable(s) unused in theorem `FreshInputRetry.prefix_probability`:
+  [IsProbabilityMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure μ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+FinalCheck.lean:362:12: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+FinalCheck.lean:365:22: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+FinalCheck.lean:465:2: warning: Unused tactic linter: `all_goals` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+FinalCheck.lean:554:32: warning: This simp argument is unused:
+  LocalChecks13.swap_decider
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [LocalChecks13.univ_fintype, LocalChecks13.mul_fintype, LocalChecks13.ite_decider,
+    LocalChecks13.insert_decider, VertexOrbits13.filter_decider] at h ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FinalCheck.lean:554:59: warning: This simp argument is unused:
+  LocalChecks13.insert_decider
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [LocalChecks13.univ_fintype, LocalChecks13.mul_fintype, LocalChecks13.ite_decider,
+    LocalChecks13.swap_decider, VertexOrbits13.filter_decider] at h ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FinalCheck.lean:562:35: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+FinalCheck.lean:558:8: warning: Unused tactic linter: `exact Subsingleton.elim _ _` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+FinalCheck.lean:562:35: warning: Unused tactic linter: `(funext motive i hp hv; cases i <;> rfl)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+FinalCheck.lean:638:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+FinalCheck.lean:921:44: warning: This simp argument is unused:
+  ite_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [ha, LocalChecks13.ite_decider, ite_false]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FinalCheck.lean:921:53: warning: This simp argument is unused:
+  ite_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [ha, LocalChecks13.ite_decider, ite_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FinalCheck.lean:927:77: warning: This simp argument is unused:
+  ite_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [LocalChecks13.ite_decider, LocalChecks13.univ_fintype, ite_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FinalCheck.lean:936:41: warning: This simp argument is unused:
+  ite_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [LocalChecks13.ite_decider, ite_false]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FinalCheck.lean:936:50: warning: This simp argument is unused:
+  ite_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [LocalChecks13.ite_decider, ite_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FinalCheck.lean:940:44: warning: This simp argument is unused:
+  ite_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hL, LocalChecks13.ite_decider, ite_false]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FinalCheck.lean:940:53: warning: This simp argument is unused:
+  ite_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hL, LocalChecks13.ite_decider, ite_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FinalCheck.lean:964:41: warning: This simp argument is unused:
+  ite_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [LocalChecks13.ite_decider, ite_false]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FinalCheck.lean:964:50: warning: This simp argument is unused:
+  ite_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [LocalChecks13.ite_decider, ite_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FinalCheck.lean:972:41: warning: This simp argument is unused:
+  ite_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [LocalChecks13.ite_decider, ite_false]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FinalCheck.lean:972:50: warning: This simp argument is unused:
+  ite_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [LocalChecks13.ite_decider, ite_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FinalCheck.lean:980:94: warning: This simp argument is unused:
+  ite_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [z, FourierExample.z, LocalChecks13.ite_decider, ite_false]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FinalCheck.lean:980:103: warning: This simp argument is unused:
+  ite_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [z, FourierExample.z, LocalChecks13.ite_decider, ite_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FinalCheck.lean:989:71: warning: This simp argument is unused:
+  ite_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hz, LocalChecks13.ite_decider, LocalChecks13.univ_fintype, ite_false]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FinalCheck.lean:989:80: warning: This simp argument is unused:
+  ite_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hz, LocalChecks13.ite_decider, LocalChecks13.univ_fintype, ite_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FinalCheck.lean:997:55: warning: This simp argument is unused:
+  ite_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [htuples, hz, hL, LocalChecks13.ite_decider, ite_false]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FinalCheck.lean:997:64: warning: This simp argument is unused:
+  ite_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [htuples, hz, hL, LocalChecks13.ite_decider, ite_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FinalCheck.lean:1012:44: warning: This simp argument is unused:
+  ite_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hH, LocalChecks13.ite_decider, ite_false]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FinalCheck.lean:1012:53: warning: This simp argument is unused:
+  ite_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hH, LocalChecks13.ite_decider, ite_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FinalCheck.lean:1016:48: warning: This simp argument is unused:
+  ite_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hcoset, LocalChecks13.ite_decider, ite_false]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FinalCheck.lean:1016:57: warning: This simp argument is unused:
+  ite_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hcoset, LocalChecks13.ite_decider, ite_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FinalCheck.lean:1020:120: warning: This simp argument is unused:
+  ite_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [boundaryAction, FourierExample.boundaryAction, LocalChecks13.ite_decider, ite_false]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FinalCheck.lean:1020:129: warning: This simp argument is unused:
+  ite_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [boundaryAction, FourierExample.boundaryAction, LocalChecks13.ite_decider, ite_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FinalCheck.lean:1025:51: warning: This simp argument is unused:
+  ite_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hboundary, LocalChecks13.ite_decider, ite_false]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FinalCheck.lean:1025:60: warning: This simp argument is unused:
+  ite_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hboundary, LocalChecks13.ite_decider, ite_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'checkedEndpoint' depends on axioms: [propext, Classical.choice, Quot.sound]

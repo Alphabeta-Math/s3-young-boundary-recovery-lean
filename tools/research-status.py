@@ -27,6 +27,9 @@ wrappers = {int(pid) for pid, parent, command in rows
 active = sum(int(parent) in wrappers for pid, parent, command in rows)
 reservation_file = root / '.lake/codex-worker-reservations.json'
 reserved = json.loads(reservation_file.read_text())['count'] if reservation_file.exists() else 0
+lease_file = root / '.lake/codex-collaboration-lease.json'
+lease = json.loads(lease_file.read_text()) if lease_file.exists() else {}
+external = lease.get('count', 0) if lease.get('active') else 0
 planned = state.get('plan', {}).get('items', [])
 ids = {item['id'] for item in planned}
 pending_foundations = sum(name not in ids for name in
@@ -38,6 +41,7 @@ result = {
     'pending_foundation_admissions': pending_foundations,
     'active_codex_calls': active, 'waiting_or_active_launchers': len(wrappers),
     'reserved_assistant_slots': reserved,
+    'leased_collaboration_slots': external,
     'current_english_revision_matches': matched,
     'holds': state.get('proofExternalHolds', {}),
     'blockers': state.get('proofBlockers', {}),
@@ -54,5 +58,5 @@ if args.record:
     with (root / 'evidence/supervision.jsonl').open('a') as stream:
         stream.write(json.dumps(result) + '\n')
 print(json.dumps(result, indent=2))
-if not matched or active + reserved > 3:
+if not matched or active + reserved + external > 3:
     raise SystemExit('Current source binding or worker cap failed; inspect before proceeding.')

@@ -1,0 +1,6 @@
+{
+  "time": "2026-12-05T00:30:12.505952+00:00",
+  "actual_exec_session": 23255,
+  "exit_code": 1,
+  "scope": "Unsuccessful structural exact-export investigation. Named circuit result remains checked by native author; root full endpoint is not proved."
+}

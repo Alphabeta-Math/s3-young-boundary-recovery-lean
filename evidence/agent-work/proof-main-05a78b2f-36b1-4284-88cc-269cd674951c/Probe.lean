@@ -1,0 +1,9 @@
+import Proofs.LocalCheckExtractionAndResourceCount
+import Mathlib.Data.List.NodupEquivFin
+#check List.map_ofFn
+#check List.ofFn_get
+#check List.foldl_map
+#check List.ofFn_getElem
+#check Fintype.sum_equiv
+#check Equiv.piCongrLeft_symm_apply
+#check Matrix.kronecker

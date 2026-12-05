@@ -1,0 +1,13 @@
+{
+  "time": "2026-12-05T00:19:09.916777+00:00",
+  "actual_exec_session": 72145,
+  "exit_code": 0,
+  "standard_axioms_only": true,
+  "scope": "Exact unchanged reviewed physical-instrument/quantum-mechanics endpoint, plus a fresh explicit @ constant at its entire type. This independently replays the native author\u2019s complete proposed proof, retaining its attribution and actual supplier use. No assumption of physical correctness or helper-round completion is asserted.",
+  "native_source_proposal": "evidence/proof-main-4204f28d-5cba-466e-b64c-e6b228aa4b11.json",
+  "inputs": {
+    "research/physical-endpoint-connection/Check.lean": "b7409c3438c79c87474aaed1ead4051db06a35d12a4c65ab8084fccd8e77a3a3",
+    "research/physical-endpoint-connection/compile.log": "4af2ffd7f6a8cd0e79fb698f658670cb03504722664c808d1a7054026a024050",
+    "research/physical-endpoint-connection/candidate.json": "f6d9abd1c29fc3d66bcd93acc575caa580406a1baa04750c0acabbbef8c1fadd"
+  }
+}

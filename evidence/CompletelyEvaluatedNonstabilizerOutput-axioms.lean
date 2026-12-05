@@ -1,0 +1,2 @@
+import Proofs.CompletelyEvaluatedNonstabilizerOutput
+#print axioms CompletelyEvaluatedNonstabilizerOutput

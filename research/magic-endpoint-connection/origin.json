@@ -1,0 +1,11 @@
+{
+  "source_proposal": "evidence/proof-main-dc8497d8-b85a-4709-a54a-00d7db2974ab.json",
+  "source_archive": "evidence/agent-work/proof-main-7e41f481-4208-4523-9092-c79ce0d66f2f/FinalCheck.lean",
+  "scope": "Independent exact full-type replay only; no proof success or credit until actual compiler/axiom exit zero.",
+  "imports": [
+    "Proofs.RefinementToTheDesiredInstrument",
+    "Proofs.ParallelProtectedEndpointPrototypeWithHonestCost",
+    "Proofs.KnownInputRetryCostAndWidthDependentYield",
+    "Proofs.LocalChecksSpecifyExactlyTheEndpointCodes"
+  ]
+}

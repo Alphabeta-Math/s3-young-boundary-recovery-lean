@@ -1,0 +1,13 @@
+{
+  "time": "2026-12-05T00:49:00.429262+00:00",
+  "actual_exec_session": 56697,
+  "exit_code": 0,
+  "standard_axioms_only": true,
+  "scope": "Exact complete unchanged reviewed nonstabilizer-output endpoint, including all six S3 coefficients, state and branch norms, both normalized useful outputs, Bloch values and stabilizer-octahedron exclusion, actual thirteen-edge normalized physical output and useful probability, and independent-trial mean. Fresh explicit @ constant checked at the full reviewed type. Replays the native author\u2019s proposed source and proof with attribution; no helper-round completion is asserted.",
+  "inputs": {
+    "research/magic-endpoint-connection/Check.lean": "d47d3414f448ae97411680694a689ac2d7d2088e182095321cc9978c1d595cfd",
+    "research/magic-endpoint-connection/compile.log": "c7cef7e9e1ebd50e049deef3dca6f044ad7a1816f5421f1659cf9f966f9599a8",
+    "research/magic-endpoint-connection/candidate.json": "1034107fb14e3d218b1b9d2d3da2ae3e41e05372c82dd2a7ac256f89def50cce",
+    "research/magic-endpoint-connection/origin.json": "a98e39234b89d8bd8a4c7718de63854d5c0b01be06cd0276141acaff6393b7c5"
+  }
+}

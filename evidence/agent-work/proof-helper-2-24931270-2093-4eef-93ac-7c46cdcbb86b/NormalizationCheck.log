@@ -1,0 +1,34 @@
+NormalizationCheck.lean:91:12: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+NormalizationCheck.lean:94:22: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+NormalizationCheck.lean:194:2: warning: Unused tactic linter: `all_goals` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+FourierExample.sqrt_useful : √(5 / 12) * √3 = √5 / 2
+'FourierExample.sqrt_useful' depends on axioms: [propext, Classical.choice, Quot.sound]
+FourierExample.useful_scaled (r : FourierExample.G) (hr : r = 1 ∨ r = FourierExample.b) :
+  FourierExample.branch r = fun i => ↑√(5 / 12) * FourierExample.magic i
+'FourierExample.useful_scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+FourierExample.magic_norm : FourierExample.normSq FourierExample.magic = 1
+'FourierExample.magic_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+FourierExample.normalized_useful (r : FourierExample.G) (hr : r = 1 ∨ r = FourierExample.b) :
+  FourierExample.normalizedBranch r = FourierExample.magic
+'FourierExample.normalized_useful' depends on axioms: [propext, Classical.choice, Quot.sound]
+FourierExample.bloch_values :
+  FourierExample.bloch 0 = -(4 / 5) ∧ FourierExample.bloch 1 = 0 ∧ FourierExample.bloch 2 = 3 / 5
+'FourierExample.bloch_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+FourierExample.bloch_l1 : ∑ k, |FourierExample.bloch k| = 7 / 5
+'FourierExample.bloch_l1' depends on axioms: [propext, Classical.choice, Quot.sound]
+FourierExample.vertex_l1 (s : Fin 3 × Bool) : ∑ k, |FourierExample.stabilizerVertex s k| = 1
+'FourierExample.vertex_l1' depends on axioms: [propext, Classical.choice, Quot.sound]
+FourierExample.octahedron_bound (w : Fin 3 → ℝ) (hw : w ∈ FourierExample.stabilizerOctahedron) : ∑ k, |w k| ≤ 1
+'FourierExample.octahedron_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+FourierExample.outside_octahedron : FourierExample.bloch ∉ FourierExample.stabilizerOctahedron
+'FourierExample.outside_octahedron' depends on axioms: [propext, Classical.choice, Quot.sound]
+FourierExample.not_axis : ¬∃ s, FourierExample.bloch = FourierExample.stabilizerVertex s
+'FourierExample.not_axis' depends on axioms: [propext, Classical.choice, Quot.sound]

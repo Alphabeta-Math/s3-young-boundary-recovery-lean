@@ -1,0 +1,76 @@
+Check.lean:52:0: warning: automatically included section variable(s) unused in theorem `FreshInputRetry.prefix_probability`:
+  [IsProbabilityMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure μ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Check.lean:233:55: warning: This simp argument is unused:
+  ActualCosetCoordinates.r0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [ActualCosetCoordinates.product, ActualCosetCoordinates.rb, ActualCosetCoordinates.rc,
+    ActualCosetCoordinates.aH, Subtype.coe_mk, OneMemClass.coe_one, one_mul, mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Check.lean:234:4: warning: This simp argument is unused:
+  ActualCosetCoordinates.rb
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [ActualCosetCoordinates.product, ActualCosetCoordinates.r0, ActualCosetCoordinates.rc,
+    ActualCosetCoordinates.aH, Subtype.coe_mk, OneMemClass.coe_one, one_mul, mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Check.lean:234:31: warning: This simp argument is unused:
+  ActualCosetCoordinates.rc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [ActualCosetCoordinates.product, ActualCosetCoordinates.r0, ActualCosetCoordinates.rb,
+    ActualCosetCoordinates.aH, Subtype.coe_mk, OneMemClass.coe_one, one_mul, mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Check.lean:234:58: warning: This simp argument is unused:
+  ActualCosetCoordinates.aH
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [ActualCosetCoordinates.product, ActualCosetCoordinates.r0, ActualCosetCoordinates.rb,
+    ActualCosetCoordinates.rc, Subtype.coe_mk, OneMemClass.coe_one, one_mul, mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Check.lean:235:4: warning: This simp argument is unused:
+  Subtype.coe_mk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [ActualCosetCoordinates.product, ActualCosetCoordinates.r0, ActualCosetCoordinates.rb,
+    ActualCosetCoordinates.rc, ActualCosetCoordinates.aH, OneMemClass.coe_one, one_mul, mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Check.lean:256:41: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+Check.lean:252:79: error: unsolved goals
+r : G
+i : Fin 2
+⊢ if i = 0 then (∑ x, if if i = 0 then x = r else x = a * r then F x else 0) = F r
+  else (∑ x, if if i = 0 then x = r else x = a * r then F x else 0) = F (a * r)
+Check.lean:256:4: warning: This simp argument is unused:
+  Finset.sum_ite_eq'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [apply_ite, map_one, map_zero, ite_mul, one_mul, zero_mul, Finset.mem_univ, if_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Check.lean:256:24: warning: This simp argument is unused:
+  Finset.mem_univ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [apply_ite, map_one, map_zero, ite_mul, one_mul, zero_mul, Finset.sum_ite_eq', if_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Check.lean:256:41: warning: This simp argument is unused:
+  if_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [apply_ite, map_one, map_zero, ite_mul, one_mul, zero_mul, Finset.sum_ite_eq', Finset.mem_univ]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

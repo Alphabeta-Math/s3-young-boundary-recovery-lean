@@ -1,0 +1,175 @@
+SupportCheck.lean:179:16: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+SupportCheck.lean:180:15: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+SupportCheck.lean:292:4: warning: This simp argument is unused:
+  ite_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [initial, TriangleFlux.graph, Matrix.mul_apply, Matrix.conjTranspose_apply, mul_ite, Matrix.one_apply,
+    eq_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+SupportCheck.lean:330:42: warning: This simp argument is unused:
+  Fintype.sum_prod_type
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [lift, initial, prepared, Matrix.kronecker, Matrix.kroneckerMap_apply, TriangleFlux.graph,
+    Matrix.mul_apply, ite_mul, mul_ite, hcol, Matrix.one_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+SupportCheck.lean:398:0: warning: automatically included section variable(s) unused in theorem `FlagUncompute.lift_adjoint`:
+  [Fintype D]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype D] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+SupportCheck.lean:402:0: warning: automatically included section variable(s) unused in theorem `FlagUncompute.lift_initial`:
+  [Fintype C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+SupportCheck.lean:405:69: warning: This simp argument is unused:
+  Fin.sum_univ_two
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [mm, Matrix.mul_apply, Fintype.sum_prod_type, lift, initial, ite_mul, mul_ite]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+SupportCheck.lean:412:74: warning: This simp argument is unused:
+  ite_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [mm, Matrix.mul_apply, read, lift, eq_comm, mul_ite, ite_and, h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+SupportCheck.lean:412:92: warning: This simp argument is unused:
+  ite_and
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [mm, Matrix.mul_apply, read, lift, eq_comm, ite_mul, mul_ite, h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+SupportCheck.lean:414:0: warning: automatically included section variable(s) unused in theorem `FlagUncompute.read_copy_initial`:
+  [Fintype C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+SupportCheck.lean:419:55: warning: This simp argument is unused:
+  Fin.sum_univ_two
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [mm, Matrix.mul_apply, Fintype.sum_prod_type, read, copy, initial, projector, ite_mul, mul_ite, ite_and,
+    hp, eq_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+SupportCheck.lean:460:36: warning: This simp argument is unused:
+  ite_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [mm, read, Matrix.sum_apply, Matrix.mul_apply, Matrix.conjTranspose_apply, Matrix.one_apply,
+    Prod.ext_iff, mul_ite, ite_and, eq_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+SupportCheck.lean:463:0: warning: automatically included section variable(s) unused in theorem `FineReadout.complete`:
+  [Fintype C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+SupportCheck.lean:579:6: warning: Variable name `i` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _i
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+SupportCheck.lean:581:58: warning: Variable name `i` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _i
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+SupportCheck.lean:604:42: warning: Variable name `L` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _L
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+SupportCheck.lean:607:6: warning: Variable name `L` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _L
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+SupportCheck.lean:619:6: warning: Variable name `L` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _L
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+SupportCheck.lean:630:6: warning: Variable name `L` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _L
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+SupportCheck.lean:672:4: warning: This simp argument is unused:
+  ite_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [initialEmbedding, Matrix.mul_apply, Matrix.conjTranspose_apply, mul_ite, Matrix.one_apply, eq_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+SupportCheck.lean:717:4: warning: This simp argument is unused:
+  Fintype.sum_prod_type
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [liftBasis, initialEmbedding, prepare, Matrix.mul_apply, ite_mul, mul_ite, h.2.1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+SupportCheck.lean:717:27: warning: This simp argument is unused:
+  ite_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [liftBasis, initialEmbedding, prepare, Matrix.mul_apply, Fintype.sum_prod_type, mul_ite, h.2.1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+SupportCheck.lean:756:41: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+SupportCheck.lean:890:27: warning: This simp argument is unused:
+  mul_ite
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [subgroupZeroProjector, SubgroupLuders.initial, TriangleFlux.graph, subgroupZero, SubgroupLuders.zero,
+    Matrix.mul_apply, Matrix.conjTranspose_apply, Prod.ext_iff, ite_mul, ite_and, eq_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+SupportCheck.lean:926:62: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [FlagUncompute.projector, subgroupZeroProjector, hz]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+SupportCheck.lean:927:60: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [FlagUncompute.projector, subgroupZeroProjector, he]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'BLD.proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BLD.fine_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BLD.fine_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BLD.counted_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BLD.joint_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BLD.subgroup_binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BLD.binaryOutcome_eq' depends on axioms: [propext, Classical.choice, Quot.sound]

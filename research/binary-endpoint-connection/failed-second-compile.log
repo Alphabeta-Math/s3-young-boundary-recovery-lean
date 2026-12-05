@@ -1,0 +1,173 @@
+research/binary-endpoint-connection/Check.lean:152:16: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+research/binary-endpoint-connection/Check.lean:153:15: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+research/binary-endpoint-connection/Check.lean:265:4: warning: This simp argument is unused:
+  ite_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [initial, TriangleFlux.graph, Matrix.mul_apply, Matrix.conjTranspose_apply, mul_ite, Matrix.one_apply,
+    eq_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/binary-endpoint-connection/Check.lean:303:42: warning: This simp argument is unused:
+  Fintype.sum_prod_type
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [lift, initial, prepared, Matrix.kronecker, Matrix.kroneckerMap_apply, TriangleFlux.graph,
+    Matrix.mul_apply, ite_mul, mul_ite, hcol, Matrix.one_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/binary-endpoint-connection/Check.lean:371:0: warning: automatically included section variable(s) unused in theorem `FlagUncompute.lift_adjoint`:
+  [Fintype D]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype D] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+research/binary-endpoint-connection/Check.lean:375:0: warning: automatically included section variable(s) unused in theorem `FlagUncompute.lift_initial`:
+  [Fintype C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+research/binary-endpoint-connection/Check.lean:378:69: warning: This simp argument is unused:
+  Fin.sum_univ_two
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [mm, Matrix.mul_apply, Fintype.sum_prod_type, lift, initial, ite_mul, mul_ite]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/binary-endpoint-connection/Check.lean:385:74: warning: This simp argument is unused:
+  ite_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [mm, Matrix.mul_apply, read, lift, eq_comm, mul_ite, ite_and, h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/binary-endpoint-connection/Check.lean:385:92: warning: This simp argument is unused:
+  ite_and
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [mm, Matrix.mul_apply, read, lift, eq_comm, ite_mul, mul_ite, h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/binary-endpoint-connection/Check.lean:387:0: warning: automatically included section variable(s) unused in theorem `FlagUncompute.read_copy_initial`:
+  [Fintype C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+research/binary-endpoint-connection/Check.lean:392:55: warning: This simp argument is unused:
+  Fin.sum_univ_two
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [mm, Matrix.mul_apply, Fintype.sum_prod_type, read, copy, initial, projector, ite_mul, mul_ite, ite_and,
+    hp, eq_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/binary-endpoint-connection/Check.lean:433:36: warning: This simp argument is unused:
+  ite_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [mm, read, Matrix.sum_apply, Matrix.mul_apply, Matrix.conjTranspose_apply, Matrix.one_apply,
+    Prod.ext_iff, mul_ite, ite_and, eq_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/binary-endpoint-connection/Check.lean:436:0: warning: automatically included section variable(s) unused in theorem `FineReadout.complete`:
+  [Fintype C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+research/binary-endpoint-connection/Check.lean:552:6: warning: Variable name `i` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _i
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/binary-endpoint-connection/Check.lean:554:58: warning: Variable name `i` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _i
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/binary-endpoint-connection/Check.lean:577:42: warning: Variable name `L` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _L
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/binary-endpoint-connection/Check.lean:580:6: warning: Variable name `L` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _L
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/binary-endpoint-connection/Check.lean:592:6: warning: Variable name `L` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _L
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/binary-endpoint-connection/Check.lean:603:6: warning: Variable name `L` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _L
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/binary-endpoint-connection/Check.lean:645:4: warning: This simp argument is unused:
+  ite_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [initialEmbedding, Matrix.mul_apply, Matrix.conjTranspose_apply, mul_ite, Matrix.one_apply, eq_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/binary-endpoint-connection/Check.lean:690:4: warning: This simp argument is unused:
+  Fintype.sum_prod_type
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [liftBasis, initialEmbedding, prepare, Matrix.mul_apply, ite_mul, mul_ite, h.2.1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/binary-endpoint-connection/Check.lean:690:27: warning: This simp argument is unused:
+  ite_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [liftBasis, initialEmbedding, prepare, Matrix.mul_apply, Fintype.sum_prod_type, mul_ite, h.2.1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/binary-endpoint-connection/Check.lean:729:41: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+research/binary-endpoint-connection/Check.lean:863:27: warning: This simp argument is unused:
+  mul_ite
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [subgroupZeroProjector, SubgroupLuders.initial, TriangleFlux.graph, subgroupZero, SubgroupLuders.zero,
+    Matrix.mul_apply, Matrix.conjTranspose_apply, Prod.ext_iff, ite_mul, ite_and, eq_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/binary-endpoint-connection/Check.lean:899:62: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [FlagUncompute.projector, subgroupZeroProjector, hz]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/binary-endpoint-connection/Check.lean:900:60: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [FlagUncompute.projector, subgroupZeroProjector, he]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/binary-endpoint-connection/Check.lean:1254:6: error: maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+'BinaryLudersVerifierAndCompletionDistinction' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'RootBinaryClosed' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

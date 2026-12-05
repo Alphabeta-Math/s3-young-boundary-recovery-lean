@@ -1,0 +1,44 @@
+[
+  {
+    "module": "Proofs.LocalCheckExtractionAndResourceCount",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/LocalCheckExtractionAndResourceCount.lean",
+    "source_sha256": "8cffc16d401f7b414c4dc267da4f211f5a5266fba56a6eb4d725218d12a6fef6",
+    "olean": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/.lake/build/lib/lean/Proofs/LocalCheckExtractionAndResourceCount.olean",
+    "olean_sha256": "75ac0b2dc8a5efbd7c333941b916dbc517c1770a3fb97f69ef0c22e17260956a"
+  },
+  {
+    "module": "Proofs.CompletePhysicalQuantumInstrument",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/CompletePhysicalQuantumInstrument.lean",
+    "source_sha256": "9dd1ea66a13757ace11ad1ade8f3bb2b15a11fc06ec81ed04622014d2e0067f2",
+    "olean": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/.lake/build/lib/lean/Proofs/CompletePhysicalQuantumInstrument.olean",
+    "olean_sha256": "9f25732466beeeba66c50ed3e7336948e740dc1104688d13ef8dde8ad1b4fc78"
+  },
+  {
+    "module": "Proofs.FiniteProjectiveMeasurement",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/FiniteProjectiveMeasurement.lean",
+    "source_sha256": "2faedc99cad24417d9e4ae862a94fae2a9bb4c69a78afed226578fe098b6f868",
+    "olean": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/.lake/build/lib/lean/Proofs/FiniteProjectiveMeasurement.olean",
+    "olean_sha256": "e6768ee40a53a26b6990e33de2a7b9ae9e30393573654305c9b701301c2e2815"
+  },
+  {
+    "module": "Proofs.LocalChecksSpecifyExactlyTheEndpointCodes",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/LocalChecksSpecifyExactlyTheEndpointCodes.lean",
+    "source_sha256": "7cdc83f36e7dde0a13de90b907f4a6f3f4ecaaffb3478373d9516885cb51c60a",
+    "olean": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/.lake/build/lib/lean/Proofs/LocalChecksSpecifyExactlyTheEndpointCodes.olean",
+    "olean_sha256": "7177ac2655edd13a03748ccf2f5ea4d463120e0a0604a430d96c4235f5e490b7"
+  },
+  {
+    "module": "Proofs.TriangularFluxAncillaExtraction",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/TriangularFluxAncillaExtraction.lean",
+    "source_sha256": "24d7c650a57a1de3ceb6d8a202af59622f53cf67c1565a3d4bf1361c135f2717",
+    "olean": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/.lake/build/lib/lean/Proofs/TriangularFluxAncillaExtraction.olean",
+    "olean_sha256": "04cd21dd52c913c7762cac5625a88d50b089142711cefd7f7fcb7c7128e6abab"
+  },
+  {
+    "module": "Proofs.VertexGaugePotentialActionAndEndpointOrbits",
+    "source": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/VertexGaugePotentialActionAndEndpointOrbits.lean",
+    "source_sha256": "f04939601baff1f45ffa63464ab3f5814fb785922223c688a7f11cea9bf20c64",
+    "olean": "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/.lake/build/lib/lean/Proofs/VertexGaugePotentialActionAndEndpointOrbits.olean",
+    "olean_sha256": "0a0056e64cd0e8638c3863114db134731e7ca917f971317986eb2025e3f3cd3a"
+  }
+]

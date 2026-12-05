@@ -1,0 +1,2 @@
+'RootPhysicalInstrument' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RootPhysicalInstrumentClosed' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,14 @@
+{
+  "source": "Native active main author snapshot, copied read-only; its workspace was not edited.",
+  "workspace": "/tmp/lean-agent-ybrcES",
+  "snapshot_sha256": "8b4ba6e479382a8f8fc6d5f59cc9deb546a62a067aef307614c3d5884635dc4c",
+  "scope": "Local export investigation only; no success or native endpoint credit yet.",
+  "imports": [
+    "Proofs.LocalCheckExtractionAndResourceCount",
+    "Proofs.CompletePhysicalQuantumInstrument",
+    "Proofs.FiniteProjectiveMeasurement",
+    "Proofs.LocalChecksSpecifyExactlyTheEndpointCodes",
+    "Proofs.TriangularFluxAncillaExtraction",
+    "Proofs.VertexGaugePotentialActionAndEndpointOrbits"
+  ]
+}

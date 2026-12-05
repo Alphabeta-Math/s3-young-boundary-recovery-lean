@@ -1,0 +1,49 @@
+PhysicalCheck.lean:168:32: warning: This simp argument is unused:
+  LocalChecks13.swap_decider
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [LocalChecks13.univ_fintype, LocalChecks13.mul_fintype, LocalChecks13.ite_decider,
+    LocalChecks13.insert_decider, VertexOrbits13.filter_decider] at h ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+PhysicalCheck.lean:168:59: warning: This simp argument is unused:
+  LocalChecks13.insert_decider
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [LocalChecks13.univ_fintype, LocalChecks13.mul_fintype, LocalChecks13.ite_decider,
+    LocalChecks13.swap_decider, VertexOrbits13.filter_decider] at h ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+PhysicalCheck.lean:172:8: warning: Unused tactic linter: `exact Subsingleton.elim _ _` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+PhysicalCheck.lean:176:35: warning: Unused tactic linter: `(funext motive i hp hv; cases i <;> rfl)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+PhysicalCheck.lean:176:35: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+PhysicalCheck.lean:220:12: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+PhysicalCheck.lean:223:22: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+'FourierExample.label' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourierExample.VG_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourierExample.VM_label' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourierExample.VM_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourierExample.physical_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourierExample.input_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourierExample.norms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourierExample.useful_scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourierExample.encoded_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourierExample.physical_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourierExample.useful_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourierExample.sqrt_physical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourierExample.normalized_physical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourierExample.useful_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourierExample.useful_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourierExample.both_useful_weights' depends on axioms: [propext, Classical.choice, Quot.sound]

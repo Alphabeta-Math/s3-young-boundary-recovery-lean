@@ -1,6 +1,6 @@
 {
-  "inputHash": "8cdbe3692f9ce9ed405789475e5c381eec660216b39ee9a9c47fcbc6508a07f1",
-  "routingHash": "4c1ce323eda23d438a4a805bc6e3e9f5d7fbf243ed532f2dc1d83a410a626e11",
+  "inputHash": "a3091ef3a310e0b10e9a94cd01f817f0bb11fafdc8c4f7b475cb4ed240235a11",
+  "routingHash": "2284b8023e201cc8c0b30b1b794e787722a27071512a9d3b5cb36fc85d20fc66",
   "routeInputs": {
     "YoungSubgroupHasNoSubnormalChain": "a8ba20ad853518a58a9fcb674041eef5c4d34ee9cd3fa498effca30266b34876",
     "RightCosetPartitionAndPhasePreservingBranch": "503c7f383158480147379874b6ae39888989c75dfe54d90ae4a571dba920ca17",
@@ -56,7 +56,7 @@
     "LocalCheckExtractionAndResourceCount": "d0c125e9aad35a4dbc08fe6d4b8576dcb30c97a84e45c6967f861b5a26e481d2",
     "ExplicitVertexAndFluxAcceptedExtraction": "f3a51c0c539acfd85f2e94621ca7943498debb44df66f8c7ce6bf362fda10186",
     "TerminalFineRecordStorageCount": "b94562bb3f0cea6674c6f31d392757ea7996fe58f4f14135fead6659423643eb",
-    "BinaryLudersVerifierAndCompletionDistinction": "b6afea4deeb6318fe31224d33bbb14290b006d2c0db16635191482050fe8efe1",
+    "BinaryLudersVerifierAndCompletionDistinction": "cac6f5d4cac87bd3a8901410c0c59ea32f304793e85e4d2b04dc0851dd1c1fe5",
     "CompletelyEvaluatedNonstabilizerOutput": "5b107a08afd207f8a290367d6a8ace1ae09f27f49dbb8fb6a5aa0739d4ccbae8",
     "ExactFiniteConfigurationAudit": "b12ae177d8a12ecefd227ffabbfaa9dd75ae5dc3a9c18902716a411268d27ed8",
     "RowOnlyHolonomyEncodingHasWeightOneLogicalTranslation": "351a5fcc215bcec6dc031221ecf5aa2980d0236c8ad9251c9f0d85ec96e9ad10",
@@ -75,6 +75,293 @@
   "verified": false,
   "graph": {
     "routes": [
+      {
+        "id": "BinaryLudersVerifierAndCompletionDistinction",
+        "deps": [
+          "LocalCheckExtractionAndResourceCount",
+          "CompletePhysicalQuantumInstrument",
+          "FiniteProjectiveMeasurement",
+          "LocalChecksSpecifyExactlyTheEndpointCodes",
+          "TriangularFluxAncillaExtraction",
+          "VertexGaugePotentialActionAndEndpointOrbits"
+        ],
+        "available": [
+          {
+            "module": "Proofs.LocalCheckExtractionAndResourceCount",
+            "declaration": "LCE63.basis_exists",
+            "revision": "source sha256:8cffc16d401f7b414c4dc267da4f211f5a5266fba56a6eb4d725218d12a6fef6",
+            "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/LocalCheckExtractionAndResourceCount.lean",
+            "use": "Gives the exact actual ancilla basis family, both unitary equations, the amplitude column at every alphabet element with underlying value one, and identity bases for flux/membership checks. Specialize the zero-column field to the endpoint zero i. This discharges basis existence only; conclusions quantified over every valid basis still need the local connection. The declaration is in the inspected, already compiled registered module; its enclosing source hash matches context.proved and its successful native standard-axiom receipt."
+          },
+          {
+            "module": "Proofs.LocalCheckExtractionAndResourceCount",
+            "declaration": "LCE63Basis.uniform_norm",
+            "revision": "source sha256:8cffc16d401f7b414c4dc267da4f211f5a5266fba56a6eb4d725218d12a6fef6",
+            "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/LocalCheckExtractionAndResourceCount.lean",
+            "use": "For every finite nonempty alphabet alpha, the constant Euclidean vector with coefficient 1/sqrt(card alpha) has norm one. Apply alpha=L for each subgroup, which is nonempty because it contains one. The declaration is in the inspected, already compiled registered module; its enclosing source hash matches context.proved and its successful native standard-axiom receipt."
+          },
+          {
+            "module": "Proofs.LocalCheckExtractionAndResourceCount",
+            "declaration": "LCE63Basis.matrix_with_column",
+            "revision": "source sha256:8cffc16d401f7b414c4dc267da4f211f5a5266fba56a6eb4d725218d12a6fef6",
+            "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/LocalCheckExtractionAndResourceCount.lean",
+            "use": "Given any finite decidable alphabet alpha, actual zero:alpha, vector v and proof norm v=1, returns a matrix with both unitary identities and its zero column exactly v. Combined with uniform_norm, this directly proves existence of validSubgroupBasis for every L. Do not re-author orthonormal basis extension. The declaration is in the inspected, already compiled registered module; its enclosing source hash matches context.proved and its successful native standard-axiom receipt."
+          },
+          {
+            "module": "Proofs.LocalCheckExtractionAndResourceCount",
+            "declaration": "LCE63.gates_unitary_all",
+            "revision": "source sha256:8cffc16d401f7b414c4dc267da4f211f5a5266fba56a6eb4d725218d12a6fef6",
+            "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/LocalCheckExtractionAndResourceCount.lean",
+            "use": "Each literal extraction gate i,t is unitary on C times its actual ancilla alphabet. Together with basis unitarity this proves circuit and coherent-block unitarity by a symbolic list induction. This has no premise about a prepared data code state. The declaration is in the inspected, already compiled registered module; its enclosing source hash matches context.proved and its successful native standard-axiom receipt."
+          },
+          {
+            "module": "Proofs.LocalCheckExtractionAndResourceCount",
+            "declaration": "LCE63.controlled_sandwich",
+            "revision": "source sha256:8cffc16d401f7b414c4dc267da4f211f5a5266fba56a6eb4d725218d12a6fef6",
+            "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/LocalCheckExtractionAndResourceCount.lean",
+            "use": "For arbitrary finite data/alphabet types, amplitudes u and controlled configuration map f, evaluates the ancilla sandwich coefficient as sum_s star(u s)*u s*indicator(c=f_s(d)). No injectivity, unitarity or projection conclusion is assumed. Use for the exact arbitrary-subgroup average compression after proving the actual preparation-column and controlled-gauge identifications. The declaration is in the inspected, already compiled registered module; its enclosing source hash matches context.proved and its successful native standard-axiom receipt."
+          },
+          {
+            "module": "Proofs.LocalCheckExtractionAndResourceCount",
+            "declaration": "LCE63.accepted_flux",
+            "revision": "source sha256:8cffc16d401f7b414c4dc267da4f211f5a5266fba56a6eb4d725218d12a6fef6",
+            "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/LocalCheckExtractionAndResourceCount.lean",
+            "use": "Unconditional exact accepted sandwich for every actual triangular or square flux check equals its B projector, including the fourth inverse factor of a square. The declaration is in the inspected, already compiled registered module; its enclosing source hash matches context.proved and its successful native standard-axiom receipt."
+          },
+          {
+            "module": "Proofs.LocalCheckExtractionAndResourceCount",
+            "declaration": "LCE63.accepted_membership",
+            "revision": "source sha256:8cffc16d401f7b414c4dc267da4f211f5a5266fba56a6eb4d725218d12a6fef6",
+            "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/LocalCheckExtractionAndResourceCount.lean",
+            "use": "Unconditional exact accepted membership-check sandwich equals the actual top H-membership projector. The declaration is in the inspected, already compiled registered module; its enclosing source hash matches context.proved and its successful native standard-axiom receipt."
+          },
+          {
+            "module": "Proofs.LocalCheckExtractionAndResourceCount",
+            "declaration": "LCE63.accepted_of_flux_membership",
+            "revision": "source sha256:8cffc16d401f7b414c4dc267da4f211f5a5266fba56a6eb4d725218d12a6fef6",
+            "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/LocalCheckExtractionAndResourceCount.lean",
+            "use": "Given the two flux and membership families of equalities, returns accepted i=outputChecks i for every i; its proof already supplies the vertex case. Discharge its premises with the two registered declarations just listed. It does not concern arbitrary readout bases until the fine-zero-to-accepted sandwich equality is proved locally. The declaration is in the inspected, already compiled registered module; its enclosing source hash matches context.proved and its successful native standard-axiom receipt."
+          },
+          {
+            "module": "Proofs.LocalCheckExtractionAndResourceCount",
+            "declaration": "LCE63.jointCheck_eq",
+            "revision": "source sha256:8cffc16d401f7b414c4dc267da4f211f5a5266fba56a6eb4d725218d12a6fef6",
+            "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/LocalCheckExtractionAndResourceCount.lean",
+            "use": "For exactly order=Finset.toList univ and the chronological fold of actual output checks, gives jointCheck=VM*VM.conjTranspose. This matches the endpoint fold convention; use it for both zero-record products after proving their per-check identities. The declaration is in the inspected, already compiled registered module; its enclosing source hash matches context.proved and its successful native standard-axiom receipt."
+          },
+          {
+            "module": "Proofs.LocalCheckExtractionAndResourceCount",
+            "declaration": "VerifierProduct63.product_cons",
+            "revision": "source sha256:8cffc16d401f7b414c4dc267da4f211f5a5266fba56a6eb4d725218d12a6fef6",
+            "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/LocalCheckExtractionAndResourceCount.lean",
+            "use": "For product K l=l.foldl (fun U i=>K i*U) 1, states product K (a::l)=product K l*K a. Use this precise order to connect chronological folds to reversed List.prod, rather than silently identifying products in opposite orders. The declaration is in the inspected, already compiled registered module; its enclosing source hash matches context.proved and its successful native standard-axiom receipt."
+          },
+          {
+            "module": "Proofs.LocalChecksSpecifyExactlyTheEndpointCodes",
+            "declaration": "LocalChecks13.avg_idempotent",
+            "revision": "source sha256:7cdc83f36e7dde0a13de90b907f4a6f3f4ecaaffb3478373d9516885cb51c60a",
+            "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/LocalChecksSpecifyExactlyTheEndpointCodes.lean",
+            "use": "For a nonempty finite subset J of G closed under multiplication and inverse, the actual vertex average is idempotent. For arbitrary subgroup L identify its subtype sum and cardinality with the finite image J of L; discharge nonemptiness and closure using the subgroup laws, not only the H/G cases. The declaration is in the inspected, already compiled registered module; its enclosing source hash matches context.proved and its successful native standard-axiom receipt."
+          },
+          {
+            "module": "Proofs.LocalChecksSpecifyExactlyTheEndpointCodes",
+            "declaration": "LocalChecks13.avg_selfAdjoint",
+            "revision": "source sha256:7cdc83f36e7dde0a13de90b907f4a6f3f4ecaaffb3478373d9516885cb51c60a",
+            "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/LocalChecksSpecifyExactlyTheEndpointCodes.lean",
+            "use": "Inverse closure of the same finite subset J gives self-adjointness of its vertex average. Together with avg_idempotent supplies the actual subgroupAverage projection premises of the zero-block argument. The declaration is in the inspected, already compiled registered module; its enclosing source hash matches context.proved and its successful native standard-axiom receipt."
+          },
+          {
+            "module": "Proofs.LocalChecksSpecifyExactlyTheEndpointCodes",
+            "declaration": "LocalChecksSpecifyExactlyTheEndpointCodes",
+            "revision": "source sha256:7cdc83f36e7dde0a13de90b907f4a6f3f4ecaaffb3478373d9516885cb51c60a",
+            "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/LocalChecksSpecifyExactlyTheEndpointCodes.lean",
+            "use": "Supplies self-adjoint/idempotent commuting actual output checks, their common range and the actual VM isometry. Used to identify the all-pass code projector and, if required by an adapter, discharge the exact hypotheses of the already compiled chronological product theorem. It is not a correctness assumption about rejected fine branches. The declaration is in the inspected, already compiled registered module; its enclosing source hash matches context.proved and its successful native standard-axiom receipt."
+          },
+          {
+            "module": "Proofs.TriangularFluxAncillaExtraction",
+            "declaration": "TriangleFlux.graph_unitary",
+            "revision": "source sha256:24d7c650a57a1de3ceb6d8a202af59622f53cf67c1565a3d4bf1361c135f2717",
+            "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/TriangularFluxAncillaExtraction.lean",
+            "use": "For any finite decidable X and actual equivalence e:X≃X, the graph matrix has both unitary identities. Apply to controlledGauge on C×L with inverse using s inverse; no need to enumerate the physical configurations. This is a proposed additional direct planned supplier. The declaration is in the inspected, already compiled registered module; its enclosing source hash matches context.proved and its successful native standard-axiom receipt."
+          },
+          {
+            "module": "Proofs.VertexGaugePotentialActionAndEndpointOrbits",
+            "declaration": "VertexOrbits13.action_inv",
+            "revision": "source sha256:f04939601baff1f45ffa63464ab3f5814fb785922223c688a7f11cea9bf20c64",
+            "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/VertexGaugePotentialActionAndEndpointOrbits.lean",
+            "use": "For the actual full incident-edge gauge action, A_v(s inverse)(A_v(s)c)=c. Along with action_mul/action_one in the same module it verifies the controlledGauge inverse for every subgroup element. Match the target src/tgt action with this actual A, including incoming vertical edges. This is a proposed additional direct planned supplier. The declaration is in the inspected, already compiled registered module; its enclosing source hash matches context.proved and its successful native standard-axiom receipt."
+          },
+          {
+            "module": "Mathlib.LinearAlgebra.Matrix.DotProduct",
+            "declaration": "Matrix.conjTranspose_mul_self_eq_zero",
+            "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+            "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/LinearAlgebra/Matrix/DotProduct.lean#L111",
+            "use": "For a rectangular finite-row matrix X over a proper star-ordered ring, X.conjTranspose*X=0 iff X=0. Complex satisfies these hypotheses under its standard complex order. This is the exact verified primitive for the zero-leakage matrix argument; no dimension of the configuration space is reduced or enumerated."
+          },
+          {
+            "module": "Mathlib.LinearAlgebra.Matrix.ConjTranspose",
+            "declaration": "Matrix.conjTranspose_mul",
+            "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+            "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/LinearAlgebra/Matrix/ConjTranspose.lean#L348",
+            "use": "Directly usable for finite data/Kraus matrices, code-projector algebra and branch adjoints. The multiplication index must be Fintype."
+          },
+          {
+            "module": "research.«binary-luders-helper».ProjectionBlock",
+            "declaration": "ProjectionBlock.fixes_projected_input",
+            "revision": "checked source sha256:ea355728d794b6203c64263d09a152345d52dc76e690d12e75ef642ee662a98e",
+            "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/research/binary-luders-helper/ProjectionBlock.lean",
+            "use": "Given U.conjTranspose*U=I, E.conjTranspose*E=I, E.conjTranspose*U*E=A, A.conjTranspose=A and A*A=A, proves U*E*A=E*A. Its zero-Gram proof is already verified; do not re-author it. Source-only checked local support, not an installed import or endpoint credit. Embed the exact namespace, scopes and local options in the consumer proof and retain provenance. Its successful source/log receipt was read and every recorded hash verified in this update; the axiom closure contains only propext, Classical.choice and Quot.sound. No upstream rebuild or version adaptation is needed."
+          },
+          {
+            "module": "research.«binary-luders-helper».ProjectionBlock",
+            "declaration": "ProjectionBlock.zero_block",
+            "revision": "checked source sha256:ea355728d794b6203c64263d09a152345d52dc76e690d12e75ef642ee662a98e",
+            "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/research/binary-luders-helper/ProjectionBlock.lean",
+            "use": "Under the same five explicit hypotheses, proves U.conjTranspose*(E*E.conjTranspose)*U*E=E*A. Requires the actual physical compression and projection premises; none are implied by the helper check. Source-only checked local support, not an installed import or endpoint credit. Embed the exact namespace, scopes and local options in the consumer proof and retain provenance. Its successful source/log receipt was read and every recorded hash verified in this update; the axiom closure contains only propext, Classical.choice and Quot.sound. No upstream rebuild or version adaptation is needed."
+          },
+          {
+            "module": "research.«binary-luders-helper».ProjectionBlock",
+            "declaration": "ProjectionBlock.binary_blocks",
+            "revision": "checked source sha256:ea355728d794b6203c64263d09a152345d52dc76e690d12e75ef642ee662a98e",
+            "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/research/binary-luders-helper/ProjectionBlock.lean",
+            "use": "Under the same five hypotheses and any b:Fin 2, proves U.conjTranspose*(if b=0 then E*E.conjTranspose else I-E*E.conjTranspose)*U*E=E*(if b=0 then A else I-A). This is the corrected reviewed forward-U identity. The helper needs only the left unitary equation, but the endpoint separately requires both unitary equations for actual U. Source-only checked local support, not an installed import or endpoint credit. Embed the exact namespace, scopes and local options in the consumer proof and retain provenance. Its successful source/log receipt was read and every recorded hash verified in this update; the axiom closure contains only propext, Classical.choice and Quot.sound. No upstream rebuild or version adaptation is needed."
+          },
+          {
+            "module": "research.«binary-luders-helper».FlagCheck",
+            "declaration": "FlagUncompute.flag_kraus",
+            "revision": "checked source sha256:5eef567a0185cfebdeb9103d970b5ff4aaaf2a14e50ef48d23fdb04195223476",
+            "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/research/binary-luders-helper/FlagCheck.lean",
+            "use": "For arbitrary finite D,C, predicate p:D→Prop, U:Matrix D D Complex, E:Matrix D C Complex and b:Fin 2, equates its explicit flag read/lift-adjoint/copy/lift/initial matrix to U.conjTranspose*projector(p,b)*U*E, with ordinary matrix multiplication. No unitarity or physical correctness premise is hidden. Embed the exact Flag.lean.in namespace, whose template hash is 7b4751661bccb26115bdaad8b21e834172035553ff8bc35c99a349d1f1e4f21f; the checked FlagCheck.lean aggregate contains those exact bytes and the prior ProjectionBlock source. Its six read/lift/copy coefficient lemmas carry forward unchanged. Source-only checked local support, not an installed import or endpoint credit. Embed the exact namespace, scopes and local options in the consumer proof and retain provenance. Its successful source/log receipt was read and every recorded hash verified in this update; the axiom closure contains only propext, Classical.choice and Quot.sound. No upstream rebuild or version adaptation is needed."
+          },
+          {
+            "module": "research.«binary-luders-helper».CoherentCheck",
+            "declaration": "SubgroupLuders.average_eq",
+            "revision": "checked aggregate source sha256:bbfd540e323f89724a5fe159242abfba130ec9c7e7f9b720044de1c1cb36154d",
+            "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/research/binary-luders-helper/CoherentCheck.lean",
+            "use": "For every actual subgroup L of S3 and gauge vertex v, identifies the subtype-indexed average L v with LocalChecks13.avg v (members L). The cardinality and sum-subtype connections are proved, not assumptions. Source-only checked local support: embed the namespaces from Subgroup.lean (sha256 f5207ef922a7afdf5f0590b2f32bd5000989d3cc19d8acc27cd658eed4e1d38e) and Coherent.lean.in (sha256 8066b0f5ed7c5dbcd4515fca9d3167376d20c088eb51f46f5ee826a273014d32), not an installed import of the aggregate. coherent-verification.json source/log hashes match and its standard-axiom audit passed in the exact current environment. This is not the full reviewed endpoint."
+          },
+          {
+            "module": "research.«binary-luders-helper».CoherentCheck",
+            "declaration": "SubgroupLuders.average_selfAdjoint",
+            "revision": "checked aggregate source sha256:bbfd540e323f89724a5fe159242abfba130ec9c7e7f9b720044de1c1cb36154d",
+            "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/research/binary-luders-helper/CoherentCheck.lean",
+            "use": "For every actual subgroup L and v, average L v is self-adjoint. Subgroup inverse closure and the existing finite-set average theorem are already discharged in the checked source. Source-only checked local support: embed the namespaces from Subgroup.lean (sha256 f5207ef922a7afdf5f0590b2f32bd5000989d3cc19d8acc27cd658eed4e1d38e) and Coherent.lean.in (sha256 8066b0f5ed7c5dbcd4515fca9d3167376d20c088eb51f46f5ee826a273014d32), not an installed import of the aggregate. coherent-verification.json source/log hashes match and its standard-axiom audit passed in the exact current environment. This is not the full reviewed endpoint."
+          },
+          {
+            "module": "research.«binary-luders-helper».CoherentCheck",
+            "declaration": "SubgroupLuders.average_idempotent",
+            "revision": "checked aggregate source sha256:bbfd540e323f89724a5fe159242abfba130ec9c7e7f9b720044de1c1cb36154d",
+            "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/research/binary-luders-helper/CoherentCheck.lean",
+            "use": "For every actual subgroup L and v, average L v squared equals itself. Nonemptiness, multiplication closure and inverse closure are proved from L, rather than imposed as additional endpoint hypotheses. Source-only checked local support: embed the namespaces from Subgroup.lean (sha256 f5207ef922a7afdf5f0590b2f32bd5000989d3cc19d8acc27cd658eed4e1d38e) and Coherent.lean.in (sha256 8066b0f5ed7c5dbcd4515fca9d3167376d20c088eb51f46f5ee826a273014d32), not an installed import of the aggregate. coherent-verification.json source/log hashes match and its standard-axiom audit passed in the exact current environment. This is not the full reviewed endpoint."
+          },
+          {
+            "module": "research.«binary-luders-helper».CoherentCheck",
+            "declaration": "SubgroupLuders.uniform_basis_exists",
+            "revision": "checked aggregate source sha256:bbfd540e323f89724a5fe159242abfba130ec9c7e7f9b720044de1c1cb36154d",
+            "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/research/binary-luders-helper/CoherentCheck.lean",
+            "use": "For every subgroup L, returns B with both unitary equations and B s (zero L)=amplitude L for every s. It actually reuses the registered uniform-vector normalization and unit-column basis-extension proofs. This includes all subgroups, not only H and G. Source-only checked local support: embed the namespaces from Subgroup.lean (sha256 f5207ef922a7afdf5f0590b2f32bd5000989d3cc19d8acc27cd658eed4e1d38e) and Coherent.lean.in (sha256 8066b0f5ed7c5dbcd4515fca9d3167376d20c088eb51f46f5ee826a273014d32), not an installed import of the aggregate. coherent-verification.json source/log hashes match and its standard-axiom audit passed in the exact current environment. This is not the full reviewed endpoint."
+          },
+          {
+            "module": "research.«binary-luders-helper».CoherentCheck",
+            "declaration": "SubgroupLuders.controlled_unitary",
+            "revision": "checked aggregate source sha256:bbfd540e323f89724a5fe159242abfba130ec9c7e7f9b720044de1c1cb36154d",
+            "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/research/binary-luders-helper/CoherentCheck.lean",
+            "use": "For every subgroup L and actual vertex v, the graph of the actual controlled gauge action has both unitary identities. Its inverse uses the complete incident-edge gauge inverse and all physical configurations remain symbolic. Source-only checked local support: embed the namespaces from Subgroup.lean (sha256 f5207ef922a7afdf5f0590b2f32bd5000989d3cc19d8acc27cd658eed4e1d38e) and Coherent.lean.in (sha256 8066b0f5ed7c5dbcd4515fca9d3167376d20c088eb51f46f5ee826a273014d32), not an installed import of the aggregate. coherent-verification.json source/log hashes match and its standard-axiom audit passed in the exact current environment. This is not the full reviewed endpoint."
+          },
+          {
+            "module": "research.«binary-luders-helper».CoherentCheck",
+            "declaration": "SubgroupLuders.initial_isometry",
+            "revision": "checked aggregate source sha256:bbfd540e323f89724a5fe159242abfba130ec9c7e7f9b720044de1c1cb36154d",
+            "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/research/binary-luders-helper/CoherentCheck.lean",
+            "use": "For the actual initial graph cfg↦(cfg,one), proves initial.conjTranspose*initial=I. It does not assert initial*initial.conjTranspose=I: that latter matrix must be identified with the target zero-ancilla projector. Source-only checked local support: embed the namespaces from Subgroup.lean (sha256 f5207ef922a7afdf5f0590b2f32bd5000989d3cc19d8acc27cd658eed4e1d38e) and Coherent.lean.in (sha256 8066b0f5ed7c5dbcd4515fca9d3167376d20c088eb51f46f5ee826a273014d32), not an installed import of the aggregate. coherent-verification.json source/log hashes match and its standard-axiom audit passed in the exact current environment. This is not the full reviewed endpoint."
+          },
+          {
+            "module": "research.«binary-luders-helper».CoherentCheck",
+            "declaration": "SubgroupLuders.lift_unitary",
+            "revision": "checked aggregate source sha256:bbfd540e323f89724a5fe159242abfba130ec9c7e7f9b720044de1c1cb36154d",
+            "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/research/binary-luders-helper/CoherentCheck.lean",
+            "use": "For every L and B satisfying both unitary equations, proves both unitary equations for lift L B=I_C tensor B. The lift-to-endpoint coefficient definition remains a small explicit equality to check. Source-only checked local support: embed the namespaces from Subgroup.lean (sha256 f5207ef922a7afdf5f0590b2f32bd5000989d3cc19d8acc27cd658eed4e1d38e) and Coherent.lean.in (sha256 8066b0f5ed7c5dbcd4515fca9d3167376d20c088eb51f46f5ee826a273014d32), not an installed import of the aggregate. coherent-verification.json source/log hashes match and its standard-axiom audit passed in the exact current environment. This is not the full reviewed endpoint."
+          },
+          {
+            "module": "research.«binary-luders-helper».CoherentCheck",
+            "declaration": "SubgroupLuders.coherent_unitary",
+            "revision": "checked aggregate source sha256:bbfd540e323f89724a5fe159242abfba130ec9c7e7f9b720044de1c1cb36154d",
+            "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/research/binary-luders-helper/CoherentCheck.lean",
+            "use": "For every L,B with both unitary equations and every actual v, proves both unitary equations for coherent=(lift B).conjTranspose*controlled*lift B. No uniform-column hypothesis is required for this lemma. Source-only checked local support: embed the namespaces from Subgroup.lean (sha256 f5207ef922a7afdf5f0590b2f32bd5000989d3cc19d8acc27cd658eed4e1d38e) and Coherent.lean.in (sha256 8066b0f5ed7c5dbcd4515fca9d3167376d20c088eb51f46f5ee826a273014d32), not an installed import of the aggregate. coherent-verification.json source/log hashes match and its standard-axiom audit passed in the exact current environment. This is not the full reviewed endpoint."
+          },
+          {
+            "module": "research.«binary-luders-helper».CoherentCheck",
+            "declaration": "SubgroupLuders.lift_initial",
+            "revision": "checked aggregate source sha256:bbfd540e323f89724a5fe159242abfba130ec9c7e7f9b720044de1c1cb36154d",
+            "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/research/binary-luders-helper/CoherentCheck.lean",
+            "use": "Given exactly the uniform first-column equation for B, proves lift L B*initial L=prepared L. This is a preparation connection, not a new physical correctness premise. Source-only checked local support: embed the namespaces from Subgroup.lean (sha256 f5207ef922a7afdf5f0590b2f32bd5000989d3cc19d8acc27cd658eed4e1d38e) and Coherent.lean.in (sha256 8066b0f5ed7c5dbcd4515fca9d3167376d20c088eb51f46f5ee826a273014d32), not an installed import of the aggregate. coherent-verification.json source/log hashes match and its standard-axiom audit passed in the exact current environment. This is not the full reviewed endpoint."
+          },
+          {
+            "module": "research.«binary-luders-helper».CoherentCheck",
+            "declaration": "SubgroupLuders.coherent_compression",
+            "revision": "checked aggregate source sha256:bbfd540e323f89724a5fe159242abfba130ec9c7e7f9b720044de1c1cb36154d",
+            "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/research/binary-luders-helper/CoherentCheck.lean",
+            "use": "Given exactly B s (zero L)=amplitude L for every s and every v, proves initial.conjTranspose*coherent L B v*initial=average L v. The registered controlled_sandwich and exact uniform scalar weight are actually used. No compression or unitarity premise is assumed. Source-only checked local support: embed the namespaces from Subgroup.lean (sha256 f5207ef922a7afdf5f0590b2f32bd5000989d3cc19d8acc27cd658eed4e1d38e) and Coherent.lean.in (sha256 8066b0f5ed7c5dbcd4515fca9d3167376d20c088eb51f46f5ee826a273014d32), not an installed import of the aggregate. coherent-verification.json source/log hashes match and its standard-axiom audit passed in the exact current environment. This is not the full reviewed endpoint."
+          },
+          {
+            "module": "research.«binary-luders-helper».CoherentCheck",
+            "declaration": "SubgroupLuders.binary_no_leakage",
+            "revision": "checked aggregate source sha256:bbfd540e323f89724a5fe159242abfba130ec9c7e7f9b720044de1c1cb36154d",
+            "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/research/binary-luders-helper/CoherentCheck.lean",
+            "use": "Given exactly both unitary equations for B and its uniform first column, proves the complete two-bit identity coherent.conjTranspose*(if b=0 then initial*initial.conjTranspose else I-initial*initial.conjTranspose)*coherent*initial=initial*(if b=0 then average else I-average). Actual initial isometry, coherent unitarity/compression and average projection conditions are discharged inside this checked source. Source-only checked local support: embed the namespaces from Subgroup.lean (sha256 f5207ef922a7afdf5f0590b2f32bd5000989d3cc19d8acc27cd658eed4e1d38e) and Coherent.lean.in (sha256 8066b0f5ed7c5dbcd4515fca9d3167376d20c088eb51f46f5ee826a273014d32), not an installed import of the aggregate. coherent-verification.json source/log hashes match and its standard-axiom audit passed in the exact current environment. This is not the full reviewed endpoint."
+          },
+          {
+            "module": "Proofs.CompletePhysicalQuantumInstrument",
+            "declaration": "CompleteInstrument13.bit_effect_sum",
+            "revision": "source sha256:9dd1ea66a13757ace11ad1ade8f3bb2b15a11fc06ec81ed04622014d2e0067f2",
+            "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/CompletePhysicalQuantumInstrument.lean",
+            "use": "For a finite matrix P satisfying P.conjTranspose=P and P*P=P, proves the sum over b:Fin 2 of bit(P,b).conjTranspose*bit(P,b)=I, where bit zero is P and bit one is I-P. Supply the actual local-check self-adjointness and idempotence. This is the local-normalization premise for SequentialInstrument.complete on the binary joint family, using the same chronological order transport as the fine family. The exact registered source/native standard-axiom receipt was inspected."
+          },
+          {
+            "module": "research.«binary-luders-helper».Fine",
+            "declaration": "FineReadout.complete_frame",
+            "revision": "source sha256:329985bd17eceedd1b7f474463b04c75e7baf50065bc491c39cfd59499b218d0",
+            "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/research/binary-luders-helper/Fine.lean",
+            "use": "For arbitrary finite data D and ancilla alphabet A, the full computational-readout family read(s):D×A→D satisfies sum_s read(s).conjTranspose*read(s)=I_(D×A). No physical-code or uniform-state assumption is involved. Match its exact coefficient read(s)(out,inp)=indicator(inp=(out,s)) to the endpoint read i s. Source-only ordinary local support; embed the exact namespace with scopes/options and provenance, not an installed import. The successful same-pin whole-file receipt and source/log hashes were inspected; recursive axiom closures are standard only (possibly a subset of the three allowed axioms). This is not article endpoint credit or proof of the physical circuit premises."
+          },
+          {
+            "module": "research.«binary-luders-helper».Fine",
+            "declaration": "FineReadout.complete",
+            "revision": "source sha256:329985bd17eceedd1b7f474463b04c75e7baf50065bc491c39cfd59499b218d0",
+            "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/research/binary-luders-helper/Fine.lean",
+            "use": "For U:Matrix (D×A) (D×A) and E:Matrix (D×A) C with exactly U.conjTranspose*U=I and E.conjTranspose*E=I, proves sum_s (read(s)*U*E).conjTranspose*(read(s)*U*E)=I_C. Instantiate D=C_configuration, A=Ancilla i, input C=C_configuration, U=coherent basis i and E=initialEmbedding i. The actual U and E isometry equations must be supplied; they are not assumed by the endpoint. Source-only ordinary local support; embed the exact namespace with scopes/options and provenance, not an installed import. The successful same-pin whole-file receipt and source/log hashes were inspected; recursive axiom closures are standard only (possibly a subset of the three allowed axioms). This is not article endpoint credit or proof of the physical circuit premises."
+          },
+          {
+            "module": "research.«binary-luders-helper».Sequential",
+            "declaration": "SequentialInstrument.compose",
+            "revision": "source sha256:e5e36975476f748e9429166b8d6a7a908025f7de57e6621bf6280f72c9144a82",
+            "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/research/binary-luders-helper/Sequential.lean",
+            "use": "For finite index families A_i and B_t with each full effect sum equal to I, proves the normalized combined family (i,t)↦B_t*A_i. The multiplication order is explicit and no commutation is assumed. This is the verified induction step used by the complete theorem. Source-only ordinary local support; embed the exact namespace with scopes/options and provenance, not an installed import. The successful same-pin whole-file receipt and source/log hashes were inspected; recursive axiom closures are standard only (possibly a subset of the three allowed axioms). This is not article endpoint credit or proof of the physical circuit premises."
+          },
+          {
+            "module": "research.«binary-luders-helper».Sequential",
+            "declaration": "SequentialInstrument.ordered_cons",
+            "revision": "source sha256:e5e36975476f748e9429166b8d6a7a908025f7de57e6621bf6280f72c9144a82",
+            "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/research/binary-luders-helper/Sequential.lean",
+            "use": "For the actual dependent Fin-indexed family, splitting the record as Fin.cons head tail gives ordered(K,record)=ordered(tailK,tail)*K(0,head). This fixes the chronological convention and does not assert any Kraus normalization by itself. Source-only ordinary local support; embed the exact namespace with scopes/options and provenance, not an installed import. The successful same-pin whole-file receipt and source/log hashes were inspected; recursive axiom closures are standard only (possibly a subset of the three allowed axioms). This is not article endpoint credit or proof of the physical circuit premises."
+          },
+          {
+            "module": "research.«binary-luders-helper».Sequential",
+            "declaration": "SequentialInstrument.complete",
+            "revision": "source sha256:e5e36975476f748e9429166b8d6a7a908025f7de57e6621bf6280f72c9144a82",
+            "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/research/binary-luders-helper/Sequential.lean",
+            "use": "For any n, dependent finite outcome types A:Fin n→Type and K_i:A_i→Matrix D D, requires every exact local equation sum_a K_i(a).conjTranspose*K_i(a)=I. Concludes full normalization over the entire dependent Pi record type for ordered K, defined as reverse(List.ofFn K(record)).prod. Supply the actual fine or binary local normalizations and an explicit equivalence between the endpoint O-indexed record type and this dependent Fin n record type. It neither proves the physical local premises nor the list/index transports. Source-only ordinary local support; embed the exact namespace with scopes/options and provenance, not an installed import. The successful same-pin whole-file receipt and source/log hashes were inspected; recursive axiom closures are standard only (possibly a subset of the three allowed axioms). This is not article endpoint credit or proof of the physical circuit premises."
+          },
+          {
+            "module": "research.«binary-luders-helper».Sequential",
+            "declaration": "SequentialInstrument.foldl_reverse_prod",
+            "revision": "source sha256:e5e36975476f748e9429166b8d6a7a908025f7de57e6621bf6280f72c9144a82",
+            "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/research/binary-luders-helper/Sequential.lean",
+            "use": "For any monoid, any list l and initial accumulator a, proves l.foldl (fun U X=>X*U) a=l.reverse.prod*a. Apply to the literal mapped matrix list and a=I. This is exact noncommutative order, not a reordering justified by projector commutation. Source-only ordinary local support; embed the exact namespace with scopes/options and provenance, not an installed import. The successful same-pin whole-file receipt and source/log hashes were inspected; recursive axiom closures are standard only (possibly a subset of the three allowed axioms). This is not article endpoint credit or proof of the physical circuit premises."
+          }
+        ],
+        "approach": "Currently active. Keep the existing six deps exactly and carry forward all already checked local work; this is additive verified-supplier guidance, not redispatch, restart, new plan work or a hold request. No stall, blocker artifact or owner decision is supplied. The reviewed endpoint still includes the forward U in U.conjTranspose*P_b*U*subgroupInitialize. Do not change any endpoint or add correctness hypotheses. Read the directory README and the exact Fine.lean and Sequential.lean sources. Fine.lean source SHA256 329985bd17eceedd1b7f474463b04c75e7baf50065bc491c39cfd59499b218d0 and Sequential.lean source SHA256 e5e36975476f748e9429166b8d6a7a908025f7de57e6621bf6280f72c9144a82 match their successful whole-file receipts and logs; every printed axiom closure is a subset of propext, Classical.choice and Quot.sound. These six new declarations remove the previous generic local-readout/frame and dependent-record telescope proof gaps. Embed their exact namespaces locally with provenance rather than re-authoring those proofs or adding new prerequisite IDs. Their mm abbreviation is ordinary matrix multiplication. They are source suppliers, not installed imports or a proof of the full native endpoint. Continue the English method in english/trusted-verifier.tex: every actual extraction is unitary before its complete ancilla readout, the complete sequence is normalized, and both completions share the all-pass projector. Preserve assertions for every basis satisfying validBasis; the existential basis witness alone is insufficient. For each actual check i, match the declared read i s with FineReadout.read at data D=C_configuration and alphabet Ancilla i. Supply hU_i:(coherent basis i).conjTranspose*coherent basis i=I from actual basis unitarity, LCE63.gates_unitary_all and the circuit product identity, and hE_i:(initialEmbedding i).conjTranspose*initialEmbedding i=I from its actual delta coefficients. FineReadout.complete with U=coherent basis i and E=initialEmbedding i then gives exactly the full local fine-family normalization sum_s (fine basis i s).conjTranspose*fine basis i s=I. Do not leave hU_i or hE_i as an added premise, and do not rebuild the already checked read frame or its normalization proof. For the full fine record, construct one value-preserving enumeration e:Fin order.length≃O from order=Finset.toList univ, with e(j)=the actual j-th entry. Prove its bijectivity using order.nodup and coverage, with no configuration enumeration. Put A(j)=Ancilla(e j) and K_j(s)=fine basis (e j) s. Construct the actual dependent-function reindexing equivalence FineRecord≃((j:Fin order.length)→A(j)), including the inverse transports, and prove that reindexed records evaluate at e(j) to the same s. Identify the actual mapped list order.map (fun i=>fine basis i (kappa i)) with List.ofFn (fun j=>K_j(reindexed_kappa j)). Apply foldl_reverse_prod at initial I to prove the endpoint counted fold equals SequentialInstrument.ordered K of that reindexed record. Now use the checked SequentialInstrument.complete with the local FineReadout.complete equations, and reindex its entire finite sum back to FineRecord. These value/order/dependent-Pi equalities are the concrete remaining integration checks; the source theorem does not certify them automatically. No commutation of rejected Kraus operators, discarded outcomes or uniform record probabilities is assumed. Use the same enumeration and fold adapter for the binary joint family, with every A(j)=Fin 2 and K_j(b)=if b=0 then outputChecks(e j) else I-outputChecks(e j). CompleteInstrument13.bit_effect_sum, supplied actual self-adjoint/idempotent output checks from LocalChecks, proves each local normalization. SequentialInstrument.complete then gives the exact BinaryRecord full effect sum. This keeps the source chronological convention identical for both families; no equality with the other module fixed checkOrder or commutation-based permutation of factors is required. The previously available CompleteInstrument13.seq_effect_complete remains valid, but the revised route uses its bit_effect_sum primitive with the new dependent-sequence theorem to avoid re-authoring or mismatching product order. The all-pass connection is still a separate obligation. Reuse LCE63.basis_exists for existence, then fix arbitrary valid basis. Its zero column gives liftBasis_i(B_i)*initialEmbedding_i=prepare_i, and read_i(zero_i)=initialEmbedding_i.conjTranspose. Hence fine basis i (zero_i) is the already verified accepted sandwich. Reuse LCE63.accepted_of_flux_membership with the actual accepted_flux and accepted_membership suppliers; its vertex case is already proved. These give fine_zero_i=outputChecks_i for every i. Their exact chronological folds plus LCE63.jointCheck_eq establish counted basis zero=P and joint zero=P. Do not infer all-pass equality from a normalization sum or from the 43-gate count. Preserve any already checked preparation and definition adapters rather than replacing them. Carry forward the twenty earlier verified block/flag/subgroup declarations. The actual arbitrary-subgroup half should not be re-authored: embed ProjectionBlock once, SubgroupLuders from Subgroup.lean and Coherent.lean.in once, and FlagUncompute from Flag.lean.in once. The checked aggregate files repeat some namespaces and are verification artifacts, not multiple imports to concatenate. Match subgroupZero/amplitude/initial/average/lift/control/coherent to the exact reviewed coefficient definitions. SubgroupLuders.uniform_basis_exists supplies each preparation witness; coherent_unitary supplies both unitary equations from the endpoint B-unitary hypothesis; coherent_compression and average_selfAdjoint/idempotent already supply the actual subgroup projection properties. Identify subgroupZeroProjector=initial*initial.conjTranspose, then binary_no_leakage gives the corrected U.conjTranspose*P_b*U*initial identity using precisely the endpoint unitary/uniform-column conditions. Match the explicit flag read/lift/copy/initialization and its two projectors with FlagUncompute at D=C×L, p(d) iff d.2=zero L. Its checked flag_kraus identity combined with binary_no_leakage supplies the exact binaryOutcome formula. No generic no-leakage, subgroup closure, uniform-vector extension or flag coefficient proof needs repeating. All 26 checked local source declarations and the existing compiled LCE63/local-check suppliers remain reusable. Remaining native gaps are the actual per-check circuit/isometry and preparation-definition matches, the O-to-Fin enumeration, dependent record and chronological fold transports, both all-pass identities, and the explicit subgroup/flag/projector adapters. Keep physical configuration sets and matrices symbolic, split these matches into small named lemmas, and use only current compiled prerequisites through the prescribed shared compiler slots. Record this necessary elaboration decomposition and exact source provenance in proof comments. This preserves the English method and both actual instruments; it assigns no extra gate budget or noisy-verifier guarantee. No new endpoint proof, upstream rebuild, dependency change, verify-only repair or owner-hold action is proposed. The engine owns the running proof, compilation and axiom/graph registration."
+      },
       {
         "id": "PhysicalInstrumentQuantumMechanicsConnection",
         "deps": [
@@ -247,251 +534,6 @@
           }
         ],
         "approach": "Dependency-ready: preserve the three existing prerequisites and add only the already registered LocalChecksSpecifyExactlyTheEndpointCodes as a direct supplier for actual coordinate encoding Grams. No current proof candidate, stall or owner hold is supplied. Follow every reduction in english/fourier-application.tex and keep the reviewed actual six-element convention, all normalized branches, Bloch/octahedron fields, physical vector normalization and infinite independent-trial conclusion. Embed the exact source namespaces PureStateGram from research/pure-state-gram-helper/Norm.lean (hash 193bce6fbad720bf8df259e9b4fd942be2958a56681d9c1c185edc9a180a9056) and FreshInputRetry from research/fresh-input-retry-helper/Retry.lean (hash dde0222253e68a84692e661da637af4c3700363fd75297a461077616247fe52f), retaining provenance. Their exact successful whole-source checks/logs and standard axiom closures were inspected. They are source support, not installed imports; no new plan item or upstream rebuild is required. Reuse the checked norm and retry proofs rather than re-authoring them. Neither helper supplies a physical probability or Gram hypothesis. First prove the real coordinate coefficient formula f(g)=1 when g fixes 0 and -1/2 otherwise from the actual v1/permutationAction definition. Use only the three coordinate sum and positive sqrt(6); give the exact table at 1,a,b,ab,ba,c. The logical coset coordinate equivalence from the refinement supplier can reindex sums over the six group elements; no physical configuration is enumerated. Establish normSq F=1 and then evaluate K_1 F,K_b F,K_c F in the literal Fin 2 basis, including the c branch sign and its -plus/sqrt(6) equality. Prove branch norms 5/12,5/12,1/6 and completeness of their sum before normalization. Use square-root positivity/nonzero proofs to obtain normalized e and b branches exactly equal magic=(2,-1)/sqrt(5), including its phase and norm one. Compute the three displayed Pauli expectations in two coordinates, yielding (-4/5,0,3/5), the l1 sum 7/5 and exclusion of every axis stabilizer vertex. For the stronger octahedron field, any supplied nonnegative convex weights summing to one obey sum_k |sum_s weights(s)*vertex(s,k)|≤sum_s weights(s)*sum_k |vertex(s,k)|=1. This contradicts 7/5. This finite convex argument remains a local proof obligation; a non-axis assertion alone does not prove exclusion of the convex hull. For the physical connection, prove the value-preserving equivalence label:Fin 2≃M with labels 1,a, and use it to reindex the actual registered mixed-encoding Gram into the exact endpoint VM:Matrix Configuration (Fin 2) Complex. Obtain the VG Gram directly from the same local-check supplier. PureStateGram.normSq_mulVec VG hVG F now gives normSq encodedF=1 from the proved logical norm. Apply the actual parallel branch identity, transported through label, to get physicalBranch r=(1/3) times VM.mulVec(branch r) for each representative. Use the same norm helper at VM and the elementary scalar normSq identity to obtain normSq physicalBranch 1=normSq physicalBranch b=(1/9)*(5/12)=5/108. Since 1/3 is positive real and the useful logical branches normalize to magic, prove the exact normalized physical outputs equal VM.mulVec magic; do not lose an unspecified phase. Summing precisely usefulRecords={1,b} yields the displayed factorization and usefulProbability=5/54. These are the required physical facts, not new assumptions. Finally, in the target infinite probability model install the supplied IsProbabilityMeasure proof as a local instance, retain every supplied Measurable(trial k) and iIndepFun hypothesis, and rewrite the given law ENNReal.ofReal usefulProbability using the proved probability 5/54. Apply the checked expected_attempts_five_over_fiftyfour theorem to the exact existing lintegral/tsum over all prefixes, including k=0. No finite cutoff, independence approximation or unstated fresh-input event law is permitted. The existing KnownInputRetryCostAndWidthDependentYield prerequisite remains in the plan, but its width calculation or mean-nine specialization is not a proof of mean 54/5; this exact new source helper closes that calculation. Record the explicit Fin 2 label/coordinate-Gram and ENNReal adaptations in comments. Default Finsupp norms are not used as Hilbert norms. The encoded Fourier input remains a supplied known resource; the result does not authorize retrying a unique aborted unknown input or assign a preparation/noise cost. Remaining proof gaps are the actual six amplitudes and branch arithmetic, finite convex inequality, subtype/reindexed encoding match and physical useful-event identity. All conditional helper premises must be discharged. The engine owns author dispatch, endpoint compilation and final axiom/graph credit. The coordinate-norm and infinite-trial helper source/log hashes were rechecked in this update. ReferenceEntangledParallelBranch is now registered, but this application does not depend on it: retain independence of the Fourier and Bell examples."
-      },
-      {
-        "id": "BinaryLudersVerifierAndCompletionDistinction",
-        "deps": [
-          "LocalCheckExtractionAndResourceCount",
-          "CompletePhysicalQuantumInstrument",
-          "FiniteProjectiveMeasurement",
-          "LocalChecksSpecifyExactlyTheEndpointCodes",
-          "TriangularFluxAncillaExtraction",
-          "VertexGaugePotentialActionAndEndpointOrbits"
-        ],
-        "available": [
-          {
-            "module": "Proofs.LocalCheckExtractionAndResourceCount",
-            "declaration": "LCE63.basis_exists",
-            "revision": "source sha256:8cffc16d401f7b414c4dc267da4f211f5a5266fba56a6eb4d725218d12a6fef6",
-            "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/LocalCheckExtractionAndResourceCount.lean",
-            "use": "Gives the exact actual ancilla basis family, both unitary equations, the amplitude column at every alphabet element with underlying value one, and identity bases for flux/membership checks. Specialize the zero-column field to the endpoint zero i. This discharges basis existence only; conclusions quantified over every valid basis still need the local connection. The declaration is in the inspected, already compiled registered module; its enclosing source hash matches context.proved and its successful native standard-axiom receipt."
-          },
-          {
-            "module": "Proofs.LocalCheckExtractionAndResourceCount",
-            "declaration": "LCE63Basis.uniform_norm",
-            "revision": "source sha256:8cffc16d401f7b414c4dc267da4f211f5a5266fba56a6eb4d725218d12a6fef6",
-            "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/LocalCheckExtractionAndResourceCount.lean",
-            "use": "For every finite nonempty alphabet alpha, the constant Euclidean vector with coefficient 1/sqrt(card alpha) has norm one. Apply alpha=L for each subgroup, which is nonempty because it contains one. The declaration is in the inspected, already compiled registered module; its enclosing source hash matches context.proved and its successful native standard-axiom receipt."
-          },
-          {
-            "module": "Proofs.LocalCheckExtractionAndResourceCount",
-            "declaration": "LCE63Basis.matrix_with_column",
-            "revision": "source sha256:8cffc16d401f7b414c4dc267da4f211f5a5266fba56a6eb4d725218d12a6fef6",
-            "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/LocalCheckExtractionAndResourceCount.lean",
-            "use": "Given any finite decidable alphabet alpha, actual zero:alpha, vector v and proof norm v=1, returns a matrix with both unitary identities and its zero column exactly v. Combined with uniform_norm, this directly proves existence of validSubgroupBasis for every L. Do not re-author orthonormal basis extension. The declaration is in the inspected, already compiled registered module; its enclosing source hash matches context.proved and its successful native standard-axiom receipt."
-          },
-          {
-            "module": "Proofs.LocalCheckExtractionAndResourceCount",
-            "declaration": "LCE63.gates_unitary_all",
-            "revision": "source sha256:8cffc16d401f7b414c4dc267da4f211f5a5266fba56a6eb4d725218d12a6fef6",
-            "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/LocalCheckExtractionAndResourceCount.lean",
-            "use": "Each literal extraction gate i,t is unitary on C times its actual ancilla alphabet. Together with basis unitarity this proves circuit and coherent-block unitarity by a symbolic list induction. This has no premise about a prepared data code state. The declaration is in the inspected, already compiled registered module; its enclosing source hash matches context.proved and its successful native standard-axiom receipt."
-          },
-          {
-            "module": "Proofs.LocalCheckExtractionAndResourceCount",
-            "declaration": "LCE63.controlled_sandwich",
-            "revision": "source sha256:8cffc16d401f7b414c4dc267da4f211f5a5266fba56a6eb4d725218d12a6fef6",
-            "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/LocalCheckExtractionAndResourceCount.lean",
-            "use": "For arbitrary finite data/alphabet types, amplitudes u and controlled configuration map f, evaluates the ancilla sandwich coefficient as sum_s star(u s)*u s*indicator(c=f_s(d)). No injectivity, unitarity or projection conclusion is assumed. Use for the exact arbitrary-subgroup average compression after proving the actual preparation-column and controlled-gauge identifications. The declaration is in the inspected, already compiled registered module; its enclosing source hash matches context.proved and its successful native standard-axiom receipt."
-          },
-          {
-            "module": "Proofs.LocalCheckExtractionAndResourceCount",
-            "declaration": "LCE63.accepted_flux",
-            "revision": "source sha256:8cffc16d401f7b414c4dc267da4f211f5a5266fba56a6eb4d725218d12a6fef6",
-            "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/LocalCheckExtractionAndResourceCount.lean",
-            "use": "Unconditional exact accepted sandwich for every actual triangular or square flux check equals its B projector, including the fourth inverse factor of a square. The declaration is in the inspected, already compiled registered module; its enclosing source hash matches context.proved and its successful native standard-axiom receipt."
-          },
-          {
-            "module": "Proofs.LocalCheckExtractionAndResourceCount",
-            "declaration": "LCE63.accepted_membership",
-            "revision": "source sha256:8cffc16d401f7b414c4dc267da4f211f5a5266fba56a6eb4d725218d12a6fef6",
-            "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/LocalCheckExtractionAndResourceCount.lean",
-            "use": "Unconditional exact accepted membership-check sandwich equals the actual top H-membership projector. The declaration is in the inspected, already compiled registered module; its enclosing source hash matches context.proved and its successful native standard-axiom receipt."
-          },
-          {
-            "module": "Proofs.LocalCheckExtractionAndResourceCount",
-            "declaration": "LCE63.accepted_of_flux_membership",
-            "revision": "source sha256:8cffc16d401f7b414c4dc267da4f211f5a5266fba56a6eb4d725218d12a6fef6",
-            "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/LocalCheckExtractionAndResourceCount.lean",
-            "use": "Given the two flux and membership families of equalities, returns accepted i=outputChecks i for every i; its proof already supplies the vertex case. Discharge its premises with the two registered declarations just listed. It does not concern arbitrary readout bases until the fine-zero-to-accepted sandwich equality is proved locally. The declaration is in the inspected, already compiled registered module; its enclosing source hash matches context.proved and its successful native standard-axiom receipt."
-          },
-          {
-            "module": "Proofs.LocalCheckExtractionAndResourceCount",
-            "declaration": "LCE63.jointCheck_eq",
-            "revision": "source sha256:8cffc16d401f7b414c4dc267da4f211f5a5266fba56a6eb4d725218d12a6fef6",
-            "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/LocalCheckExtractionAndResourceCount.lean",
-            "use": "For exactly order=Finset.toList univ and the chronological fold of actual output checks, gives jointCheck=VM*VM.conjTranspose. This matches the endpoint fold convention; use it for both zero-record products after proving their per-check identities. The declaration is in the inspected, already compiled registered module; its enclosing source hash matches context.proved and its successful native standard-axiom receipt."
-          },
-          {
-            "module": "Proofs.LocalCheckExtractionAndResourceCount",
-            "declaration": "VerifierProduct63.product_cons",
-            "revision": "source sha256:8cffc16d401f7b414c4dc267da4f211f5a5266fba56a6eb4d725218d12a6fef6",
-            "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/LocalCheckExtractionAndResourceCount.lean",
-            "use": "For product K l=l.foldl (fun U i=>K i*U) 1, states product K (a::l)=product K l*K a. Use this precise order to connect chronological folds to reversed List.prod, rather than silently identifying products in opposite orders. The declaration is in the inspected, already compiled registered module; its enclosing source hash matches context.proved and its successful native standard-axiom receipt."
-          },
-          {
-            "module": "Proofs.CompletePhysicalQuantumInstrument",
-            "declaration": "CompleteInstrument13.seq_effect_complete",
-            "revision": "source sha256:9dd1ea66a13757ace11ad1ade8f3bb2b15a11fc06ec81ed04622014d2e0067f2",
-            "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/CompletePhysicalQuantumInstrument.lean",
-            "use": "For arbitrary finite matrix index X, n and P:Fin n→Matrix X X Complex, self-adjointness and idempotence of each P imply sum_kappa seq(P,kappa).conjTranspose*seq(P,kappa)=I. It does not require commutation. Reindex the exact order.reverse list to Fin order.length before applying it to the endpoint binary joint fold; do not assume the other module fixed checkOrder equals this Finset.toList order. The declaration is in the inspected, already compiled registered module; its enclosing source hash matches context.proved and its successful native standard-axiom receipt."
-          },
-          {
-            "module": "Proofs.LocalChecksSpecifyExactlyTheEndpointCodes",
-            "declaration": "LocalChecks13.avg_idempotent",
-            "revision": "source sha256:7cdc83f36e7dde0a13de90b907f4a6f3f4ecaaffb3478373d9516885cb51c60a",
-            "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/LocalChecksSpecifyExactlyTheEndpointCodes.lean",
-            "use": "For a nonempty finite subset J of G closed under multiplication and inverse, the actual vertex average is idempotent. For arbitrary subgroup L identify its subtype sum and cardinality with the finite image J of L; discharge nonemptiness and closure using the subgroup laws, not only the H/G cases. The declaration is in the inspected, already compiled registered module; its enclosing source hash matches context.proved and its successful native standard-axiom receipt."
-          },
-          {
-            "module": "Proofs.LocalChecksSpecifyExactlyTheEndpointCodes",
-            "declaration": "LocalChecks13.avg_selfAdjoint",
-            "revision": "source sha256:7cdc83f36e7dde0a13de90b907f4a6f3f4ecaaffb3478373d9516885cb51c60a",
-            "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/LocalChecksSpecifyExactlyTheEndpointCodes.lean",
-            "use": "Inverse closure of the same finite subset J gives self-adjointness of its vertex average. Together with avg_idempotent supplies the actual subgroupAverage projection premises of the zero-block argument. The declaration is in the inspected, already compiled registered module; its enclosing source hash matches context.proved and its successful native standard-axiom receipt."
-          },
-          {
-            "module": "Proofs.LocalChecksSpecifyExactlyTheEndpointCodes",
-            "declaration": "LocalChecksSpecifyExactlyTheEndpointCodes",
-            "revision": "source sha256:7cdc83f36e7dde0a13de90b907f4a6f3f4ecaaffb3478373d9516885cb51c60a",
-            "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/LocalChecksSpecifyExactlyTheEndpointCodes.lean",
-            "use": "Supplies self-adjoint/idempotent commuting actual output checks, their common range and the actual VM isometry. Used to identify the all-pass code projector and, if required by an adapter, discharge the exact hypotheses of the already compiled chronological product theorem. It is not a correctness assumption about rejected fine branches. The declaration is in the inspected, already compiled registered module; its enclosing source hash matches context.proved and its successful native standard-axiom receipt."
-          },
-          {
-            "module": "Proofs.TriangularFluxAncillaExtraction",
-            "declaration": "TriangleFlux.graph_unitary",
-            "revision": "source sha256:24d7c650a57a1de3ceb6d8a202af59622f53cf67c1565a3d4bf1361c135f2717",
-            "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/TriangularFluxAncillaExtraction.lean",
-            "use": "For any finite decidable X and actual equivalence e:X≃X, the graph matrix has both unitary identities. Apply to controlledGauge on C×L with inverse using s inverse; no need to enumerate the physical configurations. This is a proposed additional direct planned supplier. The declaration is in the inspected, already compiled registered module; its enclosing source hash matches context.proved and its successful native standard-axiom receipt."
-          },
-          {
-            "module": "Proofs.VertexGaugePotentialActionAndEndpointOrbits",
-            "declaration": "VertexOrbits13.action_inv",
-            "revision": "source sha256:f04939601baff1f45ffa63464ab3f5814fb785922223c688a7f11cea9bf20c64",
-            "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/Proofs/VertexGaugePotentialActionAndEndpointOrbits.lean",
-            "use": "For the actual full incident-edge gauge action, A_v(s inverse)(A_v(s)c)=c. Along with action_mul/action_one in the same module it verifies the controlledGauge inverse for every subgroup element. Match the target src/tgt action with this actual A, including incoming vertical edges. This is a proposed additional direct planned supplier. The declaration is in the inspected, already compiled registered module; its enclosing source hash matches context.proved and its successful native standard-axiom receipt."
-          },
-          {
-            "module": "Mathlib.LinearAlgebra.Matrix.DotProduct",
-            "declaration": "Matrix.conjTranspose_mul_self_eq_zero",
-            "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/LinearAlgebra/Matrix/DotProduct.lean#L111",
-            "use": "For a rectangular finite-row matrix X over a proper star-ordered ring, X.conjTranspose*X=0 iff X=0. Complex satisfies these hypotheses under its standard complex order. This is the exact verified primitive for the zero-leakage matrix argument; no dimension of the configuration space is reduced or enumerated."
-          },
-          {
-            "module": "Mathlib.LinearAlgebra.Matrix.ConjTranspose",
-            "declaration": "Matrix.conjTranspose_mul",
-            "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/LinearAlgebra/Matrix/ConjTranspose.lean#L348",
-            "use": "Directly usable for finite data/Kraus matrices, code-projector algebra and branch adjoints. The multiplication index must be Fintype."
-          },
-          {
-            "module": "research.«binary-luders-helper».ProjectionBlock",
-            "declaration": "ProjectionBlock.fixes_projected_input",
-            "revision": "checked source sha256:ea355728d794b6203c64263d09a152345d52dc76e690d12e75ef642ee662a98e",
-            "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/research/binary-luders-helper/ProjectionBlock.lean",
-            "use": "Given U.conjTranspose*U=I, E.conjTranspose*E=I, E.conjTranspose*U*E=A, A.conjTranspose=A and A*A=A, proves U*E*A=E*A. Its zero-Gram proof is already verified; do not re-author it. Source-only checked local support, not an installed import or endpoint credit. Embed the exact namespace, scopes and local options in the consumer proof and retain provenance. Its successful source/log receipt was read and every recorded hash verified in this update; the axiom closure contains only propext, Classical.choice and Quot.sound. No upstream rebuild or version adaptation is needed."
-          },
-          {
-            "module": "research.«binary-luders-helper».ProjectionBlock",
-            "declaration": "ProjectionBlock.zero_block",
-            "revision": "checked source sha256:ea355728d794b6203c64263d09a152345d52dc76e690d12e75ef642ee662a98e",
-            "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/research/binary-luders-helper/ProjectionBlock.lean",
-            "use": "Under the same five explicit hypotheses, proves U.conjTranspose*(E*E.conjTranspose)*U*E=E*A. Requires the actual physical compression and projection premises; none are implied by the helper check. Source-only checked local support, not an installed import or endpoint credit. Embed the exact namespace, scopes and local options in the consumer proof and retain provenance. Its successful source/log receipt was read and every recorded hash verified in this update; the axiom closure contains only propext, Classical.choice and Quot.sound. No upstream rebuild or version adaptation is needed."
-          },
-          {
-            "module": "research.«binary-luders-helper».ProjectionBlock",
-            "declaration": "ProjectionBlock.binary_blocks",
-            "revision": "checked source sha256:ea355728d794b6203c64263d09a152345d52dc76e690d12e75ef642ee662a98e",
-            "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/research/binary-luders-helper/ProjectionBlock.lean",
-            "use": "Under the same five hypotheses and any b:Fin 2, proves U.conjTranspose*(if b=0 then E*E.conjTranspose else I-E*E.conjTranspose)*U*E=E*(if b=0 then A else I-A). This is the corrected reviewed forward-U identity. The helper needs only the left unitary equation, but the endpoint separately requires both unitary equations for actual U. Source-only checked local support, not an installed import or endpoint credit. Embed the exact namespace, scopes and local options in the consumer proof and retain provenance. Its successful source/log receipt was read and every recorded hash verified in this update; the axiom closure contains only propext, Classical.choice and Quot.sound. No upstream rebuild or version adaptation is needed."
-          },
-          {
-            "module": "research.«binary-luders-helper».FlagCheck",
-            "declaration": "FlagUncompute.flag_kraus",
-            "revision": "checked source sha256:5eef567a0185cfebdeb9103d970b5ff4aaaf2a14e50ef48d23fdb04195223476",
-            "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/research/binary-luders-helper/FlagCheck.lean",
-            "use": "For arbitrary finite D,C, predicate p:D→Prop, U:Matrix D D Complex, E:Matrix D C Complex and b:Fin 2, equates its explicit flag read/lift-adjoint/copy/lift/initial matrix to U.conjTranspose*projector(p,b)*U*E, with ordinary matrix multiplication. No unitarity or physical correctness premise is hidden. Embed the exact Flag.lean.in namespace, whose template hash is 7b4751661bccb26115bdaad8b21e834172035553ff8bc35c99a349d1f1e4f21f; the checked FlagCheck.lean aggregate contains those exact bytes and the prior ProjectionBlock source. Its six read/lift/copy coefficient lemmas carry forward unchanged. Source-only checked local support, not an installed import or endpoint credit. Embed the exact namespace, scopes and local options in the consumer proof and retain provenance. Its successful source/log receipt was read and every recorded hash verified in this update; the axiom closure contains only propext, Classical.choice and Quot.sound. No upstream rebuild or version adaptation is needed."
-          },
-          {
-            "module": "research.«binary-luders-helper».CoherentCheck",
-            "declaration": "SubgroupLuders.average_eq",
-            "revision": "checked aggregate source sha256:bbfd540e323f89724a5fe159242abfba130ec9c7e7f9b720044de1c1cb36154d",
-            "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/research/binary-luders-helper/CoherentCheck.lean",
-            "use": "For every actual subgroup L of S3 and gauge vertex v, identifies the subtype-indexed average L v with LocalChecks13.avg v (members L). The cardinality and sum-subtype connections are proved, not assumptions. Source-only checked local support: embed the namespaces from Subgroup.lean (sha256 f5207ef922a7afdf5f0590b2f32bd5000989d3cc19d8acc27cd658eed4e1d38e) and Coherent.lean.in (sha256 8066b0f5ed7c5dbcd4515fca9d3167376d20c088eb51f46f5ee826a273014d32), not an installed import of the aggregate. coherent-verification.json source/log hashes match and its standard-axiom audit passed in the exact current environment. This is not the full reviewed endpoint."
-          },
-          {
-            "module": "research.«binary-luders-helper».CoherentCheck",
-            "declaration": "SubgroupLuders.average_selfAdjoint",
-            "revision": "checked aggregate source sha256:bbfd540e323f89724a5fe159242abfba130ec9c7e7f9b720044de1c1cb36154d",
-            "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/research/binary-luders-helper/CoherentCheck.lean",
-            "use": "For every actual subgroup L and v, average L v is self-adjoint. Subgroup inverse closure and the existing finite-set average theorem are already discharged in the checked source. Source-only checked local support: embed the namespaces from Subgroup.lean (sha256 f5207ef922a7afdf5f0590b2f32bd5000989d3cc19d8acc27cd658eed4e1d38e) and Coherent.lean.in (sha256 8066b0f5ed7c5dbcd4515fca9d3167376d20c088eb51f46f5ee826a273014d32), not an installed import of the aggregate. coherent-verification.json source/log hashes match and its standard-axiom audit passed in the exact current environment. This is not the full reviewed endpoint."
-          },
-          {
-            "module": "research.«binary-luders-helper».CoherentCheck",
-            "declaration": "SubgroupLuders.average_idempotent",
-            "revision": "checked aggregate source sha256:bbfd540e323f89724a5fe159242abfba130ec9c7e7f9b720044de1c1cb36154d",
-            "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/research/binary-luders-helper/CoherentCheck.lean",
-            "use": "For every actual subgroup L and v, average L v squared equals itself. Nonemptiness, multiplication closure and inverse closure are proved from L, rather than imposed as additional endpoint hypotheses. Source-only checked local support: embed the namespaces from Subgroup.lean (sha256 f5207ef922a7afdf5f0590b2f32bd5000989d3cc19d8acc27cd658eed4e1d38e) and Coherent.lean.in (sha256 8066b0f5ed7c5dbcd4515fca9d3167376d20c088eb51f46f5ee826a273014d32), not an installed import of the aggregate. coherent-verification.json source/log hashes match and its standard-axiom audit passed in the exact current environment. This is not the full reviewed endpoint."
-          },
-          {
-            "module": "research.«binary-luders-helper».CoherentCheck",
-            "declaration": "SubgroupLuders.uniform_basis_exists",
-            "revision": "checked aggregate source sha256:bbfd540e323f89724a5fe159242abfba130ec9c7e7f9b720044de1c1cb36154d",
-            "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/research/binary-luders-helper/CoherentCheck.lean",
-            "use": "For every subgroup L, returns B with both unitary equations and B s (zero L)=amplitude L for every s. It actually reuses the registered uniform-vector normalization and unit-column basis-extension proofs. This includes all subgroups, not only H and G. Source-only checked local support: embed the namespaces from Subgroup.lean (sha256 f5207ef922a7afdf5f0590b2f32bd5000989d3cc19d8acc27cd658eed4e1d38e) and Coherent.lean.in (sha256 8066b0f5ed7c5dbcd4515fca9d3167376d20c088eb51f46f5ee826a273014d32), not an installed import of the aggregate. coherent-verification.json source/log hashes match and its standard-axiom audit passed in the exact current environment. This is not the full reviewed endpoint."
-          },
-          {
-            "module": "research.«binary-luders-helper».CoherentCheck",
-            "declaration": "SubgroupLuders.controlled_unitary",
-            "revision": "checked aggregate source sha256:bbfd540e323f89724a5fe159242abfba130ec9c7e7f9b720044de1c1cb36154d",
-            "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/research/binary-luders-helper/CoherentCheck.lean",
-            "use": "For every subgroup L and actual vertex v, the graph of the actual controlled gauge action has both unitary identities. Its inverse uses the complete incident-edge gauge inverse and all physical configurations remain symbolic. Source-only checked local support: embed the namespaces from Subgroup.lean (sha256 f5207ef922a7afdf5f0590b2f32bd5000989d3cc19d8acc27cd658eed4e1d38e) and Coherent.lean.in (sha256 8066b0f5ed7c5dbcd4515fca9d3167376d20c088eb51f46f5ee826a273014d32), not an installed import of the aggregate. coherent-verification.json source/log hashes match and its standard-axiom audit passed in the exact current environment. This is not the full reviewed endpoint."
-          },
-          {
-            "module": "research.«binary-luders-helper».CoherentCheck",
-            "declaration": "SubgroupLuders.initial_isometry",
-            "revision": "checked aggregate source sha256:bbfd540e323f89724a5fe159242abfba130ec9c7e7f9b720044de1c1cb36154d",
-            "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/research/binary-luders-helper/CoherentCheck.lean",
-            "use": "For the actual initial graph cfg↦(cfg,one), proves initial.conjTranspose*initial=I. It does not assert initial*initial.conjTranspose=I: that latter matrix must be identified with the target zero-ancilla projector. Source-only checked local support: embed the namespaces from Subgroup.lean (sha256 f5207ef922a7afdf5f0590b2f32bd5000989d3cc19d8acc27cd658eed4e1d38e) and Coherent.lean.in (sha256 8066b0f5ed7c5dbcd4515fca9d3167376d20c088eb51f46f5ee826a273014d32), not an installed import of the aggregate. coherent-verification.json source/log hashes match and its standard-axiom audit passed in the exact current environment. This is not the full reviewed endpoint."
-          },
-          {
-            "module": "research.«binary-luders-helper».CoherentCheck",
-            "declaration": "SubgroupLuders.lift_unitary",
-            "revision": "checked aggregate source sha256:bbfd540e323f89724a5fe159242abfba130ec9c7e7f9b720044de1c1cb36154d",
-            "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/research/binary-luders-helper/CoherentCheck.lean",
-            "use": "For every L and B satisfying both unitary equations, proves both unitary equations for lift L B=I_C tensor B. The lift-to-endpoint coefficient definition remains a small explicit equality to check. Source-only checked local support: embed the namespaces from Subgroup.lean (sha256 f5207ef922a7afdf5f0590b2f32bd5000989d3cc19d8acc27cd658eed4e1d38e) and Coherent.lean.in (sha256 8066b0f5ed7c5dbcd4515fca9d3167376d20c088eb51f46f5ee826a273014d32), not an installed import of the aggregate. coherent-verification.json source/log hashes match and its standard-axiom audit passed in the exact current environment. This is not the full reviewed endpoint."
-          },
-          {
-            "module": "research.«binary-luders-helper».CoherentCheck",
-            "declaration": "SubgroupLuders.coherent_unitary",
-            "revision": "checked aggregate source sha256:bbfd540e323f89724a5fe159242abfba130ec9c7e7f9b720044de1c1cb36154d",
-            "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/research/binary-luders-helper/CoherentCheck.lean",
-            "use": "For every L,B with both unitary equations and every actual v, proves both unitary equations for coherent=(lift B).conjTranspose*controlled*lift B. No uniform-column hypothesis is required for this lemma. Source-only checked local support: embed the namespaces from Subgroup.lean (sha256 f5207ef922a7afdf5f0590b2f32bd5000989d3cc19d8acc27cd658eed4e1d38e) and Coherent.lean.in (sha256 8066b0f5ed7c5dbcd4515fca9d3167376d20c088eb51f46f5ee826a273014d32), not an installed import of the aggregate. coherent-verification.json source/log hashes match and its standard-axiom audit passed in the exact current environment. This is not the full reviewed endpoint."
-          },
-          {
-            "module": "research.«binary-luders-helper».CoherentCheck",
-            "declaration": "SubgroupLuders.lift_initial",
-            "revision": "checked aggregate source sha256:bbfd540e323f89724a5fe159242abfba130ec9c7e7f9b720044de1c1cb36154d",
-            "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/research/binary-luders-helper/CoherentCheck.lean",
-            "use": "Given exactly the uniform first-column equation for B, proves lift L B*initial L=prepared L. This is a preparation connection, not a new physical correctness premise. Source-only checked local support: embed the namespaces from Subgroup.lean (sha256 f5207ef922a7afdf5f0590b2f32bd5000989d3cc19d8acc27cd658eed4e1d38e) and Coherent.lean.in (sha256 8066b0f5ed7c5dbcd4515fca9d3167376d20c088eb51f46f5ee826a273014d32), not an installed import of the aggregate. coherent-verification.json source/log hashes match and its standard-axiom audit passed in the exact current environment. This is not the full reviewed endpoint."
-          },
-          {
-            "module": "research.«binary-luders-helper».CoherentCheck",
-            "declaration": "SubgroupLuders.coherent_compression",
-            "revision": "checked aggregate source sha256:bbfd540e323f89724a5fe159242abfba130ec9c7e7f9b720044de1c1cb36154d",
-            "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/research/binary-luders-helper/CoherentCheck.lean",
-            "use": "Given exactly B s (zero L)=amplitude L for every s and every v, proves initial.conjTranspose*coherent L B v*initial=average L v. The registered controlled_sandwich and exact uniform scalar weight are actually used. No compression or unitarity premise is assumed. Source-only checked local support: embed the namespaces from Subgroup.lean (sha256 f5207ef922a7afdf5f0590b2f32bd5000989d3cc19d8acc27cd658eed4e1d38e) and Coherent.lean.in (sha256 8066b0f5ed7c5dbcd4515fca9d3167376d20c088eb51f46f5ee826a273014d32), not an installed import of the aggregate. coherent-verification.json source/log hashes match and its standard-axiom audit passed in the exact current environment. This is not the full reviewed endpoint."
-          },
-          {
-            "module": "research.«binary-luders-helper».CoherentCheck",
-            "declaration": "SubgroupLuders.binary_no_leakage",
-            "revision": "checked aggregate source sha256:bbfd540e323f89724a5fe159242abfba130ec9c7e7f9b720044de1c1cb36154d",
-            "url": "file:///home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/research/binary-luders-helper/CoherentCheck.lean",
-            "use": "Given exactly both unitary equations for B and its uniform first column, proves the complete two-bit identity coherent.conjTranspose*(if b=0 then initial*initial.conjTranspose else I-initial*initial.conjTranspose)*coherent*initial=initial*(if b=0 then average else I-average). Actual initial isometry, coherent unitarity/compression and average projection conditions are discharged inside this checked source. Source-only checked local support: embed the namespaces from Subgroup.lean (sha256 f5207ef922a7afdf5f0590b2f32bd5000989d3cc19d8acc27cd658eed4e1d38e) and Coherent.lean.in (sha256 8066b0f5ed7c5dbcd4515fca9d3167376d20c088eb51f46f5ee826a273014d32), not an installed import of the aggregate. coherent-verification.json source/log hashes match and its standard-axiom audit passed in the exact current environment. This is not the full reviewed endpoint."
-          }
-        ],
-        "approach": "Dependency-ready, with no current candidate, stall, owner hold or queued connection for this ID. Preserve all reviewed fields, including the forward U in U.conjTranspose*P_b*U*subgroupInitialize. Retain the four existing prerequisites and the proposed already-registered direct graph/gauge suppliers TriangularFluxAncillaExtraction and VertexGaugePotentialActionAndEndpointOrbits. No new planned ID, assumption, endpoint amendment or translation-review request is needed. The current reviewed type already has the corrected English-faithful binary identity. Follow english/trusted-verifier.tex. Twenty source-support lemmas are now checked: three ProjectionBlock lemmas, six FlagUncompute lemmas and eleven actual SubgroupLuders lemmas. Read the exact Subgroup.lean and Coherent.lean.in sources and their checked aggregate CoherentCheck.lean, SHA256 bbfd540e323f89724a5fe159242abfba130ec9c7e7f9b720044de1c1cb36154d. The coherent receipt has exit 0, matching hashes for both templates, ProjectionBlock and the aggregate/log, and only propext, Classical.choice, Quot.sound for the fourteen declarations in that combined check. The independent flag receipt checks its six additional coefficient lemmas. These are local source suppliers, not installed modules or endpoint proof credit. Embed each namespace once: ProjectionBlock, SubgroupLuders from Subgroup.lean plus Coherent.lean.in, and FlagUncompute from Flag.lean.in. Do not concatenate both whole aggregate check files, which repeat ProjectionBlock. Retain their scopes/options and exact provenance. For the first conjunct, reuse registered LCE63.basis_exists for the existential family, then prove the assertions for every basis satisfying validBasis. The existing LCE63 accepted_flux, accepted_membership and accepted_of_flux_membership already identify each actual accepted sandwich with its output check. Establish the small generic preparation/read/lift identities: initialEmbedding_i is isometric; the complete read family has sum_s read_s.conjTranspose*read_s=I; and the valid zero column gives liftBasis_i(B_i)*initialEmbedding_i=prepare_i. Reuse gates_unitary_all and chronological list multiplication to obtain circuit/coherent unitarity. Then fine basis i (zero i)=accepted_i=outputChecks_i, independent of the other columns. The exact LCE63.jointCheck_eq gives both counted basis zero=P and joint zero=P under the existing Finset.toList order. No claim for an arbitrary valid basis can be replaced by checking only the existential witness. The full fine-record normalization is still a native mathematical obligation. Prove sum_s fine_i(s).conjTranspose*fine_i(s)=I from complete readout, actual coherent unitarity and initialization isometry. Telescope this identity through the chronological list over the actual dependent outcome family Ancilla i, splitting the finite dependent record assignments at one measured index. Use order.nodup and its coverage of every O exactly once; rejected Kraus operators need not commute. For the binary joint family, connect the chronological fold to List.prod on order.reverse and reindex assignments to Fin order.length, then reuse CompleteInstrument13.seq_effect_complete with the actual self-adjoint/idempotent checks. Its fixed checkOrder is not definitionally this order. Do not infer either whole-family effect sum from an all-pass identity, gate count or source subgroup helper. The arbitrary-subgroup mathematical half is no longer to be re-authored. Introduce only small, named, value-preserving definition adapters between the reviewed let-bound objects and SubgroupLuders: subgroupZero=zero, subgroupAmplitude=amplitude, subgroupInitialize=initial, subgroupAverage=average, subgroupLift=lift, controlledGauge=controlled and subgroupCoherent=coherent. For the lift, compare the actual coefficient if out.1=inp.1 then B out.2 inp.2 else 0 with I_C tensor B by Matrix.one_apply. For controlled, compare product equality in the graph with out.2=inp.2 and out.1=action_v(s)(inp.1), using the exact full incident-edge action including incoming vertical edges. Initialization is the graph cfg↦(cfg,one). All configuration sums and group/subtype filters stay symbolic; use existing finite-instance/decidability adapters pointwise if necessary. These adapters must preserve the declared matrices, not replace them by unrelated abstract ones. With those adapters, uniform_basis_exists L discharges the subgroup preparation witness. Given the endpoint validSubgroupBasis conditions on arbitrary B, coherent_unitary L B hB v proves both requested unitary equations. initial_isometry, average_selfAdjoint, average_idempotent, lift_initial and coherent_compression already carry their actual subgroup hypotheses and proofs; do not ask an author to prove the uniform normalization, subgroup closure, graph inverse, compression or no-leakage again. Identify the explicit subgroupZeroProjector with initial L*(initial L).conjTranspose by its delta coefficients. Then binary_no_leakage L B hB hcol v b gives the exact first two-bit equation for every b. The supplied hB/hcol are exactly the endpoint conditions, not extra physical correctness premises. For the final explicit flag equation, retain and instantiate the checked FlagUncompute.flag_kraus with enlarged data D=C×L, input C, p(d) iff d.2=zero L, E=initial L and U=coherent L B v. Identify its read/lift/copy/initial coefficients with flagRead/liftFlag/copyIndicator/flagInitialize of the reviewed endpoint; prove its projector(p,0)=subgroupZeroProjector and projector(p,1)=I-subgroupZeroProjector by Fin 2 cases. No generic flag algebra needs re-authoring. Combining flag_kraus with binary_no_leakage yields binaryOutcome=initial*(if b=0 then average else I-average). These definition/projector matches and the fine-record-family telescope remain outstanding; the helper receipt does not prove them or the first conjunct. Record the symbolic decomposition and coefficient/instance adapters as necessary elaboration departures preserving the English method. FiniteProjectiveMeasurement remains the existing interpretation prerequisite, not a proof of the concrete sums. The reviewed statement concerns complete fine/binary instruments and a common all-pass projector; it does not require an added inequality example for rejected CP maps or assign the compute–copy–uncompute version the 43-gate cost. No noisy-verifier correctness is inferred. Existing verified local suppliers and all twenty source lemmas carry forward. No new endpoint proof was authored, compiled or credited here; the engine owns dispatch, native compilation and axiom/graph registration."
       },
       {
         "id": "ReferenceEntangledParallelBranch",
@@ -1834,8 +1876,7 @@
     ],
     "repairs": [],
     "artifacts": [
-      "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/evidence/agent-work/proof-coordinator-d5b37a64-2882-4616-b87b-de67d7b85b3d/previous_four.json",
-      "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/evidence/agent-work/proof-coordinator-d5b37a64-2882-4616-b87b-de67d7b85b3d/proposal.json"
+      "/home/lazyinspirit/Projects/s3-young-boundary-recovery-lean/evidence/agent-work/proof-coordinator-757ebcb3-33a6-4521-959c-c5c19fa20501/proposal.json"
     ]
   }
 }

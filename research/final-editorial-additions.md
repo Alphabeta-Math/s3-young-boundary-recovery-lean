@@ -42,3 +42,15 @@ Chapter 2, Sections 2.1 and 2.3.1 (July 2015),
 Chapter 3, Sections 3.1.2, 3.2.4 and 3.2.6 (October 2018),
 \url{https://www.preskill.caltech.edu/ph219/chap3_15.pdf}.
 ```
+
+## Source-status precision in the final paper
+
+The current main TeX still says “No confirmed error in consulted literature was
+established.” The later reference check now records the unused Preskill
+repeatability side-claim counterexample. In the final editorial pass, narrow
+that sentence to “No confirmed error was found in the research articles used
+for the construction.” The already updated source/status-and-corrections.md and
+quantum-foundation-reference-check.md retain the separate foundation finding.
+This corrects an editorial status sentence only; no mathematical statement,
+assumption or proof changes. Include the foundation finding and the repaired
+generated-only missing-U Lean translation in the final integrity report.
