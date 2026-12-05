@@ -1,0 +1,83 @@
+research/binary-export-independent/RawDecisionTransport.lean:155:16: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+research/binary-export-independent/RawDecisionTransport.lean:156:15: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+research/binary-export-independent/RawDecisionTransport.lean:374:0: warning: automatically included section variable(s) unused in theorem `FlagUncompute.lift_adjoint`:
+  [Fintype D]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype D] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+research/binary-export-independent/RawDecisionTransport.lean:378:0: warning: automatically included section variable(s) unused in theorem `FlagUncompute.lift_initial`:
+  [Fintype C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+research/binary-export-independent/RawDecisionTransport.lean:390:0: warning: automatically included section variable(s) unused in theorem `FlagUncompute.read_copy_initial`:
+  [Fintype C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+research/binary-export-independent/RawDecisionTransport.lean:439:0: warning: automatically included section variable(s) unused in theorem `FineReadout.complete`:
+  [Fintype C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+research/binary-export-independent/RawDecisionTransport.lean:555:6: warning: Variable name `i` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _i
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/binary-export-independent/RawDecisionTransport.lean:557:58: warning: Variable name `i` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _i
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/binary-export-independent/RawDecisionTransport.lean:580:42: warning: Variable name `L` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _L
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/binary-export-independent/RawDecisionTransport.lean:583:6: warning: Variable name `L` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _L
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/binary-export-independent/RawDecisionTransport.lean:595:6: warning: Variable name `L` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _L
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/binary-export-independent/RawDecisionTransport.lean:606:6: warning: Variable name `L` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _L
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/binary-export-independent/RawDecisionTransport.lean:732:41: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+DecisionEndpoint (d : DecisionParams) : Prop
+'reviewed_decision_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'decision_endpoint_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+research/binary-export-independent/RawDecisionTransport.lean:1503:2: error: Type mismatch: After simplification, term
+  hh
+ [Error pretty printing: (deterministic) timeout at `isDefEq`, maximum number of heartbeats (2000000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.(invalid MessageData.lazy, missing context)]
+'BinaryLudersVerifierAndCompletionDistinction' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'FreshReviewedCheck' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'BLD.proved' depends on axioms: [propext, Classical.choice, Quot.sound]

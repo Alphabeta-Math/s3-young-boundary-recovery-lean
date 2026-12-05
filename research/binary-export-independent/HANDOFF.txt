@@ -1,0 +1,11 @@
+CHECKED FIRST CONJUNCT ONLY
+
+FirstExact.lean is the whole successful source. first-exit.txt records actual exit 0; first-compile.log prints standard axioms for all three suppliers, ExactReviewedFirstConjunct, and FreshExactReviewedFirstCheck. receipt.json binds every source/log/import hash.
+
+The first type is extracted byte-for-byte from the authoritative reviewed state type: retain the let-prefix through P and the entire first conjunct; remove only the subgroup-definition lets, which that conjunct does not use. The fresh check is outside any section or local attributes and has the literal entire extracted type, using explicit @ExactReviewedFirstConjunct with no local parameters.
+
+Same-pin closure: imports/ contains byte-identical source/olean copies of CombinedSupport and NativeFineComplete from helper1. FirstExact.lean copies only the closed checked native_basis_and_allPass and native_binary_complete declarations; their generic definitions come from CombinedSupport. The successful check imported the original helper1 directory; copied imports have the identical hashes. No upstream build was run. replay-first.sh uses those local copies and the mandatory shared slot.
+
+Native integration: append/use ExactReviewedFirstConjunct for the first conjunct and combine with native helper4's separately checked subgroup half. The subgroup half and FULL ENDPOINT REMAIN UNPROVED IN THESE ARTIFACTS. Root/native driver owns any evidence registration and full endpoint integration. No new prerequisite ID, endpoint change, commit, push, dispatch, or publication was performed.
+
+All unsuccessful transport routes and diagnostics are retained in failed-attempts.json. Error-created sorryAx reports belong to failed attempts only. CombinedExact.lean was terminated with SIGTERM when parent directed exclusive first-conjunct work; its actual exit/log/reason are retained. Compiler transport failures do not assert a mathematical defect.

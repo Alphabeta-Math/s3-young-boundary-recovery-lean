@@ -1,0 +1,279 @@
+research/binary-export-independent/Independent.lean:155:16: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+research/binary-export-independent/Independent.lean:156:15: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+research/binary-export-independent/Independent.lean:374:0: warning: automatically included section variable(s) unused in theorem `FlagUncompute.lift_adjoint`:
+  [Fintype D]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype D] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+research/binary-export-independent/Independent.lean:378:0: warning: automatically included section variable(s) unused in theorem `FlagUncompute.lift_initial`:
+  [Fintype C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+research/binary-export-independent/Independent.lean:390:0: warning: automatically included section variable(s) unused in theorem `FlagUncompute.read_copy_initial`:
+  [Fintype C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+research/binary-export-independent/Independent.lean:439:0: warning: automatically included section variable(s) unused in theorem `FineReadout.complete`:
+  [Fintype C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+research/binary-export-independent/Independent.lean:555:6: warning: Variable name `i` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _i
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/binary-export-independent/Independent.lean:557:58: warning: Variable name `i` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _i
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/binary-export-independent/Independent.lean:580:42: warning: Variable name `L` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _L
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/binary-export-independent/Independent.lean:583:6: warning: Variable name `L` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _L
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/binary-export-independent/Independent.lean:595:6: warning: Variable name `L` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _L
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/binary-export-independent/Independent.lean:606:6: warning: Variable name `L` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _L
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/binary-export-independent/Independent.lean:732:41: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+research/binary-export-independent/Independent.lean:1256:2: error: Application type mismatch: The argument
+  fun inp =>
+    congrFun'
+      (congrFun'
+        (congrFun
+          (congr
+            (congrArg (Sum.rec (motive := fun x => LCE63.C × LCE63.Ancilla x → LCE63.C × LCE63.Ancilla x → ℂ))
+              (funext fun val =>
+                funext fun out =>
+                  funext fun inp =>
+                    congrFun'
+                      (congrFun'
+                        (congrFun
+                          (congr
+                            (congrArg
+                              (Sum.rec (motive := fun x =>
+                                LCE63.C × LCE63.Ancilla (Sum.inl x) → LCE63.C × LCE63.Ancilla (Sum.inl x) → ℂ))
+                              (funext fun val =>
+                                funext fun out =>
+                                  funext fun inp =>
+                                    Eq.trans
+                                      (ite_congr
+                                        (congrArg (And (out.1 = inp.1))
+                                          (congrArg (Eq ↑out.2)
+                                            (congrArg (HMul.hMul ↑inp.2)
+                                              (LocalChecks13.ite_decider (t.2 = true) (inp.1 t.1)⁻¹ (inp.1 t.1)
+                                                (instDecidableEqBool t.2 true)))))
+                                        (fun a => Eq.refl 1) fun a => Eq.refl 0)
+                                      (LocalChecks13.ite_decider
+                                        (out.1 = inp.1 ∧
+                                          ↑out.2 = ↑inp.2 * if t.2 = true then (inp.1 t.1)⁻¹ else inp.1 t.1)
+                                        1 0 instDecidableAnd)))
+                            (funext fun val =>
+                              funext fun out =>
+                                funext fun inp =>
+                                  Eq.trans
+                                    (ite_congr
+                                      (congrArg (And (out.2 = inp.2))
+                                        (congrArg (Eq out.1)
+                                          (congrArg (Function.update inp.1 t.1)
+                                            (LocalChecks13.ite_decider (t.2 = true) (↑inp.2 * inp.1 t.1)
+                                              (inp.1 t.1 * (↑inp.2)⁻¹) (instDecidableEqBool t.2 true)))))
+                                      (fun a => Eq.refl 1) fun a => Eq.refl 0)
+                                    (LocalChecks13.ite_decider
+                                      (out.2 = inp.2 ∧
+                                        out.1 =
+                                          Function.update inp.1 t.1
+                                            (if t.2 = true then ↑inp.2 * inp.1 t.1 else inp.1 t.1 * (↑inp.2)⁻¹))
+                                      1 0 instDecidableAnd)))
+                          val)
+                        out)
+                      inp))
+            (funext fun val =>
+              funext fun out =>
+                funext fun inp =>
+                  Eq.trans
+                    (ite_congr
+                      (congrArg (And (out.1 = inp.1))
+                        (congrArg (Eq ↑out.2)
+                          (congrArg (HMul.hMul ↑inp.2)
+                            (Eq.trans
+                              (ite_congr
+                                (congrFun'
+                                  (congrArg Membership.mem
+                                    (Eq.trans
+                                      (congrArg (insert 1)
+                                        (congrArg singleton (LocalChecks13.swap_decider 0 1 (instDecidableEqFin 3))))
+                                      (LocalChecks13.insert_decider 1 {Equiv.swap 0 1} fun a b =>
+                                        Fintype.decidableEqEquivFintype a b)))
+                                  (inp.1 t.1))
+                                (fun a => Eq.refl 1) fun a => LocalChecks13.swap_decider 0 1 (instDecidableEqFin 3))
+                              (LocalChecks13.ite_decider (inp.1 t.1 ∈ {1, Equiv.swap 0 1}) 1 (Equiv.swap 0 1)
+                                (Finset.decidableMem (inp.1 t.1) {1, Equiv.swap 0 1}))))))
+                      (fun a => Eq.refl 1) fun a => Eq.refl 0)
+                    (LocalChecks13.ite_decider
+                      (out.1 = inp.1 ∧ ↑out.2 = ↑inp.2 * if inp.1 t.1 ∈ {1, Equiv.swap 0 1} then 1 else Equiv.swap 0 1)
+                      1 0 instDecidableAnd)))
+          i)
+        out)
+      inp
+has type
+  ∀
+    (inp :
+      (Fin 3 × Fin 3 ⊕ Fin 2 × Fin 2 → Equiv.Perm (Fin 3)) ×
+        ↥(Sum.rec
+            (fun val =>
+              Sum.rec (fun val => Finset.univ) (fun val => if val.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ) val)
+            (fun val => {1, Equiv.swap 0 1}) i)),
+    Sum.rec (motive := fun x => LCE63.C × LCE63.Ancilla x → LCE63.C × LCE63.Ancilla x → ℂ)
+        (fun val out inp =>
+          Sum.rec (motive := fun x => LCE63.C × LCE63.Ancilla (Sum.inl x) → LCE63.C × LCE63.Ancilla (Sum.inl x) → ℂ)
+            (fun val out inp =>
+              if out.1 = inp.1 ∧ ↑out.2 = ↑inp.2 * if t.2 = true then (inp.1 t.1)⁻¹ else inp.1 t.1 then 1 else 0)
+            (fun val out inp =>
+              if
+                  out.2 = inp.2 ∧
+                    out.1 =
+                      Function.update inp.1 t.1 (if t.2 = true then ↑inp.2 * inp.1 t.1 else inp.1 t.1 * (↑inp.2)⁻¹) then
+                1
+              else 0)
+            val out inp)
+        (fun val out inp =>
+          if out.1 = inp.1 ∧ ↑out.2 = ↑inp.2 * if inp.1 t.1 ∈ {1, Equiv.swap 0 1} then 1 else Equiv.swap 0 1 then 1
+          else 0)
+        i out inp =
+      Sum.rec (motive := fun x => LCE63.C × LCE63.Ancilla x → LCE63.C × LCE63.Ancilla x → ℂ)
+        (fun val out inp =>
+          Sum.rec (motive := fun x => LCE63.C × LCE63.Ancilla (Sum.inl x) → LCE63.C × LCE63.Ancilla (Sum.inl x) → ℂ)
+            (fun val out inp =>
+              if out.1 = inp.1 ∧ ↑out.2 = ↑inp.2 * if t.2 = true then (inp.1 t.1)⁻¹ else inp.1 t.1 then 1 else 0)
+            (fun val out inp =>
+              if
+                  out.2 = inp.2 ∧
+                    out.1 =
+                      Function.update inp.1 t.1 (if t.2 = true then ↑inp.2 * inp.1 t.1 else inp.1 t.1 * (↑inp.2)⁻¹) then
+                1
+              else 0)
+            val out inp)
+        (fun val out inp =>
+          if out.1 = inp.1 ∧ ↑out.2 = ↑inp.2 * if inp.1 t.1 ∈ {1, Equiv.swap 0 1} then 1 else Equiv.swap 0 1 then 1
+          else 0)
+        i out inp
+but is expected to have type
+  ∀ (x : ?α), ?f x = ?g x
+in the application
+  funext fun inp =>
+    congrFun'
+      (congrFun'
+        (congrFun
+          (congr
+            (congrArg (Sum.rec (motive := fun x => LCE63.C × LCE63.Ancilla x → LCE63.C × LCE63.Ancilla x → ℂ))
+              (funext fun val =>
+                funext fun out =>
+                  funext fun inp =>
+                    congrFun'
+                      (congrFun'
+                        (congrFun
+                          (congr
+                            (congrArg
+                              (Sum.rec (motive := fun x =>
+                                LCE63.C × LCE63.Ancilla (Sum.inl x) → LCE63.C × LCE63.Ancilla (Sum.inl x) → ℂ))
+                              (funext fun val =>
+                                funext fun out =>
+                                  funext fun inp =>
+                                    Eq.trans
+                                      (ite_congr
+                                        (congrArg (And (out.1 = inp.1))
+                                          (congrArg (Eq ↑out.2)
+                                            (congrArg (HMul.hMul ↑inp.2)
+                                              (LocalChecks13.ite_decider (t.2 = true) (inp.1 t.1)⁻¹ (inp.1 t.1)
+                                                (instDecidableEqBool t.2 true)))))
+                                        (fun a => Eq.refl 1) fun a => Eq.refl 0)
+                                      (LocalChecks13.ite_decider
+                                        (out.1 = inp.1 ∧
+                                          ↑out.2 = ↑inp.2 * if t.2 = true then (inp.1 t.1)⁻¹ else inp.1 t.1)
+                                        1 0 instDecidableAnd)))
+                            (funext fun val =>
+                              funext fun out =>
+                                funext fun inp =>
+                                  Eq.trans
+                                    (ite_congr
+                                      (congrArg (And (out.2 = inp.2))
+                                        (congrArg (Eq out.1)
+                                          (congrArg (Function.update inp.1 t.1)
+                                            (LocalChecks13.ite_decider (t.2 = true) (↑inp.2 * inp.1 t.1)
+                                              (inp.1 t.1 * (↑inp.2)⁻¹) (instDecidableEqBool t.2 true)))))
+                                      (fun a => Eq.refl 1) fun a => Eq.refl 0)
+                                    (LocalChecks13.ite_decider
+                                      (out.2 = inp.2 ∧
+                                        out.1 =
+                                          Function.update inp.1 t.1
+                                            (if t.2 = true then ↑inp.2 * inp.1 t.1 else inp.1 t.1 * (↑inp.2)⁻¹))
+                                      1 0 instDecidableAnd)))
+                          val)
+                        out)
+                      inp))
+            (funext fun val =>
+              funext fun out =>
+                funext fun inp =>
+                  Eq.trans
+                    (ite_congr
+                      (congrArg (And (out.1 = inp.1))
+                        (congrArg (Eq ↑out.2)
+                          (congrArg (HMul.hMul ↑inp.2)
+                            (Eq.trans
+                              (ite_congr
+                                (congrFun'
+                                  (congrArg Membership.mem
+                                    (Eq.trans
+                                      (congrArg (insert 1)
+                                        (congrArg singleton (LocalChecks13.swap_decider 0 1 (instDecidableEqFin 3))))
+                                      (LocalChecks13.insert_decider 1 {Equiv.swap 0 1} fun a b =>
+                                        Fintype.decidableEqEquivFintype a b)))
+                                  (inp.1 t.1))
+                                (fun a => Eq.refl 1) fun a => LocalChecks13.swap_decider 0 1 (instDecidableEqFin 3))
+                              (LocalChecks13.ite_decider (inp.1 t.1 ∈ {1, Equiv.swap 0 1}) 1 (Equiv.swap 0 1)
+                                (Finset.decidableMem (inp.1 t.1) {1, Equiv.swap 0 1}))))))
+                      (fun a => Eq.refl 1) fun a => Eq.refl 0)
+                    (LocalChecks13.ite_decider
+                      (out.1 = inp.1 ∧ ↑out.2 = ↑inp.2 * if inp.1 t.1 ∈ {1, Equiv.swap 0 1} then 1 else Equiv.swap 0 1)
+                      1 0 instDecidableAnd)))
+          i)
+        out)
+      inp
+'BinaryLudersVerifierAndCompletionDistinction' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'FreshReviewedCheck' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'BLD.proved' depends on axioms: [propext, Classical.choice, Quot.sound]

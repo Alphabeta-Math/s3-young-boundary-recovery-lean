@@ -1,0 +1,507 @@
+research/binary-export-independent/Independent.lean:152:16: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+research/binary-export-independent/Independent.lean:153:15: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+research/binary-export-independent/Independent.lean:265:4: warning: This simp argument is unused:
+  ite_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [initial, TriangleFlux.graph, Matrix.mul_apply, Matrix.conjTranspose_apply, mul_ite, Matrix.one_apply,
+    eq_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/binary-export-independent/Independent.lean:303:42: warning: This simp argument is unused:
+  Fintype.sum_prod_type
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [lift, initial, prepared, Matrix.kronecker, Matrix.kroneckerMap_apply, TriangleFlux.graph,
+    Matrix.mul_apply, ite_mul, mul_ite, hcol, Matrix.one_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/binary-export-independent/Independent.lean:371:0: warning: automatically included section variable(s) unused in theorem `FlagUncompute.lift_adjoint`:
+  [Fintype D]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype D] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+research/binary-export-independent/Independent.lean:375:0: warning: automatically included section variable(s) unused in theorem `FlagUncompute.lift_initial`:
+  [Fintype C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+research/binary-export-independent/Independent.lean:378:69: warning: This simp argument is unused:
+  Fin.sum_univ_two
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [mm, Matrix.mul_apply, Fintype.sum_prod_type, lift, initial, ite_mul, mul_ite]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/binary-export-independent/Independent.lean:385:74: warning: This simp argument is unused:
+  ite_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [mm, Matrix.mul_apply, read, lift, eq_comm, mul_ite, ite_and, h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/binary-export-independent/Independent.lean:385:92: warning: This simp argument is unused:
+  ite_and
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [mm, Matrix.mul_apply, read, lift, eq_comm, ite_mul, mul_ite, h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/binary-export-independent/Independent.lean:387:0: warning: automatically included section variable(s) unused in theorem `FlagUncompute.read_copy_initial`:
+  [Fintype C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+research/binary-export-independent/Independent.lean:392:55: warning: This simp argument is unused:
+  Fin.sum_univ_two
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [mm, Matrix.mul_apply, Fintype.sum_prod_type, read, copy, initial, projector, ite_mul, mul_ite, ite_and,
+    hp, eq_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/binary-export-independent/Independent.lean:433:36: warning: This simp argument is unused:
+  ite_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [mm, read, Matrix.sum_apply, Matrix.mul_apply, Matrix.conjTranspose_apply, Matrix.one_apply,
+    Prod.ext_iff, mul_ite, ite_and, eq_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/binary-export-independent/Independent.lean:436:0: warning: automatically included section variable(s) unused in theorem `FineReadout.complete`:
+  [Fintype C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+research/binary-export-independent/Independent.lean:552:6: warning: Variable name `i` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _i
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/binary-export-independent/Independent.lean:554:58: warning: Variable name `i` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _i
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/binary-export-independent/Independent.lean:577:42: warning: Variable name `L` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _L
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/binary-export-independent/Independent.lean:580:6: warning: Variable name `L` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _L
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/binary-export-independent/Independent.lean:592:6: warning: Variable name `L` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _L
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/binary-export-independent/Independent.lean:603:6: warning: Variable name `L` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _L
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/binary-export-independent/Independent.lean:645:4: warning: This simp argument is unused:
+  ite_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [initialEmbedding, Matrix.mul_apply, Matrix.conjTranspose_apply, mul_ite, Matrix.one_apply, eq_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/binary-export-independent/Independent.lean:690:4: warning: This simp argument is unused:
+  Fintype.sum_prod_type
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [liftBasis, initialEmbedding, prepare, Matrix.mul_apply, ite_mul, mul_ite, h.2.1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/binary-export-independent/Independent.lean:690:27: warning: This simp argument is unused:
+  ite_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [liftBasis, initialEmbedding, prepare, Matrix.mul_apply, Fintype.sum_prod_type, mul_ite, h.2.1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/binary-export-independent/Independent.lean:729:41: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+research/binary-export-independent/Independent.lean:863:27: warning: This simp argument is unused:
+  mul_ite
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [subgroupZeroProjector, SubgroupLuders.initial, TriangleFlux.graph, subgroupZero, SubgroupLuders.zero,
+    Matrix.mul_apply, Matrix.conjTranspose_apply, Prod.ext_iff, ite_mul, ite_and, eq_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/binary-export-independent/Independent.lean:899:62: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [FlagUncompute.projector, subgroupZeroProjector, hz]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/binary-export-independent/Independent.lean:900:60: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [FlagUncompute.projector, subgroupZeroProjector, he]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/binary-export-independent/Independent.lean:1190:6: error: Tactic `rewrite` failed: motive is not type correct:
+  fun _a =>
+    let M := ↥_a;
+    let V := Fin 2 × Fin 3;
+    let Q := V → G;
+    let E := Fin 3 × Fin 3 ⊕ Fin 2 × Fin 2;
+    let C := E → G;
+    let F := Fin 3 × Fin 2;
+    let I := F ⊕ V;
+    let O := I ⊕ Fin 3;
+    let z := fun g q e =>
+      match e with
+      | Sum.inl (x, y) => if x = 0 then g * (q (0, y))⁻¹ else if x = 1 then q (0, y) * (q (1, y))⁻¹ else q (1, y)
+      | Sum.inr (x, y) => q (x, y.castSucc) * (q (x, y.succ))⁻¹;
+    let src := fun e =>
+      match e with
+      | Sum.inl (x, y) => if x = 0 then none else if x = 1 then some (0, y) else some (1, y)
+      | Sum.inr (x, y) => some (x, y.castSucc);
+    let tgt := fun e =>
+      match e with
+      | Sum.inl (x, y) => if x = 0 then some (0, y) else if x = 1 then some (1, y) else none
+      | Sum.inr (x, y) => some (x, y.succ);
+    let action := fun v s c e => (if src e = some v then s else 1) * c e * if tgt e = some v then s⁻¹ else 1;
+    let word := fun p c =>
+      let y := p.2;
+      if p.1 = 0 then c (Sum.inl (0, y.castSucc)) * c (Sum.inr (0, y)) * (c (Sum.inl (0, y.succ)))⁻¹
+      else
+        if p.1 = 1 then
+          c (Sum.inl (1, y.castSucc)) * c (Sum.inr (1, y)) * (c (Sum.inl (1, y.succ)))⁻¹ * (c (Sum.inr (0, y)))⁻¹
+        else c (Sum.inl (2, y.castSucc)) * (c (Sum.inl (2, y.succ)))⁻¹ * (c (Sum.inr (1, y)))⁻¹;
+    let B := fun p c d => if c = d ∧ word p c = 1 then 1 else 0;
+    let avg := fun v J c d => (↑J.card)⁻¹ * ∑ s ∈ J, if c = action v s d then 1 else 0;
+    let membership := fun x c d => if c = d ∧ c (Sum.inl (x, 2)) ∈ _a then 1 else 0;
+    let outputChecks := fun i =>
+      match i with
+      | Sum.inl (Sum.inl p) => B p
+      | Sum.inl (Sum.inr v) => avg v (if v.2 = 2 then _a else Finset.univ)
+      | Sum.inr x => membership x;
+    let mixedTuples := {q | ∀ (x : Fin 2), q (x, 2) ∈ _a};
+    let VM := fun c h => 1 / 72 * ∑ q ∈ mixedTuples, if c = z (↑h) q then 1 else 0;
+    let J := fun v => if v.2 = 2 then _a else Finset.univ;
+    let alphabet := fun i =>
+      match i with
+      | Sum.inl (Sum.inl val) => Finset.univ
+      | Sum.inl (Sum.inr v) => J v
+      | Sum.inr val => _a;
+    let Ancilla := fun i => ↥(alphabet i);
+    let amplitude := fun i s =>
+      match i, s with
+      | Sum.inl (Sum.inr v), s => ↑(√↑(J v).card)⁻¹
+      | x, s => if ↑s = 1 then 1 else 0;
+    let fluxEdges := fun p =>
+      let y := p.2;
+      if p.1 = 0 then [(Sum.inl (0, y.castSucc), false), (Sum.inr (0, y), false), (Sum.inl (0, y.succ), true)]
+      else
+        if p.1 = 1 then
+          [(Sum.inl (1, y.castSucc), false), (Sum.inr (1, y), false), (Sum.inl (1, y.succ), true),
+            (Sum.inr (0, y), true)]
+        else [(Sum.inl (2, y.castSucc), false), (Sum.inl (2, y.succ), true), (Sum.inr (1, y), true)];
+    let vertexEdges := fun v =>
+      [(Sum.inl (v.1.castSucc, v.2), false), (Sum.inl (v.1.succ, v.2), true)] ++
+        if v.2 = 0 then [(Sum.inr (v.1, 0), true)]
+        else if v.2 = 1 then [(Sum.inr (v.1, 0), false), (Sum.inr (v.1, 1), true)] else [(Sum.inr (v.1, 1), false)];
+    let controls := fun i =>
+      match i with
+      | Sum.inl (Sum.inl p) => fluxEdges p
+      | Sum.inl (Sum.inr v) => vertexEdges v
+      | Sum.inr x => [(Sum.inl (x, 2), false)];
+    let gate := fun i t out inp =>
+      match i, out, inp with
+      | Sum.inl (Sum.inl val), out, inp =>
+        if out.1 = inp.1 ∧ ↑out.2 = ↑inp.2 * if t.2 = true then (inp.1 t.1)⁻¹ else inp.1 t.1 then 1 else 0
+      | Sum.inl (Sum.inr val), out, inp =>
+        if
+            out.2 = inp.2 ∧
+              out.1 = Function.update inp.1 t.1 (if t.2 = true then ↑inp.2 * inp.1 t.1 else inp.1 t.1 * (↑inp.2)⁻¹) then
+          1
+        else 0
+      | Sum.inr val, out, inp =>
+        if out.1 = inp.1 ∧ ↑out.2 = ↑inp.2 * if inp.1 t.1 ∈ _a then 1 else LCE63.a then 1 else 0;
+    let circuit := fun i => List.foldl (fun U t => gate i t * U) 1 (controls i);
+    let zero := fun i => ⟨1, ⋯⟩;
+    let Operator := Matrix C C ℂ;
+    let isUnitary := fun {n} [Fintype n] [DecidableEq n] U => U.conjTranspose * U = 1 ∧ U * U.conjTranspose = 1;
+    let Bases := (i : O) → Matrix (Ancilla i) (Ancilla i) ℂ;
+    let validBasis := fun basis =>
+      (∀ (i : O), isUnitary (basis i)) ∧
+        (∀ (i : O) (s : Ancilla i), basis i s (zero i) = amplitude i s) ∧
+          (∀ (p : F), basis (Sum.inl (Sum.inl p)) = 1) ∧ ∀ (x : Fin 3), basis (Sum.inr x) = 1;
+    let initialEmbedding := fun i out inp => if out = (inp, zero i) then 1 else 0;
+    let read := fun i s out inp => if inp = (out, s) then 1 else 0;
+    let liftBasis := fun i B out inp => if out.1 = inp.1 then B out.2 inp.2 else 0;
+    let coherent := fun basis i => (liftBasis i (basis i)).conjTranspose * circuit i * liftBasis i (basis i);
+    let fine := fun basis i s => read i s * coherent basis i * initialEmbedding i;
+    let order := Finset.univ.toList;
+    let FineRecord := (i : O) → Ancilla i;
+    let counted := fun basis κ => List.foldl (fun U i => fine basis i (κ i) * U) 1 order;
+    let BinaryRecord := O → Fin 2;
+    let joint := fun κ => List.foldl (fun U i => (if κ i = 0 then outputChecks i else 1 - outputChecks i) * U) 1 order;
+    let P := VM * VM.conjTranspose;
+    let subgroupZero := fun L => ⟨1, ⋯⟩;
+    let subgroupAmplitude := fun L => ↑⋯⁻¹;
+    let validSubgroupBasis := fun L B => ⋯ ∧ ⋯;
+    let subgroupInitialize := fun L out inp => ⋯;
+    let subgroupLift := ⋯;
+    ⋯
+Error: Application type mismatch: The argument
+  of_eq_true
+    (Eq.trans Finset.mem_insert._simp_1
+      (Eq.trans (congr (congrArg Or (eq_self 1)) Finset.mem_singleton._simp_1) (true_or (1 = LCE63.a))))
+has type
+  1 ∈ {1, LCE63.a}
+but is expected to have type
+  1 ∈ _a
+in the application
+  Eq.mpr (id (congrFun' (congrArg Membership.mem (ite_eq_left h✝)) 1))
+    (of_eq_true
+      (Eq.trans Finset.mem_insert._simp_1
+        (Eq.trans (congr (congrArg Or (eq_self 1)) Finset.mem_singleton._simp_1) (true_or (1 = LCE63.a)))))
+
+Explanation: The rewrite tactic rewrites an expression 'e' using an equality 'a = b' by the following process. First, it looks for all 'a' in 'e'. Second, it tries to abstract these occurrences of 'a' to create a function 'm := fun _a => ...', called the *motive*, with the property that 'm a' is definitionally equal to 'e'. Third, we observe that 'congrArg' implies that 'm a = m b', which can be used with lemmas such as 'Eq.mpr' to change the goal. However, if 'e' depends on specific properties of 'a', then the motive 'm' might not typecheck.
+
+Possible solutions: use rewrite's 'occs' configuration option to limit which occurrences are rewritten, or use 'simp' or 'conv' mode, which have strategies for certain kinds of dependencies (these tactics can handle proofs and 'Decidable' instances whose types depend on the rewritten term, and 'simp' can apply user-defined '@[congr]' theorems as well).
+
+G : Type := Equiv.Perm (Fin 3)
+a : G := Equiv.swap 0 1
+h_a : a = LCE63.a
+H : Finset G := {1, LCE63.a}
+h_H : H = LCE63.H
+⊢ let M := ↥H;
+  let V := Fin 2 × Fin 3;
+  let Q := V → G;
+  let E := Fin 3 × Fin 3 ⊕ Fin 2 × Fin 2;
+  let C := E → G;
+  let F := Fin 3 × Fin 2;
+  let I := F ⊕ V;
+  let O := I ⊕ Fin 3;
+  let z := fun g q e =>
+    match e with
+    | Sum.inl (x, y) => if x = 0 then g * (q (0, y))⁻¹ else if x = 1 then q (0, y) * (q (1, y))⁻¹ else q (1, y)
+    | Sum.inr (x, y) => q (x, y.castSucc) * (q (x, y.succ))⁻¹;
+  let src := fun e =>
+    match e with
+    | Sum.inl (x, y) => if x = 0 then none else if x = 1 then some (0, y) else some (1, y)
+    | Sum.inr (x, y) => some (x, y.castSucc);
+  let tgt := fun e =>
+    match e with
+    | Sum.inl (x, y) => if x = 0 then some (0, y) else if x = 1 then some (1, y) else none
+    | Sum.inr (x, y) => some (x, y.succ);
+  let action := fun v s c e => (if src e = some v then s else 1) * c e * if tgt e = some v then s⁻¹ else 1;
+  let word := fun p c =>
+    let y := p.2;
+    if p.1 = 0 then c (Sum.inl (0, y.castSucc)) * c (Sum.inr (0, y)) * (c (Sum.inl (0, y.succ)))⁻¹
+    else
+      if p.1 = 1 then
+        c (Sum.inl (1, y.castSucc)) * c (Sum.inr (1, y)) * (c (Sum.inl (1, y.succ)))⁻¹ * (c (Sum.inr (0, y)))⁻¹
+      else c (Sum.inl (2, y.castSucc)) * (c (Sum.inl (2, y.succ)))⁻¹ * (c (Sum.inr (1, y)))⁻¹;
+  let B := fun p c d => if c = d ∧ word p c = 1 then 1 else 0;
+  let avg := fun v J c d => (↑J.card)⁻¹ * ∑ s ∈ J, if c = action v s d then 1 else 0;
+  let membership := fun x c d => if c = d ∧ c (Sum.inl (x, 2)) ∈ H then 1 else 0;
+  let outputChecks := fun i =>
+    match i with
+    | Sum.inl (Sum.inl p) => B p
+    | Sum.inl (Sum.inr v) => avg v (if v.2 = 2 then H else Finset.univ)
+    | Sum.inr x => membership x;
+  let mixedTuples := {q | ∀ (x : Fin 2), q (x, 2) ∈ H};
+  let VM := fun c h => 1 / 72 * ∑ q ∈ mixedTuples, if c = z (↑h) q then 1 else 0;
+  let J := fun v => if v.2 = 2 then H else Finset.univ;
+  let alphabet := fun i =>
+    match i with
+    | Sum.inl (Sum.inl val) => Finset.univ
+    | Sum.inl (Sum.inr v) => J v
+    | Sum.inr val => H;
+  let Ancilla := fun i => ↥(alphabet i);
+  let amplitude := fun i s =>
+    match i, s with
+    | Sum.inl (Sum.inr v), s => ↑(√↑(J v).card)⁻¹
+    | x, s => if ↑s = 1 then 1 else 0;
+  let fluxEdges := fun p =>
+    let y := p.2;
+    if p.1 = 0 then [(Sum.inl (0, y.castSucc), false), (Sum.inr (0, y), false), (Sum.inl (0, y.succ), true)]
+    else
+      if p.1 = 1 then
+        [(Sum.inl (1, y.castSucc), false), (Sum.inr (1, y), false), (Sum.inl (1, y.succ), true), (Sum.inr (0, y), true)]
+      else [(Sum.inl (2, y.castSucc), false), (Sum.inl (2, y.succ), true), (Sum.inr (1, y), true)];
+  let vertexEdges := fun v =>
+    [(Sum.inl (v.1.castSucc, v.2), false), (Sum.inl (v.1.succ, v.2), true)] ++
+      if v.2 = 0 then [(Sum.inr (v.1, 0), true)]
+      else if v.2 = 1 then [(Sum.inr (v.1, 0), false), (Sum.inr (v.1, 1), true)] else [(Sum.inr (v.1, 1), false)];
+  let controls := fun i =>
+    match i with
+    | Sum.inl (Sum.inl p) => fluxEdges p
+    | Sum.inl (Sum.inr v) => vertexEdges v
+    | Sum.inr x => [(Sum.inl (x, 2), false)];
+  let gate := fun i t out inp =>
+    match i, out, inp with
+    | Sum.inl (Sum.inl val), out, inp =>
+      if out.1 = inp.1 ∧ ↑out.2 = ↑inp.2 * if t.2 = true then (inp.1 t.1)⁻¹ else inp.1 t.1 then 1 else 0
+    | Sum.inl (Sum.inr val), out, inp =>
+      if
+          out.2 = inp.2 ∧
+            out.1 = Function.update inp.1 t.1 (if t.2 = true then ↑inp.2 * inp.1 t.1 else inp.1 t.1 * (↑inp.2)⁻¹) then
+        1
+      else 0
+    | Sum.inr val, out, inp => if out.1 = inp.1 ∧ ↑out.2 = ↑inp.2 * if inp.1 t.1 ∈ H then 1 else LCE63.a then 1 else 0;
+  let circuit := fun i => List.foldl (fun U t => gate i t * U) 1 (controls i);
+  let zero := fun i => ⟨1, ⋯⟩;
+  let Operator := Matrix C C ℂ;
+  let isUnitary := fun {n} [Fintype n] [DecidableEq n] U => U.conjTranspose * U = 1 ∧ U * U.conjTranspose = 1;
+  let Bases := (i : O) → Matrix (Ancilla i) (Ancilla i) ℂ;
+  let validBasis := fun basis =>
+    (∀ (i : O), isUnitary (basis i)) ∧
+      (∀ (i : O) (s : Ancilla i), basis i s (zero i) = amplitude i s) ∧
+        (∀ (p : F), basis (Sum.inl (Sum.inl p)) = 1) ∧ ∀ (x : Fin 3), basis (Sum.inr x) = 1;
+  let initialEmbedding := fun i out inp => if out = (inp, zero i) then 1 else 0;
+  let read := fun i s out inp => if inp = (out, s) then 1 else 0;
+  let liftBasis := fun i B out inp => if out.1 = inp.1 then B out.2 inp.2 else 0;
+  let coherent := fun basis i => (liftBasis i (basis i)).conjTranspose * circuit i * liftBasis i (basis i);
+  let fine := fun basis i s => read i s * coherent basis i * initialEmbedding i;
+  let order := Finset.univ.toList;
+  let FineRecord := (i : O) → Ancilla i;
+  let counted := fun basis κ => List.foldl (fun U i => fine basis i (κ i) * U) 1 order;
+  let BinaryRecord := O → Fin 2;
+  let joint := fun κ => List.foldl (fun U i => (if κ i = 0 then outputChecks i else 1 - outputChecks i) * U) 1 order;
+  let P := VM * VM.conjTranspose;
+  let subgroupZero := fun L => ⟨1, ⋯⟩;
+  let subgroupAmplitude := fun L => ↑(√⋯)⁻¹;
+  let validSubgroupBasis := fun L B => isUnitary B ∧ ∀ (s : ⋯), B s (subgroupZero L) = subgroupAmplitude L;
+  let subgroupInitialize := fun L out inp => if ⋯ then 1 else 0;
+  let subgroupLift := fun L B out inp => ⋯;
+  let controlledGauge := ⋯;
+  ⋯
+
+Note: The target expression is not type-correct under the `implicit` transparency level, which may have triggered the failure. This is usually caused by unfolding of semireducible definitions in prior tactic steps. Use `set_option linter.tacticCheckInstances true` to investigate the source of the issue.
+Full error:
+  invalid let declaration, term
+    fun p c d => if c = d ∧ word p c = 1 then 1 else 0
+  has type
+    F → C → C → ℂ
+  but is expected to have type
+    F → Matrix C C ℂ
+research/binary-export-independent/Independent.lean:1178:18: warning: This simp argument is unused:
+  LocalChecks13.univ_fintype
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [a, LocalChecks13.mul_fintype, LocalChecks13.one_decider, LocalChecks13.ite_decider,
+    LocalChecks13.swap_decider, LocalChecks13.insert_decider, VertexOrbits13.filter_decider]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/binary-export-independent/Independent.lean:1178:46: warning: This simp argument is unused:
+  LocalChecks13.mul_fintype
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [a, LocalChecks13.univ_fintype, LocalChecks13.one_decider, LocalChecks13.ite_decider,
+    LocalChecks13.swap_decider, LocalChecks13.insert_decider, VertexOrbits13.filter_decider]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/binary-export-independent/Independent.lean:1179:6: warning: This simp argument is unused:
+  LocalChecks13.one_decider
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [a, LocalChecks13.univ_fintype, LocalChecks13.mul_fintype, LocalChecks13.ite_decider,
+    LocalChecks13.swap_decider, LocalChecks13.insert_decider, VertexOrbits13.filter_decider]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/binary-export-independent/Independent.lean:1179:33: warning: This simp argument is unused:
+  LocalChecks13.ite_decider
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [a, LocalChecks13.univ_fintype, LocalChecks13.mul_fintype, LocalChecks13.one_decider,
+    LocalChecks13.swap_decider, LocalChecks13.insert_decider, VertexOrbits13.filter_decider]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/binary-export-independent/Independent.lean:1180:34: warning: This simp argument is unused:
+  LocalChecks13.insert_decider
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [a, LocalChecks13.univ_fintype, LocalChecks13.mul_fintype, LocalChecks13.one_decider,
+    LocalChecks13.ite_decider, LocalChecks13.swap_decider, VertexOrbits13.filter_decider]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/binary-export-independent/Independent.lean:1181:6: warning: This simp argument is unused:
+  VertexOrbits13.filter_decider
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [a, LocalChecks13.univ_fintype, LocalChecks13.mul_fintype, LocalChecks13.one_decider,
+    LocalChecks13.ite_decider, LocalChecks13.swap_decider, LocalChecks13.insert_decider]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/binary-export-independent/Independent.lean:1186:18: warning: This simp argument is unused:
+  LocalChecks13.univ_fintype
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [H, LocalChecks13.mul_fintype, LocalChecks13.one_decider, LocalChecks13.ite_decider,
+    LocalChecks13.swap_decider, LocalChecks13.insert_decider, VertexOrbits13.filter_decider]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/binary-export-independent/Independent.lean:1186:46: warning: This simp argument is unused:
+  LocalChecks13.mul_fintype
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [H, LocalChecks13.univ_fintype, LocalChecks13.one_decider, LocalChecks13.ite_decider,
+    LocalChecks13.swap_decider, LocalChecks13.insert_decider, VertexOrbits13.filter_decider]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/binary-export-independent/Independent.lean:1187:6: warning: This simp argument is unused:
+  LocalChecks13.one_decider
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [H, LocalChecks13.univ_fintype, LocalChecks13.mul_fintype, LocalChecks13.ite_decider,
+    LocalChecks13.swap_decider, LocalChecks13.insert_decider, VertexOrbits13.filter_decider]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/binary-export-independent/Independent.lean:1187:33: warning: This simp argument is unused:
+  LocalChecks13.ite_decider
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [H, LocalChecks13.univ_fintype, LocalChecks13.mul_fintype, LocalChecks13.one_decider,
+    LocalChecks13.swap_decider, LocalChecks13.insert_decider, VertexOrbits13.filter_decider]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/binary-export-independent/Independent.lean:1188:6: warning: This simp argument is unused:
+  LocalChecks13.swap_decider
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [H, LocalChecks13.univ_fintype, LocalChecks13.mul_fintype, LocalChecks13.one_decider,
+    LocalChecks13.ite_decider, LocalChecks13.insert_decider, VertexOrbits13.filter_decider]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/binary-export-independent/Independent.lean:1189:6: warning: This simp argument is unused:
+  VertexOrbits13.filter_decider
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [H, LocalChecks13.univ_fintype, LocalChecks13.mul_fintype, LocalChecks13.one_decider,
+    LocalChecks13.ite_decider, LocalChecks13.swap_decider, LocalChecks13.insert_decider]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'BinaryLudersVerifierAndCompletionDistinction' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'BLD.proved' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,1 @@
+CombinedExact.lean check terminated with SIGTERM at parent steering to focus exclusively on first-conjunct assembly and leave subgroup half to native helper4. It is not a successful check or endpoint proof. Actual process exit is in combined-exit.txt.

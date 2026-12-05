@@ -1,0 +1,598 @@
+by
+  intro G
+  intro a
+  have h_a : a = LCE63.a := by
+    delta LCE63.a
+    simp only [a, LocalChecks13.univ_fintype, LocalChecks13.mul_fintype,
+      LocalChecks13.one_decider, LocalChecks13.ite_decider,
+      LocalChecks13.swap_decider, LocalChecks13.insert_decider,
+      VertexOrbits13.filter_decider]
+  erw [h_a]
+  intro H
+  have h_H : H = LCE63.H := by
+    delta LCE63.H
+    simp only [H, LocalChecks13.univ_fintype, LocalChecks13.mul_fintype,
+      LocalChecks13.one_decider, LocalChecks13.ite_decider,
+      LocalChecks13.swap_decider, LocalChecks13.insert_decider,
+      VertexOrbits13.filter_decider]
+  erw [h_H]
+  intro M
+  intro V
+  intro Q
+  intro E
+  intro C
+  intro F
+  intro I
+  intro O
+  intro z
+  have h_z : z = LCE63.z := by
+    delta LCE63.z
+    funext g q e
+    rcases e with ⟨x,y⟩ | ⟨x,y⟩ <;>
+    simp only [z, LocalChecks13.univ_fintype, LocalChecks13.mul_fintype,
+      LocalChecks13.one_decider, LocalChecks13.ite_decider,
+      LocalChecks13.swap_decider, LocalChecks13.insert_decider,
+      VertexOrbits13.filter_decider]
+  erw [h_z]
+  intro src
+  have h_src : src = LCE63.src := by
+    delta LCE63.src
+    funext e
+    rcases e with ⟨x,y⟩ | ⟨x,y⟩ <;>
+    simp only [src, LocalChecks13.univ_fintype, LocalChecks13.mul_fintype,
+      LocalChecks13.one_decider, LocalChecks13.ite_decider,
+      LocalChecks13.swap_decider, LocalChecks13.insert_decider,
+      VertexOrbits13.filter_decider]
+  erw [h_src]
+  intro tgt
+  have h_tgt : tgt = LCE63.tgt := by
+    delta LCE63.tgt
+    funext e
+    rcases e with ⟨x,y⟩ | ⟨x,y⟩ <;>
+    simp only [tgt, LocalChecks13.univ_fintype, LocalChecks13.mul_fintype,
+      LocalChecks13.one_decider, LocalChecks13.ite_decider,
+      LocalChecks13.swap_decider, LocalChecks13.insert_decider,
+      VertexOrbits13.filter_decider]
+  erw [h_tgt]
+  intro action
+  have h_action : action = LCE63.action := by
+    delta LCE63.action
+    funext v s c e
+    simp only [action, LocalChecks13.univ_fintype, LocalChecks13.mul_fintype,
+      LocalChecks13.one_decider, LocalChecks13.ite_decider,
+      LocalChecks13.swap_decider, LocalChecks13.insert_decider,
+      VertexOrbits13.filter_decider]
+  erw [h_action]
+  intro word
+  have h_word : word = LCE63.word := by
+    delta LCE63.word
+    funext p c
+    simp only [word, LocalChecks13.univ_fintype, LocalChecks13.mul_fintype,
+      LocalChecks13.one_decider, LocalChecks13.ite_decider,
+      LocalChecks13.swap_decider, LocalChecks13.insert_decider,
+      VertexOrbits13.filter_decider]
+  erw [h_word]
+  intro B
+  have h_B : B = LCE63.B := by
+    delta LCE63.B
+    funext p c d
+    simp only [B, LocalChecks13.univ_fintype, LocalChecks13.mul_fintype,
+      LocalChecks13.one_decider, LocalChecks13.ite_decider,
+      LocalChecks13.swap_decider, LocalChecks13.insert_decider,
+      VertexOrbits13.filter_decider]
+  erw [h_B]
+  intro avg
+  have h_avg : avg = LCE63.avg := by
+    delta LCE63.avg
+    funext v S c d
+    simp only [avg, LocalChecks13.univ_fintype, LocalChecks13.mul_fintype,
+      LocalChecks13.one_decider, LocalChecks13.ite_decider,
+      LocalChecks13.swap_decider, LocalChecks13.insert_decider,
+      VertexOrbits13.filter_decider]
+    all_goals repeat' first
+      | exact Subsingleton.elim _ _
+      | rfl
+      | fail_if_no_progress congr! (config := {closePre := false, closePost := false, transparency := .default, typeEqs := true}) 1
+      | split
+  erw [h_avg]
+  intro membership
+  have h_membership : membership = LCE63.membership := by
+    delta LCE63.membership
+    funext x c d
+    simp only [membership, LocalChecks13.univ_fintype, LocalChecks13.mul_fintype,
+      LocalChecks13.one_decider, LocalChecks13.ite_decider,
+      LocalChecks13.swap_decider, LocalChecks13.insert_decider,
+      VertexOrbits13.filter_decider]
+  erw [h_membership]
+  intro outputChecks
+  have h_outputChecks : outputChecks = LCE63.outputChecks := by
+    delta LCE63.outputChecks
+    funext i
+    rcases i with ((p | v) | x) <;>
+    simp only [outputChecks, LocalChecks13.univ_fintype, LocalChecks13.mul_fintype,
+      LocalChecks13.one_decider, LocalChecks13.ite_decider,
+      LocalChecks13.swap_decider, LocalChecks13.insert_decider,
+      VertexOrbits13.filter_decider]
+  erw [h_outputChecks]
+  intro mixedTuples
+  have h_mixedTuples : mixedTuples = LCE63.mixedTuples := by
+    delta LCE63.mixedTuples
+    simp only [mixedTuples, LocalChecks13.univ_fintype, LocalChecks13.mul_fintype,
+      LocalChecks13.one_decider, LocalChecks13.ite_decider,
+      LocalChecks13.swap_decider, LocalChecks13.insert_decider,
+      VertexOrbits13.filter_decider]
+    all_goals repeat' first
+      | exact Subsingleton.elim _ _
+      | rfl
+      | fail_if_no_progress congr! (config := {closePre := false, closePost := false, transparency := .default, typeEqs := true}) 1
+      | split
+  erw [h_mixedTuples]
+  intro VM
+  have h_VM : VM = LCE63.VM := by
+    delta LCE63.VM
+    funext c h
+    simp only [VM, LocalChecks13.univ_fintype, LocalChecks13.mul_fintype,
+      LocalChecks13.one_decider, LocalChecks13.ite_decider,
+      LocalChecks13.swap_decider, LocalChecks13.insert_decider,
+      VertexOrbits13.filter_decider]
+    all_goals repeat' first
+      | exact Subsingleton.elim _ _
+      | rfl
+      | fail_if_no_progress congr! (config := {closePre := false, closePost := false, transparency := .default, typeEqs := true}) 1
+      | split
+  erw [h_VM]
+  intro J
+  have h_J : J = LCE63.J := by
+    delta LCE63.J
+    funext v
+    simp only [J, LocalChecks13.univ_fintype, LocalChecks13.mul_fintype,
+      LocalChecks13.one_decider, LocalChecks13.ite_decider,
+      LocalChecks13.swap_decider, LocalChecks13.insert_decider,
+      VertexOrbits13.filter_decider]
+  erw [h_J]
+  intro alphabet
+  have h_alphabet : alphabet = LCE63.alphabet := by
+    delta LCE63.alphabet
+    funext i
+    rcases i with ((p | v) | x) <;>
+    simp only [alphabet, LocalChecks13.univ_fintype, LocalChecks13.mul_fintype,
+      LocalChecks13.one_decider, LocalChecks13.ite_decider,
+      LocalChecks13.swap_decider, LocalChecks13.insert_decider,
+      VertexOrbits13.filter_decider]
+  erw [h_alphabet]
+  intro Ancilla
+  intro amplitude
+  have h_amplitude : amplitude = LCE63.amplitude := by
+    delta LCE63.amplitude
+    funext i s
+    rcases i with ((p | v) | x) <;>
+    simp only [amplitude, LocalChecks13.univ_fintype, LocalChecks13.mul_fintype,
+      LocalChecks13.one_decider, LocalChecks13.ite_decider,
+      LocalChecks13.swap_decider, LocalChecks13.insert_decider,
+      VertexOrbits13.filter_decider]
+  erw [h_amplitude]
+  intro fluxEdges
+  have h_fluxEdges : fluxEdges = LCE63.fluxEdges := by
+    delta LCE63.fluxEdges
+    funext p
+    simp only [fluxEdges, LocalChecks13.univ_fintype, LocalChecks13.mul_fintype,
+      LocalChecks13.one_decider, LocalChecks13.ite_decider,
+      LocalChecks13.swap_decider, LocalChecks13.insert_decider,
+      VertexOrbits13.filter_decider]
+  erw [h_fluxEdges]
+  intro vertexEdges
+  have h_vertexEdges : vertexEdges = LCE63.vertexEdges := by
+    delta LCE63.vertexEdges
+    funext v
+    simp only [vertexEdges, LocalChecks13.univ_fintype, LocalChecks13.mul_fintype,
+      LocalChecks13.one_decider, LocalChecks13.ite_decider,
+      LocalChecks13.swap_decider, LocalChecks13.insert_decider,
+      VertexOrbits13.filter_decider]
+  erw [h_vertexEdges]
+  intro controls
+  have h_controls : controls = LCE63.controls := by
+    delta LCE63.controls
+    funext i
+    rcases i with ((p | v) | x) <;>
+    simp only [controls, LocalChecks13.univ_fintype, LocalChecks13.mul_fintype,
+      LocalChecks13.one_decider, LocalChecks13.ite_decider,
+      LocalChecks13.swap_decider, LocalChecks13.insert_decider,
+      VertexOrbits13.filter_decider]
+  erw [h_controls]
+  intro gate
+  have h_gate : gate = LCE63.gate := by
+    delta LCE63.gate
+    funext i t out inp
+    rcases i with ((p | v) | x) <;>
+    simp only [gate, LocalChecks13.univ_fintype, LocalChecks13.mul_fintype,
+      LocalChecks13.one_decider, LocalChecks13.ite_decider,
+      LocalChecks13.swap_decider, LocalChecks13.insert_decider,
+      VertexOrbits13.filter_decider]
+    all_goals repeat' first
+      | exact Subsingleton.elim _ _
+      | rfl
+      | fail_if_no_progress congr! (config := {closePre := false, closePost := false, transparency := .default, typeEqs := true}) 1
+      | split
+  erw [h_gate]
+  intro circuit
+  have h_circuit : circuit = LCE63.circuit := by
+    delta LCE63.circuit
+    funext i
+    simp only [circuit, LocalChecks13.univ_fintype, LocalChecks13.mul_fintype,
+      LocalChecks13.one_decider, LocalChecks13.ite_decider,
+      LocalChecks13.swap_decider, LocalChecks13.insert_decider,
+      VertexOrbits13.filter_decider]
+    all_goals repeat' first
+      | exact Subsingleton.elim _ _
+      | rfl
+      | fail_if_no_progress congr! (config := {closePre := false, closePost := false, transparency := .default, typeEqs := true}) 1
+      | split
+  erw [h_circuit]
+  intro zero
+  have h_zero : zero = BLD.zero := by
+    delta BLD.zero
+    funext i
+    apply Subtype.ext
+    rfl
+  erw [h_zero]
+  intro Operator
+  intro isUnitary
+  have h_isUnitary : @isUnitary = @BLD.isUnitary := by
+    delta BLD.isUnitary
+    funext n inst inst U
+    simp only [isUnitary, LocalChecks13.univ_fintype, LocalChecks13.mul_fintype,
+      LocalChecks13.one_decider, LocalChecks13.ite_decider,
+      LocalChecks13.swap_decider, LocalChecks13.insert_decider,
+      VertexOrbits13.filter_decider]
+    all_goals repeat' first
+      | exact Subsingleton.elim _ _
+      | rfl
+      | fail_if_no_progress congr! (config := {closePre := false, closePost := false, transparency := .default, typeEqs := true}) 1
+      | split
+  erw [h_isUnitary]
+  intro Bases
+  intro validBasis
+  have h_validBasis : validBasis = BLD.validBasis := by
+    delta BLD.validBasis
+    funext basis
+    simp only [validBasis, LocalChecks13.univ_fintype, LocalChecks13.mul_fintype,
+      LocalChecks13.one_decider, LocalChecks13.ite_decider,
+      LocalChecks13.swap_decider, LocalChecks13.insert_decider,
+      VertexOrbits13.filter_decider]
+    all_goals repeat' first
+      | exact Subsingleton.elim _ _
+      | rfl
+      | fail_if_no_progress congr! (config := {closePre := false, closePost := false, transparency := .default, typeEqs := true}) 1
+      | split
+  erw [h_validBasis]
+  intro initialEmbedding
+  have h_initialEmbedding : initialEmbedding = BLD.initialEmbedding := by
+    delta BLD.initialEmbedding
+    funext i out inp
+    simp only [initialEmbedding, LocalChecks13.univ_fintype, LocalChecks13.mul_fintype,
+      LocalChecks13.one_decider, LocalChecks13.ite_decider,
+      LocalChecks13.swap_decider, LocalChecks13.insert_decider,
+      VertexOrbits13.filter_decider]
+    all_goals repeat' first
+      | exact Subsingleton.elim _ _
+      | rfl
+      | fail_if_no_progress congr! (config := {closePre := false, closePost := false, transparency := .default, typeEqs := true}) 1
+      | split
+  erw [h_initialEmbedding]
+  intro read
+  have h_read : read = BLD.read := by
+    delta BLD.read
+    funext i s out inp
+    simp only [read, LocalChecks13.univ_fintype, LocalChecks13.mul_fintype,
+      LocalChecks13.one_decider, LocalChecks13.ite_decider,
+      LocalChecks13.swap_decider, LocalChecks13.insert_decider,
+      VertexOrbits13.filter_decider]
+    all_goals repeat' first
+      | exact Subsingleton.elim _ _
+      | rfl
+      | fail_if_no_progress congr! (config := {closePre := false, closePost := false, transparency := .default, typeEqs := true}) 1
+      | split
+  erw [h_read]
+  intro liftBasis
+  have h_liftBasis : liftBasis = BLD.liftBasis := by
+    delta BLD.liftBasis
+    funext i B out inp
+    simp only [liftBasis, LocalChecks13.univ_fintype, LocalChecks13.mul_fintype,
+      LocalChecks13.one_decider, LocalChecks13.ite_decider,
+      LocalChecks13.swap_decider, LocalChecks13.insert_decider,
+      VertexOrbits13.filter_decider]
+    all_goals repeat' first
+      | exact Subsingleton.elim _ _
+      | rfl
+      | fail_if_no_progress congr! (config := {closePre := false, closePost := false, transparency := .default, typeEqs := true}) 1
+      | split
+  erw [h_liftBasis]
+  intro coherent
+  have h_coherent : coherent = BLD.coherent := by
+    delta BLD.coherent
+    funext basis i
+    simp only [coherent, LocalChecks13.univ_fintype, LocalChecks13.mul_fintype,
+      LocalChecks13.one_decider, LocalChecks13.ite_decider,
+      LocalChecks13.swap_decider, LocalChecks13.insert_decider,
+      VertexOrbits13.filter_decider]
+    all_goals repeat' first
+      | exact Subsingleton.elim _ _
+      | rfl
+      | fail_if_no_progress congr! (config := {closePre := false, closePost := false, transparency := .default, typeEqs := true}) 1
+      | split
+  erw [h_coherent]
+  intro fine
+  have h_fine : fine = BLD.fine := by
+    delta BLD.fine
+    funext basis i s
+    simp only [fine, LocalChecks13.univ_fintype, LocalChecks13.mul_fintype,
+      LocalChecks13.one_decider, LocalChecks13.ite_decider,
+      LocalChecks13.swap_decider, LocalChecks13.insert_decider,
+      VertexOrbits13.filter_decider]
+    all_goals repeat' first
+      | exact Subsingleton.elim _ _
+      | rfl
+      | fail_if_no_progress congr! (config := {closePre := false, closePost := false, transparency := .default, typeEqs := true}) 1
+      | split
+  erw [h_fine]
+  intro order
+  have h_order : order = LCE63.order := by
+    delta LCE63.order
+    simp only [order, LocalChecks13.univ_fintype, LocalChecks13.mul_fintype,
+      LocalChecks13.one_decider, LocalChecks13.ite_decider,
+      LocalChecks13.swap_decider, LocalChecks13.insert_decider,
+      VertexOrbits13.filter_decider]
+    all_goals repeat' first
+      | exact Subsingleton.elim _ _
+      | rfl
+      | fail_if_no_progress congr! (config := {closePre := false, closePost := false, transparency := .default, typeEqs := true}) 1
+      | split
+  erw [h_order]
+  intro FineRecord
+  intro counted
+  have h_counted : counted = BLD.counted := by
+    delta BLD.counted
+    funext basis k
+    simp only [counted, LocalChecks13.univ_fintype, LocalChecks13.mul_fintype,
+      LocalChecks13.one_decider, LocalChecks13.ite_decider,
+      LocalChecks13.swap_decider, LocalChecks13.insert_decider,
+      VertexOrbits13.filter_decider]
+    all_goals repeat' first
+      | exact Subsingleton.elim _ _
+      | rfl
+      | fail_if_no_progress congr! (config := {closePre := false, closePost := false, transparency := .default, typeEqs := true}) 1
+      | split
+  erw [h_counted]
+  intro BinaryRecord
+  intro joint
+  have h_joint : joint = BLD.joint := by
+    delta BLD.joint
+    funext k
+    simp only [joint, LocalChecks13.univ_fintype, LocalChecks13.mul_fintype,
+      LocalChecks13.one_decider, LocalChecks13.ite_decider,
+      LocalChecks13.swap_decider, LocalChecks13.insert_decider,
+      VertexOrbits13.filter_decider]
+    all_goals repeat' first
+      | exact Subsingleton.elim _ _
+      | rfl
+      | fail_if_no_progress congr! (config := {closePre := false, closePost := false, transparency := .default, typeEqs := true}) 1
+      | split
+  erw [h_joint]
+  intro P
+  have h_P : P = BLD.P := by
+    delta BLD.P
+    simp only [P, LocalChecks13.univ_fintype, LocalChecks13.mul_fintype,
+      LocalChecks13.one_decider, LocalChecks13.ite_decider,
+      LocalChecks13.swap_decider, LocalChecks13.insert_decider,
+      VertexOrbits13.filter_decider]
+    all_goals repeat' first
+      | exact Subsingleton.elim _ _
+      | rfl
+      | fail_if_no_progress congr! (config := {closePre := false, closePost := false, transparency := .default, typeEqs := true}) 1
+      | split
+  erw [h_P]
+  intro subgroupZero
+  have h_subgroupZero : subgroupZero = BLD.subgroupZero := by
+    delta BLD.subgroupZero
+    funext L
+    simp only [subgroupZero, LocalChecks13.univ_fintype, LocalChecks13.mul_fintype,
+      LocalChecks13.one_decider, LocalChecks13.ite_decider,
+      LocalChecks13.swap_decider, LocalChecks13.insert_decider,
+      VertexOrbits13.filter_decider]
+    all_goals repeat' first
+      | exact Subsingleton.elim _ _
+      | rfl
+      | fail_if_no_progress congr! (config := {closePre := false, closePost := false, transparency := .default, typeEqs := true}) 1
+      | split
+  erw [h_subgroupZero]
+  intro subgroupAmplitude
+  have h_subgroupAmplitude : subgroupAmplitude = BLD.subgroupAmplitude := by
+    delta BLD.subgroupAmplitude
+    funext L
+    simp only [subgroupAmplitude, LocalChecks13.univ_fintype, LocalChecks13.mul_fintype,
+      LocalChecks13.one_decider, LocalChecks13.ite_decider,
+      LocalChecks13.swap_decider, LocalChecks13.insert_decider,
+      VertexOrbits13.filter_decider]
+    all_goals repeat' first
+      | exact Subsingleton.elim _ _
+      | rfl
+      | fail_if_no_progress congr! (config := {closePre := false, closePost := false, transparency := .default, typeEqs := true}) 1
+      | split
+  erw [h_subgroupAmplitude]
+  intro validSubgroupBasis
+  have h_validSubgroupBasis : validSubgroupBasis = BLD.validSubgroupBasis := by
+    delta BLD.validSubgroupBasis
+    funext L B
+    simp only [validSubgroupBasis, LocalChecks13.univ_fintype, LocalChecks13.mul_fintype,
+      LocalChecks13.one_decider, LocalChecks13.ite_decider,
+      LocalChecks13.swap_decider, LocalChecks13.insert_decider,
+      VertexOrbits13.filter_decider]
+    all_goals repeat' first
+      | exact Subsingleton.elim _ _
+      | rfl
+      | fail_if_no_progress congr! (config := {closePre := false, closePost := false, transparency := .default, typeEqs := true}) 1
+      | split
+  erw [h_validSubgroupBasis]
+  intro subgroupInitialize
+  have h_subgroupInitialize : subgroupInitialize = BLD.subgroupInitialize := by
+    delta BLD.subgroupInitialize
+    funext L out inp
+    simp only [subgroupInitialize, LocalChecks13.univ_fintype, LocalChecks13.mul_fintype,
+      LocalChecks13.one_decider, LocalChecks13.ite_decider,
+      LocalChecks13.swap_decider, LocalChecks13.insert_decider,
+      VertexOrbits13.filter_decider]
+    all_goals repeat' first
+      | exact Subsingleton.elim _ _
+      | rfl
+      | fail_if_no_progress congr! (config := {closePre := false, closePost := false, transparency := .default, typeEqs := true}) 1
+      | split
+  erw [h_subgroupInitialize]
+  intro subgroupLift
+  have h_subgroupLift : subgroupLift = BLD.subgroupLift := by
+    delta BLD.subgroupLift
+    funext L B out inp
+    simp only [subgroupLift, LocalChecks13.univ_fintype, LocalChecks13.mul_fintype,
+      LocalChecks13.one_decider, LocalChecks13.ite_decider,
+      LocalChecks13.swap_decider, LocalChecks13.insert_decider,
+      VertexOrbits13.filter_decider]
+    all_goals repeat' first
+      | exact Subsingleton.elim _ _
+      | rfl
+      | fail_if_no_progress congr! (config := {closePre := false, closePost := false, transparency := .default, typeEqs := true}) 1
+      | split
+  erw [h_subgroupLift]
+  intro controlledGauge
+  have h_controlledGauge : controlledGauge = BLD.controlledGauge := by
+    delta BLD.controlledGauge
+    funext L v out inp
+    simp only [controlledGauge, LocalChecks13.univ_fintype, LocalChecks13.mul_fintype,
+      LocalChecks13.one_decider, LocalChecks13.ite_decider,
+      LocalChecks13.swap_decider, LocalChecks13.insert_decider,
+      VertexOrbits13.filter_decider]
+    all_goals repeat' first
+      | exact Subsingleton.elim _ _
+      | rfl
+      | fail_if_no_progress congr! (config := {closePre := false, closePost := false, transparency := .default, typeEqs := true}) 1
+      | split
+  erw [h_controlledGauge]
+  intro subgroupCoherent
+  have h_subgroupCoherent : subgroupCoherent = BLD.subgroupCoherent := by
+    delta BLD.subgroupCoherent
+    funext L B v
+    simp only [subgroupCoherent, LocalChecks13.univ_fintype, LocalChecks13.mul_fintype,
+      LocalChecks13.one_decider, LocalChecks13.ite_decider,
+      LocalChecks13.swap_decider, LocalChecks13.insert_decider,
+      VertexOrbits13.filter_decider]
+    all_goals repeat' first
+      | exact Subsingleton.elim _ _
+      | rfl
+      | fail_if_no_progress congr! (config := {closePre := false, closePost := false, transparency := .default, typeEqs := true}) 1
+      | split
+  erw [h_subgroupCoherent]
+  intro subgroupAverage
+  have h_subgroupAverage : subgroupAverage = BLD.subgroupAverage := by
+    delta BLD.subgroupAverage
+    funext L v out inp
+    simp only [subgroupAverage, LocalChecks13.univ_fintype, LocalChecks13.mul_fintype,
+      LocalChecks13.one_decider, LocalChecks13.ite_decider,
+      LocalChecks13.swap_decider, LocalChecks13.insert_decider,
+      VertexOrbits13.filter_decider]
+    all_goals repeat' first
+      | exact Subsingleton.elim _ _
+      | rfl
+      | fail_if_no_progress congr! (config := {closePre := false, closePost := false, transparency := .default, typeEqs := true}) 1
+      | split
+  erw [h_subgroupAverage]
+  intro subgroupZeroProjector
+  have h_subgroupZeroProjector : subgroupZeroProjector = BLD.subgroupZeroProjector := by
+    delta BLD.subgroupZeroProjector
+    funext L out inp
+    simp only [subgroupZeroProjector, LocalChecks13.univ_fintype, LocalChecks13.mul_fintype,
+      LocalChecks13.one_decider, LocalChecks13.ite_decider,
+      LocalChecks13.swap_decider, LocalChecks13.insert_decider,
+      VertexOrbits13.filter_decider]
+    all_goals repeat' first
+      | exact Subsingleton.elim _ _
+      | rfl
+      | fail_if_no_progress congr! (config := {closePre := false, closePost := false, transparency := .default, typeEqs := true}) 1
+      | split
+  erw [h_subgroupZeroProjector]
+  intro liftFlag
+  have h_liftFlag : liftFlag = BLD.liftFlag := by
+    delta BLD.liftFlag
+    funext L U out inp
+    simp only [liftFlag, LocalChecks13.univ_fintype, LocalChecks13.mul_fintype,
+      LocalChecks13.one_decider, LocalChecks13.ite_decider,
+      LocalChecks13.swap_decider, LocalChecks13.insert_decider,
+      VertexOrbits13.filter_decider]
+    all_goals repeat' first
+      | exact Subsingleton.elim _ _
+      | rfl
+      | fail_if_no_progress congr! (config := {closePre := false, closePost := false, transparency := .default, typeEqs := true}) 1
+      | split
+  erw [h_liftFlag]
+  intro copyIndicator
+  have h_copyIndicator : copyIndicator = BLD.copyIndicator := by
+    delta BLD.copyIndicator
+    funext L out inp
+    simp only [copyIndicator, LocalChecks13.univ_fintype, LocalChecks13.mul_fintype,
+      LocalChecks13.one_decider, LocalChecks13.ite_decider,
+      LocalChecks13.swap_decider, LocalChecks13.insert_decider,
+      VertexOrbits13.filter_decider]
+    all_goals repeat' first
+      | exact Subsingleton.elim _ _
+      | rfl
+      | fail_if_no_progress congr! (config := {closePre := false, closePost := false, transparency := .default, typeEqs := true}) 1
+      | split
+  erw [h_copyIndicator]
+  intro flagInitialize
+  have h_flagInitialize : flagInitialize = BLD.flagInitialize := by
+    delta BLD.flagInitialize
+    funext L out inp
+    simp only [flagInitialize, LocalChecks13.univ_fintype, LocalChecks13.mul_fintype,
+      LocalChecks13.one_decider, LocalChecks13.ite_decider,
+      LocalChecks13.swap_decider, LocalChecks13.insert_decider,
+      VertexOrbits13.filter_decider]
+    all_goals repeat' first
+      | exact Subsingleton.elim _ _
+      | rfl
+      | fail_if_no_progress congr! (config := {closePre := false, closePost := false, transparency := .default, typeEqs := true}) 1
+      | split
+  erw [h_flagInitialize]
+  intro flagRead
+  have h_flagRead : flagRead = BLD.flagRead := by
+    delta BLD.flagRead
+    funext L b out inp
+    simp only [flagRead, LocalChecks13.univ_fintype, LocalChecks13.mul_fintype,
+      LocalChecks13.one_decider, LocalChecks13.ite_decider,
+      LocalChecks13.swap_decider, LocalChecks13.insert_decider,
+      VertexOrbits13.filter_decider]
+    all_goals repeat' first
+      | exact Subsingleton.elim _ _
+      | rfl
+      | fail_if_no_progress congr! (config := {closePre := false, closePost := false, transparency := .default, typeEqs := true}) 1
+      | split
+  erw [h_flagRead]
+  intro binaryOutcome
+  have h_binaryOutcome : binaryOutcome = BLD.binaryOutcome := by
+    delta BLD.binaryOutcome
+    funext L B v b
+    simp only [binaryOutcome, LocalChecks13.univ_fintype, LocalChecks13.mul_fintype,
+      LocalChecks13.one_decider, LocalChecks13.ite_decider,
+      LocalChecks13.swap_decider, LocalChecks13.insert_decider,
+      VertexOrbits13.filter_decider]
+    all_goals repeat' first
+      | exact Subsingleton.elim _ _
+      | rfl
+      | fail_if_no_progress congr! (config := {closePre := false, closePost := false, transparency := .default, typeEqs := true}) 1
+      | split
+  erw [h_binaryOutcome]
+  have h := BLD.proved
+  unfold BLD.conclusion at h
+  simp only [BLD.isUnitary, LocalChecks13.mul_fintype, LocalChecks13.one_decider] at h ⊢
+  refine Eq.mp ?_ h
+  repeat' first
+    | exact Subsingleton.elim _ _
+    | rfl
+    | fail_if_no_progress congr! (config := {closePre := false, closePost := false, transparency := .default, typeEqs := true}) 1
+    | split

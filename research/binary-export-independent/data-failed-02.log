@@ -1,0 +1,2001 @@
+research/binary-export-independent/DataTransport.lean:155:16: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+research/binary-export-independent/DataTransport.lean:156:15: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+research/binary-export-independent/DataTransport.lean:374:0: warning: automatically included section variable(s) unused in theorem `FlagUncompute.lift_adjoint`:
+  [Fintype D]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype D] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+research/binary-export-independent/DataTransport.lean:378:0: warning: automatically included section variable(s) unused in theorem `FlagUncompute.lift_initial`:
+  [Fintype C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+research/binary-export-independent/DataTransport.lean:390:0: warning: automatically included section variable(s) unused in theorem `FlagUncompute.read_copy_initial`:
+  [Fintype C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+research/binary-export-independent/DataTransport.lean:439:0: warning: automatically included section variable(s) unused in theorem `FineReadout.complete`:
+  [Fintype C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+research/binary-export-independent/DataTransport.lean:555:6: warning: Variable name `i` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _i
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/binary-export-independent/DataTransport.lean:557:58: warning: Variable name `i` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _i
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/binary-export-independent/DataTransport.lean:580:42: warning: Variable name `L` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _L
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/binary-export-independent/DataTransport.lean:583:6: warning: Variable name `L` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _L
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/binary-export-independent/DataTransport.lean:595:6: warning: Variable name `L` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _L
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/binary-export-independent/DataTransport.lean:606:6: warning: Variable name `L` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _L
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/binary-export-independent/DataTransport.lean:732:41: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+'reviewed_data_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'data_endpoint_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+research/binary-export-independent/DataTransport.lean:1527:2: error: Type mismatch: After simplification, term
+  hh
+ has type
+  ((∃ (basis :
+        (i : (Fin 3 × Fin 2 ⊕ Fin 2 × Fin 3) ⊕ Fin 3) →
+          Matrix
+            ↥(Sum.rec
+                (fun val =>
+                  Sum.rec (fun val => Finset.univ)
+                    (fun val =>
+                      @ite (Finset (Equiv.Perm (Fin 3))) (val.2 = 2) (instDecidableEqFin 3 val.2 2) {1, Equiv.swap 0 1}
+                        Finset.univ)
+                    val)
+                (fun val => {1, Equiv.swap 0 1}) i)
+            ↥(Sum.rec
+                (fun val =>
+                  Sum.rec (fun val => Finset.univ) (fun val => if val.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ)
+                    val)
+                (fun val => {1, Equiv.swap 0 1}) i)
+            ℂ),
+        (∀ (i : (Fin 3 × Fin 2 ⊕ Fin 2 × Fin 3) ⊕ Fin 3),
+            (basis i).conjTranspose * basis i = 1 ∧ basis i * (basis i).conjTranspose = 1) ∧
+          (∀ (i : (Fin 3 × Fin 2 ⊕ Fin 2 × Fin 3) ⊕ Fin 3)
+              (s :
+                ↥(Sum.rec
+                    (fun val =>
+                      Sum.rec (fun val => Finset.univ)
+                        (fun val => if val.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ) val)
+                    (fun val => {1, Equiv.swap 0 1}) i)),
+              basis i s ⟨1, ⋯⟩ =
+                Sum.rec (motive := fun t =>
+                  (Nat.hasNotBit 1 t.ctorIdx →
+                      ↥(Sum.rec
+                            (fun val =>
+                              Sum.rec (fun val => Finset.univ)
+                                (fun val => if val.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ) val)
+                            (fun val => {1, Equiv.swap 0 1}) t) →
+                        ℂ) →
+                    ↥(Sum.rec
+                          (fun val =>
+                            Sum.rec (fun val => Finset.univ)
+                              (fun val => if val.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ) val)
+                          (fun val => {1, Equiv.swap 0 1}) t) →
+                      ℂ)
+                  (fun val «else» s =>
+                    Sum.rec (motive := fun t =>
+                      (Nat.hasNotBit 2 t.ctorIdx →
+                          ↥(Sum.rec (fun val => Finset.univ)
+                                (fun val => if val.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ) t) →
+                            ℂ) →
+                        ↥(Sum.rec (fun val => Finset.univ)
+                              (fun val => if val.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ) t) →
+                          ℂ)
+                      (fun val «else» => «else» ⋯)
+                      (fun val «else» s => ↑(√↑(if val.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ).card)⁻¹) val
+                      (fun h s => if ↑s = 1 then 1 else 0) s)
+                  (fun val «else» => «else» ⋯) i (fun h s => if ↑s = 1 then 1 else 0) s) ∧
+            (∀ (p : Fin 3 × Fin 2), basis (Sum.inl (Sum.inl p)) = 1) ∧ ∀ (x : Fin 3), basis (Sum.inr x) = 1) ∧
+      ∀
+        (basis :
+          (i : (Fin 3 × Fin 2 ⊕ Fin 2 × Fin 3) ⊕ Fin 3) →
+            Matrix
+              ↥(Sum.rec
+                  (fun val =>
+                    Sum.rec (fun val => Finset.univ) (fun val => if val.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ)
+                      val)
+                  (fun val => {1, Equiv.swap 0 1}) i)
+              ↥(Sum.rec
+                  (fun val =>
+                    Sum.rec (fun val => Finset.univ) (fun val => if val.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ)
+                      val)
+                  (fun val => {1, Equiv.swap 0 1}) i)
+              ℂ),
+        ((∀ (i : (Fin 3 × Fin 2 ⊕ Fin 2 × Fin 3) ⊕ Fin 3),
+              (basis i).conjTranspose * basis i = 1 ∧ basis i * (basis i).conjTranspose = 1) ∧
+            (∀ (i : (Fin 3 × Fin 2 ⊕ Fin 2 × Fin 3) ⊕ Fin 3)
+                (s :
+                  ↥(Sum.rec
+                      (fun val =>
+                        Sum.rec (fun val => Finset.univ)
+                          (fun val => if val.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ) val)
+                      (fun val => {1, Equiv.swap 0 1}) i)),
+                basis i s ⟨1, ⋯⟩ =
+                  Sum.rec (motive := fun t =>
+                    (Nat.hasNotBit 1 t.ctorIdx →
+                        ↥(Sum.rec
+                              (fun val =>
+                                Sum.rec (fun val => Finset.univ)
+                                  (fun val => if val.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ) val)
+                              (fun val => {1, Equiv.swap 0 1}) t) →
+                          ℂ) →
+                      ↥(Sum.rec
+                            (fun val =>
+                              Sum.rec (fun val => Finset.univ)
+                                (fun val => if val.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ) val)
+                            (fun val => {1, Equiv.swap 0 1}) t) →
+                        ℂ)
+                    (fun val «else» s =>
+                      Sum.rec (motive := fun t =>
+                        (Nat.hasNotBit 2 t.ctorIdx →
+                            ↥(Sum.rec (fun val => Finset.univ)
+                                  (fun val => if val.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ) t) →
+                              ℂ) →
+                          ↥(Sum.rec (fun val => Finset.univ)
+                                (fun val => if val.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ) t) →
+                            ℂ)
+                        (fun val «else» => «else» ⋯)
+                        (fun val «else» s => ↑(√↑(if val.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ).card)⁻¹) val
+                        (fun h s => if ↑s = 1 then 1 else 0) s)
+                    (fun val «else» => «else» ⋯) i (fun h s => if ↑s = 1 then 1 else 0) s) ∧
+              (∀ (p : Fin 3 × Fin 2), basis (Sum.inl (Sum.inl p)) = 1) ∧ ∀ (x : Fin 3), basis (Sum.inr x) = 1) →
+          (List.foldl
+                (fun U i =>
+                  ((fun out inp => if inp = (out, ⟨1, ⋯⟩) then 1 else 0) *
+                        ((Matrix.conjTranspose fun out inp => if out.1 = inp.1 then basis i out.2 inp.2 else 0) *
+                            List.foldl
+                              (fun U t =>
+                                (fun out inp =>
+                                    Sum.rec (motive := fun x =>
+                                      (Fin 3 × Fin 3 ⊕ Fin 2 × Fin 2 → Equiv.Perm (Fin 3)) ×
+                                          ↥(Sum.rec
+                                              (fun val =>
+                                                Sum.rec (fun val => Finset.univ)
+                                                  (fun val => if val.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ)
+                                                  val)
+                                              (fun val => {1, Equiv.swap 0 1}) x) →
+                                        (Fin 3 × Fin 3 ⊕ Fin 2 × Fin 2 → Equiv.Perm (Fin 3)) ×
+                                            ↥(Sum.rec
+                                                (fun val =>
+                                                  Sum.rec (fun val => Finset.univ)
+                                                    (fun val => if val.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ)
+                                                    val)
+                                                (fun val => {1, Equiv.swap 0 1}) x) →
+                                          ℂ)
+                                      (fun val out inp =>
+                                        Sum.rec (motive := fun x =>
+                                          (Fin 3 × Fin 3 ⊕ Fin 2 × Fin 2 → Equiv.Perm (Fin 3)) ×
+                                              ↥(Sum.rec (fun val => Finset.univ)
+                                                  (fun val => if val.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ)
+                                                  x) →
+                                            (Fin 3 × Fin 3 ⊕ Fin 2 × Fin 2 → Equiv.Perm (Fin 3)) ×
+                                                ↥(Sum.rec (fun val => Finset.univ)
+                                                    (fun val => if val.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ)
+                                                    x) →
+                                              ℂ)
+                                          (fun val out inp =>
+                                            if
+                                                out.1 = inp.1 ∧
+                                                  ↑out.2 = ↑inp.2 * if t.2 = true then (inp.1 t.1)⁻¹ else inp.1 t.1 then
+                                              1
+                                            else 0)
+                                          (fun val out inp =>
+                                            if
+                                                out.2 = inp.2 ∧
+                                                  out.1 =
+                                                    Function.update inp.1 t.1
+                                                      (if t.2 = true then ↑inp.2 * inp.1 t.1
+                                                      else inp.1 t.1 * (↑inp.2)⁻¹) then
+                                              1
+                                            else 0)
+                                          val out inp)
+                                      (fun val out inp =>
+                                        if
+                                            out.1 = inp.1 ∧
+                                              ↑out.2 =
+                                                ↑inp.2 *
+                                                  if inp.1 t.1 ∈ {1, Equiv.swap 0 1} then 1 else Equiv.swap 0 1 then
+                                          1
+                                        else 0)
+                                      i out inp) *
+                                  U)
+                              1
+                              (Sum.rec
+                                (fun val =>
+                                  Sum.rec
+                                    (fun val =>
+                                      if val.1 = 0 then
+                                        [(Sum.inl (0, val.2.castSucc), false), (Sum.inr (0, val.2), false),
+                                          (Sum.inl (0, val.2.succ), true)]
+                                      else
+                                        if val.1 = 1 then
+                                          [(Sum.inl (1, val.2.castSucc), false), (Sum.inr (1, val.2), false),
+                                            (Sum.inl (1, val.2.succ), true), (Sum.inr (0, val.2), true)]
+                                        else
+                                          [(Sum.inl (2, val.2.castSucc), false), (Sum.inl (2, val.2.succ), true),
+                                            (Sum.inr (1, val.2), true)])
+                                    (fun val =>
+                                      [(Sum.inl (val.1.castSucc, val.2), false), (Sum.inl (val.1.succ, val.2), true)] ++
+                                        if val.2 = 0 then [(Sum.inr (val.1, 0), true)]
+                                        else
+                                          if val.2 = 1 then [(Sum.inr (val.1, 0), false), (Sum.inr (val.1, 1), true)]
+                                          else [(Sum.inr (val.1, 1), false)])
+                                    val)
+                                (fun val => [(Sum.inl (val, 2), false)]) i) *
+                          fun out inp => if out.1 = inp.1 then basis i out.2 inp.2 else 0) *
+                      fun out inp => if out = (inp, ⟨1, ⋯⟩) then 1 else 0) *
+                    U)
+                1 Finset.univ.toList =
+              (fun c h =>
+                  1 / 72 *
+                    ∑ x with ∀ (x_1 : Fin 2), x (x_1, 2) ∈ {1, Equiv.swap 0 1},
+                      if
+                          c = fun e =>
+                            Sum.rec
+                              (fun val =>
+                                if val.1 = 0 then ↑h * (x (0, val.2))⁻¹
+                                else if val.1 = 1 then x (0, val.2) * (x (1, val.2))⁻¹ else x (1, val.2))
+                              (fun val => x (val.1, val.2.castSucc) * (x (val.1, val.2.succ))⁻¹) e then
+                        1
+                      else 0) *
+                Matrix.conjTranspose fun c h =>
+                  1 / 72 *
+                    ∑ x with ∀ (x_1 : Fin 2), x (x_1, 2) ∈ {1, Equiv.swap 0 1},
+                      if
+                          c = fun e =>
+                            Sum.rec
+                              (fun val =>
+                                if val.1 = 0 then ↑h * (x (0, val.2))⁻¹
+                                else if val.1 = 1 then x (0, val.2) * (x (1, val.2))⁻¹ else x (1, val.2))
+                              (fun val => x (val.1, val.2.castSucc) * (x (val.1, val.2.succ))⁻¹) e then
+                        1
+                      else 0) ∧
+            (List.foldl
+                  (fun U i =>
+                    (if True then
+                        Sum.rec
+                          (fun val =>
+                            Sum.rec
+                              (fun val c d =>
+                                if
+                                    c = d ∧
+                                      (if val.1 = 0 then
+                                          c (Sum.inl (0, val.2.castSucc)) * c (Sum.inr (0, val.2)) *
+                                            (c (Sum.inl (0, val.2.succ)))⁻¹
+                                        else
+                                          if val.1 = 1 then
+                                            c (Sum.inl (1, val.2.castSucc)) * c (Sum.inr (1, val.2)) *
+                                                (c (Sum.inl (1, val.2.succ)))⁻¹ *
+                                              (c (Sum.inr (0, val.2)))⁻¹
+                                          else
+                                            c (Sum.inl (2, val.2.castSucc)) * (c (Sum.inl (2, val.2.succ)))⁻¹ *
+                                              (c (Sum.inr (1, val.2)))⁻¹) =
+                                        1 then
+                                  1
+                                else 0)
+                              (fun val c d =>
+                                (↑(if val.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ).card)⁻¹ *
+                                  ∑ x ∈ if val.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ,
+                                    if
+                                        c = fun e =>
+                                          (if
+                                                  Sum.rec
+                                                      (fun val =>
+                                                        if val.1 = 0 then none
+                                                        else if val.1 = 1 then some (0, val.2) else some (1, val.2))
+                                                      (fun val => some (val.1, val.2.castSucc)) e =
+                                                    some val then
+                                                x
+                                              else 1) *
+                                              d e *
+                                            if
+                                                Sum.rec
+                                                    (fun val =>
+                                                      if val.1 = 0 then some (0, val.2)
+                                                      else if val.1 = 1 then some (1, val.2) else none)
+                                                    (fun val => some (val.1, val.2.succ)) e =
+                                                  some val then
+                                              x⁻¹
+                                            else 1 then
+                                      1
+                                    else 0)
+                              val)
+                          (fun val c d => if c = d ∧ c (Sum.inl (val, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) i
+                      else
+                        1 -
+                          Sum.rec
+                            (fun val =>
+                              Sum.rec
+                                (fun val c d =>
+                                  if
+                                      c = d ∧
+                                        (if val.1 = 0 then
+                                            c (Sum.inl (0, val.2.castSucc)) * c (Sum.inr (0, val.2)) *
+                                              (c (Sum.inl (0, val.2.succ)))⁻¹
+                                          else
+                                            if val.1 = 1 then
+                                              c (Sum.inl (1, val.2.castSucc)) * c (Sum.inr (1, val.2)) *
+                                                  (c (Sum.inl (1, val.2.succ)))⁻¹ *
+                                                (c (Sum.inr (0, val.2)))⁻¹
+                                            else
+                                              c (Sum.inl (2, val.2.castSucc)) * (c (Sum.inl (2, val.2.succ)))⁻¹ *
+                                                (c (Sum.inr (1, val.2)))⁻¹) =
+                                          1 then
+                                    1
+                                  else 0)
+                                (fun val c d =>
+                                  (↑(if val.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ).card)⁻¹ *
+                                    ∑ x ∈ if val.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ,
+                                      if
+                                          c = fun e =>
+                                            (if
+                                                    Sum.rec
+                                                        (fun val =>
+                                                          if val.1 = 0 then none
+                                                          else if val.1 = 1 then some (0, val.2) else some (1, val.2))
+                                                        (fun val => some (val.1, val.2.castSucc)) e =
+                                                      some val then
+                                                  x
+                                                else 1) *
+                                                d e *
+                                              if
+                                                  Sum.rec
+                                                      (fun val =>
+                                                        if val.1 = 0 then some (0, val.2)
+                                                        else if val.1 = 1 then some (1, val.2) else none)
+                                                      (fun val => some (val.1, val.2.succ)) e =
+                                                    some val then
+                                                x⁻¹
+                                              else 1 then
+                                        1
+                                      else 0)
+                                val)
+                            (fun val c d => if c = d ∧ c (Sum.inl (val, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) i) *
+                      U)
+                  1 Finset.univ.toList =
+                (fun c h =>
+                    1 / 72 *
+                      ∑ x with ∀ (x_1 : Fin 2), x (x_1, 2) ∈ {1, Equiv.swap 0 1},
+                        if
+                            c = fun e =>
+                              Sum.rec
+                                (fun val =>
+                                  if val.1 = 0 then ↑h * (x (0, val.2))⁻¹
+                                  else if val.1 = 1 then x (0, val.2) * (x (1, val.2))⁻¹ else x (1, val.2))
+                                (fun val => x (val.1, val.2.castSucc) * (x (val.1, val.2.succ))⁻¹) e then
+                          1
+                        else 0) *
+                  Matrix.conjTranspose fun c h =>
+                    1 / 72 *
+                      ∑ x with ∀ (x_1 : Fin 2), x (x_1, 2) ∈ {1, Equiv.swap 0 1},
+                        if
+                            c = fun e =>
+                              Sum.rec
+                                (fun val =>
+                                  if val.1 = 0 then ↑h * (x (0, val.2))⁻¹
+                                  else if val.1 = 1 then x (0, val.2) * (x (1, val.2))⁻¹ else x (1, val.2))
+                                (fun val => x (val.1, val.2.castSucc) * (x (val.1, val.2.succ))⁻¹) e then
+                          1
+                        else 0) ∧
+              ∑ x,
+                    (List.foldl
+                          (fun U i =>
+                            ((fun out inp => if inp = (out, x i) then 1 else 0) *
+                                  ((Matrix.conjTranspose fun out inp =>
+                                        if out.1 = inp.1 then basis i out.2 inp.2 else 0) *
+                                      List.foldl
+                                        (fun U t =>
+                                          (fun out inp =>
+                                              Sum.rec (motive := fun x =>
+                                                (Fin 3 × Fin 3 ⊕ Fin 2 × Fin 2 → Equiv.Perm (Fin 3)) ×
+                                                    ↥(Sum.rec
+                                                        (fun val =>
+                                                          Sum.rec (fun val => Finset.univ)
+                                                            (fun val =>
+                                                              if val.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ)
+                                                            val)
+                                                        (fun val => {1, Equiv.swap 0 1}) x) →
+                                                  (Fin 3 × Fin 3 ⊕ Fin 2 × Fin 2 → Equiv.Perm (Fin 3)) ×
+                                                      ↥(Sum.rec
+                                                          (fun val =>
+                                                            Sum.rec (fun val => Finset.univ)
+                                                              (fun val =>
+                                                                if val.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ)
+                                                              val)
+                                                          (fun val => {1, Equiv.swap 0 1}) x) →
+                                                    ℂ)
+                                                (fun val out inp =>
+                                                  Sum.rec (motive := fun x =>
+                                                    (Fin 3 × Fin 3 ⊕ Fin 2 × Fin 2 → Equiv.Perm (Fin 3)) ×
+                                                        ↥(Sum.rec (fun val => Finset.univ)
+                                                            (fun val =>
+                                                              if val.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ)
+                                                            x) →
+                                                      (Fin 3 × Fin 3 ⊕ Fin 2 × Fin 2 → Equiv.Perm (Fin 3)) ×
+                                                          ↥(Sum.rec (fun val => Finset.univ)
+                                                              (fun val =>
+                                                                if val.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ)
+                                                              x) →
+                                                        ℂ)
+                                                    (fun val out inp =>
+                                                      if
+                                                          out.1 = inp.1 ∧
+                                                            ↑out.2 =
+                                                              ↑inp.2 *
+                                                                if t.2 = true then (inp.1 t.1)⁻¹ else inp.1 t.1 then
+                                                        1
+                                                      else 0)
+                                                    (fun val out inp =>
+                                                      if
+                                                          out.2 = inp.2 ∧
+                                                            out.1 =
+                                                              Function.update inp.1 t.1
+                                                                (if t.2 = true then ↑inp.2 * inp.1 t.1
+                                                                else inp.1 t.1 * (↑inp.2)⁻¹) then
+                                                        1
+                                                      else 0)
+                                                    val out inp)
+                                                (fun val out inp =>
+                                                  if
+                                                      out.1 = inp.1 ∧
+                                                        ↑out.2 =
+                                                          ↑inp.2 *
+                                                            if inp.1 t.1 ∈ {1, Equiv.swap 0 1} then 1
+                                                            else Equiv.swap 0 1 then
+                                                    1
+                                                  else 0)
+                                                i out inp) *
+                                            U)
+                                        1
+                                        (Sum.rec
+                                          (fun val =>
+                                            Sum.rec
+                                              (fun val =>
+                                                if val.1 = 0 then
+                                                  [(Sum.inl (0, val.2.castSucc), false), (Sum.inr (0, val.2), false),
+                                                    (Sum.inl (0, val.2.succ), true)]
+                                                else
+                                                  if val.1 = 1 then
+                                                    [(Sum.inl (1, val.2.castSucc), false), (Sum.inr (1, val.2), false),
+                                                      (Sum.inl (1, val.2.succ), true), (Sum.inr (0, val.2), true)]
+                                                  else
+                                                    [(Sum.inl (2, val.2.castSucc), false),
+                                                      (Sum.inl (2, val.2.succ), true), (Sum.inr (1, val.2), true)])
+                                              (fun val =>
+                                                [(Sum.inl (val.1.castSucc, val.2), false),
+                                                    (Sum.inl (val.1.succ, val.2), true)] ++
+                                                  if val.2 = 0 then [(Sum.inr (val.1, 0), true)]
+                                                  else
+                                                    if val.2 = 1 then
+                                                      [(Sum.inr (val.1, 0), false), (Sum.inr (val.1, 1), true)]
+                                                    else [(Sum.inr (val.1, 1), false)])
+                                              val)
+                                          (fun val => [(Sum.inl (val, 2), false)]) i) *
+                                    fun out inp => if out.1 = inp.1 then basis i out.2 inp.2 else 0) *
+                                fun out inp => if out = (inp, ⟨1, ⋯⟩) then 1 else 0) *
+                              U)
+                          1 Finset.univ.toList).conjTranspose *
+                      List.foldl
+                        (fun U i =>
+                          ((fun out inp => if inp = (out, x i) then 1 else 0) *
+                                ((Matrix.conjTranspose fun out inp =>
+                                      if out.1 = inp.1 then basis i out.2 inp.2 else 0) *
+                                    List.foldl
+                                      (fun U t =>
+                                        (fun out inp =>
+                                            Sum.rec (motive := fun x =>
+                                              (Fin 3 × Fin 3 ⊕ Fin 2 × Fin 2 → Equiv.Perm (Fin 3)) ×
+                                                  ↥(Sum.rec
+                                                      (fun val =>
+                                                        Sum.rec (fun val => Finset.univ)
+                                                          (fun val =>
+                                                            if val.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ)
+                                                          val)
+                                                      (fun val => {1, Equiv.swap 0 1}) x) →
+                                                (Fin 3 × Fin 3 ⊕ Fin 2 × Fin 2 → Equiv.Perm (Fin 3)) ×
+                                                    ↥(Sum.rec
+                                                        (fun val =>
+                                                          Sum.rec (fun val => Finset.univ)
+                                                            (fun val =>
+                                                              if val.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ)
+                                                            val)
+                                                        (fun val => {1, Equiv.swap 0 1}) x) →
+                                                  ℂ)
+                                              (fun val out inp =>
+                                                Sum.rec (motive := fun x =>
+                                                  (Fin 3 × Fin 3 ⊕ Fin 2 × Fin 2 → Equiv.Perm (Fin 3)) ×
+                                                      ↥(Sum.rec (fun val => Finset.univ)
+                                                          (fun val =>
+                                                            if val.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ)
+                                                          x) →
+                                                    (Fin 3 × Fin 3 ⊕ Fin 2 × Fin 2 → Equiv.Perm (Fin 3)) ×
+                                                        ↥(Sum.rec (fun val => Finset.univ)
+                                                            (fun val =>
+                                                              if val.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ)
+                                                            x) →
+                                                      ℂ)
+                                                  (fun val out inp =>
+                                                    if
+                                                        out.1 = inp.1 ∧
+                                                          ↑out.2 =
+                                                            ↑inp.2 *
+                                                              if t.2 = true then (inp.1 t.1)⁻¹ else inp.1 t.1 then
+                                                      1
+                                                    else 0)
+                                                  (fun val out inp =>
+                                                    if
+                                                        out.2 = inp.2 ∧
+                                                          out.1 =
+                                                            Function.update inp.1 t.1
+                                                              (if t.2 = true then ↑inp.2 * inp.1 t.1
+                                                              else inp.1 t.1 * (↑inp.2)⁻¹) then
+                                                      1
+                                                    else 0)
+                                                  val out inp)
+                                              (fun val out inp =>
+                                                if
+                                                    out.1 = inp.1 ∧
+                                                      ↑out.2 =
+                                                        ↑inp.2 *
+                                                          if inp.1 t.1 ∈ {1, Equiv.swap 0 1} then 1
+                                                          else Equiv.swap 0 1 then
+                                                  1
+                                                else 0)
+                                              i out inp) *
+                                          U)
+                                      1
+                                      (Sum.rec
+                                        (fun val =>
+                                          Sum.rec
+                                            (fun val =>
+                                              if val.1 = 0 then
+                                                [(Sum.inl (0, val.2.castSucc), false), (Sum.inr (0, val.2), false),
+                                                  (Sum.inl (0, val.2.succ), true)]
+                                              else
+                                                if val.1 = 1 then
+                                                  [(Sum.inl (1, val.2.castSucc), false), (Sum.inr (1, val.2), false),
+                                                    (Sum.inl (1, val.2.succ), true), (Sum.inr (0, val.2), true)]
+                                                else
+                                                  [(Sum.inl (2, val.2.castSucc), false),
+                                                    (Sum.inl (2, val.2.succ), true), (Sum.inr (1, val.2), true)])
+                                            (fun val =>
+                                              [(Sum.inl (val.1.castSucc, val.2), false),
+                                                  (Sum.inl (val.1.succ, val.2), true)] ++
+                                                if val.2 = 0 then [(Sum.inr (val.1, 0), true)]
+                                                else
+                                                  if val.2 = 1 then
+                                                    [(Sum.inr (val.1, 0), false), (Sum.inr (val.1, 1), true)]
+                                                  else [(Sum.inr (val.1, 1), false)])
+                                            val)
+                                        (fun val => [(Sum.inl (val, 2), false)]) i) *
+                                  fun out inp => if out.1 = inp.1 then basis i out.2 inp.2 else 0) *
+                              fun out inp => if out = (inp, ⟨1, ⋯⟩) then 1 else 0) *
+                            U)
+                        1 Finset.univ.toList =
+                  1 ∧
+                ∑ x,
+                    (List.foldl
+                          (fun U i =>
+                            (if x i = 0 then
+                                Sum.rec
+                                  (fun val =>
+                                    Sum.rec
+                                      (fun val c d =>
+                                        if
+                                            c = d ∧
+                                              (if val.1 = 0 then
+                                                  c (Sum.inl (0, val.2.castSucc)) * c (Sum.inr (0, val.2)) *
+                                                    (c (Sum.inl (0, val.2.succ)))⁻¹
+                                                else
+                                                  if val.1 = 1 then
+                                                    c (Sum.inl (1, val.2.castSucc)) * c (Sum.inr (1, val.2)) *
+                                                        (c (Sum.inl (1, val.2.succ)))⁻¹ *
+                                                      (c (Sum.inr (0, val.2)))⁻¹
+                                                  else
+                                                    c (Sum.inl (2, val.2.castSucc)) * (c (Sum.inl (2, val.2.succ)))⁻¹ *
+                                                      (c (Sum.inr (1, val.2)))⁻¹) =
+                                                1 then
+                                          1
+                                        else 0)
+                                      (fun val c d =>
+                                        (↑(if val.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ).card)⁻¹ *
+                                          ∑ x ∈ if val.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ,
+                                            if
+                                                c = fun e =>
+                                                  (if
+                                                          Sum.rec
+                                                              (fun val =>
+                                                                if val.1 = 0 then none
+                                                                else
+                                                                  if val.1 = 1 then some (0, val.2)
+                                                                  else some (1, val.2))
+                                                              (fun val => some (val.1, val.2.castSucc)) e =
+                                                            some val then
+                                                        x
+                                                      else 1) *
+                                                      d e *
+                                                    if
+                                                        Sum.rec
+                                                            (fun val =>
+                                                              if val.1 = 0 then some (0, val.2)
+                                                              else if val.1 = 1 then some (1, val.2) else none)
+                                                            (fun val => some (val.1, val.2.succ)) e =
+                                                          some val then
+                                                      x⁻¹
+                                                    else 1 then
+                                              1
+                                            else 0)
+                                      val)
+                                  (fun val c d => if c = d ∧ c (Sum.inl (val, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) i
+                              else
+                                1 -
+                                  Sum.rec
+                                    (fun val =>
+                                      Sum.rec
+                                        (fun val c d =>
+                                          if
+                                              c = d ∧
+                                                (if val.1 = 0 then
+                                                    c (Sum.inl (0, val.2.castSucc)) * c (Sum.inr (0, val.2)) *
+                                                      (c (Sum.inl (0, val.2.succ)))⁻¹
+                                                  else
+                                                    if val.1 = 1 then
+                                                      c (Sum.inl (1, val.2.castSucc)) * c (Sum.inr (1, val.2)) *
+                                                          (c (Sum.inl (1, val.2.succ)))⁻¹ *
+                                                        (c (Sum.inr (0, val.2)))⁻¹
+                                                    else
+                                                      c (Sum.inl (2, val.2.castSucc)) *
+                                                          (c (Sum.inl (2, val.2.succ)))⁻¹ *
+                                                        (c (Sum.inr (1, val.2)))⁻¹) =
+                                                  1 then
+                                            1
+                                          else 0)
+                                        (fun val c d =>
+                                          (↑(if val.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ).card)⁻¹ *
+                                            ∑ x ∈ if val.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ,
+                                              if
+                                                  c = fun e =>
+                                                    (if
+                                                            Sum.rec
+                                                                (fun val =>
+                                                                  if val.1 = 0 then none
+                                                                  else
+                                                                    if val.1 = 1 then some (0, val.2)
+                                                                    else some (1, val.2))
+                                                                (fun val => some (val.1, val.2.castSucc)) e =
+                                                              some val then
+                                                          x
+                                                        else 1) *
+                                                        d e *
+                                                      if
+                                                          Sum.rec
+                                                              (fun val =>
+                                                                if val.1 = 0 then some (0, val.2)
+                                                                else if val.1 = 1 then some (1, val.2) else none)
+                                                              (fun val => some (val.1, val.2.succ)) e =
+                                                            some val then
+                                                        x⁻¹
+                                                      else 1 then
+                                                1
+                                              else 0)
+                                        val)
+                                    (fun val c d => if c = d ∧ c (Sum.inl (val, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0)
+                                    i) *
+                              U)
+                          1 Finset.univ.toList).conjTranspose *
+                      List.foldl
+                        (fun U i =>
+                          (if x i = 0 then
+                              Sum.rec
+                                (fun val =>
+                                  Sum.rec
+                                    (fun val c d =>
+                                      if
+                                          c = d ∧
+                                            (if val.1 = 0 then
+                                                c (Sum.inl (0, val.2.castSucc)) * c (Sum.inr (0, val.2)) *
+                                                  (c (Sum.inl (0, val.2.succ)))⁻¹
+                                              else
+                                                if val.1 = 1 then
+                                                  c (Sum.inl (1, val.2.castSucc)) * c (Sum.inr (1, val.2)) *
+                                                      (c (Sum.inl (1, val.2.succ)))⁻¹ *
+                                                    (c (Sum.inr (0, val.2)))⁻¹
+                                                else
+                                                  c (Sum.inl (2, val.2.castSucc)) * (c (Sum.inl (2, val.2.succ)))⁻¹ *
+                                                    (c (Sum.inr (1, val.2)))⁻¹) =
+                                              1 then
+                                        1
+                                      else 0)
+                                    (fun val c d =>
+                                      (↑(if val.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ).card)⁻¹ *
+                                        ∑ x ∈ if val.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ,
+                                          if
+                                              c = fun e =>
+                                                (if
+                                                        Sum.rec
+                                                            (fun val =>
+                                                              if val.1 = 0 then none
+                                                              else
+                                                                if val.1 = 1 then some (0, val.2) else some (1, val.2))
+                                                            (fun val => some (val.1, val.2.castSucc)) e =
+                                                          some val then
+                                                      x
+                                                    else 1) *
+                                                    d e *
+                                                  if
+                                                      Sum.rec
+                                                          (fun val =>
+                                                            if val.1 = 0 then some (0, val.2)
+                                                            else if val.1 = 1 then some (1, val.2) else none)
+                                                          (fun val => some (val.1, val.2.succ)) e =
+                                                        some val then
+                                                    x⁻¹
+                                                  else 1 then
+                                            1
+                                          else 0)
+                                    val)
+                                (fun val c d => if c = d ∧ c (Sum.inl (val, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) i
+                            else
+                              1 -
+                                Sum.rec
+                                  (fun val =>
+                                    Sum.rec
+                                      (fun val c d =>
+                                        if
+                                            c = d ∧
+                                              (if val.1 = 0 then
+                                                  c (Sum.inl (0, val.2.castSucc)) * c (Sum.inr (0, val.2)) *
+                                                    (c (Sum.inl (0, val.2.succ)))⁻¹
+                                                else
+                                                  if val.1 = 1 then
+                                                    c (Sum.inl (1, val.2.castSucc)) * c (Sum.inr (1, val.2)) *
+                                                        (c (Sum.inl (1, val.2.succ)))⁻¹ *
+                                                      (c (Sum.inr (0, val.2)))⁻¹
+                                                  else
+                                                    c (Sum.inl (2, val.2.castSucc)) * (c (Sum.inl (2, val.2.succ)))⁻¹ *
+                                                      (c (Sum.inr (1, val.2)))⁻¹) =
+                                                1 then
+                                          1
+                                        else 0)
+                                      (fun val c d =>
+                                        (↑(if val.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ).card)⁻¹ *
+                                          ∑ x ∈ if val.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ,
+                                            if
+                                                c = fun e =>
+                                                  (if
+                                                          Sum.rec
+                                                              (fun val =>
+                                                                if val.1 = 0 then none
+                                                                else
+                                                                  if val.1 = 1 then some (0, val.2)
+                                                                  else some (1, val.2))
+                                                              (fun val => some (val.1, val.2.castSucc)) e =
+                                                            some val then
+                                                        x
+                                                      else 1) *
+                                                      d e *
+                                                    if
+                                                        Sum.rec
+                                                            (fun val =>
+                                                              if val.1 = 0 then some (0, val.2)
+                                                              else if val.1 = 1 then some (1, val.2) else none)
+                                                            (fun val => some (val.1, val.2.succ)) e =
+                                                          some val then
+                                                      x⁻¹
+                                                    else 1 then
+                                              1
+                                            else 0)
+                                      val)
+                                  (fun val c d => if c = d ∧ c (Sum.inl (val, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0)
+                                  i) *
+                            U)
+                        1 Finset.univ.toList =
+                  1) ∧
+    ∀ (L : ⋯),
+      (∃ B, (B.conjTranspose * B = 1 ∧ B * B.conjTranspose = 1) ∧ ∀ (s : ↥L), B s ⟨1, ⋯⟩ = ↑(√↑(Fintype.card ↥L))⁻¹) ∧
+        ∀ (B : ⋯),
+          ⋯ →
+            ∀ (v : ⋯),
+              ((((Matrix.conjTranspose fun out inp => if out.1 = inp.1 then B out.2 inp.2 else 0) * fun out inp =>
+                            if
+                                out.2 = inp.2 ∧
+                                  out.1 = fun e =>
+                                    (if
+                                            Sum.rec
+                                                (fun val =>
+                                                  if val.1 = 0 then none
+                                                  else if val.1 = 1 then some (0, val.2) else some (1, val.2))
+                                                (fun val => some (val.1, val.2.castSucc)) e =
+                                              some v then
+                                          ↑inp.2
+                                        else 1) *
+                                        inp.1 e *
+                                      if
+                                          Sum.rec
+                                              (fun val =>
+                                                if val.1 = 0 then some (0, val.2)
+                                                else if val.1 = 1 then some (1, val.2) else none)
+                                              (fun val => some (val.1, val.2.succ)) e =
+                                            some v then
+                                        (↑inp.2)⁻¹
+                                      else 1 then
+                              1
+                            else 0) *
+                          fun out inp => if out.1 = inp.1 then B out.2 inp.2 else 0).conjTranspose *
+                      (((Matrix.conjTranspose fun out inp => if out.1 = inp.1 then B out.2 inp.2 else 0) *
+                          fun out inp =>
+                          if
+                              out.2 = inp.2 ∧
+                                out.1 = fun e =>
+                                  (if
+                                          Sum.rec
+                                              (fun val =>
+                                                if val.1 = 0 then none
+                                                else if val.1 = 1 then some (0, val.2) else some (1, val.2))
+                                              (fun val => some (val.1, val.2.castSucc)) e =
+                                            some v then
+                                        ↑inp.2
+                                      else 1) *
+                                      inp.1 e *
+                                    if
+                                        Sum.rec
+                                            (fun val =>
+                                              if val.1 = 0 then some (0, val.2)
+                                              else if val.1 = 1 then some (1, val.2) else none)
+                                            (fun val => some (val.1, val.2.succ)) e =
+                                          some v then
+                                      (↑inp.2)⁻¹
+                                    else 1 then
+                            1
+                          else 0) *
+                        fun out inp => if out.1 = inp.1 then B out.2 inp.2 else 0) =
+                    1 ∧
+                  (((Matrix.conjTranspose fun out inp => if out.1 = inp.1 then B out.2 inp.2 else 0) * fun out inp =>
+                          if
+                              out.2 = inp.2 ∧
+                                out.1 = fun e =>
+                                  (if
+                                          Sum.rec
+                                              (fun val =>
+                                                if val.1 = 0 then none
+                                                else if val.1 = 1 then some (0, val.2) else some (1, val.2))
+                                              (fun val => some (val.1, val.2.castSucc)) e =
+                                            some v then
+                                        ↑inp.2
+                                      else 1) *
+                                      inp.1 e *
+                                    if
+                                        Sum.rec
+                                            (fun val =>
+                                              if val.1 = 0 then some (0, val.2)
+                                              else if val.1 = 1 then some (1, val.2) else none)
+                                            (fun val => some (val.1, val.2.succ)) e =
+                                          some v then
+                                      (↑inp.2)⁻¹
+                                    else 1 then
+                            1
+                          else 0) *
+                        fun out inp => if out.1 = inp.1 then B out.2 inp.2 else 0) *
+                      (((Matrix.conjTranspose fun out inp => if out.1 = inp.1 then B out.2 inp.2 else 0) *
+                            fun out inp =>
+                            if
+                                out.2 = inp.2 ∧
+                                  out.1 = fun e =>
+                                    (if
+                                            Sum.rec
+                                                (fun val =>
+                                                  if val.1 = 0 then none
+                                                  else if val.1 = 1 then some (0, val.2) else some (1, val.2))
+                                                (fun val => some (val.1, val.2.castSucc)) e =
+                                              some v then
+                                          ↑inp.2
+                                        else 1) *
+                                        inp.1 e *
+                                      if
+                                          Sum.rec
+                                              (fun val =>
+                                                if val.1 = 0 then some (0, val.2)
+                                                else if val.1 = 1 then some (1, val.2) else none)
+                                              (fun val => some (val.1, val.2.succ)) e =
+                                            some v then
+                                        (↑inp.2)⁻¹
+                                      else 1 then
+                              1
+                            else 0) *
+                          fun out inp => if out.1 = inp.1 then B out.2 inp.2 else 0).conjTranspose =
+                    1) ∧
+                (∀ (b : ⋯),
+                    (((((Matrix.conjTranspose fun out inp => if out.1 = inp.1 then B out.2 inp.2 else 0) *
+                                  fun out inp =>
+                                  if
+                                      out.2 = inp.2 ∧
+                                        out.1 = fun e =>
+                                          (if
+                                                  Sum.rec
+                                                      (fun val =>
+                                                        if val.1 = 0 then none
+                                                        else if val.1 = 1 then some (0, val.2) else some (1, val.2))
+                                                      (fun val => some (val.1, val.2.castSucc)) e =
+                                                    some v then
+                                                ↑inp.2
+                                              else 1) *
+                                              inp.1 e *
+                                            if
+                                                Sum.rec
+                                                    (fun val =>
+                                                      if val.1 = 0 then some (0, val.2)
+                                                      else if val.1 = 1 then some (1, val.2) else none)
+                                                    (fun val => some (val.1, val.2.succ)) e =
+                                                  some v then
+                                              (↑inp.2)⁻¹
+                                            else 1 then
+                                    1
+                                  else 0) *
+                                fun out inp => if out.1 = inp.1 then B out.2 inp.2 else 0).conjTranspose *
+                            if b = 0 then fun out inp => if out = inp ∧ inp.2 = ⟨1, ⋯⟩ then 1 else 0
+                            else 1 - fun out inp => if out = inp ∧ inp.2 = ⟨1, ⋯⟩ then 1 else 0) *
+                          (((Matrix.conjTranspose fun out inp => if out.1 = inp.1 then B out.2 inp.2 else 0) *
+                              fun out inp =>
+                              if
+                                  out.2 = inp.2 ∧
+                                    out.1 = fun e =>
+                                      (if
+                                              Sum.rec
+                                                  (fun val =>
+                                                    if val.1 = 0 then none
+                                                    else if val.1 = 1 then some (0, val.2) else some (1, val.2))
+                                                  (fun val => some (val.1, val.2.castSucc)) e =
+                                                some v then
+                                            ↑inp.2
+                                          else 1) *
+                                          inp.1 e *
+                                        if
+                                            Sum.rec
+                                                (fun val =>
+                                                  if val.1 = 0 then some (0, val.2)
+                                                  else if val.1 = 1 then some (1, val.2) else none)
+                                                (fun val => some (val.1, val.2.succ)) e =
+                                              some v then
+                                          (↑inp.2)⁻¹
+                                        else 1 then
+                                1
+                              else 0) *
+                            fun out inp => if out.1 = inp.1 then B out.2 inp.2 else 0) *
+                        fun out inp => if out = (inp, ⟨1, ⋯⟩) then 1 else 0) =
+                      (fun out inp => if out = (inp, ⟨1, ⋯⟩) then 1 else 0) *
+                        if b = 0 then fun out inp =>
+                          (↑(Fintype.card ↥L))⁻¹ *
+                            ∑ x,
+                              if
+                                  out = fun e =>
+                                    (if
+                                            Sum.rec
+                                                (fun val =>
+                                                  if val.1 = 0 then none
+                                                  else if val.1 = 1 then some (0, val.2) else some (1, val.2))
+                                                (fun val => some (val.1, val.2.castSucc)) e =
+                                              some v then
+                                          ↑x
+                                        else 1) *
+                                        inp e *
+                                      if
+                                          Sum.rec
+                                              (fun val =>
+                                                if val.1 = 0 then some (0, val.2)
+                                                else if val.1 = 1 then some (1, val.2) else none)
+                                              (fun val => some (val.1, val.2.succ)) e =
+                                            some v then
+                                        (↑x)⁻¹
+                                      else 1 then
+                                1
+                              else 0
+                        else 1 - fun out inp => (↑(Fintype.card ⋯))⁻¹ * ⋯) ∧
+                  ⋯
+but is expected to have type
+  ((∃ (basis :
+        (i : (Fin 3 × Fin 2 ⊕ Fin 2 × Fin 3) ⊕ Fin 3) →
+          Matrix
+            ↥(Sum.rec
+                (fun val =>
+                  Sum.rec (fun val => Finset.univ)
+                    (fun val =>
+                      @ite (Finset (Equiv.Perm (Fin 3))) (val.2 = 2) (Classical.propDecidable (val.2 = 2))
+                        {1, Equiv.swap 0 1} Finset.univ)
+                    val)
+                (fun val => {1, Equiv.swap 0 1}) i)
+            ↥(Sum.rec
+                (fun val =>
+                  Sum.rec (fun val => Finset.univ) (fun val => if val.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ)
+                    val)
+                (fun val => {1, Equiv.swap 0 1}) i)
+            ℂ),
+        (∀ (i : (Fin 3 × Fin 2 ⊕ Fin 2 × Fin 3) ⊕ Fin 3),
+            (basis i).conjTranspose * basis i = 1 ∧ basis i * (basis i).conjTranspose = 1) ∧
+          (∀ (i : (Fin 3 × Fin 2 ⊕ Fin 2 × Fin 3) ⊕ Fin 3)
+              (s :
+                ↥(Sum.rec
+                    (fun val =>
+                      Sum.rec (fun val => Finset.univ)
+                        (fun val => if val.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ) val)
+                    (fun val => {1, Equiv.swap 0 1}) i)),
+              basis i s ⟨1, ⋯⟩ =
+                Sum.rec (motive := fun t =>
+                  (Nat.hasNotBit 1 t.ctorIdx →
+                      ↥(Sum.rec
+                            (fun val =>
+                              Sum.rec (fun val => Finset.univ)
+                                (fun val => if val.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ) val)
+                            (fun val => {1, Equiv.swap 0 1}) t) →
+                        ℂ) →
+                    ↥(Sum.rec
+                          (fun val =>
+                            Sum.rec (fun val => Finset.univ)
+                              (fun val => if val.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ) val)
+                          (fun val => {1, Equiv.swap 0 1}) t) →
+                      ℂ)
+                  (fun val «else» s =>
+                    Sum.rec (motive := fun t =>
+                      (Nat.hasNotBit 2 t.ctorIdx →
+                          ↥(Sum.rec (fun val => Finset.univ)
+                                (fun val => if val.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ) t) →
+                            ℂ) →
+                        ↥(Sum.rec (fun val => Finset.univ)
+                              (fun val => if val.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ) t) →
+                          ℂ)
+                      (fun val «else» => «else» ⋯)
+                      (fun val «else» s => ↑(√↑(if val.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ).card)⁻¹) val
+                      (fun h s => if ↑s = 1 then 1 else 0) s)
+                  (fun val «else» => «else» ⋯) i (fun h s => if ↑s = 1 then 1 else 0) s) ∧
+            (∀ (p : Fin 3 × Fin 2), basis (Sum.inl (Sum.inl p)) = 1) ∧ ∀ (x : Fin 3), basis (Sum.inr x) = 1) ∧
+      ∀
+        (basis :
+          (i : (Fin 3 × Fin 2 ⊕ Fin 2 × Fin 3) ⊕ Fin 3) →
+            Matrix
+              ↥(Sum.rec
+                  (fun val =>
+                    Sum.rec (fun val => Finset.univ) (fun val => if val.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ)
+                      val)
+                  (fun val => {1, Equiv.swap 0 1}) i)
+              ↥(Sum.rec
+                  (fun val =>
+                    Sum.rec (fun val => Finset.univ) (fun val => if val.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ)
+                      val)
+                  (fun val => {1, Equiv.swap 0 1}) i)
+              ℂ),
+        ((∀ (i : (Fin 3 × Fin 2 ⊕ Fin 2 × Fin 3) ⊕ Fin 3),
+              (basis i).conjTranspose * basis i = 1 ∧ basis i * (basis i).conjTranspose = 1) ∧
+            (∀ (i : (Fin 3 × Fin 2 ⊕ Fin 2 × Fin 3) ⊕ Fin 3)
+                (s :
+                  ↥(Sum.rec
+                      (fun val =>
+                        Sum.rec (fun val => Finset.univ)
+                          (fun val => if val.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ) val)
+                      (fun val => {1, Equiv.swap 0 1}) i)),
+                basis i s ⟨1, ⋯⟩ =
+                  Sum.rec (motive := fun t =>
+                    (Nat.hasNotBit 1 t.ctorIdx →
+                        ↥(Sum.rec
+                              (fun val =>
+                                Sum.rec (fun val => Finset.univ)
+                                  (fun val => if val.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ) val)
+                              (fun val => {1, Equiv.swap 0 1}) t) →
+                          ℂ) →
+                      ↥(Sum.rec
+                            (fun val =>
+                              Sum.rec (fun val => Finset.univ)
+                                (fun val => if val.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ) val)
+                            (fun val => {1, Equiv.swap 0 1}) t) →
+                        ℂ)
+                    (fun val «else» s =>
+                      Sum.rec (motive := fun t =>
+                        (Nat.hasNotBit 2 t.ctorIdx →
+                            ↥(Sum.rec (fun val => Finset.univ)
+                                  (fun val => if val.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ) t) →
+                              ℂ) →
+                          ↥(Sum.rec (fun val => Finset.univ)
+                                (fun val => if val.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ) t) →
+                            ℂ)
+                        (fun val «else» => «else» ⋯)
+                        (fun val «else» s => ↑(√↑(if val.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ).card)⁻¹) val
+                        (fun h s => if ↑s = 1 then 1 else 0) s)
+                    (fun val «else» => «else» ⋯) i (fun h s => if ↑s = 1 then 1 else 0) s) ∧
+              (∀ (p : Fin 3 × Fin 2), basis (Sum.inl (Sum.inl p)) = 1) ∧ ∀ (x : Fin 3), basis (Sum.inr x) = 1) →
+          (List.foldl
+                (fun U i =>
+                  ((fun out inp => if inp = (out, ⟨1, ⋯⟩) then 1 else 0) *
+                        ((Matrix.conjTranspose fun out inp => if out.1 = inp.1 then basis i out.2 inp.2 else 0) *
+                            List.foldl
+                              (fun U t =>
+                                (fun out inp =>
+                                    Sum.rec (motive := fun x =>
+                                      (Fin 3 × Fin 3 ⊕ Fin 2 × Fin 2 → Equiv.Perm (Fin 3)) ×
+                                          ↥(Sum.rec
+                                              (fun val =>
+                                                Sum.rec (fun val => Finset.univ)
+                                                  (fun val => if val.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ)
+                                                  val)
+                                              (fun val => {1, Equiv.swap 0 1}) x) →
+                                        (Fin 3 × Fin 3 ⊕ Fin 2 × Fin 2 → Equiv.Perm (Fin 3)) ×
+                                            ↥(Sum.rec
+                                                (fun val =>
+                                                  Sum.rec (fun val => Finset.univ)
+                                                    (fun val => if val.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ)
+                                                    val)
+                                                (fun val => {1, Equiv.swap 0 1}) x) →
+                                          ℂ)
+                                      (fun val out inp =>
+                                        Sum.rec (motive := fun x =>
+                                          (Fin 3 × Fin 3 ⊕ Fin 2 × Fin 2 → Equiv.Perm (Fin 3)) ×
+                                              ↥(Sum.rec (fun val => Finset.univ)
+                                                  (fun val => if val.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ)
+                                                  x) →
+                                            (Fin 3 × Fin 3 ⊕ Fin 2 × Fin 2 → Equiv.Perm (Fin 3)) ×
+                                                ↥(Sum.rec (fun val => Finset.univ)
+                                                    (fun val => if val.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ)
+                                                    x) →
+                                              ℂ)
+                                          (fun val out inp =>
+                                            if
+                                                out.1 = inp.1 ∧
+                                                  ↑out.2 = ↑inp.2 * if t.2 = true then (inp.1 t.1)⁻¹ else inp.1 t.1 then
+                                              1
+                                            else 0)
+                                          (fun val out inp =>
+                                            if
+                                                out.2 = inp.2 ∧
+                                                  out.1 =
+                                                    Function.update inp.1 t.1
+                                                      (if t.2 = true then ↑inp.2 * inp.1 t.1
+                                                      else inp.1 t.1 * (↑inp.2)⁻¹) then
+                                              1
+                                            else 0)
+                                          val out inp)
+                                      (fun val out inp =>
+                                        if
+                                            out.1 = inp.1 ∧
+                                              ↑out.2 =
+                                                ↑inp.2 *
+                                                  if inp.1 t.1 ∈ {1, Equiv.swap 0 1} then 1 else Equiv.swap 0 1 then
+                                          1
+                                        else 0)
+                                      i out inp) *
+                                  U)
+                              1
+                              (Sum.rec
+                                (fun val =>
+                                  Sum.rec
+                                    (fun val =>
+                                      if val.1 = 0 then
+                                        [(Sum.inl (0, val.2.castSucc), false), (Sum.inr (0, val.2), false),
+                                          (Sum.inl (0, val.2.succ), true)]
+                                      else
+                                        if val.1 = 1 then
+                                          [(Sum.inl (1, val.2.castSucc), false), (Sum.inr (1, val.2), false),
+                                            (Sum.inl (1, val.2.succ), true), (Sum.inr (0, val.2), true)]
+                                        else
+                                          [(Sum.inl (2, val.2.castSucc), false), (Sum.inl (2, val.2.succ), true),
+                                            (Sum.inr (1, val.2), true)])
+                                    (fun val =>
+                                      [(Sum.inl (val.1.castSucc, val.2), false), (Sum.inl (val.1.succ, val.2), true)] ++
+                                        if val.2 = 0 then [(Sum.inr (val.1, 0), true)]
+                                        else
+                                          if val.2 = 1 then [(Sum.inr (val.1, 0), false), (Sum.inr (val.1, 1), true)]
+                                          else [(Sum.inr (val.1, 1), false)])
+                                    val)
+                                (fun val => [(Sum.inl (val, 2), false)]) i) *
+                          fun out inp => if out.1 = inp.1 then basis i out.2 inp.2 else 0) *
+                      fun out inp => if out = (inp, ⟨1, ⋯⟩) then 1 else 0) *
+                    U)
+                1 Finset.univ.toList =
+              (fun c h =>
+                  1 / 72 *
+                    ∑ x with ∀ (x_1 : Fin 2), x (x_1, 2) ∈ {1, Equiv.swap 0 1},
+                      if
+                          c = fun e =>
+                            Sum.rec
+                              (fun val =>
+                                if val.1 = 0 then ↑h * (x (0, val.2))⁻¹
+                                else if val.1 = 1 then x (0, val.2) * (x (1, val.2))⁻¹ else x (1, val.2))
+                              (fun val => x (val.1, val.2.castSucc) * (x (val.1, val.2.succ))⁻¹) e then
+                        1
+                      else 0) *
+                Matrix.conjTranspose fun c h =>
+                  1 / 72 *
+                    ∑ x with ∀ (x_1 : Fin 2), x (x_1, 2) ∈ {1, Equiv.swap 0 1},
+                      if
+                          c = fun e =>
+                            Sum.rec
+                              (fun val =>
+                                if val.1 = 0 then ↑h * (x (0, val.2))⁻¹
+                                else if val.1 = 1 then x (0, val.2) * (x (1, val.2))⁻¹ else x (1, val.2))
+                              (fun val => x (val.1, val.2.castSucc) * (x (val.1, val.2.succ))⁻¹) e then
+                        1
+                      else 0) ∧
+            (List.foldl
+                  (fun U i =>
+                    (if True then
+                        Sum.rec
+                          (fun val =>
+                            Sum.rec
+                              (fun val c d =>
+                                if
+                                    c = d ∧
+                                      (if val.1 = 0 then
+                                          c (Sum.inl (0, val.2.castSucc)) * c (Sum.inr (0, val.2)) *
+                                            (c (Sum.inl (0, val.2.succ)))⁻¹
+                                        else
+                                          if val.1 = 1 then
+                                            c (Sum.inl (1, val.2.castSucc)) * c (Sum.inr (1, val.2)) *
+                                                (c (Sum.inl (1, val.2.succ)))⁻¹ *
+                                              (c (Sum.inr (0, val.2)))⁻¹
+                                          else
+                                            c (Sum.inl (2, val.2.castSucc)) * (c (Sum.inl (2, val.2.succ)))⁻¹ *
+                                              (c (Sum.inr (1, val.2)))⁻¹) =
+                                        1 then
+                                  1
+                                else 0)
+                              (fun val c d =>
+                                (↑(if val.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ).card)⁻¹ *
+                                  ∑ x ∈ if val.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ,
+                                    if
+                                        c = fun e =>
+                                          (if
+                                                  Sum.rec
+                                                      (fun val =>
+                                                        if val.1 = 0 then none
+                                                        else if val.1 = 1 then some (0, val.2) else some (1, val.2))
+                                                      (fun val => some (val.1, val.2.castSucc)) e =
+                                                    some val then
+                                                x
+                                              else 1) *
+                                              d e *
+                                            if
+                                                Sum.rec
+                                                    (fun val =>
+                                                      if val.1 = 0 then some (0, val.2)
+                                                      else if val.1 = 1 then some (1, val.2) else none)
+                                                    (fun val => some (val.1, val.2.succ)) e =
+                                                  some val then
+                                              x⁻¹
+                                            else 1 then
+                                      1
+                                    else 0)
+                              val)
+                          (fun val c d => if c = d ∧ c (Sum.inl (val, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) i
+                      else
+                        1 -
+                          Sum.rec
+                            (fun val =>
+                              Sum.rec
+                                (fun val c d =>
+                                  if
+                                      c = d ∧
+                                        (if val.1 = 0 then
+                                            c (Sum.inl (0, val.2.castSucc)) * c (Sum.inr (0, val.2)) *
+                                              (c (Sum.inl (0, val.2.succ)))⁻¹
+                                          else
+                                            if val.1 = 1 then
+                                              c (Sum.inl (1, val.2.castSucc)) * c (Sum.inr (1, val.2)) *
+                                                  (c (Sum.inl (1, val.2.succ)))⁻¹ *
+                                                (c (Sum.inr (0, val.2)))⁻¹
+                                            else
+                                              c (Sum.inl (2, val.2.castSucc)) * (c (Sum.inl (2, val.2.succ)))⁻¹ *
+                                                (c (Sum.inr (1, val.2)))⁻¹) =
+                                          1 then
+                                    1
+                                  else 0)
+                                (fun val c d =>
+                                  (↑(if val.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ).card)⁻¹ *
+                                    ∑ x ∈ if val.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ,
+                                      if
+                                          c = fun e =>
+                                            (if
+                                                    Sum.rec
+                                                        (fun val =>
+                                                          if val.1 = 0 then none
+                                                          else if val.1 = 1 then some (0, val.2) else some (1, val.2))
+                                                        (fun val => some (val.1, val.2.castSucc)) e =
+                                                      some val then
+                                                  x
+                                                else 1) *
+                                                d e *
+                                              if
+                                                  Sum.rec
+                                                      (fun val =>
+                                                        if val.1 = 0 then some (0, val.2)
+                                                        else if val.1 = 1 then some (1, val.2) else none)
+                                                      (fun val => some (val.1, val.2.succ)) e =
+                                                    some val then
+                                                x⁻¹
+                                              else 1 then
+                                        1
+                                      else 0)
+                                val)
+                            (fun val c d => if c = d ∧ c (Sum.inl (val, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) i) *
+                      U)
+                  1 Finset.univ.toList =
+                (fun c h =>
+                    1 / 72 *
+                      ∑ x with ∀ (x_1 : Fin 2), x (x_1, 2) ∈ {1, Equiv.swap 0 1},
+                        if
+                            c = fun e =>
+                              Sum.rec
+                                (fun val =>
+                                  if val.1 = 0 then ↑h * (x (0, val.2))⁻¹
+                                  else if val.1 = 1 then x (0, val.2) * (x (1, val.2))⁻¹ else x (1, val.2))
+                                (fun val => x (val.1, val.2.castSucc) * (x (val.1, val.2.succ))⁻¹) e then
+                          1
+                        else 0) *
+                  Matrix.conjTranspose fun c h =>
+                    1 / 72 *
+                      ∑ x with ∀ (x_1 : Fin 2), x (x_1, 2) ∈ {1, Equiv.swap 0 1},
+                        if
+                            c = fun e =>
+                              Sum.rec
+                                (fun val =>
+                                  if val.1 = 0 then ↑h * (x (0, val.2))⁻¹
+                                  else if val.1 = 1 then x (0, val.2) * (x (1, val.2))⁻¹ else x (1, val.2))
+                                (fun val => x (val.1, val.2.castSucc) * (x (val.1, val.2.succ))⁻¹) e then
+                          1
+                        else 0) ∧
+              ∑ x,
+                    (List.foldl
+                          (fun U i =>
+                            ((fun out inp => if inp = (out, x i) then 1 else 0) *
+                                  ((Matrix.conjTranspose fun out inp =>
+                                        if out.1 = inp.1 then basis i out.2 inp.2 else 0) *
+                                      List.foldl
+                                        (fun U t =>
+                                          (fun out inp =>
+                                              Sum.rec (motive := fun x =>
+                                                (Fin 3 × Fin 3 ⊕ Fin 2 × Fin 2 → Equiv.Perm (Fin 3)) ×
+                                                    ↥(Sum.rec
+                                                        (fun val =>
+                                                          Sum.rec (fun val => Finset.univ)
+                                                            (fun val =>
+                                                              if val.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ)
+                                                            val)
+                                                        (fun val => {1, Equiv.swap 0 1}) x) →
+                                                  (Fin 3 × Fin 3 ⊕ Fin 2 × Fin 2 → Equiv.Perm (Fin 3)) ×
+                                                      ↥(Sum.rec
+                                                          (fun val =>
+                                                            Sum.rec (fun val => Finset.univ)
+                                                              (fun val =>
+                                                                if val.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ)
+                                                              val)
+                                                          (fun val => {1, Equiv.swap 0 1}) x) →
+                                                    ℂ)
+                                                (fun val out inp =>
+                                                  Sum.rec (motive := fun x =>
+                                                    (Fin 3 × Fin 3 ⊕ Fin 2 × Fin 2 → Equiv.Perm (Fin 3)) ×
+                                                        ↥(Sum.rec (fun val => Finset.univ)
+                                                            (fun val =>
+                                                              if val.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ)
+                                                            x) →
+                                                      (Fin 3 × Fin 3 ⊕ Fin 2 × Fin 2 → Equiv.Perm (Fin 3)) ×
+                                                          ↥(Sum.rec (fun val => Finset.univ)
+                                                              (fun val =>
+                                                                if val.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ)
+                                                              x) →
+                                                        ℂ)
+                                                    (fun val out inp =>
+                                                      if
+                                                          out.1 = inp.1 ∧
+                                                            ↑out.2 =
+                                                              ↑inp.2 *
+                                                                if t.2 = true then (inp.1 t.1)⁻¹ else inp.1 t.1 then
+                                                        1
+                                                      else 0)
+                                                    (fun val out inp =>
+                                                      if
+                                                          out.2 = inp.2 ∧
+                                                            out.1 =
+                                                              Function.update inp.1 t.1
+                                                                (if t.2 = true then ↑inp.2 * inp.1 t.1
+                                                                else inp.1 t.1 * (↑inp.2)⁻¹) then
+                                                        1
+                                                      else 0)
+                                                    val out inp)
+                                                (fun val out inp =>
+                                                  if
+                                                      out.1 = inp.1 ∧
+                                                        ↑out.2 =
+                                                          ↑inp.2 *
+                                                            if inp.1 t.1 ∈ {1, Equiv.swap 0 1} then 1
+                                                            else Equiv.swap 0 1 then
+                                                    1
+                                                  else 0)
+                                                i out inp) *
+                                            U)
+                                        1
+                                        (Sum.rec
+                                          (fun val =>
+                                            Sum.rec
+                                              (fun val =>
+                                                if val.1 = 0 then
+                                                  [(Sum.inl (0, val.2.castSucc), false), (Sum.inr (0, val.2), false),
+                                                    (Sum.inl (0, val.2.succ), true)]
+                                                else
+                                                  if val.1 = 1 then
+                                                    [(Sum.inl (1, val.2.castSucc), false), (Sum.inr (1, val.2), false),
+                                                      (Sum.inl (1, val.2.succ), true), (Sum.inr (0, val.2), true)]
+                                                  else
+                                                    [(Sum.inl (2, val.2.castSucc), false),
+                                                      (Sum.inl (2, val.2.succ), true), (Sum.inr (1, val.2), true)])
+                                              (fun val =>
+                                                [(Sum.inl (val.1.castSucc, val.2), false),
+                                                    (Sum.inl (val.1.succ, val.2), true)] ++
+                                                  if val.2 = 0 then [(Sum.inr (val.1, 0), true)]
+                                                  else
+                                                    if val.2 = 1 then
+                                                      [(Sum.inr (val.1, 0), false), (Sum.inr (val.1, 1), true)]
+                                                    else [(Sum.inr (val.1, 1), false)])
+                                              val)
+                                          (fun val => [(Sum.inl (val, 2), false)]) i) *
+                                    fun out inp => if out.1 = inp.1 then basis i out.2 inp.2 else 0) *
+                                fun out inp => if out = (inp, ⟨1, ⋯⟩) then 1 else 0) *
+                              U)
+                          1 Finset.univ.toList).conjTranspose *
+                      List.foldl
+                        (fun U i =>
+                          ((fun out inp => if inp = (out, x i) then 1 else 0) *
+                                ((Matrix.conjTranspose fun out inp =>
+                                      if out.1 = inp.1 then basis i out.2 inp.2 else 0) *
+                                    List.foldl
+                                      (fun U t =>
+                                        (fun out inp =>
+                                            Sum.rec (motive := fun x =>
+                                              (Fin 3 × Fin 3 ⊕ Fin 2 × Fin 2 → Equiv.Perm (Fin 3)) ×
+                                                  ↥(Sum.rec
+                                                      (fun val =>
+                                                        Sum.rec (fun val => Finset.univ)
+                                                          (fun val =>
+                                                            if val.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ)
+                                                          val)
+                                                      (fun val => {1, Equiv.swap 0 1}) x) →
+                                                (Fin 3 × Fin 3 ⊕ Fin 2 × Fin 2 → Equiv.Perm (Fin 3)) ×
+                                                    ↥(Sum.rec
+                                                        (fun val =>
+                                                          Sum.rec (fun val => Finset.univ)
+                                                            (fun val =>
+                                                              if val.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ)
+                                                            val)
+                                                        (fun val => {1, Equiv.swap 0 1}) x) →
+                                                  ℂ)
+                                              (fun val out inp =>
+                                                Sum.rec (motive := fun x =>
+                                                  (Fin 3 × Fin 3 ⊕ Fin 2 × Fin 2 → Equiv.Perm (Fin 3)) ×
+                                                      ↥(Sum.rec (fun val => Finset.univ)
+                                                          (fun val =>
+                                                            if val.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ)
+                                                          x) →
+                                                    (Fin 3 × Fin 3 ⊕ Fin 2 × Fin 2 → Equiv.Perm (Fin 3)) ×
+                                                        ↥(Sum.rec (fun val => Finset.univ)
+                                                            (fun val =>
+                                                              if val.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ)
+                                                            x) →
+                                                      ℂ)
+                                                  (fun val out inp =>
+                                                    if
+                                                        out.1 = inp.1 ∧
+                                                          ↑out.2 =
+                                                            ↑inp.2 *
+                                                              if t.2 = true then (inp.1 t.1)⁻¹ else inp.1 t.1 then
+                                                      1
+                                                    else 0)
+                                                  (fun val out inp =>
+                                                    if
+                                                        out.2 = inp.2 ∧
+                                                          out.1 =
+                                                            Function.update inp.1 t.1
+                                                              (if t.2 = true then ↑inp.2 * inp.1 t.1
+                                                              else inp.1 t.1 * (↑inp.2)⁻¹) then
+                                                      1
+                                                    else 0)
+                                                  val out inp)
+                                              (fun val out inp =>
+                                                if
+                                                    out.1 = inp.1 ∧
+                                                      ↑out.2 =
+                                                        ↑inp.2 *
+                                                          if inp.1 t.1 ∈ {1, Equiv.swap 0 1} then 1
+                                                          else Equiv.swap 0 1 then
+                                                  1
+                                                else 0)
+                                              i out inp) *
+                                          U)
+                                      1
+                                      (Sum.rec
+                                        (fun val =>
+                                          Sum.rec
+                                            (fun val =>
+                                              if val.1 = 0 then
+                                                [(Sum.inl (0, val.2.castSucc), false), (Sum.inr (0, val.2), false),
+                                                  (Sum.inl (0, val.2.succ), true)]
+                                              else
+                                                if val.1 = 1 then
+                                                  [(Sum.inl (1, val.2.castSucc), false), (Sum.inr (1, val.2), false),
+                                                    (Sum.inl (1, val.2.succ), true), (Sum.inr (0, val.2), true)]
+                                                else
+                                                  [(Sum.inl (2, val.2.castSucc), false),
+                                                    (Sum.inl (2, val.2.succ), true), (Sum.inr (1, val.2), true)])
+                                            (fun val =>
+                                              [(Sum.inl (val.1.castSucc, val.2), false),
+                                                  (Sum.inl (val.1.succ, val.2), true)] ++
+                                                if val.2 = 0 then [(Sum.inr (val.1, 0), true)]
+                                                else
+                                                  if val.2 = 1 then
+                                                    [(Sum.inr (val.1, 0), false), (Sum.inr (val.1, 1), true)]
+                                                  else [(Sum.inr (val.1, 1), false)])
+                                            val)
+                                        (fun val => [(Sum.inl (val, 2), false)]) i) *
+                                  fun out inp => if out.1 = inp.1 then basis i out.2 inp.2 else 0) *
+                              fun out inp => if out = (inp, ⟨1, ⋯⟩) then 1 else 0) *
+                            U)
+                        1 Finset.univ.toList =
+                  1 ∧
+                ∑ x,
+                    (List.foldl
+                          (fun U i =>
+                            (if x i = 0 then
+                                Sum.rec
+                                  (fun val =>
+                                    Sum.rec
+                                      (fun val c d =>
+                                        if
+                                            c = d ∧
+                                              (if val.1 = 0 then
+                                                  c (Sum.inl (0, val.2.castSucc)) * c (Sum.inr (0, val.2)) *
+                                                    (c (Sum.inl (0, val.2.succ)))⁻¹
+                                                else
+                                                  if val.1 = 1 then
+                                                    c (Sum.inl (1, val.2.castSucc)) * c (Sum.inr (1, val.2)) *
+                                                        (c (Sum.inl (1, val.2.succ)))⁻¹ *
+                                                      (c (Sum.inr (0, val.2)))⁻¹
+                                                  else
+                                                    c (Sum.inl (2, val.2.castSucc)) * (c (Sum.inl (2, val.2.succ)))⁻¹ *
+                                                      (c (Sum.inr (1, val.2)))⁻¹) =
+                                                1 then
+                                          1
+                                        else 0)
+                                      (fun val c d =>
+                                        (↑(if val.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ).card)⁻¹ *
+                                          ∑ x ∈ if val.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ,
+                                            if
+                                                c = fun e =>
+                                                  (if
+                                                          Sum.rec
+                                                              (fun val =>
+                                                                if val.1 = 0 then none
+                                                                else
+                                                                  if val.1 = 1 then some (0, val.2)
+                                                                  else some (1, val.2))
+                                                              (fun val => some (val.1, val.2.castSucc)) e =
+                                                            some val then
+                                                        x
+                                                      else 1) *
+                                                      d e *
+                                                    if
+                                                        Sum.rec
+                                                            (fun val =>
+                                                              if val.1 = 0 then some (0, val.2)
+                                                              else if val.1 = 1 then some (1, val.2) else none)
+                                                            (fun val => some (val.1, val.2.succ)) e =
+                                                          some val then
+                                                      x⁻¹
+                                                    else 1 then
+                                              1
+                                            else 0)
+                                      val)
+                                  (fun val c d => if c = d ∧ c (Sum.inl (val, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) i
+                              else
+                                1 -
+                                  Sum.rec
+                                    (fun val =>
+                                      Sum.rec
+                                        (fun val c d =>
+                                          if
+                                              c = d ∧
+                                                (if val.1 = 0 then
+                                                    c (Sum.inl (0, val.2.castSucc)) * c (Sum.inr (0, val.2)) *
+                                                      (c (Sum.inl (0, val.2.succ)))⁻¹
+                                                  else
+                                                    if val.1 = 1 then
+                                                      c (Sum.inl (1, val.2.castSucc)) * c (Sum.inr (1, val.2)) *
+                                                          (c (Sum.inl (1, val.2.succ)))⁻¹ *
+                                                        (c (Sum.inr (0, val.2)))⁻¹
+                                                    else
+                                                      c (Sum.inl (2, val.2.castSucc)) *
+                                                          (c (Sum.inl (2, val.2.succ)))⁻¹ *
+                                                        (c (Sum.inr (1, val.2)))⁻¹) =
+                                                  1 then
+                                            1
+                                          else 0)
+                                        (fun val c d =>
+                                          (↑(if val.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ).card)⁻¹ *
+                                            ∑ x ∈ if val.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ,
+                                              if
+                                                  c = fun e =>
+                                                    (if
+                                                            Sum.rec
+                                                                (fun val =>
+                                                                  if val.1 = 0 then none
+                                                                  else
+                                                                    if val.1 = 1 then some (0, val.2)
+                                                                    else some (1, val.2))
+                                                                (fun val => some (val.1, val.2.castSucc)) e =
+                                                              some val then
+                                                          x
+                                                        else 1) *
+                                                        d e *
+                                                      if
+                                                          Sum.rec
+                                                              (fun val =>
+                                                                if val.1 = 0 then some (0, val.2)
+                                                                else if val.1 = 1 then some (1, val.2) else none)
+                                                              (fun val => some (val.1, val.2.succ)) e =
+                                                            some val then
+                                                        x⁻¹
+                                                      else 1 then
+                                                1
+                                              else 0)
+                                        val)
+                                    (fun val c d => if c = d ∧ c (Sum.inl (val, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0)
+                                    i) *
+                              U)
+                          1 Finset.univ.toList).conjTranspose *
+                      List.foldl
+                        (fun U i =>
+                          (if x i = 0 then
+                              Sum.rec
+                                (fun val =>
+                                  Sum.rec
+                                    (fun val c d =>
+                                      if
+                                          c = d ∧
+                                            (if val.1 = 0 then
+                                                c (Sum.inl (0, val.2.castSucc)) * c (Sum.inr (0, val.2)) *
+                                                  (c (Sum.inl (0, val.2.succ)))⁻¹
+                                              else
+                                                if val.1 = 1 then
+                                                  c (Sum.inl (1, val.2.castSucc)) * c (Sum.inr (1, val.2)) *
+                                                      (c (Sum.inl (1, val.2.succ)))⁻¹ *
+                                                    (c (Sum.inr (0, val.2)))⁻¹
+                                                else
+                                                  c (Sum.inl (2, val.2.castSucc)) * (c (Sum.inl (2, val.2.succ)))⁻¹ *
+                                                    (c (Sum.inr (1, val.2)))⁻¹) =
+                                              1 then
+                                        1
+                                      else 0)
+                                    (fun val c d =>
+                                      (↑(if val.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ).card)⁻¹ *
+                                        ∑ x ∈ if val.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ,
+                                          if
+                                              c = fun e =>
+                                                (if
+                                                        Sum.rec
+                                                            (fun val =>
+                                                              if val.1 = 0 then none
+                                                              else
+                                                                if val.1 = 1 then some (0, val.2) else some (1, val.2))
+                                                            (fun val => some (val.1, val.2.castSucc)) e =
+                                                          some val then
+                                                      x
+                                                    else 1) *
+                                                    d e *
+                                                  if
+                                                      Sum.rec
+                                                          (fun val =>
+                                                            if val.1 = 0 then some (0, val.2)
+                                                            else if val.1 = 1 then some (1, val.2) else none)
+                                                          (fun val => some (val.1, val.2.succ)) e =
+                                                        some val then
+                                                    x⁻¹
+                                                  else 1 then
+                                            1
+                                          else 0)
+                                    val)
+                                (fun val c d => if c = d ∧ c (Sum.inl (val, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0) i
+                            else
+                              1 -
+                                Sum.rec
+                                  (fun val =>
+                                    Sum.rec
+                                      (fun val c d =>
+                                        if
+                                            c = d ∧
+                                              (if val.1 = 0 then
+                                                  c (Sum.inl (0, val.2.castSucc)) * c (Sum.inr (0, val.2)) *
+                                                    (c (Sum.inl (0, val.2.succ)))⁻¹
+                                                else
+                                                  if val.1 = 1 then
+                                                    c (Sum.inl (1, val.2.castSucc)) * c (Sum.inr (1, val.2)) *
+                                                        (c (Sum.inl (1, val.2.succ)))⁻¹ *
+                                                      (c (Sum.inr (0, val.2)))⁻¹
+                                                  else
+                                                    c (Sum.inl (2, val.2.castSucc)) * (c (Sum.inl (2, val.2.succ)))⁻¹ *
+                                                      (c (Sum.inr (1, val.2)))⁻¹) =
+                                                1 then
+                                          1
+                                        else 0)
+                                      (fun val c d =>
+                                        (↑(if val.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ).card)⁻¹ *
+                                          ∑ x ∈ if val.2 = 2 then {1, Equiv.swap 0 1} else Finset.univ,
+                                            if
+                                                c = fun e =>
+                                                  (if
+                                                          Sum.rec
+                                                              (fun val =>
+                                                                if val.1 = 0 then none
+                                                                else
+                                                                  if val.1 = 1 then some (0, val.2)
+                                                                  else some (1, val.2))
+                                                              (fun val => some (val.1, val.2.castSucc)) e =
+                                                            some val then
+                                                        x
+                                                      else 1) *
+                                                      d e *
+                                                    if
+                                                        Sum.rec
+                                                            (fun val =>
+                                                              if val.1 = 0 then some (0, val.2)
+                                                              else if val.1 = 1 then some (1, val.2) else none)
+                                                            (fun val => some (val.1, val.2.succ)) e =
+                                                          some val then
+                                                      x⁻¹
+                                                    else 1 then
+                                              1
+                                            else 0)
+                                      val)
+                                  (fun val c d => if c = d ∧ c (Sum.inl (val, 2)) ∈ {1, Equiv.swap 0 1} then 1 else 0)
+                                  i) *
+                            U)
+                        1 Finset.univ.toList =
+                  1) ∧
+    ∀ (L : ⋯),
+      (∃ B, (B.conjTranspose * B = 1 ∧ B * B.conjTranspose = 1) ∧ ∀ (s : ↥L), B s ⟨1, ⋯⟩ = ↑(√↑(Fintype.card ↥L))⁻¹) ∧
+        ∀ (B : ⋯),
+          ⋯ →
+            ∀ (v : ⋯),
+              ((((Matrix.conjTranspose fun out inp => if out.1 = inp.1 then B out.2 inp.2 else 0) * fun out inp =>
+                            if
+                                out.2 = inp.2 ∧
+                                  out.1 = fun e =>
+                                    (if
+                                            Sum.rec
+                                                (fun val =>
+                                                  if val.1 = 0 then none
+                                                  else if val.1 = 1 then some (0, val.2) else some (1, val.2))
+                                                (fun val => some (val.1, val.2.castSucc)) e =
+                                              some v then
+                                          ↑inp.2
+                                        else 1) *
+                                        inp.1 e *
+                                      if
+                                          Sum.rec
+                                              (fun val =>
+                                                if val.1 = 0 then some (0, val.2)
+                                                else if val.1 = 1 then some (1, val.2) else none)
+                                              (fun val => some (val.1, val.2.succ)) e =
+                                            some v then
+                                        (↑inp.2)⁻¹
+                                      else 1 then
+                              1
+                            else 0) *
+                          fun out inp => if out.1 = inp.1 then B out.2 inp.2 else 0).conjTranspose *
+                      (((Matrix.conjTranspose fun out inp => if out.1 = inp.1 then B out.2 inp.2 else 0) *
+                          fun out inp =>
+                          if
+                              out.2 = inp.2 ∧
+                                out.1 = fun e =>
+                                  (if
+                                          Sum.rec
+                                              (fun val =>
+                                                if val.1 = 0 then none
+                                                else if val.1 = 1 then some (0, val.2) else some (1, val.2))
+                                              (fun val => some (val.1, val.2.castSucc)) e =
+                                            some v then
+                                        ↑inp.2
+                                      else 1) *
+                                      inp.1 e *
+                                    if
+                                        Sum.rec
+                                            (fun val =>
+                                              if val.1 = 0 then some (0, val.2)
+                                              else if val.1 = 1 then some (1, val.2) else none)
+                                            (fun val => some (val.1, val.2.succ)) e =
+                                          some v then
+                                      (↑inp.2)⁻¹
+                                    else 1 then
+                            1
+                          else 0) *
+                        fun out inp => if out.1 = inp.1 then B out.2 inp.2 else 0) =
+                    1 ∧
+                  (((Matrix.conjTranspose fun out inp => if out.1 = inp.1 then B out.2 inp.2 else 0) * fun out inp =>
+                          if
+                              out.2 = inp.2 ∧
+                                out.1 = fun e =>
+                                  (if
+                                          Sum.rec
+                                              (fun val =>
+                                                if val.1 = 0 then none
+                                                else if val.1 = 1 then some (0, val.2) else some (1, val.2))
+                                              (fun val => some (val.1, val.2.castSucc)) e =
+                                            some v then
+                                        ↑inp.2
+                                      else 1) *
+                                      inp.1 e *
+                                    if
+                                        Sum.rec
+                                            (fun val =>
+                                              if val.1 = 0 then some (0, val.2)
+                                              else if val.1 = 1 then some (1, val.2) else none)
+                                            (fun val => some (val.1, val.2.succ)) e =
+                                          some v then
+                                      (↑inp.2)⁻¹
+                                    else 1 then
+                            1
+                          else 0) *
+                        fun out inp => if out.1 = inp.1 then B out.2 inp.2 else 0) *
+                      (((Matrix.conjTranspose fun out inp => if out.1 = inp.1 then B out.2 inp.2 else 0) *
+                            fun out inp =>
+                            if
+                                out.2 = inp.2 ∧
+                                  out.1 = fun e =>
+                                    (if
+                                            Sum.rec
+                                                (fun val =>
+                                                  if val.1 = 0 then none
+                                                  else if val.1 = 1 then some (0, val.2) else some (1, val.2))
+                                                (fun val => some (val.1, val.2.castSucc)) e =
+                                              some v then
+                                          ↑inp.2
+                                        else 1) *
+                                        inp.1 e *
+                                      if
+                                          Sum.rec
+                                              (fun val =>
+                                                if val.1 = 0 then some (0, val.2)
+                                                else if val.1 = 1 then some (1, val.2) else none)
+                                              (fun val => some (val.1, val.2.succ)) e =
+                                            some v then
+                                        (↑inp.2)⁻¹
+                                      else 1 then
+                              1
+                            else 0) *
+                          fun out inp => if out.1 = inp.1 then B out.2 inp.2 else 0).conjTranspose =
+                    1) ∧
+                (∀ (b : ⋯),
+                    (((((Matrix.conjTranspose fun out inp => if out.1 = inp.1 then B out.2 inp.2 else 0) *
+                                  fun out inp =>
+                                  if
+                                      out.2 = inp.2 ∧
+                                        out.1 = fun e =>
+                                          (if
+                                                  Sum.rec
+                                                      (fun val =>
+                                                        if val.1 = 0 then none
+                                                        else if val.1 = 1 then some (0, val.2) else some (1, val.2))
+                                                      (fun val => some (val.1, val.2.castSucc)) e =
+                                                    some v then
+                                                ↑inp.2
+                                              else 1) *
+                                              inp.1 e *
+                                            if
+                                                Sum.rec
+                                                    (fun val =>
+                                                      if val.1 = 0 then some (0, val.2)
+                                                      else if val.1 = 1 then some (1, val.2) else none)
+                                                    (fun val => some (val.1, val.2.succ)) e =
+                                                  some v then
+                                              (↑inp.2)⁻¹
+                                            else 1 then
+                                    1
+                                  else 0) *
+                                fun out inp => if out.1 = inp.1 then B out.2 inp.2 else 0).conjTranspose *
+                            if b = 0 then fun out inp => if out = inp ∧ inp.2 = ⟨1, ⋯⟩ then 1 else 0
+                            else 1 - fun out inp => if out = inp ∧ inp.2 = ⟨1, ⋯⟩ then 1 else 0) *
+                          (((Matrix.conjTranspose fun out inp => if out.1 = inp.1 then B out.2 inp.2 else 0) *
+                              fun out inp =>
+                              if
+                                  out.2 = inp.2 ∧
+                                    out.1 = fun e =>
+                                      (if
+                                              Sum.rec
+                                                  (fun val =>
+                                                    if val.1 = 0 then none
+                                                    else if val.1 = 1 then some (0, val.2) else some (1, val.2))
+                                                  (fun val => some (val.1, val.2.castSucc)) e =
+                                                some v then
+                                            ↑inp.2
+                                          else 1) *
+                                          inp.1 e *
+                                        if
+                                            Sum.rec
+                                                (fun val =>
+                                                  if val.1 = 0 then some (0, val.2)
+                                                  else if val.1 = 1 then some (1, val.2) else none)
+                                                (fun val => some (val.1, val.2.succ)) e =
+                                              some v then
+                                          (↑inp.2)⁻¹
+                                        else 1 then
+                                1
+                              else 0) *
+                            fun out inp => if out.1 = inp.1 then B out.2 inp.2 else 0) *
+                        fun out inp => if out = (inp, ⟨1, ⋯⟩) then 1 else 0) =
+                      (fun out inp => if out = (inp, ⟨1, ⋯⟩) then 1 else 0) *
+                        if b = 0 then fun out inp =>
+                          (↑(Fintype.card ↥L))⁻¹ *
+                            ∑ x,
+                              if
+                                  out = fun e =>
+                                    (if
+                                            Sum.rec
+                                                (fun val =>
+                                                  if val.1 = 0 then none
+                                                  else if val.1 = 1 then some (0, val.2) else some (1, val.2))
+                                                (fun val => some (val.1, val.2.castSucc)) e =
+                                              some v then
+                                          ↑x
+                                        else 1) *
+                                        inp e *
+                                      if
+                                          Sum.rec
+                                              (fun val =>
+                                                if val.1 = 0 then some (0, val.2)
+                                                else if val.1 = 1 then some (1, val.2) else none)
+                                              (fun val => some (val.1, val.2.succ)) e =
+                                            some v then
+                                        (↑x)⁻¹
+                                      else 1 then
+                                1
+                              else 0
+                        else 1 - fun out inp => (↑⋯)⁻¹ * ⋯) ∧
+                  ⋯
+'BinaryLudersVerifierAndCompletionDistinction' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'FreshReviewedCheck' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'BLD.proved' depends on axioms: [propext, Classical.choice, Quot.sound]
